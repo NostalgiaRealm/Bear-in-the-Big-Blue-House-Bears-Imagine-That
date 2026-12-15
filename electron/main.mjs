@@ -9,7 +9,8 @@ import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
 // Under Wine, DXVK can crash the GPU process repeatedly before the cover
 // appears. Match the tested software-rendering switch before Chromium starts.
 // These two variables are set by Wine itself, including on shortcut launches.
-if (process.platform === 'win32' && process.env.WINELOADER && process.env.WINECONFIGDIR) {
+const wine = process.platform === 'win32' && process.env.WINELOADER && process.env.WINECONFIGDIR;
+if (wine) {
   app.commandLine.appendSwitch('disable-gpu');
 }
 
@@ -47,6 +48,16 @@ function createWindow(paths) {
     width: 1100, height: 780, minWidth: 640, minHeight: 480, backgroundColor: '#091d37', show: false,
     webPreferences: { ...RENDERER_PREFERENCES } });
   window.once('ready-to-show', () => window.show());
+  if (wine) {
+    // Wine can lose the first frame when DXVK restarts. Replay the paint
+    // request during startup without synthesizing input or reloading a guest.
+    const view = window.webContents;
+    view.once('did-finish-load', () => {
+      for (const delay of [1000, 2500, 5000, 10000, 15000]) {
+        setTimeout(() => { if (!view.isDestroyed()) view.invalidate(); }, delay).unref();
+      }
+    });
+  }
   window.on('closed', () => { session.defaultSession.flushStorageData(); window = null; });
   for (const event of ['will-navigate', 'will-redirect']) {
     window.webContents.on(event, (e, url) => { if (!isGameNavigation(url)) e.preventDefault(); });
