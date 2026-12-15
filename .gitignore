@@ -39,3 +39,9 @@ __pycache__/
 /tools/media/*.mjs
 /tools/deploy*
 /tools/server-*
+
+# Packaged apps and launcher icons extracted locally from the CD.
+/native-builds/
+/desktop/icons/
+!/docs/recompiler.md
+!/docs/host-source.sha256

@@ -1,0 +1,88 @@
+// Adapted from the Barbie Paardrijclub offline shell. Keep every game file on one
+// secure local origin so the worker, synchronous range reads and saves agree.
+import { app, BrowserWindow, Menu, dialog, protocol, session, systemPreferences } from 'electron';
+import { mkdirSync } from 'node:fs';
+import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mjs';
+import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
+  isGameNavigation, launchURL, userDataPath } from './runtime.mjs';
+
+protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {
+  standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true,
+} }]);
+app.setName(APP_NAME);
+const profile = userDataPath(app.getPath('appData'), process.env.BEAR_IMAGINE_USER_DATA);
+mkdirSync(profile, { recursive: true });
+app.setPath('userData', profile);
+app.setPath('sessionData', profile);
+const mac = process.platform === 'darwin';
+let window, asking = false;
+const local = contents => contents && contents === window?.webContents && isGameNavigation(contents.getURL());
+
+async function allow(contents, permission, details) {
+  if (!local(contents)) return false;
+  if (permission === 'fullscreen') return true;
+  if (permission !== 'media' || !details.isMainFrame || !isGameNavigation(details.requestingUrl) ||
+      details.mediaTypes?.length !== 1 || details.mediaTypes[0] !== 'audio' || asking) return false;
+  asking = true;
+  try {
+    const { response } = await dialog.showMessageBox(window, {
+      type: 'question', title: APP_NAME, message: 'Allow Story Maker to record your voice?',
+      detail: 'Your recording stays on this device. You can play without a microphone.',
+      buttons: ['Cancel', 'Allow recording'], defaultId: 0, cancelId: 0, noLink: true,
+    });
+    if (response !== 1 || !local(contents)) return false;
+    return !mac || await systemPreferences.askForMediaAccess('microphone');
+  } finally { asking = false; }
+}
+
+function createWindow(paths) {
+  window = new BrowserWindow({ title: APP_NAME, icon: paths.icon,
+    width: 1100, height: 780, minWidth: 640, minHeight: 480, backgroundColor: '#091d37', show: false,
+    webPreferences: { ...RENDERER_PREFERENCES } });
+  window.once('ready-to-show', () => window.show());
+  window.on('closed', () => { session.defaultSession.flushStorageData(); window = null; });
+  for (const event of ['will-navigate', 'will-redirect']) {
+    window.webContents.on(event, (e, url) => { if (!isGameNavigation(url)) e.preventDefault(); });
+  }
+  window.webContents.on('will-attach-webview', event => event.preventDefault());
+  window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  window.loadURL(launchURL(process.argv)).catch(fail);
+}
+
+function fail(error) {
+  console.error(error);
+  dialog.showErrorBox(APP_NAME, 'Could not load the game.\n' + error.message);
+  app.quit();
+}
+
+if (!app.requestSingleInstanceLock()) {
+  app.quit();
+} else {
+  app.on('second-instance', () => {
+    if (window?.isMinimized()) window.restore();
+    window?.show();
+    window?.focus();
+  });
+  app.whenReady().then(async () => {
+    const paths = gamePaths({ packaged: app.isPackaged, appPath: app.getAppPath(), resourcesPath: process.resourcesPath });
+    await assertGameRuntime(paths);
+    protocol.handle(GAME_SCHEME, await createGameProtocolHandler(paths));
+    const s = session.defaultSession;
+    s.setPermissionRequestHandler((contents, permission, callback, details) =>
+      allow(contents, permission, details).then(callback, () => callback(false)));
+    s.setPermissionCheckHandler((contents, permission, origin) =>
+      local(contents) && origin === GAME_ORIGIN && permission === 'fullscreen');
+    s.webRequest.onBeforeRequest({ urls: ['http://*/*', 'https://*/*', 'ws://*/*', 'wss://*/*', 'file://*/*'] },
+      (_details, callback) => callback({ cancel: true }));
+    s.on('will-download', event => event.preventDefault());
+    app.setAboutPanelOptions({ applicationName: APP_NAME, applicationVersion: app.getVersion(), iconPath: paths.icon });
+    Menu.setApplicationMenu(Menu.buildFromTemplate([
+      mac ? { role: 'appMenu' } : { label: 'Game', submenu: [{ role: 'about' }, { type: 'separator' }, { role: 'quit' }] },
+      { role: 'editMenu' }, { label: 'View', submenu: [{ role: 'togglefullscreen' }] },
+      ...(mac ? [{ role: 'windowMenu' }] : []),
+    ]));
+    createWindow(paths);
+    app.on('activate', () => { if (!window) createWindow(paths); });
+  }).catch(fail);
+  app.on('window-all-closed', () => { if (!mac) app.quit(); });
+}

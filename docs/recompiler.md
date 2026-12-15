@@ -1,0 +1,49 @@
+# How the game runs
+
+[Source build](source-release.md) · [Compiler and address maps](../tools/recomp/README.md) · [Media adapters](../tools/media/README.md)
+
+## From retail to the browser
+
+[Preparation](../tools/prepare-source.py) reproduces the Windows installation profile with a virtual CD on drive D and the application under `C:\KA\Bear2`. The player starts where the launcher would enter IMAGINE.EXE. The disc supplies the binary images, movies and authored Atlas programs.
+
+[The file mapper](../tools/files.py) maps CD and installed files. [The compiler](../tools/recomp/build.py) links nine PE32 images and emits 9,905 Wasm bodies plus 18 compiler helper substitutions. A single WebAssembly module permits calls through vtables, callbacks and shared globals with the original 32-bit pointers. It contains compiled basic blocks and data. Translation takes place at build time. The compiler emits `tools/recomp/out/address-map.csv` with Wasm function, table slot, relocated address, module, original address and RVA.
+
+The worker starts [runtime.js](../source/host/runtime.js). It initializes libraries then enters the original IMAGINE.EXE at 0045f6aa. [machine.js](../source/host/machine.js) marshals x86 registers and stack words and preserves nested native contexts. The window procedure, Atlas tick, message queues, BAP interpreter, game and printing callbacks run inside Wasm. Runtime relocation uses the bases below. The nine images share one persistent heap for the session.
+
+| Module | Base | What runs |
+| --- | --- | --- |
+| IMAGINE.EXE | 00400000 | startup, authored program parsing, input, clock, resource dispatch, compositing and print |
+| IMAGINE.DLL | 00500000 | game personalities, scene logic, saves, creative activities, music and navigation |
+| LASIGN32.DLL | 00560000 | splash, guest edit/list and transition to the house |
+| ATMSG32.DLL | 00590000 | names, ports, immediate and scheduled messages |
+| ATFIO32.DLL | 005e0000 | profile and game record reads and writes |
+| ATMSS32.DLL | 00610000 | sound selection, timed cues, recording commands and notifications |
+| KABLIT32.DLL | 00630000 | native pixel operations including palette and masked compositing |
+| KAZLIB32.DLL | 00650000 | original compressed data and movie mask expansion |
+| ATRES32.DLL | 00660000 | shared PE resources and initialization |
+
+## Services supplied instead of the original OS and device libraries
+
+An unused binding does not establish that the call works for arbitrary flags. Missing calls throw with the DLL and symbol. An unmapped native target traps. Browser crashes appear on the title screen and in the console. For diagnostics use the local URL with `?debug`, then `imagine.snapshot()` and `imagine.stats` in the page. Only the diagnostic worker exposes its game instance. The input drivers are in tools, separate from the page.
+
+| Boundary | Implementation and behavioral scope |
+| --- | --- |
+| MSVCRT.DLL, exception and compiler helpers | [crt.js](../source/host/crt.js) handles this edition's imports, including raw cdecl arguments, constructors, data pointers, string and file functions, MS rand and logical x87 ST0 operations. File descriptors refer to the virtual drives. C locale, formatting, text translation and floating point are limited to the required forms. Refer to [compiler substitutions](../tools/recomp/README.md#coverage-and-provenance) for the statically linked helpers. |
+| SH33W32.DLL ordinal imports | EXE 00456180 and 00456210 allocate and free through the fixed arena in [kernel32.js](../source/host/kernel32.js). The ordinal adapter in crt.js uses a process-wide pool, with no Windows allocator patching. The Wine comparison disabled system-wide patching too. |
+| KERNEL32, ADVAPI32, VERSION, OLE32, shell | [kernel32.js](../source/host/kernel32.js), [devices.js](../source/host/devices.js) and [vfs.js](../source/host/vfs.js) supply virtual files, registry, timer, loader, PE resources and platform probes. Optional MonitorFromWindow and IsProcessorFeaturePresent lookups return unavailable. No external process, browser registration, arbitrary COM server, registry or system clipboard access. Time and number formatting use English defaults. |
+| USER32 and GDI32 | [user32.js](../source/host/user32.js) maps queued inputs, windows, controls, dialogs and cursors. [gdi32.js](../source/host/gdi32.js) implements DIBs, blits, colour conversions and printing. Browser canvas substitutes installed fonts. The focused run has a 1280-byte row at 640×480. BI_RGB 16-bit intermediate DIB masks are 7c00/03e0/001f. Screen masks are f800/07e0/001f. Atlas selects the corresponding native palette, colour key and masked blits. The web display consumes RGB565 and performs the last scaling step. |
+| WINMM, MSS32.DLL, MP3DEC.ASI and SMACKW32.DLL | [media.js](../source/host/media.js) and a separate Wasm codec provide AIL calls and dynamically resolved Smack functions. [Media interfaces and notices](../tools/media/README.md) cover the replacements. The guest still selects assets and drives the timers, callbacks, cue lists, expansion and blits. It sees a mono 22050 Hz waveOut device. The device mixer uses signed PCM and a browser output clock. No system MIDI, CD audio, DirectSound or Windows video driver. |
+| Narration | [narration.js](../source/host/narration.js) and [winmm.js](../source/host/winmm.js) implement the 11,025 Hz, 8-bit mono recording format, one queued header, window notification and RIFF chunk writes used by ATMSS32. No background speech processing or network upload. |
+| Browser | [worker.js](../source/web/worker.js) does synchronous virtual reads on cache misses, waits on shared memory and delivers PCM and completed screens. [main.js](../source/web/main.js) handles permissions, input, display, local saves, user gestures and print preview. Loading over file URLs will fail. Use the included loopback server and keep the same origin for saves. |
+
+All activities use the same mounted disc and personality code. This includes Story Maker with local narration, Bear Crafts, Jam, Puppet Theatre, Sundae Bar, Sketchpad, the smaller house activities, the print scenes, Luna, credits and guest return. Help and navigation remain under the original message handlers. The selection rules, catches, progression, replay, unlocks and editing are native decisions. No claim of testing those other activities is made.
+
+## Memory and test scope
+
+The game uses a fixed 512 MiB Wasm memory, including a 488 MiB arena. In the simulated sign-in and Sundae Bar route, peak arena use was 13,307,200 bytes. A separate allocation fixture modeled simultaneous creative, printing and end-of-game resources. That model retained free space. It does not establish an observed peak for a complete playthrough.
+
+The browser checks included nine Sundae Bar cycles, repeated returns, save reloads, print preview and narration fixtures. An Android emulator exercised touch input, the name keyboard and rotation. The full route recorded four brief audio shortages at transitions, up to 9.66 ms. A desktop Chrome run with an 8× page CPU throttle recorded 36.68 useful frames per second with touch input and 42.20 with a mouse. The page throttle did not cover the separate worker. These measurements depend on device and setup.
+
+## Source lineage
+
+The host began with the Barbie Paardrijclub project at revision `99a40a79`, including earlier Maisy adaptations. [Source digests](host-source.sha256) include the examined shell file. The Windows process setup, linking, input, 16-bit rendering, printing, CRT, codec interface, storage and clock were adapted for this game. [Compiler provenance](../tools/recomp/reference-provenance.json) records the prior scripts. The [decoder notices](../tools/media/README.md#source-and-notices) accompany the corresponding sources.

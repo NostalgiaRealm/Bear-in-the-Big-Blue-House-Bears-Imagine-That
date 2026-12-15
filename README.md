@@ -1,0 +1,35 @@
+# Bear in the Big Blue House – Bear’s Imagine That!
+
+[Play in your browser](https://games.nostalgiarealm.com/bearsimaginethat/) · [Download version 1.0.0 on GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.0) · [GitLab mirror](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/releases/v1.0.0)
+
+Create a puppet show, record your own story or build a sundae with Ojo. This port runs the English Windows CD in a modern browser or an offline desktop app. The original Atlas player and eight companion modules are compiled to WebAssembly. They read the original scripts, movies, artwork and audio as you explore the house.
+
+## How to play
+
+Click **Play** to enable sound. Type your guest name and select the Bear sign. On a phone, tap the name line to bring up the keyboard. In the kitchen, move to the bottom edge or tap it to open the toolbar. Open the map to visit the Sundae Bar. Choose a dish, move it with the mouse or drag it by touch, then use Ojo’s pad and ring the bell.
+
+* Press **E**, tap the stage or press **Square / X** on a standard gamepad to skip noninteractive playback.
+* The speaker and fullscreen controls sit outside the picture. The game keeps its original 4:3 proportions.
+* Story Maker requests microphone access when you choose to record. You can play without a microphone. Printing opens a preview first.
+* Guests and recordings stay in the current browser profile or desktop app. Use the same browser and address to come back to them. Clearing site data removes those saves.
+
+## Offline downloads
+
+Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.0). Each filename starts with `Bears-Imagine-That-1.0.0-`.
+
+| Platform | File ending | Start the game |
+| --- | --- | --- |
+| Windows x64 | `win-x64.exe` or `win-x64.zip` | Use the installer, or extract the entire ZIP and run `bearsimaginethat.exe`. |
+| Linux x64 | `linux-x86_64.AppImage` or `linux-x64.tar.gz` | Make the AppImage executable and launch it, or extract the archive and run `./bearsimaginethat`. |
+| macOS 13 or later | `mac-arm64.zip` or `mac-x64.zip` | Choose arm64 for Apple silicon or x64 for Intel. Extract the ZIP and open the app. |
+| Browser | `browser.zip` | Extract the ZIP and run `python3 serve.py` from the directory containing the script. Open the local address it prints and leave the server running. |
+
+The Windows downloads are unsigned. The macOS apps have ad hoc signatures and no Apple notarization. Your operating system may warn you or block startup. The browser ZIP uses a local server for the isolation headers and byte-range requests the game needs.
+
+## Build from your own CD
+
+Follow the [source build guide](docs/source-release.md). The repository contains the browser and desktop hosts, compiler, address tables and media decoder. Supply your own matching English CD to compile the native modules and prepare the retail resources. No Windows installation is required. The game is catalogued as a 1999 PC title. This disc was mastered on 10 April 2000.
+
+See [how the game runs](docs/recompiler.md), [decoder sources and licenses](tools/media/README.md) and [maintenance notes](AGENTS.md). Testing focused on Sundae Bar. The other activities and ending are included and have not received complete playthroughs.
+
+This independent port is unaffiliated with the original publishers. The original game, trademarks, characters and media remain the property of their respective owners.

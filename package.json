@@ -1,1 +1,27 @@
-{"name":"imagine-atlas","private":true,"type":"module","scripts":{"build":"bash tools/build.sh","start":"python3 tools/serve.py","probe":"node tools/probe.mjs"}}
+{
+  "name": "bearsimaginethat",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash tools/build.sh",
+    "start": "python3 tools/serve.py",
+    "probe": "node tools/probe.mjs",
+    "desktop": "electron .",
+    "native:build": "node tools/native/build.mjs",
+    "native:check": "node tools/native/check.mjs"
+  },
+  "version": "1.0.0",
+  "description": "Bear’s Imagine That! — English PC game recompiled for WebAssembly.",
+  "main": "electron/main.mjs",
+  "author": "NostalgiaRealm",
+  "license": "UNLICENSED",
+  "desktopName": "bearsimaginethat.desktop",
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "electron": "45.3.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.65.0"
+  }
+}

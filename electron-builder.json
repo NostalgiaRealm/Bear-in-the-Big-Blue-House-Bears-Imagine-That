@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.nostalgiarealm.bearsimaginethat",
+  "productName": "Bear’s Imagine That!",
+  "directories": {
+    "output": "native-builds/${version}",
+    "buildResources": "desktop"
+  },
+  "artifactName": "Bears-Imagine-That-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "tools/native/after-pack.mjs",
+  "files": [
+    "electron/**/*",
+    "desktop/icons/icon.png",
+    "package.json",
+    "!node_modules/**"
+  ],
+  "extraResources": [
+    {
+      "from": "work/release/runtime",
+      "to": "game/bearsimaginethat",
+      "filter": [
+        "**/*"
+      ]
+    }
+  ],
+  "linux": {
+    "target": [
+      "AppImage",
+      "tar.gz"
+    ],
+    "executableName": "bearsimaginethat",
+    "extraFiles": [
+      {
+        "from": "tools/native/AppRun",
+        "to": "AppRun"
+      }
+    ],
+    "icon": "desktop/icons/linux",
+    "category": "Game",
+    "desktop": {
+      "entry": {
+        "Categories": "Game;AdventureGame;",
+        "StartupWMClass": "bearsimaginethat"
+      }
+    }
+  },
+  "win": {
+    "target": [
+      "nsis",
+      "zip"
+    ],
+    "executableName": "bearsimaginethat",
+    "signExecutable": false,
+    "icon": "desktop/icons/windows.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Bear’s Imagine That!"
+  },
+  "appImage": {
+    "executableArgs": []
+  },
+  "mac": {
+    "target": [
+      "zip"
+    ],
+    "icon": "desktop/icons/macos.icns",
+    "category": "public.app-category.games",
+    "identity": null,
+    "notarize": false,
+    "hardenedRuntime": true,
+    "extendInfo": {
+      "NSMicrophoneUsageDescription": "Record your voice for Story Maker. Your recordings stay on this device."
+    }
+  },
+  "compression": "normal"
+}
