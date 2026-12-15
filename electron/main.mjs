@@ -6,12 +6,13 @@ import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mj
 import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
   isGameNavigation, launchURL, userDataPath } from './runtime.mjs';
 
-// Under Wine, DXVK can crash the GPU process repeatedly before the cover
-// appears. Match the tested software-rendering switch before Chromium starts.
-// These two variables are set by Wine itself, including on shortcut launches.
+// On Wine, disable-gpu alone can still initialize DXVK through Chromium's
+// fallback renderer. On a 0 Hz display this can crash the GPU process and
+// leave a blue window when setup overlaps the Canvas 2D game.
 const wine = process.platform === 'win32' && process.env.WINELOADER && process.env.WINECONFIGDIR;
 if (wine) {
   app.commandLine.appendSwitch('disable-gpu');
+  app.commandLine.appendSwitch('disable-software-rasterizer');
 }
 
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {

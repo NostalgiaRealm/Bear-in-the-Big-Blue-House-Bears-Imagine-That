@@ -73,8 +73,8 @@ python -m pip install Pillow==12.3.0 pefile
 npm ci
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.1/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.1/win-unpacked/bearsimaginethat.exe native-builds/1.0.1/*-win-x64.exe
+npm run native:check -- native-builds/1.0.2/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.2/win-unpacked/bearsimaginethat.exe native-builds/1.0.2/*-win-x64.exe
 ```
 
 For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Native macOS and Windows gameplay were not verified.

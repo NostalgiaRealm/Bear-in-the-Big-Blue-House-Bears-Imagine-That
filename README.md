@@ -1,6 +1,6 @@
 # Bear in the Big Blue House – Bear’s Imagine That!
 
-[Play in your browser](https://games.nostalgiarealm.com/bearsimaginethat/) · [Download version 1.0.1 on GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.1) · [GitLab mirror](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/releases/v1.0.1)
+[Play in your browser](https://games.nostalgiarealm.com/bearsimaginethat/) · [Download version 1.0.2 on GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.2) · [GitLab mirror](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/releases/v1.0.2)
 
 Create a puppet show, record your own story or build a sundae with Ojo. This port runs the English Windows CD in a modern browser or an offline desktop app. The original Atlas player and eight companion modules are compiled to WebAssembly. They read the original scripts, movies, artwork and audio as you explore the house.
 
@@ -15,7 +15,7 @@ Click **Play** to enable sound. Type your guest name and select the Bear sign. O
 
 ## Offline downloads
 
-Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.1). Each filename starts with `Bears-Imagine-That-1.0.1-`.
+Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.2). Each filename starts with `Bears-Imagine-That-1.0.2-`.
 
 | Platform | File ending | Start the game |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-
 | macOS 13 or later | `mac-arm64.zip` or `mac-x64.zip` | Choose arm64 for Apple silicon or x64 for Intel. Extract the ZIP and open the app. |
 | Browser | `browser.zip` | Extract the ZIP and start the Play launcher for your system. |
 
-Version 1.0.1 fixes taps during dialogue, placing pieces in Bear Crafts, Sketchpad print colors and restarting after quitting. The installer retains the fix for the original 1.0.0 upgrade warning under Wine. On Wine the Windows app automatically uses software rendering to prevent a blank window at startup.
+Version 1.0.2 fixes a Wine graphics crash that could turn the game window blue when you opened setup over the running game. The Windows app detects Wine automatically. No launch options are needed. The earlier installer upgrade fix remains in place.
 
 The browser ZIP includes launchers for all four desktop architectures. Extract the entire folder and open the matching Play file. It starts a local server and opens the game in your browser. Close the launcher after playing. A current browser is required.
 
@@ -36,16 +36,16 @@ Browse the [decompilation guide](original-game-decompiled/README.markdown), [nat
 
 The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly.
 
-The tagged source archives on [GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/tree/v1.0.1/original-game-decompiled) and [GitLab](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/tree/v1.0.1/original-game-decompiled) include the decompilation alongside the port, build inputs and restoration tools.
+The tagged source archives on [GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/tree/v1.0.2/original-game-decompiled) and [GitLab](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/tree/v1.0.2/original-game-decompiled) include the decompilation alongside the port, build inputs and restoration tools.
 
 ## Build from source
 
-**Both `main` and the v1.0.1 source tag include the game files needed to build and play.** The original v1.0.0 tag predates these inputs. The browser build requires no CD, ISO, Git LFS, 7-Zip or Windows installation.
+**Both `main` and the v1.0.2 source tag include the game files needed to build and play.** The original v1.0.0 tag predates these inputs. The browser build requires no CD, ISO, Git LFS, 7-Zip or Windows installation.
 
 Follow the [source build guide](docs/source-release.md) to install the compiler dependencies. Then run `bash tools/build.sh` or `npm run build`. The build automatically prepares local copies from [original-game/disc](original-game/disc/) and the [split resource file](large-files/). Start the local player with `python3 tools/serve.py --port 47638` and open [the game](http://127.0.0.1:47638/).
 
 The guide also covers [optional manual preparation](docs/source-release.md#optional-manual-preparation) from the included files or a matching English CD. The game is catalogued as a 1999 PC title. The disc was mastered on 10 April 2000.
 
-See [how the game runs](docs/recompiler.md), [decoder sources and licenses](tools/media/README.md) and [maintenance notes](AGENTS.md). The [release report](docs/releases/1.0.1.md) covers the original game comparison, all five activities, the side activities and the ending. The [automated replay](tools/parity/README.md) starts with a new guest.
+See [how the game runs](docs/recompiler.md), [decoder sources and licenses](tools/media/README.md) and [maintenance notes](AGENTS.md). See the [1.0.2 release report](docs/releases/1.0.2.md) for Wine checks. The [1.0.1 report](docs/releases/1.0.1.md) covers the original game comparison, all five activities, the side activities and the ending. The [automated replay](tools/parity/README.md) starts with a new guest.
 
 This independent port is unaffiliated with the original publishers. The original game, trademarks, characters and media remain the property of their respective owners.
