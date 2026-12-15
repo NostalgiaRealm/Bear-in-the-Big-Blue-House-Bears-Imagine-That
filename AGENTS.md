@@ -2,6 +2,12 @@
 
 Start with [the player guide](README.md) and [the source build](docs/source-release.md). This project targets the English Windows CD of Bear’s Imagine That! Keep the other Bear port separate. The two titles have different disc layouts, pixel formats and codec interfaces. Use separate ports, build trees, test profiles and temporary directories.
 
+## Published decompilation
+
+The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Keep the published directories separate from the generated build inputs beside them. Leave the local research tree in place. The CD preparation step preserves the published files and refuses to replace existing build or research inputs.
+
+Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the committed listings in `work/release/`. It writes a compressed archive, SHA-256 checksum and per-file manifest. The source commit can differ from the original application tag.
+
 ## Build and run
 
 Prepare the owner’s media once in a new checkout. Run `bash tools/build.sh`, `node tools/probe.mjs` and `python3 tools/serve.py --port 47638`. The [local URL](http://127.0.0.1:47638/) must have cross-origin isolation for the worker and AudioWorklet. Append `?debug` for `imagine.snapshot()` and `imagine.stats`.

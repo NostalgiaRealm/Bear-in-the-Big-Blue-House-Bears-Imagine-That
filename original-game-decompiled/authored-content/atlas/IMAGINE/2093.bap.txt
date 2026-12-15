@@ -1,0 +1,15 @@
+0001f4  BEGIN DATADICT
+0001f8    NAME = dFrontHall
+000200    MAXSIZE = 10
+000208    ROOM_BG = AniHoFrontHallMS
+000210    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+000228    FORMS
+            row[0] {"SPRITE": "SptHoStairsUp", "TYPE": 1, "TARGET": "dUpStairs", "CURSOR": "AniCoNavArrowUp"}
+            row[1] {"SPRITE": "SptHoKitchen", "TYPE": 1, "TARGET": "dKitchen", "CURSOR": "AniCoNavArrowLeft"}
+            row[2] {"SPRITE": "SptHoLivingRoom", "TYPE": 1, "TARGET": "dLivingRoom", "CURSOR": "AniCoNavArrowRight"}
+            row[3] {"SPRITE": "SptHoUmbrella", "TYPE": 2, "TARGET": "AniHoUmbrella", "CURSOR": "VidHoFrontHallUmbrella"}
+            row[4] {"SPRITE": "SptHoPictures", "TYPE": 2, "TARGET": "AniHoPaint", "CURSOR": "VidHoFrontHallPaintings"}
+            row[5] {"SPRITE": "SptHoBearStatue", "TYPE": 2, "TARGET": "AniHoClay", "CURSOR": "VidHoFrontHallSculpture"}
+            row[6] {"SPRITE": "SptHoFrontHallRail", "TYPE": 0, "TARGET": "null", "CURSOR": "null"}
+0002a0  END DATADICT
+0002a4  EOF

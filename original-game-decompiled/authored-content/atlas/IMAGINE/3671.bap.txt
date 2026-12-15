@@ -1,0 +1,18 @@
+00012b  BEGIN DATADICT
+00012f    NAME = DctBcTowTruck
+000137    MAXSIZE = 7
+00013f    SHADOW = AniBcTowTruck
+000147    STARTERS = 2
+00014f    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000163    FORMS
+            row[0] {"SPRITE": "AniBcSpoolEnd", "XLOC": 65533, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolEnd", "XLOC": 3, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcSpongeEnd", "XLOC": 65533, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcSpongeEnd", "XLOC": 3, "YLOC": 3}
+            row[4] {"SPRITE": "AniBcCerealBoxSide", "XLOC": 65535, "YLOC": 4}
+            row[5] {"SPRITE": "AniBcTeaTin", "XLOC": 4, "YLOC": 4}
+            row[6] {"SPRITE": "AniBcTriangleBlockUpL", "XLOC": 65532, "YLOC": 8}
+            row[7] {"SPRITE": "AniBcLTriangleBlockDownR", "XLOC": 0, "YLOC": 6}
+            row[8] {"SPRITE": "AniBcPipeCleanerSub", "XLOC": 65530, "YLOC": 7}
+0001d7  END DATADICT
+0001db  EOF

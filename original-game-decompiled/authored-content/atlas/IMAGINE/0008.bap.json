@@ -1,0 +1,157 @@
+{
+  "file": "atlas/IMAGINE/0008.bap",
+  "size": 351,
+  "sha256": "b9a082a98546c9915ce9e520d515a955a89b0934225aa69b09656a8df5f07901",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaStoryCastle",
+    "MAXSIZE",
+    "PROPDICT",
+    "dBaPropCastle",
+    "BACKDICT",
+    "dBaBgCastle",
+    "MUSIC",
+    "SndBaMusicCastle",
+    "CHARDICT",
+    "dBaCharCastle",
+    "TEMPLATE",
+    "BACKG",
+    "FORMS",
+    "AniBaBkgCas1",
+    "null",
+    "AniBaBkgCas5",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 251,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 255,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaStoryCastle"
+    },
+    {
+      "offset": 263,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 271,
+      "op": "SET",
+      "name": "PROPDICT",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "dBaPropCastle"
+    },
+    {
+      "offset": 279,
+      "op": "SET",
+      "name": "BACKDICT",
+      "name_id": 8,
+      "type": 2,
+      "raw": 9,
+      "value": "dBaBgCastle"
+    },
+    {
+      "offset": 287,
+      "op": "SET",
+      "name": "MUSIC",
+      "name_id": 10,
+      "type": 2,
+      "raw": 11,
+      "value": "SndBaMusicCastle"
+    },
+    {
+      "offset": 295,
+      "op": "SET",
+      "name": "CHARDICT",
+      "name_id": 12,
+      "type": 2,
+      "raw": 13,
+      "value": "dBaCharCastle"
+    },
+    {
+      "offset": 303,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 14,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          15
+        ]
+      ],
+      "value": [
+        "BACKG"
+      ]
+    },
+    {
+      "offset": 315,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 16,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "AniBaBkgCas1",
+        "null",
+        "null",
+        "null",
+        "AniBaBkgCas5"
+      ]
+    },
+    {
+      "offset": 343,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 347,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

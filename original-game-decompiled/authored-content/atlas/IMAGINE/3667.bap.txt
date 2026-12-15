@@ -1,0 +1,18 @@
+0000fe  BEGIN DATADICT
+000102    NAME = DctBcPartyCake
+00010a    MAXSIZE = 7
+000112    SHADOW = AniBcPartyCake
+00011a    STARTERS = 1
+000122    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000136    FORMS
+            row[0] {"SPRITE": "AniBcSaltineBoxHor", "XLOC": 0, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 65534, "YLOC": 5}
+            row[2] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 0, "YLOC": 5}
+            row[3] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 2, "YLOC": 5}
+            row[4] {"SPRITE": "AniBcCerealBoxSide", "XLOC": 0, "YLOC": 8}
+            row[5] {"SPRITE": "AniBcTeaTin", "XLOC": 0, "YLOC": 10}
+            row[6] {"SPRITE": "AniBcQtip", "XLOC": 65535, "YLOC": 14}
+            row[7] {"SPRITE": "AniBcQtip", "XLOC": 0, "YLOC": 14}
+            row[8] {"SPRITE": "AniBcQtip", "XLOC": 1, "YLOC": 14}
+0001aa  END DATADICT
+0001ae  EOF

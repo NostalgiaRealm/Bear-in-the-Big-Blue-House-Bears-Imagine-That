@@ -1,5 +1,4 @@
 # The retail image, extracted resources, analysis exports, private captures and outputs.
-/original-game-decompiled/
 /work/
 /public/
 /build/
@@ -45,3 +44,14 @@ __pycache__/
 /desktop/icons/
 !/docs/recompiler.md
 !/docs/host-source.sha256
+
+# Track only reviewed recovery text. Local disc, installed files, analysis and
+# generated build inputs remain ignored alongside the published material.
+!/original-game-decompiled/
+/original-game-decompiled/*
+!/original-game-decompiled/README.markdown
+!/original-game-decompiled/decompiled/
+!/original-game-decompiled/authored-content/
+!/original-game-decompiled/inventory/
+!/original-game-decompiled/scripts/
+!/original-game-decompiled/docs/

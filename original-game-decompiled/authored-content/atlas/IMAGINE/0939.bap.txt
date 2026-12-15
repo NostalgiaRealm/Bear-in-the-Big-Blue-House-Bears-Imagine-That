@@ -1,0 +1,11 @@
+000145  BEGIN DATADICT
+000149    NAME = dPpVidBG
+000151    MAXSIZE = 5
+000159    TEMPLATE = ["SPRITE", "MATTE", "MATTE2", "MATTE3", "YOFF"]
+000175    FORMS
+            row[0] {"SPRITE": "AniPpTub", "MATTE": "SptPpShowTubA", "MATTE2": "SptPpShowTubB", "MATTE3": "SptPpShowTubC", "YOFF": 0}
+            row[1] {"SPRITE": "AniPpShow1", "MATTE": "SptPpShow1a", "MATTE2": "SptPpShow1b", "MATTE3": "null", "YOFF": 56}
+            row[2] {"SPRITE": "AniPpShow2", "MATTE": "SptPpShow2a", "MATTE2": "SptPpShow2b", "MATTE3": "null", "YOFF": 56}
+            row[3] {"SPRITE": "AniPpShow3", "MATTE": "SptPpShow3a", "MATTE2": "SptPpShow3b", "MATTE3": "null", "YOFF": 56}
+0001cd  END DATADICT
+0001d1  EOF

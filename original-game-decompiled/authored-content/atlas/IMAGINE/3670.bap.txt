@@ -1,0 +1,14 @@
+0000ef  BEGIN DATADICT
+0000f3    NAME = DctBcSub
+0000fb    MAXSIZE = 7
+000103    SHADOW = AniBcSub
+00010b    STARTERS = 1
+000113    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000127    FORMS
+            row[0] {"SPRITE": "AniBcFootBallSide", "XLOC": 0, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolHor", "XLOC": 65531, "YLOC": 2}
+            row[2] {"SPRITE": "AniBcSpongeHor", "XLOC": 0, "YLOC": 5}
+            row[3] {"SPRITE": "AniBcSpoolVer", "XLOC": 0, "YLOC": 6}
+            row[4] {"SPRITE": "AniBcPipeCleanerSub", "XLOC": 0, "YLOC": 8}
+00016b  END DATADICT
+00016f  EOF

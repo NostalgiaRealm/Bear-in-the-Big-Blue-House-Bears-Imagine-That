@@ -1,0 +1,16 @@
+000236  BEGIN DATADICT
+00023a    NAME = dUpStairs
+000242    MAXSIZE = 10
+00024a    ROOM_BG = AniHoUpStairsMS
+000252    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00026a    FORMS
+            row[0] {"SPRITE": "SptHoStairsAttic", "TYPE": 1, "TARGET": "dAttic", "CURSOR": "AniCoNavArrowUp"}
+            row[1] {"SPRITE": "SptHoStairsDown", "TYPE": 1, "TARGET": "dFrontHall", "CURSOR": "AniCoNavArrowDown"}
+            row[2] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dBedroom", "CURSOR": "AniCoNavArrowRight"}
+            row[3] {"SPRITE": "SptHoBathroom", "TYPE": 1, "TARGET": "dBathroom", "CURSOR": "AniCoNavArrowLeft"}
+            row[4] {"SPRITE": "SptHoUpstairsLight", "TYPE": 2, "TARGET": "AniHoBook", "CURSOR": "VidHoUpstairsLamp"}
+            row[5] {"SPRITE": "SptHoUpstairsWindow", "TYPE": 2, "TARGET": "AniHoUHWindow", "CURSOR": "VidHoUpstairsWindow"}
+            row[6] {"SPRITE": "SptHoUpstairsKaldiscope", "TYPE": 2, "TARGET": "AniHoSnowflake", "CURSOR": "VidHoUpstairsKaleidoscope"}
+            row[7] {"SPRITE": "SptHoUpstairsHall", "TYPE": 0, "TARGET": "null", "CURSOR": "null"}
+0002f2  END DATADICT
+0002f6  EOF

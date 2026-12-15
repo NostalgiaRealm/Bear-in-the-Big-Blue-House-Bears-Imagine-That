@@ -1,0 +1,13 @@
+00015d  BEGIN DATADICT
+000161    NAME = dStickBear
+000169    MAXSIZE = 10
+000171    TEMPLATE = ["SPRITE", "STICKER"]
+000181    FORMS
+            row[0] {"SPRITE": "AniBaBearAction1", "STICKER": "AniBaBearSticker1"}
+            row[1] {"SPRITE": "AniBaBearAction2", "STICKER": "AniBaBearSticker2"}
+            row[2] {"SPRITE": "AniBaBearAction3", "STICKER": "AniBaBearSticker3"}
+            row[3] {"SPRITE": "AniBaBearAction4", "STICKER": "AniBaBearSticker4"}
+            row[4] {"SPRITE": "AniBaBearAction5", "STICKER": "AniBaBearSticker5"}
+            row[5] {"SPRITE": "AniBaBearAction6", "STICKER": "AniBaBearSticker6"}
+0001b9  END DATADICT
+0001bd  EOF

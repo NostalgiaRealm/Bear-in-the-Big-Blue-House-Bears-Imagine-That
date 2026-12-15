@@ -1,0 +1,431 @@
+address,length,type,value,referenced_from_functions
+004103ce,12,unicode,null),00408ec9
+004103dd,6,string,null),00408ec9
+004103fe,30,string,GAIsProcessorFeaturePresent,
+0041041c,9,string,KERNEL32,0040983b
+00410428,6,string,e+000,00409962
+00410430,16,string,runtime error ,
+00410444,16,string,"TLOSS error
+",
+00410454,16,string,"SING error
+",
+00410464,16,string,"DOMAIN error
+",
+00410474,40,string,"R6028
+- unable to initialize heap
+",
+0041049c,56,string,"R6027
+- not enough space for lowio initialization
+",
+004104d4,56,string,"R6026
+- not enough space for stdio initialization
+",
+0041050c,40,string,"R6025
+- pure virtual function call
+",
+00410534,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+0041056c,44,string,"R6019
+- unable to open console device
+",
+00410598,36,string,"R6018
+- unexpected heap error
+",
+004105bc,48,string,"R6017
+- unexpected multithread lock error
+",
+004105ec,44,string,"R6016
+- not enough space for thread data
+",
+00410618,36,string,"
+abnormal program termination
+",
+0041063c,44,string,"R6009
+- not enough space for environment
+",0040ab69;004133dc
+00410668,44,string,"R6008
+- not enough space for arguments
+",
+00410694,40,string,"R6002
+- floating point not loaded
+",
+004106bc,37,string,Microsoft Visual C++ Runtime Library,0040ab69
+004106e8,26,string,"Runtime Error!
+
+Program: ",0040ab69
+00410708,23,string,<program name unknown>,0040ab69
+00410750,19,string,GetLastActivePopup,0040d780
+00410764,16,string,GetActiveWindow,0040d780
+00410774,12,string,MessageBoxA,0040d780
+00410780,11,string,user32.dll,0040d780
+0041078c,7,string,1#QNAN,0040e1c4
+00410794,6,string,1#INF,0040e1c4
+0041079c,6,string,1#IND,0040e1c4
+004107a4,7,string,1#SNAN,0040e1c4
+0041104e,25,TerminatedCString,GetPrivateProfileStringA,
+0041106a,20,TerminatedCString,GetSystemDirectoryA,
+00411080,21,TerminatedCString,GetWindowsDirectoryA,
+00411098,6,TerminatedCString,Sleep,
+004110a0,8,TerminatedCString,WinExec,
+004110aa,19,TerminatedCString,GetModuleFileNameA,
+004110c0,22,TerminatedCString,GetVolumeInformationA,
+004110d6,13,TerminatedCString,KERNEL32.dll,
+004110e6,20,TerminatedCString,SetForegroundWindow,
+004110fc,11,TerminatedCString,ShowWindow,
+0041110a,13,TerminatedCString,SetWindowPos,
+0041111a,16,TerminatedCString,CreateWindowExA,
+0041112c,17,TerminatedCString,GetSystemMetrics,
+00411140,10,TerminatedCString,wsprintfA,
+0041114c,13,TerminatedCString,GetCursorPos,
+0041115c,9,TerminatedCString,EndPaint,
+00411168,15,TerminatedCString,GetWindowLongA,
+0041117a,11,TerminatedCString,BeginPaint,
+00411188,9,TerminatedCString,SetTimer,
+00411194,17,TerminatedCString,GetAsyncKeyState,
+004111a8,10,TerminatedCString,KillTimer,
+004111b4,15,TerminatedCString,InvalidateRect,
+004111c6,10,TerminatedCString,ReleaseDC,
+004111d2,6,TerminatedCString,GetDC,
+004111da,16,TerminatedCString,PostQuitMessage,
+004111ec,13,TerminatedCString,SendMessageA,
+004111fc,15,TerminatedCString,SetWindowLongA,
+0041120e,14,TerminatedCString,GetClientRect,
+0041121e,14,TerminatedCString,GetClassNameA,
+0041122e,15,TerminatedCString,GetWindowTextA,
+00411240,10,TerminatedCString,GetWindow,
+0041124c,13,TerminatedCString,GetTopWindow,
+0041125c,17,TerminatedCString,TranslateMessage,
+00411270,17,TerminatedCString,DispatchMessageA,
+00411284,12,TerminatedCString,GetMessageA,
+00411292,10,TerminatedCString,LoadIconA,
+0041129e,15,TerminatedCString,DefWindowProcA,
+004112b0,12,TerminatedCString,MessageBoxA,
+004112be,14,TerminatedCString,IntersectRect,
+004112ce,17,TerminatedCString,AdjustWindowRect,
+004112e2,12,TerminatedCString,LoadCursorA,
+004112f0,17,TerminatedCString,RegisterClassExA,
+00411302,11,TerminatedCString,USER32.dll,
+00411310,9,TerminatedCString,DeleteDC,
+0041131c,7,TerminatedCString,BitBlt,
+00411326,15,TerminatedCString,RealizePalette,
+00411338,14,TerminatedCString,SelectPalette,
+00411348,13,TerminatedCString,SelectObject,
+00411358,19,TerminatedCString,CreateCompatibleDC,
+0041136e,23,TerminatedCString,CreateCompatibleBitmap,
+00411388,13,TerminatedCString,DeleteObject,
+00411398,18,TerminatedCString,SetDIBitsToDevice,
+004113ac,14,TerminatedCString,CreatePalette,
+004113bc,24,TerminatedCString,GetSystemPaletteEntries,
+004113d6,15,TerminatedCString,GetStockObject,
+004113e6,10,TerminatedCString,GDI32.dll,
+004113f2,16,TerminatedCString,ShellExecuteExA,
+00411402,12,TerminatedCString,SHELL32.dll,
+00411410,11,TerminatedCString,PlaySoundA,
+0041141c,10,TerminatedCString,WINMM.dll,
+00411428,10,TerminatedCString,RtlUnwind,
+00411434,12,TerminatedCString,ExitProcess,
+00411442,17,TerminatedCString,TerminateProcess,
+00411456,18,TerminatedCString,GetCurrentProcess,
+0041146a,17,TerminatedCString,GetModuleHandleA,
+0041147e,16,TerminatedCString,GetStartupInfoA,
+00411490,16,TerminatedCString,GetCommandLineA,
+004114a2,11,TerminatedCString,GetVersion,
+004114b0,9,TerminatedCString,HeapFree,
+004114bc,10,TerminatedCString,HeapAlloc,
+004114c8,15,TerminatedCString,GetProcAddress,
+004114da,12,TerminatedCString,HeapReAlloc,
+004114e8,9,TerminatedCString,HeapSize,
+004114f4,10,TerminatedCString,GetCPInfo,
+00411500,7,TerminatedCString,GetACP,
+0041150a,9,TerminatedCString,GetOEMCP,
+00411516,25,TerminatedCString,UnhandledExceptionFilter,
+00411532,24,TerminatedCString,FreeEnvironmentStringsA,
+0041154c,24,TerminatedCString,FreeEnvironmentStringsW,
+00411566,20,TerminatedCString,WideCharToMultiByte,
+0041157c,22,TerminatedCString,GetEnvironmentStrings,
+00411594,23,TerminatedCString,GetEnvironmentStringsW,
+004115ae,15,TerminatedCString,SetHandleCount,
+004115c0,13,TerminatedCString,GetStdHandle,
+004115d0,12,TerminatedCString,GetFileType,
+004115de,12,TerminatedCString,HeapDestroy,
+004115ec,11,TerminatedCString,HeapCreate,
+004115fa,12,TerminatedCString,VirtualFree,
+00411608,10,TerminatedCString,WriteFile,
+00411614,13,TerminatedCString,VirtualAlloc,
+00411624,14,TerminatedCString,IsBadWritePtr,
+00411634,28,TerminatedCString,SetUnhandledExceptionFilter,
+00411652,13,TerminatedCString,IsBadReadPtr,
+00411662,13,TerminatedCString,IsBadCodePtr,
+00411672,20,TerminatedCString,MultiByteToWideChar,
+00411688,15,TerminatedCString,GetStringTypeA,
+0041169a,15,TerminatedCString,GetStringTypeW,
+004116ac,13,TerminatedCString,GetLastError,
+004116bc,15,TerminatedCString,SetFilePointer,
+004116ce,13,TerminatedCString,LCMapStringA,
+004116de,13,TerminatedCString,LCMapStringW,
+004116ee,13,TerminatedCString,LoadLibraryA,
+004116fe,13,TerminatedCString,SetStdHandle,
+0041170e,17,TerminatedCString,FlushFileBuffers,
+00411722,12,TerminatedCString,CloseHandle,
+00411730,19,TerminatedCString,GetFileAttributesA,
+00411746,9,TerminatedCString,ReadFile,
+00411752,12,TerminatedCString,CreateFileA,
+00411760,13,TerminatedCString,SetEndOfFile,
+00412040,6,string,Tasks,00402550
+00412048,8,string,Strings,
+00412050,11,string,sndStartup,004011f0
+0041205c,8,string,dibBgnd,004011f0
+00412064,7,string,HDRoot,004011f0
+0041206c,11,string,IniPathKey,004011f0;004027a0
+00412078,7,string,IniGrp,004011f0;004027a0
+00412080,8,string,IniFile,004011f0;004027a0
+00412088,10,string,Publisher,004011f0
+00412094,6,string,Title,004011f0
+0041209c,9,string,ShortTit,004011f0
+004120a8,23,string,%EXTRNSTR_DEFAULT_STR%,004011f0;00401ce0;004020d0;00402330;00402490;00402550;004027a0
+004120c0,10,string,WinSysDir,004011f0
+004120cc,7,string,WinDir,004011f0
+004120d4,7,string,ApRoot,004011f0
+004120e8,13,string,\AutoRun.inf,004011f0
+004120f8,8,string,Product,004011f0;004027a0
+00412100,8,string,ARunAp,004011f0;004027a0
+00412108,11,string,ButtonExit,00401ce0
+0041211c,7,string,Action,00401ce0
+00412124,16,string,ExitAfterAction,00401ce0
+00412148,10,string,GfxPushed,004020d0
+00412154,10,string,GfxActive,004020d0
+00412160,11,string,GfxEnabled,004020d0
+0041216c,9,string,Location,004020d0
+00412178,14,string,SndPushedLoop,00402330
+00412188,14,string,SndActiveLoop,00402330
+00412198,10,string,SndPushed,00402330
+004121a4,10,string,SndActive,00402330
+004121b0,19,string,SingleInstanceOnly,00402490
+004121c8,11,string,LaunchKeys,00402490
+004121dc,25,string,Application is Installed,004027a0
+004121f8,42,string,Application can't find hd path check file,004027a0
+00412224,38,string,App has old ver:  InstVer %f MyVer %f,004027a0
+0041224c,10,string,IniVerKey,004027a0
+00412260,27,string,Application has no ChkFile,004027a0
+0041227c,8,string,ChkFile,004027a0
+00412284,26,string,Application has no HDPath,004027a0
+004122a0,30,string,Application has no IniPathKey,004027a0
+004122c0,26,string,Application has no IniGrp,004027a0
+004122dc,27,string,Application has no IniFile,004027a0
+004122f8,27,string,Application has no Install,004027a0
+00412318,10,string,NoInstall,004027a0
+00412324,44,string,Checking to see if Application is Installed,004027a0
+00412350,20,string,ARunAp::isInstalled,004027a0
+00412364,17,string,Buttons Disabled,00402ba0
+00412378,24,string,ARunAp::setButtonStates,00402ba0
+00412390,16,string,Autorun is okay,00402ba0
+004123a0,14,string,no class name,00402ba0
+004123b4,10,string,KAAutoRun,00402c00;004123b0
+004123c0,7,string,KA.INI,00402c00
+004123c8,13,string,%NO_PROGRAM%,00402c00
+004123d8,11,string,ReplaceExe,00402c00
+004123e4,8,string,AutoRun,00402c00
+004123f8,21,string,Can't open DIB '%s'!,004032e0
+00412410,8,string,DIB ERR,004032e0
+00412418,42,string,The file '%s' is not a valid bitmap file!,00403850
+00412444,8,string,DIB ERR,00403850
+0041244c,40,string,The file '%s' is not a 256 color Bitmap,00403850
+00412474,8,string,DIB ERR,00403850
+0041247c,37,string,The file '%s' is a compressed bitmap,00403850
+004124a4,8,string,DIB ERR,00403850
+004124ac,24,string,%EXTRNSTR_DEFAULT_STR%,00403c30
+004124c4,24,string,%EXTRNSTR_DEFAULT_STR%,00403c30
+004124dc,23,string,%EXTRNSTR_DEFAULT_STR%,00403f10
+004124f4,24,string,%EXTRNSTR_DEFAULT_STR%,00403f10
+00412534,8,string,Product,00404700;00412528
+0041253c,6,string,Paths,00404700;0041252c
+00412544,8,string,Strings,00404da0;0040518b;004051d3;0040521a;00405261;004052a9;004052f0;00405337;0040537f;004053c6;0040540d;00405452;00405534;00412530
+0041254c,16,string,Debug Message,00404690
+0041255c,7,string,KA.INI,00404700
+00412568,8,string,showMsg,00404700
+00412570,6,string,DEBUG,00404700
+00412578,7,string,ApRoot,00404700
+00412580,9,string,ShortTit,00404700
+0041258c,9,string,ShortTit,00404700
+00412598,6,string,Title,00404700
+004125a0,8,string,Product,00404700
+004125a8,10,string,Publisher,00404700
+004125b4,10,string,Publisher,00404700
+004125c0,8,string,Version,00404700
+004125c8,8,string,Version,00404700
+004125d0,7,string,WinDir,00404700
+004125d8,10,string,WinSysDir,00404700
+004125e4,8,string,IniFile,00404700
+004125ec,9,string,IniGroup,00404700
+004125f8,7,string,KA.INI,00404700
+00412604,9,string,INSTMISC,00404700
+00412614,9,string,IniKeyCD,00404700
+00412620,7,string,CDRoot,00404700
+00412628,9,string,IniKeyHD,00404700
+00412634,7,string,HDRoot,00404700
+0041263c,14,string,IniKeyVersion,00404700
+0041264c,23,string,%EXTRNSTR_DEFAULT_STR%,00404700
+00412664,23,string,%EXTRNSTR_DEFAULT_STR%,00404700
+0041267c,17,string,InstalledVersion,00404700
+00412690,7,string,Volume,00404700
+00412698,10,string,VolumeKey,00404700
+004126a4,23,string,%EXTRNSTR_DEFAULT_STR%,00404700
+004126bc,23,string,%EXTRNSTR_DEFAULT_STR%,00404700
+004126d4,7,string,Volume,00404700
+004126dc,8,string,ChkFile,00404700
+004126e4,8,string,ChkFile,00404700
+004126ec,7,string,Launch,00404700
+004126f4,7,string,Launch,00404700
+004126fc,11,string,LaunchArgs,00404700
+00412708,11,string,LaunchArgs,00404700
+00412714,6,string,Setup,00404700
+0041271c,6,string,Setup,00404700
+00412724,10,string,SetupArgs,00404700
+00412730,10,string,SetupArgs,00404700
+00412744,8,string,CDRoot,00404da0
+0041274c,8,string,Volume,00404da0
+00412754,7,string,NeedCD,00404da0
+0041275c,12,string,NeedCDTit,00404da0
+00412768,24,string,%EXTRNSTR_DEFAULT_STR%,00404da0
+00412780,24,string,%EXTRNSTR_DEFAULT_STR%,00404da0
+00412798,7,string,KA.INI,00404da0
+004127a4,12,string,NoCdCheck,00404da0
+004127b0,8,string,DEBUG,00404da0
+004127c8,23,string,%EXTRNSTR_DEFAULT_STR%,0040518b
+004127e0,13,string,FileNotFound,0040518b
+004127f0,23,string,%EXTRNSTR_DEFAULT_STR%,0040518b
+00412808,16,string,FileNotFoundTit,0040518b
+00412818,23,string,%EXTRNSTR_DEFAULT_STR%,004051d3
+00412830,13,string,PathNotFound,004051d3
+00412840,23,string,%EXTRNSTR_DEFAULT_STR%,004051d3
+00412858,16,string,PathNotFoundTit,004051d3
+00412868,23,string,%EXTRNSTR_DEFAULT_STR%,0040521a
+00412880,13,string,AccessDenied,0040521a
+00412890,23,string,%EXTRNSTR_DEFAULT_STR%,0040521a
+004128a8,16,string,AccessDeniedTit,0040521a
+004128b8,23,string,%EXTRNSTR_DEFAULT_STR%,00405261
+004128d0,12,string,OutOfMemory,00405261
+004128dc,23,string,%EXTRNSTR_DEFAULT_STR%,00405261
+004128f4,15,string,OutOfMemoryTit,00405261
+00412904,23,string,%EXTRNSTR_DEFAULT_STR%,004052a9
+0041291c,12,string,DLLNotFound,004052a9
+00412928,23,string,%EXTRNSTR_DEFAULT_STR%,004052a9
+00412940,15,string,DLLNotFoundTit,004052a9
+00412950,23,string,%EXTRNSTR_DEFAULT_STR%,004052f0
+00412968,8,string,NoShare,004052f0
+00412970,23,string,%EXTRNSTR_DEFAULT_STR%,004052f0
+00412988,11,string,NoShareTit,004052f0
+00412994,23,string,%EXTRNSTR_DEFAULT_STR%,00405337
+004129ac,9,string,BadAssoc,00405337
+004129b8,23,string,%EXTRNSTR_DEFAULT_STR%,00405337
+004129d0,12,string,BadAssocTit,00405337
+004129dc,23,string,%EXTRNSTR_DEFAULT_STR%,0040537f
+004129f4,8,string,NoAssoc,0040537f
+004129fc,23,string,%EXTRNSTR_DEFAULT_STR%,0040537f
+00412a14,11,string,NoAssocTit,0040537f
+00412a20,23,string,%EXTRNSTR_DEFAULT_STR%,004053c6
+00412a38,11,string,DDETimeout,004053c6
+00412a44,23,string,%EXTRNSTR_DEFAULT_STR%,004053c6
+00412a5c,14,string,DDETimeoutTit,004053c6
+00412a6c,23,string,%EXTRNSTR_DEFAULT_STR%,0040540d
+00412a84,8,string,DDEFail,0040540d
+00412a8c,23,string,%EXTRNSTR_DEFAULT_STR%,0040540d
+00412aa4,11,string,DDEFailTit,0040540d
+00412ab0,23,string,%EXTRNSTR_DEFAULT_STR%,00405452
+00412ac8,8,string,DDEBusy,00405452
+00412ad0,23,string,%EXTRNSTR_DEFAULT_STR%,00405452
+00412ae8,11,string,DDEBusyTit,00405452
+00412af4,12,string,MayInstall,00405534
+00412b00,16,string,MayInstallTit,00405534
+00412b10,24,string,%EXTRNSTR_DEFAULT_STR%,00405534
+00412b28,24,string,%EXTRNSTR_DEFAULT_STR%,00405534
+00412b50,8,string,Strings,00406b10;00412b4c
+00412b58,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412b70,13,string,FileNotFound,00406b10
+00412b80,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412b98,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412bb0,16,string,FileNotFoundTit,00406b10
+00412bc0,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412bd8,13,string,PathNotFound,00406b10
+00412be8,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412c00,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412c18,16,string,PathNotFoundTit,00406b10
+00412c28,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412c40,13,string,AccessDenied,00406b10
+00412c50,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412c68,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412c80,16,string,AccessDeniedTit,00406b10
+00412c90,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ca8,9,string,OutOfMem,00406b10
+00412cb4,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ccc,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ce4,12,string,OutOfMemTit,00406b10
+00412cf0,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412d08,12,string,DllNotFound,00406b10
+00412d14,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412d2c,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412d44,15,string,DllNotFoundTit,00406b10
+00412d54,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412d6c,15,string,ShareViolation,00406b10
+00412d7c,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412d94,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412dac,18,string,ShareViolationTit,00406b10
+00412dc0,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412dd8,16,string,AssocIncomplete,00406b10
+00412de8,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412e00,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412e18,19,string,AssocIncompleteTit,00406b10
+00412e2c,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412e44,11,string,DdeTimeout,00406b10
+00412e50,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412e68,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412e80,14,string,DdeTimeoutTit,00406b10
+00412e90,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ea8,8,string,DdeFail,00406b10
+00412eb0,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ec8,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412ee0,11,string,DdeFailTit,00406b10
+00412eec,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f04,8,string,DdeBusy,00406b10
+00412f0c,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f24,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f3c,11,string,DdeBusyTit,00406b10
+00412f48,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f60,8,string,NoAssoc,00406b10
+00412f68,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f80,23,string,%EXTRNSTR_DEFAULT_STR%,00406b10
+00412f98,11,string,NoAssocTit,00406b10
+00413b48,12,char[12],.?AVios@@,
+00413b60,16,char[16],.?AVistream@@,
+00413b78,16,char[16],.?AVifstream@@,
+00413b90,16,char[16],.?AVstreambuf@@,
+00413ba8,16,char[16],.?AVfilebuf@@,
+00413bc8,16,char[16],.?AVtype_info@@,
+00416452,30,TerminatedUnicode,StringFileInfo,
+00416476,18,TerminatedUnicode,040904b0,
+0041648e,18,TerminatedUnicode,Comments,
+004164a0,50,TerminatedUnicode,Written by Levon Karayan,
+004164da,24,TerminatedUnicode,CompanyName,
+004164f4,40,TerminatedUnicode,Knowledge Adventure,
+00416522,32,TerminatedUnicode,FileDescription,
+00416544,40,TerminatedUnicode,AutoRun Application,
+00416572,24,TerminatedUnicode,FileVersion,
+0041658c,10,TerminatedUnicode,1.03,
+0041659e,26,TerminatedUnicode,InternalName,
+004165b8,16,TerminatedUnicode,AutoRun,
+004165ce,30,TerminatedUnicode,LegalCopyright,
+004165ec,76,TerminatedUnicode,"Copyright © 1998, Knowledge Adventure",
+0041663e,32,TerminatedUnicode,LegalTrademarks,
+00416666,34,TerminatedUnicode,OriginalFilename,
+00416688,16,TerminatedUnicode,AutoRun,
+0041669e,26,TerminatedUnicode,PrivateBuild,
+004166be,24,TerminatedUnicode,ProductName,
+004166d8,56,TerminatedUnicode,Knowledge Adventure AutoRun,
+00416716,30,TerminatedUnicode,ProductVersion,
+00416734,16,TerminatedUnicode,"1,0,0,0",
+0041674a,26,TerminatedUnicode,SpecialBuild,
+0041676a,24,TerminatedUnicode,VarFileInfo,
+0041678a,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

@@ -1,0 +1,105 @@
+{
+  "file": "atlas/IMAGINE/2544.bap",
+  "size": 216,
+  "sha256": "fd3fb130b12971af66214cabb45e1f7bdf383b8f2625f0699dc0f4ab89286737",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPtPuppetSettings",
+    "MAXSIZE",
+    "FOLLOWSPEED",
+    "PUPWALKSPEED",
+    "YLOC",
+    "BOUNCE_DY",
+    "BOUNCE_OFFSET",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 148,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 152,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPtPuppetSettings"
+    },
+    {
+      "offset": 160,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 168,
+      "op": "SET",
+      "name": "FOLLOWSPEED",
+      "name_id": 6,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 176,
+      "op": "SET",
+      "name": "PUPWALKSPEED",
+      "name_id": 7,
+      "type": 1,
+      "raw": 300,
+      "value": 300
+    },
+    {
+      "offset": 184,
+      "op": "SET",
+      "name": "YLOC",
+      "name_id": 8,
+      "type": 1,
+      "raw": 445,
+      "value": 445
+    },
+    {
+      "offset": 192,
+      "op": "SET",
+      "name": "BOUNCE_DY",
+      "name_id": 9,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 200,
+      "op": "SET",
+      "name": "BOUNCE_OFFSET",
+      "name_id": 10,
+      "type": 1,
+      "raw": 8,
+      "value": 8
+    },
+    {
+      "offset": 208,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 212,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

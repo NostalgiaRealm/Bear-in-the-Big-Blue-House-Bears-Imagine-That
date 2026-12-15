@@ -1,0 +1,14 @@
+owner,site,instruction,basis,targets
+10005b6f,10005bdf,CALL dword ptr [0x10017030],IAT,KERNEL32.DLL!LoadLibraryA
+10005b6f,10005c04,CALL dword ptr [0x1001702c],IAT,KERNEL32.DLL!GetProcAddress
+10005b6f,10005cb9,CALL dword ptr [0x10017020],IAT,KERNEL32.DLL!FreeLibrary
+1000c828,1000c828,JMP dword ptr [0x10017020],IAT,KERNEL32.DLL!FreeLibrary
+1000c834,1000c834,JMP dword ptr [0x1001702c],IAT,KERNEL32.DLL!GetProcAddress
+1000c83a,1000c83a,JMP dword ptr [0x10017030],IAT,KERNEL32.DLL!LoadLibraryA
+10011a24,10011a29,CALL dword ptr [0x100170f8],IAT,KERNEL32.DLL!GetModuleHandleA
+10011a24,10011a39,CALL dword ptr [0x1001702c],IAT,KERNEL32.DLL!GetProcAddress
+100147c5,100147d7,CALL dword ptr [0x10017030],IAT,KERNEL32.DLL!LoadLibraryA
+100147c5,100147ef,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+100147c5,10014800,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+100147c5,1001480d,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10016806,10016806,JMP dword ptr [0x100170f8],IAT,KERNEL32.DLL!GetModuleHandleA

@@ -1,0 +1,212 @@
+{
+  "file": "atlas/IMAGINE/3657.bap",
+  "size": 376,
+  "sha256": "9082d61d4146a1177b3169d36d5c45b8a7efd1c04234cc0c2e15614cda3be7f5",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcCastle",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcCastle",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcCoffeeCanUp",
+    "AniBcSaltineBoxHor",
+    "AniBcMilkCarton",
+    "AniBcFunnelDownUp",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 232,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 236,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcCastle"
+    },
+    {
+      "offset": 244,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 252,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcCastle"
+    },
+    {
+      "offset": 260,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 268,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 288,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65530
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          65530
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "value": [
+        "AniBcCoffeeCanUp",
+        65530,
+        1,
+        "AniBcCoffeeCanUp",
+        6,
+        1,
+        "AniBcSaltineBoxHor",
+        0,
+        1,
+        "AniBcMilkCarton",
+        0,
+        5,
+        "AniBcFunnelDownUp",
+        65530,
+        7,
+        "AniBcFunnelDownUp",
+        6,
+        7
+      ]
+    },
+    {
+      "offset": 368,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 372,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

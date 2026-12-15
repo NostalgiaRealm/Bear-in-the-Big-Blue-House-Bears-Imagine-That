@@ -1,0 +1,13 @@
+00019e  BEGIN DATADICT
+0001a2    NAME = dEC_ClaySprites
+0001aa    MAXSIZE = 10
+0001b2    TEMPLATE = ["SPRITE", "LARGE", "VID"]
+0001c6    FORMS
+            row[0] {"SPRITE": "AniHoClayBlob", "LARGE": "AniHoClayBlobZoom", "VID": "VidClay01"}
+            row[1] {"SPRITE": "AniHoClayDino", "LARGE": "AniHoClayDinoZoom", "VID": "VidClay02"}
+            row[2] {"SPRITE": "AniHoClayChair", "LARGE": "AniHoClayChairZoom", "VID": "VidClay03"}
+            row[3] {"SPRITE": "AniHoClayDog", "LARGE": "AniHoClayDogZoom", "VID": "VidClay04"}
+            row[4] {"SPRITE": "AniHoClayPlane", "LARGE": "AniHoClayPlaneZoom", "VID": "VidClay05"}
+            row[5] {"SPRITE": "AniHoClayBear", "LARGE": "AniHoClayBearZoom", "VID": "VidClay06"}
+000216  END DATADICT
+00021a  EOF

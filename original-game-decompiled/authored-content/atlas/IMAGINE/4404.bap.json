@@ -1,0 +1,246 @@
+{
+  "file": "atlas/IMAGINE/4404.bap",
+  "size": 679,
+  "sha256": "9c6cfafb66074f9865ef31b74add7b5fbf58bd8f9a3cfbbf267d939b0b0df179",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dMapSettings",
+    "MAXSIZE",
+    "BG",
+    "AniCoMapBG",
+    "TEMPLATE",
+    "SPRITE",
+    "LINK",
+    "FORMS",
+    "AniCoMapLinkToAttic",
+    "dAttic",
+    "AniCoMapLinkToBath",
+    "dBathroom",
+    "AniCoMapLinkToBed",
+    "dBedroom",
+    "AniCoMapLinkToKitchen",
+    "dKitchen",
+    "AniCoMapLinkToLiving",
+    "dLivingRoom",
+    "BtnCoBearAdven",
+    "dBedroom2S",
+    "BtnCoBearCraft",
+    "dAttic2S",
+    "BtnCoPipPopRap",
+    "dBathroom2S",
+    "BtnCoPuppetTheatre",
+    "dLivingRoom2S",
+    "BtnCoSundaeBar",
+    "dKitchen2S",
+    "AniCoMapLinkToDoor",
+    "dFrontHall",
+    "AniCoMapLinkToPond",
+    "dOtterPond",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 523,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 527,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dMapSettings"
+    },
+    {
+      "offset": 535,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 543,
+      "op": "SET",
+      "name": "BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniCoMapBG"
+    },
+    {
+      "offset": 551,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "LINK"
+      ]
+    },
+    {
+      "offset": 567,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          35
+        ]
+      ],
+      "value": [
+        "AniCoMapLinkToAttic",
+        "dAttic",
+        "AniCoMapLinkToBath",
+        "dBathroom",
+        "AniCoMapLinkToBed",
+        "dBedroom",
+        "AniCoMapLinkToKitchen",
+        "dKitchen",
+        "AniCoMapLinkToLiving",
+        "dLivingRoom",
+        "BtnCoBearAdven",
+        "dBedroom2S",
+        "BtnCoBearCraft",
+        "dAttic2S",
+        "BtnCoPipPopRap",
+        "dBathroom2S",
+        "BtnCoPuppetTheatre",
+        "dLivingRoom2S",
+        "BtnCoSundaeBar",
+        "dKitchen2S",
+        "AniCoMapLinkToDoor",
+        "dFrontHall",
+        "AniCoMapLinkToPond",
+        "dOtterPond"
+      ]
+    },
+    {
+      "offset": 671,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 675,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

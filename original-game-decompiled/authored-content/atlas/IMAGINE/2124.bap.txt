@@ -1,0 +1,10 @@
+0000a2  BEGIN DATADICT
+0000a6    NAME = dVidInLivingRoom
+0000ae    MAXSIZE = 10
+0000b6    TEMPLATE = ["SPRITE"]
+0000c2    FORMS
+            row[0] {"SPRITE": "AniImagSongBG2"}
+            row[1] {"SPRITE": "AniImagSongBG3"}
+            row[2] {"SPRITE": "AniImagSongBG1"}
+0000d6  END DATADICT
+0000da  EOF

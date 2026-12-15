@@ -1,0 +1,722 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/ATMSS32.DLL"
+  ],
+  "sha256": "f88cbcf1745e37d91474d3af2417d09602447eaed3f4a8fa358c05edee9100cb",
+  "base": "10000000",
+  "entry": "1000ae2a",
+  "image_bytes": 102400,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 4096,
+      "raw_size": 61440,
+      "virtual_size": 61152,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "10010000",
+      "file_offset": 65536,
+      "raw_size": 8192,
+      "virtual_size": 5490,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "10012000",
+      "file_offset": 73728,
+      "raw_size": 12288,
+      "virtual_size": 16344,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "10016000",
+      "file_offset": 86016,
+      "raw_size": 4096,
+      "virtual_size": 1144,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "10017000",
+      "file_offset": 90112,
+      "raw_size": 8192,
+      "virtual_size": 6336,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "10010000",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameGet@4"
+    },
+    {
+      "iat": "10010004",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortDetach@8"
+    },
+    {
+      "iat": "10010008",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortDetachLock@8"
+    },
+    {
+      "iat": "1001000c",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortAttach@8"
+    },
+    {
+      "iat": "10010010",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortAttachLock@8"
+    },
+    {
+      "iat": "10010014",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameGetString@4"
+    },
+    {
+      "iat": "10010018",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortSend@8"
+    },
+    {
+      "iat": "1001001c",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortPost@12"
+    },
+    {
+      "iat": "10010024",
+      "dll": "KERNEL32.DLL",
+      "name": "OpenFile"
+    },
+    {
+      "iat": "10010028",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalFree"
+    },
+    {
+      "iat": "1001002c",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalUnlock"
+    },
+    {
+      "iat": "10010030",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalHandle"
+    },
+    {
+      "iat": "10010034",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalLock"
+    },
+    {
+      "iat": "10010038",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalAlloc"
+    },
+    {
+      "iat": "1001003c",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "iat": "10010040",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "10010044",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "10010048",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "1001004c",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "10010050",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringW"
+    },
+    {
+      "iat": "10010054",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringA"
+    },
+    {
+      "iat": "10010058",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "1001005c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "10010060",
+      "dll": "KERNEL32.DLL",
+      "name": "FlushFileBuffers"
+    },
+    {
+      "iat": "10010064",
+      "dll": "KERNEL32.DLL",
+      "name": "SetStdHandle"
+    },
+    {
+      "iat": "10010068",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "1001006c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "10010070",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "10010074",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "10010078",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "1001007c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeW"
+    },
+    {
+      "iat": "10010080",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeA"
+    },
+    {
+      "iat": "10010084",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "10010088",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "1001008c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "10010090",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "10010094",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "10010098",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "1001009c",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "100100a0",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "100100a4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "100100a8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "100100ac",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "100100b0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "100100b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "100100b8",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "100100bc",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "100100c0",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "100100c4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "100100c8",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "100100cc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapSize"
+    },
+    {
+      "iat": "100100d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "100100d4",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "100100d8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "100100dc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "100100e0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "100100e4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "100100ec",
+      "dll": "USER32.DLL",
+      "name": "LoadStringA"
+    },
+    {
+      "iat": "100100f0",
+      "dll": "USER32.DLL",
+      "name": "IsWindow"
+    },
+    {
+      "iat": "100100f4",
+      "dll": "USER32.DLL",
+      "name": "wsprintfA"
+    },
+    {
+      "iat": "100100f8",
+      "dll": "USER32.DLL",
+      "name": "DestroyWindow"
+    },
+    {
+      "iat": "100100fc",
+      "dll": "USER32.DLL",
+      "name": "CreateDialogParamA"
+    },
+    {
+      "iat": "10010114",
+      "dll": "WINMM.DLL",
+      "name": "mmioClose"
+    },
+    {
+      "iat": "10010118",
+      "dll": "WINMM.DLL",
+      "name": "waveInAddBuffer"
+    },
+    {
+      "iat": "1001011c",
+      "dll": "WINMM.DLL",
+      "name": "waveInReset"
+    },
+    {
+      "iat": "10010120",
+      "dll": "WINMM.DLL",
+      "name": "mmioWrite"
+    },
+    {
+      "iat": "10010124",
+      "dll": "WINMM.DLL",
+      "name": "mmioAscend"
+    },
+    {
+      "iat": "10010128",
+      "dll": "WINMM.DLL",
+      "name": "mmioCreateChunk"
+    },
+    {
+      "iat": "1001012c",
+      "dll": "WINMM.DLL",
+      "name": "waveInOpen"
+    },
+    {
+      "iat": "10010130",
+      "dll": "WINMM.DLL",
+      "name": "waveInStart"
+    },
+    {
+      "iat": "10010134",
+      "dll": "WINMM.DLL",
+      "name": "waveInPrepareHeader"
+    },
+    {
+      "iat": "10010138",
+      "dll": "WINMM.DLL",
+      "name": "mmioOpenA"
+    },
+    {
+      "iat": "1001013c",
+      "dll": "WINMM.DLL",
+      "name": "waveInGetErrorTextA"
+    },
+    {
+      "iat": "10010140",
+      "dll": "WINMM.DLL",
+      "name": "waveInGetNumDevs"
+    },
+    {
+      "iat": "10010144",
+      "dll": "WINMM.DLL",
+      "name": "waveInUnprepareHeader"
+    },
+    {
+      "iat": "10010148",
+      "dll": "WINMM.DLL",
+      "name": "waveInClose"
+    },
+    {
+      "iat": "1001014c",
+      "dll": "WINMM.DLL",
+      "name": "waveOutGetDevCapsA"
+    },
+    {
+      "iat": "10010154",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_timer_user@8"
+    },
+    {
+      "iat": "10010158",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_startup@0"
+    },
+    {
+      "iat": "1001015c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_digital_CPU_percent@4"
+    },
+    {
+      "iat": "10010160",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_timer_frequency@8"
+    },
+    {
+      "iat": "10010164",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_start_timer@4"
+    },
+    {
+      "iat": "10010168",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_register_timer@4"
+    },
+    {
+      "iat": "1001016c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_shutdown@0"
+    },
+    {
+      "iat": "10010170",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_playback_rate@8"
+    },
+    {
+      "iat": "10010174",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_pan@8"
+    },
+    {
+      "iat": "10010178",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_stream_pan@8"
+    },
+    {
+      "iat": "1001017c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_sample_pan@4"
+    },
+    {
+      "iat": "10010180",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_release_timer_handle@4"
+    },
+    {
+      "iat": "10010184",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stream_pan@4"
+    },
+    {
+      "iat": "10010188",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stop_timer@4"
+    },
+    {
+      "iat": "1001018c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_waveOutOpen@16"
+    },
+    {
+      "iat": "10010190",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stop_sample@4"
+    },
+    {
+      "iat": "10010194",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_resume_sample@4"
+    },
+    {
+      "iat": "10010198",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_pause_stream@8"
+    },
+    {
+      "iat": "1001019c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_position@8"
+    },
+    {
+      "iat": "100101a0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_stream_position@8"
+    },
+    {
+      "iat": "100101a4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_start_sample@4"
+    },
+    {
+      "iat": "100101a8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_start_stream@4"
+    },
+    {
+      "iat": "100101ac",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_open_stream@12"
+    },
+    {
+      "iat": "100101b0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_service_stream@8"
+    },
+    {
+      "iat": "100101b4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_allocate_sample_handle@4"
+    },
+    {
+      "iat": "100101b8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_init_sample@4"
+    },
+    {
+      "iat": "100101bc",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_file@12"
+    },
+    {
+      "iat": "100101c0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_loop_count@8"
+    },
+    {
+      "iat": "100101c4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_stream_loop_count@8"
+    },
+    {
+      "iat": "100101c8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_release_sample_handle@4"
+    },
+    {
+      "iat": "100101cc",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_close_stream@4"
+    },
+    {
+      "iat": "100101d0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_digital_handle_reacquire@4"
+    },
+    {
+      "iat": "100101d4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_digital_handle_release@4"
+    },
+    {
+      "iat": "100101d8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_sample_volume@4"
+    },
+    {
+      "iat": "100101dc",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_preference@8"
+    },
+    {
+      "iat": "100101e0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_get_DirectSound_info@12"
+    },
+    {
+      "iat": "100101e4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_digital_master_volume@8"
+    },
+    {
+      "iat": "100101e8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_stream_volume@8"
+    },
+    {
+      "iat": "100101ec",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_digital_configuration@16"
+    },
+    {
+      "iat": "100101f0",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_stream_playback_rate@8"
+    },
+    {
+      "iat": "100101f4",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_waveOutClose@4"
+    },
+    {
+      "iat": "100101f8",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stream_status@4"
+    },
+    {
+      "iat": "100101fc",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stream_ms_position@12"
+    },
+    {
+      "iat": "10010200",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_set_sample_volume@8"
+    },
+    {
+      "iat": "10010204",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_sample_ms_position@12"
+    },
+    {
+      "iat": "10010208",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_sample_playback_rate@4"
+    },
+    {
+      "iat": "1001020c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stream_playback_rate@4"
+    },
+    {
+      "iat": "10010210",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_last_error@0"
+    },
+    {
+      "iat": "10010214",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_digital_master_volume@4"
+    },
+    {
+      "iat": "10010218",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_sample_status@4"
+    },
+    {
+      "iat": "1001021c",
+      "dll": "MSS32.DLL",
+      "name": "_AIL_stream_volume@4"
+    },
+    {
+      "iat": "10010104",
+      "dll": "VERSION.DLL",
+      "name": "GetFileVersionInfoA"
+    },
+    {
+      "iat": "10010108",
+      "dll": "VERSION.DLL",
+      "name": "VerQueryValueA"
+    },
+    {
+      "iat": "1001010c",
+      "dll": "VERSION.DLL",
+      "name": "GetFileVersionInfoSizeA"
+    }
+  ],
+  "exports": [
+    {
+      "va": "10001180",
+      "ordinal": 1,
+      "name": "_PM_Main@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10003fb0",
+      "ordinal": 2,
+      "name": "_SndDlgProc@16",
+      "forwarder": ""
+    }
+  ]
+}

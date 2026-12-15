@@ -1,0 +1,386 @@
+{
+  "paths": [
+    "disc/SUPPORT/WINSYS/DXMEDIA.EXE"
+  ],
+  "sha256": "5ee142c4acf5180b62f3f5f4480606f10313d174e84acd26b3292d81dc242648",
+  "base": "00400000",
+  "entry": "00401280",
+  "image_bytes": 3764224,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "00401000",
+      "file_offset": 1024,
+      "raw_size": 14336,
+      "virtual_size": 13912,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "00405000",
+      "file_offset": 15360,
+      "raw_size": 3072,
+      "virtual_size": 2720,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "00406000",
+      "file_offset": 18432,
+      "raw_size": 11264,
+      "virtual_size": 16692,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "0040b000",
+      "file_offset": 29696,
+      "raw_size": 3717632,
+      "virtual_size": 3717264,
+      "flags": "40000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "00405020",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "00405024",
+      "dll": "KERNEL32.DLL",
+      "name": "CompareStringA"
+    },
+    {
+      "iat": "00405028",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrlenA"
+    },
+    {
+      "iat": "0040502c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "00405030",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "00405034",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "00405038",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "0040503c",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "00405040",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "00405044",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "00405048",
+      "dll": "KERNEL32.DLL",
+      "name": "UnhandledExceptionFilter"
+    },
+    {
+      "iat": "0040504c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetTempFileNameA"
+    },
+    {
+      "iat": "00405050",
+      "dll": "KERNEL32.DLL",
+      "name": "GetWindowsDirectoryA"
+    },
+    {
+      "iat": "00405054",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "00405058",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "0040505c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "00405060",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "00405064",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "00405068",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "0040506c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "00405070",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "00405074",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "00405078",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "0040507c",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteCriticalSection"
+    },
+    {
+      "iat": "00405080",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "00405084",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "00405088",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsAlloc"
+    },
+    {
+      "iat": "0040508c",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcpyA"
+    },
+    {
+      "iat": "00405090",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLastError"
+    },
+    {
+      "iat": "00405094",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsGetValue"
+    },
+    {
+      "iat": "00405098",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "0040509c",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "004050a0",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "004050a4",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "004050a8",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "004050ac",
+      "dll": "KERNEL32.DLL",
+      "name": "InitializeCriticalSection"
+    },
+    {
+      "iat": "004050b0",
+      "dll": "KERNEL32.DLL",
+      "name": "EnterCriticalSection"
+    },
+    {
+      "iat": "004050b4",
+      "dll": "KERNEL32.DLL",
+      "name": "LeaveCriticalSection"
+    },
+    {
+      "iat": "004050b8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "004050bc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "004050c0",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "004050c4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "004050c8",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "004050cc",
+      "dll": "KERNEL32.DLL",
+      "name": "FlushFileBuffers"
+    },
+    {
+      "iat": "004050d0",
+      "dll": "KERNEL32.DLL",
+      "name": "SetStdHandle"
+    },
+    {
+      "iat": "004050d4",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "004050d8",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcatA"
+    },
+    {
+      "iat": "004050dc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDirectoryA"
+    },
+    {
+      "iat": "004050e0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetExitCodeProcess"
+    },
+    {
+      "iat": "004050e4",
+      "dll": "KERNEL32.DLL",
+      "name": "WaitForSingleObject"
+    },
+    {
+      "iat": "004050e8",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateProcessA"
+    },
+    {
+      "iat": "004050ec",
+      "dll": "KERNEL32.DLL",
+      "name": "FindResourceA"
+    },
+    {
+      "iat": "004050f0",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadResource"
+    },
+    {
+      "iat": "004050f4",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "004050f8",
+      "dll": "KERNEL32.DLL",
+      "name": "SizeofResource"
+    },
+    {
+      "iat": "004050fc",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "00405100",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThreadId"
+    },
+    {
+      "iat": "00405104",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsSetValue"
+    },
+    {
+      "iat": "0040510c",
+      "dll": "USER32.DLL",
+      "name": "PeekMessageA"
+    },
+    {
+      "iat": "00405110",
+      "dll": "USER32.DLL",
+      "name": "TranslateMessage"
+    },
+    {
+      "iat": "00405114",
+      "dll": "USER32.DLL",
+      "name": "DispatchMessageA"
+    },
+    {
+      "iat": "00405000",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegQueryInfoKeyA"
+    },
+    {
+      "iat": "00405004",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegSetValueExA"
+    },
+    {
+      "iat": "00405008",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCreateKeyExA"
+    },
+    {
+      "iat": "0040500c",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegDeleteKeyA"
+    },
+    {
+      "iat": "00405010",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegDeleteValueA"
+    },
+    {
+      "iat": "00405014",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCloseKey"
+    },
+    {
+      "iat": "00405018",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegOpenKeyExA"
+    }
+  ],
+  "exports": []
+}

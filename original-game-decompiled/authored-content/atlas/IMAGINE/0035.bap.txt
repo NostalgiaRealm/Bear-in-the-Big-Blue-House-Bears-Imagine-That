@@ -1,0 +1,17 @@
+000143  BEGIN DATADICT
+000147    NAME = dPropSpaceTreelo
+00014f    MAXSIZE = 10
+000157    FINAL = AniBaSpaceFinalTreelo
+00015f    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000173    FORMS
+            row[0] {"Anim1": "AniBaPropHelmet", "Anim2": "AniBaPropFlag", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropAlien1", "Anim2": "AniBaPropAlien2", "Anim3": "AniBaPropFlag"}
+            row[2] {"Anim1": "AniBaPropTalkies", "Anim2": "AniBaPropAlien1", "Anim3": "AniBaPropAlien2"}
+            row[3] {"Anim1": "AniBaPropHelmet", "Anim2": "AniBaPropRocket", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropBuggy", "Anim2": "null", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropAlien1", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropTalkies", "Anim2": "AniBaPropBuggy", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropPlant", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropRobot", "Anim2": "AniBaPropAlien1", "Anim3": "AniBaPropAlien2"}
+0001e7  END DATADICT
+0001eb  EOF

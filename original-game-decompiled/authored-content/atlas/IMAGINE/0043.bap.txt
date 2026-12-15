@@ -1,0 +1,9 @@
+0000c9  BEGIN DATADICT
+0000cd    NAME = dAdvToolbar
+0000d5    MAXSIZE = 10
+0000dd    TEMPLATE = ["SPRITE", "CURSOR", "XLOC", "YLOC"]
+0000f5    FORMS
+            row[0] {"SPRITE": "BtnBaMagnifying", "CURSOR": "AniBaMagnifyingCursor", "XLOC": 0, "YLOC": 0}
+            row[1] {"SPRITE": "BtnBaFlip", "CURSOR": "AniBaFlipCursor", "XLOC": 0, "YLOC": 0}
+00011d  END DATADICT
+000121  EOF

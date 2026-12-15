@@ -1,0 +1,10 @@
+0000f8  BEGIN DATADICT
+0000fc    NAME = dEC_Clay
+000104    MAXSIZE = 10
+00010c    ROOM_BG = AniHoClayBg
+000114    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00012c    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dLivingRoom", "CURSOR": "AniCoNavArrowLeft"}
+            row[1] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dLivingRoom", "CURSOR": "AniCoNavArrowRight"}
+000154  END DATADICT
+000158  EOF

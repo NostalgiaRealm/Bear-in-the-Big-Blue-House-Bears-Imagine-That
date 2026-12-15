@@ -1,0 +1,206 @@
+address,length,type,value,referenced_from_functions
+1000:75ec,12,string,NO CARRIER,
+1000:75fc,26,string,We got %s from the modem.,
+1000:7616,22,string,Sending ATH to modem.,
+1000:7632,32,string,Timeout waiting for NO CARRIER.,
+1000:7654,45,string,"Sending ATH to modem, 2 sec ttrap() follows.",1000:719a
+1000:768c,16,string,ttrap() error.,
+1000:769c,14,string,DEFAULT TTRAP,
+1000:76aa,28,string,        the string was >%s<,
+1000:76c6,24,string,internal ttrap() error!,
+1000:76e0,25,string,Finished search on COM%d,
+1000:86ce,34,string,Display type from system.ini file,1000:800c
+1000:86f0,12,string,system.ini,
+1000:86fc,12,string,display.drv,
+1000:8708,17,string,boot.description,
+1000:871a,12,string,SCREEN-SIZE,
+1000:8726,8,string,display,
+1000:8764,8,string,Unknown,
+1000:876c,13,string,COLOR-FORMAT,
+1000:877a,12,string,network.drv,
+1000:8788,8,string,device,
+1000:8790,8,string,windows,
+1000:8798,9,string,DOS Plus,1000:8102
+1000:87a2,12,string,DR-DOS 3.41,1000:8102
+1000:87ae,12,string,DR-DOS 3.42,1000:8102
+1000:87ba,11,string,DR-DOS 5.0,1000:8102
+1000:87c6,11,string,DR-DOS 6.0,1000:8102
+1000:87da,15,string,Novell DOS 7.0,1000:8102
+1000:87f0,9,string,user.exe,
+1000:87fa,39,string,StringFileInfo\040904E4\ProductVersion,
+1000:8d3c,51,string,%d login errors - Resetting baud rate to %ld baud.,1000:8ad2
+1000:8d72,11,string,Login OK #,
+1000:8d7e,14,string,we timed out!,
+1000:8d8c,24,string,a ttrap error occurred!,
+1000:991e,44,string,"Copyright 1997, HUSDAWG Communications, LLC",
+1000:9950,9,string,ereg.bin,
+1000:995a,19,string,Customer code = %s,
+1000:996e,6,string,NO_ID,1000:9086
+1000:9976,18,string,%s%c%d%c%d%c(%s),
+1000:a57c,12,string,Ereg01.ini,
+1000:a588,16,string,Error Messages,
+1000:a9d2,27,string,ABCDEFGHIJKLMNOPQRSTUVWXYZ,
+1000:b270,6,string,\Temp,
+1000:b29e,18,string,Math Co-Processor,
+1000:b2b0,8,string,Absent,
+1000:b2c4,8,string,0 Bytes,
+1000:b2cc,8,string, Bytes,
+1000:b2f6,16,string,Black and White,
+1000:b306,10,string,%s Colors,
+1000:b310,20,string,Thousands of Colors,
+1000:b324,20,string,Millions of Colors,
+1000:c476,12,string,Courier New,1000:bdd4
+1000:c870,42,string,"transmission blocksize = %d, timeout = %d",
+1000:c89a,18,string,we read %d bytes,
+1000:c8ac,25,string,^Z is not at end of file,
+1000:c8c6,14,string,eating the ^Z,
+1000:c8d4,30,string,"after encryption, length = %d",
+1000:c8f2,19,string,sending a block...,
+1018:0013,25,string,------------GenuineIntel,1000:013a
+1018:0d36,26,string,"R6000
+- stack overflow
+",1000:3c20
+1018:0d52,31,string,"R6003
+- integer divide by 0
+",
+1018:0d73,44,string,"R6009
+- not enough space for environment
+",
+1018:0da1,33,string,"R6018
+- unexpected heap error
+",
+1018:0dc9,16,string,run-time error ,
+1018:0ddb,16,string,"_DOMAIN error
+",
+1018:0ded,14,string,"_SING error
+",
+1018:0dfd,15,string,"_TLOSS error
+",
+1018:0e0e,47,string,"M6101: MATH
+- floating-point error: invalid
+",
+1018:0e3f,48,string,"M6102: MATH
+- floating-point error: denormal
+",
+1018:0e71,51,string,"M6103: MATH
+- floating-point error: divide by 0
+",
+1018:0ea6,48,string,"M6104: MATH
+- floating-point error: overflow
+",
+1018:0ed8,49,string,"M6105: MATH
+- floating-point error: underflow
+",
+1018:0f0b,47,string,"M6106: MATH
+- floating-point error: inexact
+",
+1018:0f3c,50,string,"M6107: MATH
+- floating-point error: unemulated
+",
+1018:0f70,51,string,"M6108: MATH
+- floating-point error: square root
+",
+1018:0fa5,56,string,"M6109: MATH
+- floating-point error: integer overflow
+",
+1018:0fdf,54,string,"M6110: MATH
+- floating-point error: stack overflow
+",
+1018:1017,55,string,"M6111: MATH
+- floating-point error: stack underflow
+",
+1018:1050,60,string,"M6100: MATH
+- floating-point error: explicitly generated
+",
+1018:108e,45,string,"R6002
+- floating-point support not loaded
+",
+1020:000f,25,string,Transmission Information,
+1020:002a,14,string,MS Sans Serif,
+1020:0047,9,string,Status:,
+1020:0070,48,string,This transmission may take just over 1 minute.,
+1020:00af,9,string,&Cancel,
+1028:000f,12,string,Printing...,
+1028:001d,14,string,MS Sans Serif,
+1028:003a,10,string,&Abort,
+1030:0002,10,string,EREG01.INI,
+1030:000d,14,string,Error Messages,
+1030:001c,15,string,AT&FE1V1Q0X3M%d,
+1030:002c,15,string,AT&FE1V1Q0X4M%d,
+1038:0005,23,string,Can't initialize COM$P.,
+1038:001d,15,string,File Not Found.,
+1038:002d,18,string,Can't reset COM$P.,
+1038:0041,38,string,Looking for modem on COM$P at $B baud.,
+1038:0069,21,string,Switching to $B baud.,
+1038:007f,18,string,Dialing the modem.,
+1038:0092,22,string,Found a modem on COM$P,
+1038:00a9,38,string,Searching CONNECT string for baudrate.,
+1038:00d1,12,string,Dial failed!,
+1040:0003,26,string,LogonID = $I Password = $W,
+1040:001e,30,string,Reading the login information.,
+1040:003e,27,string,Sending login verification.,
+1040:005b,22,string,Passwords don't match!,
+1040:0073,11,string,Logging in.,
+1040:0080,29,string,Can't get login verification!,
+1040:009f,31,string,Waiting for login verification.,
+1040:00c0,31,string,We received login verification.,
+1048:0007,47,string,Attempting to connect for internet registration,
+1048:0037,33,string,Cannot prepare for internet usage,
+1050:0009,16,string,Receiving to $F!,
+1050:001a,30,string,Transmitting the registration.,
+1050:003a,47,string,The ASCII protocol is unsupported at this time.,
+1050:006b,48,string,The ZMODEM protocol is unsupported at this time.,
+1050:009d,46,string,The EXT1 protocol is unsupported at this time.,
+1058:0002,46,string,The EXT2 protocol is unsupported at this time.,
+1058:0032,21,string,Unsupported protocol!,
+1058:0049,36,string,Transmitting with the EREG protocol.,
+1058:006f,23,string,Writing receive buffer.,
+1058:0088,20,string,Waiting for a block.,
+1058:009e,24,string,Timeout reading a block.,
+1058:00b8,23,string,File reception complete,
+1058:00d0,35,string,$S bytes received ($A ACK) ($N NAK),
+1058:00f4,20,string,Bad buffer received!,
+1060:0001,49,string,Partial file: $S bytes received ($A ACK) ($N NAK),
+1060:0033,23,string,Transmission successful,
+1060:004c,19,string,Transmission failed,
+1068:000b,38,string,Transmitting registration via internet,
+1068:0032,41,string,Unrecognized internet transport mechanism,
+1070:000e,29,string,We got NO CARRIER from modem.,
+1070:002d,21,string,Hanging up the phone.,
+1078:0002,40,string,Dropping DTR successfully hung up phone.,
+1078:002c,21,string,Sending +++ to modem.,
+1078:0043,24,string,We got an OK from modem.,
+1078:005d,17,string,Phone is hung up.,
+1078:0070,29,string,ERROR - phone is NOT hung up!,
+1080:0002,24,string,Registration successful!,
+1088:0005,17,string,Error opening $F!,
+1088:0017,19,string,Can't find a modem!,
+1088:002b,20,string,Error writing to $F!,
+1088:0040,22,string,Aborting registration.,
+1088:0058,19,string,User NOT logged in!,
+1088:006d,20,string,Registration failed!,
+1088:0083,27,string,Maximum file size exceeded!,
+1090:0001,13,string,Line is busy.,
+1090:000f,24,string,Cannot detect dial tone.,
+1090:0028,35,string,Receiving station is not answering.,
+1090:004c,15,string,Initiating TAPI,
+1090:005c,15,string,Initiating Line,
+1090:006c,12,string,Opening Line,
+1090:0079,11,string,Making Call,
+1090:0085,23,string,Disconnecting from TAPI,
+1098:0004,16,string,VS_VERSION_INFO,
+1098:004c,16,string,StringFileInfo,
+1098:0070,12,string,CompanyName,
+1098:007c,28,string,"Husdawg Communications, LLC",
+1098:009c,16,string,FileDescription,
+1098:00bc,12,string,FileVersion,
+1098:00d4,16,string,InternalName,
+1098:00f4,16,string,LegalCopyright,
+1098:011c,16,string,LegalTrademarks,
+1098:012d,35,string," 1996 Husdawg Communications, LLC",
+1098:0154,20,string,OriginalFilename,
+1098:0168,16,string,EReg3201.dll,
+1098:017c,12,string,ProductName,
+1098:0198,16,string,ProductVersion,
+1098:01b4,12,string,VarFileInfo,
+1098:01c4,12,string,Translation,

@@ -1,0 +1,10 @@
+0000c8  BEGIN DATADICT
+0000cc    NAME = dSbDishes
+0000d4    MAXSIZE = 10
+0000dc    TEMPLATE = ["FRONT", "BACK"]
+0000ec    FORMS
+            row[0] {"FRONT": "AniSbDish2", "BACK": "AniSbDish2Back"}
+            row[1] {"FRONT": "AniSbDish3", "BACK": "AniSbDish3Back"}
+            row[2] {"FRONT": "AniSbDish4", "BACK": "AniSbDish4Back"}
+00010c  END DATADICT
+000110  EOF

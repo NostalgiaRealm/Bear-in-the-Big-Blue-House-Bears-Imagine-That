@@ -1,0 +1,27 @@
+0002af  BEGIN DATADICT
+0002b3    NAME = dPuppetToStill
+0002bb    MAXSIZE = 10
+0002c3    TEMPLATE = ["SPRITE", "STILL"]
+0002d3    FORMS
+            row[0] {"SPRITE": "AniPtWitch", "STILL": "AniPtBtnWitch"}
+            row[1] {"SPRITE": "AniPtBearD", "STILL": "AniPtBtnBearA"}
+            row[2] {"SPRITE": "AniPtBearB", "STILL": "AniPtBtnBearB"}
+            row[3] {"SPRITE": "AniPtBearC", "STILL": "AniPtBtnBearC"}
+            row[4] {"SPRITE": "AniPtGoldie", "STILL": "AniPtBtnGoldie"}
+            row[5] {"SPRITE": "AniPtGranny", "STILL": "AniPtBtnGranny"}
+            row[6] {"SPRITE": "AniPtPigA", "STILL": "AniPtBtnPigA"}
+            row[7] {"SPRITE": "AniPtPigB", "STILL": "AniPtBtnPigB"}
+            row[8] {"SPRITE": "AniPtPigC", "STILL": "AniPtBtnPigC"}
+            row[9] {"SPRITE": "AniPtPigD", "STILL": "AniPtBtnPigD"}
+            row[10] {"SPRITE": "AniPtPP", "STILL": "AniPtBtnPipPop"}
+            row[11] {"SPRITE": "AniPtPrince", "STILL": "AniPtBtnPrince"}
+            row[12] {"SPRITE": "AniPtRupunzel", "STILL": "AniPtBtnRapunzel"}
+            row[13] {"SPRITE": "AniPtRed", "STILL": "AniPtBtnRed"}
+            row[14] {"SPRITE": "AniPtTreelo", "STILL": "AniPtBtnTreelo"}
+            row[15] {"SPRITE": "AniPtTutter", "STILL": "AniPtBtnTutter"}
+            row[16] {"SPRITE": "AniPtBear", "STILL": "AniPtBtnBear"}
+            row[17] {"SPRITE": "AniPtWolfA", "STILL": "AniPtBtnWolfA"}
+            row[18] {"SPRITE": "AniPtWolfB", "STILL": "AniPtBtnWolfB"}
+            row[19] {"SPRITE": "AniPtWolfFlowers", "STILL": "AniPtBtnWolfB"}
+00037b  END DATADICT
+00037f  EOF

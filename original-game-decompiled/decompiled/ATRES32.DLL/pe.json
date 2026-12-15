@@ -1,0 +1,224 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/ATRES32.DLL"
+  ],
+  "sha256": "1c27fdf1330abfa151e84bdc87ecc5a12c0b3e9dcbdd35dd6e279b7a8274d24b",
+  "base": "10000000",
+  "entry": "100010d8",
+  "image_bytes": 405504,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 4096,
+      "raw_size": 12288,
+      "virtual_size": 10046,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "10004000",
+      "file_offset": 16384,
+      "raw_size": 4096,
+      "virtual_size": 1828,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "10005000",
+      "file_offset": 20480,
+      "raw_size": 4096,
+      "virtual_size": 1796,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "10006000",
+      "file_offset": 24576,
+      "raw_size": 376832,
+      "virtual_size": 375816,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "10062000",
+      "file_offset": 401408,
+      "raw_size": 4096,
+      "virtual_size": 1926,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "10004000",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "10004004",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "10004008",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "1000400c",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "10004010",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "10004014",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "10004018",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "1000401c",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "10004020",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "10004024",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "10004028",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "1000402c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "10004030",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "10004034",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "10004038",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "1000403c",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "10004040",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "10004044",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "10004048",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "1000404c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "10004050",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "10004054",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "10004058",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "1000405c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "10004060",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "10004064",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "10004068",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "1000406c",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "10004070",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "10004074",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringA"
+    },
+    {
+      "iat": "10004078",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringW"
+    },
+    {
+      "iat": "1000407c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeA"
+    },
+    {
+      "iat": "10004080",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeW"
+    },
+    {
+      "iat": "10004084",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    }
+  ],
+  "exports": []
+}

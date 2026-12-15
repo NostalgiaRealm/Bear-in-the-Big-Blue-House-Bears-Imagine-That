@@ -1,0 +1,11 @@
+0000a8  BEGIN DATADICT
+0000ac    NAME = dPuppets3
+0000b4    MAXSIZE = 10
+0000bc    TEMPLATE = ["SPRITE", "XLOC"]
+0000cc    FORMS
+            row[0] {"SPRITE": "AniPtPippop", "XLOC": 463}
+            row[1] {"SPRITE": "AniPtPrince", "XLOC": 313}
+            row[2] {"SPRITE": "AniPtRapunzle", "XLOC": 216}
+            row[3] {"SPRITE": "AniPtWitch", "XLOC": 518}
+0000f4  END DATADICT
+0000f8  EOF

@@ -1,0 +1,169 @@
+{
+  "file": "atlas/IMAGINE/2535.bap",
+  "size": 315,
+  "sha256": "d244df67a58b96fc4333d0a25ac882721c7878008176d7a6e7c70ef07f1cddd7",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPtInFirePlace",
+    "MAXSIZE",
+    "TEMPLATE",
+    "BTN",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "BtnPtChair",
+    "AniPtChair",
+    "BtnPtClock",
+    "AniPtClock",
+    "BtnPtTable",
+    "AniPtTable",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 207,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 211,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPtInFirePlace"
+    },
+    {
+      "offset": 219,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 227,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "BTN",
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 251,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          303
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          478
+        ],
+        [
+          1,
+          261
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          251
+        ],
+        [
+          1,
+          282
+        ]
+      ],
+      "value": [
+        "BtnPtChair",
+        "AniPtChair",
+        97,
+        303,
+        "BtnPtClock",
+        "AniPtClock",
+        478,
+        261,
+        "BtnPtTable",
+        "AniPtTable",
+        251,
+        282
+      ]
+    },
+    {
+      "offset": 307,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 311,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+0000f7  BEGIN DATADICT
+0000fb    NAME = dEC_Blocks
+000103    MAXSIZE = 10
+00010b    ROOM_BG = AniHoBlocksBg
+000113    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00012b    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dAttic", "CURSOR": "AniCoNavArrowLeft"}
+            row[1] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dAttic", "CURSOR": "AniCoNavArrowRight"}
+000153  END DATADICT
+000157  EOF

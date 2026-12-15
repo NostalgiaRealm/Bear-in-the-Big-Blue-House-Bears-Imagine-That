@@ -1,0 +1,19 @@
+000247  BEGIN DATADICT
+00024b    NAME = dBaPropCarnival
+000253    MAXSIZE = 10
+00025b    TEMPLATE = ["SPRITE", "SND"]
+00026b    FORMS
+            row[0] {"SPRITE": "AniBaPropBalloons", "SND": "SndBaPropBalloons"}
+            row[1] {"SPRITE": "AniBaPropCottonCandy", "SND": "SndBaPropCottonCandy"}
+            row[2] {"SPRITE": "AniBaPropTrampoline", "SND": "SndBaPropTrampoline"}
+            row[3] {"SPRITE": "AniBaPropWig", "SND": "SndBaPropWig"}
+            row[4] {"SPRITE": "AniBaPropTopHat", "SND": "SndBaPropTopHat"}
+            row[5] {"SPRITE": "AniBaPropClownShoes", "SND": "SndBaPropShoes"}
+            row[6] {"SPRITE": "AniBaPropCircusBall", "SND": "SndBaPropCircusBall"}
+            row[7] {"SPRITE": "AniBaPropBumperCarL", "SND": "SndBaPropBumperCars"}
+            row[8] {"SPRITE": "AniBaPropBumperCarR", "SND": "SndBaPropBumperCars"}
+            row[9] {"SPRITE": "AniBaPropFlowerSquirt", "SND": "SndBaPropFlower"}
+            row[10] {"SPRITE": "AniBaPropSunGlasses", "SND": "SndBaPropSunGlasses"}
+            row[11] {"SPRITE": "AniBaPropCone", "SND": "SndBaPropIceCream"}
+0002d3  END DATADICT
+0002d7  EOF

@@ -1,0 +1,12 @@
+00010b  BEGIN DATADICT
+00010f    NAME = dRollerCharacters
+000117    MAXSIZE = 10
+00011f    TEMPLATE = ["SPRITE", "BOOK"]
+00012f    FORMS
+            row[0] {"SPRITE": "AniBaOjoIcon", "BOOK": "dStickOjo"}
+            row[1] {"SPRITE": "AniBaPPIcon", "BOOK": "dStickPnP"}
+            row[2] {"SPRITE": "AniBaBearIcon", "BOOK": "dStickBear"}
+            row[3] {"SPRITE": "AniBaTreeloIcon", "BOOK": "dStickTreelo"}
+            row[4] {"SPRITE": "AniBaTutterIcon", "BOOK": "dStickTutter"}
+00015f  END DATADICT
+000163  EOF

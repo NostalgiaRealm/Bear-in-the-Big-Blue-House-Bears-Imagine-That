@@ -1,0 +1,182 @@
+address,length,type,value,referenced_from_functions
+100080f8,16,string,CyrixInstead,100015f0
+10008110,16,string,AuthenticAMD,100016c0
+10008124,8,string,WinChip,
+1000812c,16,string,CentaurHauls,10001790
+1000813c,8,string,Unknown,100019c0
+10008144,8,string,Unknown,
+100081f0,8,string,Intel,
+100081f8,8,string,Intel,
+10008200,16,string,GenuineIntel,10001520
+10008240,16,string,string too long,10001ffb
+10008278,24,string,invalid string position,10002227
+100082b4,18,string,Unknown exception,10002d66
+100083b0,23,string,__GLOBAL_HEAP_SELECTED,10004ca4
+100083c8,21,string,__MSVCRT_HEAP_SELECT,10004ca4
+100083e0,16,string,runtime error ,
+100083f4,16,string,"TLOSS error
+",
+10008404,16,string,"SING error
+",
+10008414,16,string,"DOMAIN error
+",
+10008424,40,string,"R6028
+- unable to initialize heap
+",
+1000844c,56,string,"R6027
+- not enough space for lowio initialization
+",
+10008484,56,string,"R6026
+- not enough space for stdio initialization
+",
+100084bc,40,string,"R6025
+- pure virtual function call
+",
+100084e4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1000851c,44,string,"R6019
+- unable to open console device
+",
+10008548,36,string,"R6018
+- unexpected heap error
+",
+1000856c,48,string,"R6017
+- unexpected multithread lock error
+",
+1000859c,44,string,"R6016
+- not enough space for thread data
+",
+100085c8,36,string,"
+abnormal program termination
+",
+100085ec,44,string,"R6009
+- not enough space for environment
+",10004f2a;1000a164
+10008618,44,string,"R6008
+- not enough space for arguments
+",
+10008644,40,string,"R6002
+- floating point not loaded
+",
+1000866c,37,string,Microsoft Visual C++ Runtime Library,10004f2a
+10008698,26,string,"Runtime Error!
+
+Program: ",10004f2a
+100086b8,23,string,<program name unknown>,10004f2a
+100086e8,19,string,GetLastActivePopup,10006fef
+100086fc,16,string,GetActiveWindow,10006fef
+1000870c,12,string,MessageBoxA,10006fef
+10008718,11,string,user32.dll,10006fef
+10008754,8,string,H:mm:ss,1000c990
+1000875c,20,string,"dddd, MMMM dd, yyyy",1000c98c
+10008770,7,string,M/d/yy,1000c988
+10008780,9,string,December,1000c97c
+1000878c,9,string,November,1000c978
+10008798,8,string,October,1000c974
+100087a0,10,string,September,1000c970
+100087ac,7,string,August,1000c96c
+100087c4,6,string,April,1000c95c
+100087cc,6,string,March,1000c958
+100087d4,9,string,February,1000c954
+100087e0,8,string,January,1000c950
+10008818,9,string,Saturday,1000c91c
+10008824,7,string,Friday,1000c918
+1000882c,9,string,Thursday,1000c914
+10008838,10,string,Wednesday,1000c910
+10008844,8,string,Tuesday,1000c90c
+1000884c,7,string,Monday,1000c908
+10008854,7,string,Sunday,1000c904
+10008878,24,string,SunMonTueWedThuFriSat,
+10008890,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+10008e56,10,TerminatedCString,RtlUnwind,
+10008e62,16,TerminatedCString,GetCommandLineA,
+10008e74,11,TerminatedCString,GetVersion,
+10008e82,9,TerminatedCString,HeapFree,
+10008e8e,15,TerminatedCString,RaiseException,
+10008ea0,12,TerminatedCString,ExitProcess,
+10008eae,17,TerminatedCString,TerminateProcess,
+10008ec2,18,TerminatedCString,GetCurrentProcess,
+10008ed6,12,TerminatedCString,HeapReAlloc,
+10008ee4,10,TerminatedCString,HeapAlloc,
+10008ef0,9,TerminatedCString,HeapSize,
+10008efc,19,TerminatedCString,GetCurrentThreadId,
+10008f12,12,TerminatedCString,TlsSetValue,
+10008f20,9,TerminatedCString,TlsAlloc,
+10008f2c,8,TerminatedCString,TlsFree,
+10008f36,13,TerminatedCString,SetLastError,
+10008f46,12,TerminatedCString,TlsGetValue,
+10008f54,13,TerminatedCString,GetLastError,
+10008f64,15,TerminatedCString,SetHandleCount,
+10008f76,13,TerminatedCString,GetStdHandle,
+10008f86,12,TerminatedCString,GetFileType,
+10008f94,16,TerminatedCString,GetStartupInfoA,
+10008fa6,22,TerminatedCString,DeleteCriticalSection,
+10008fbe,19,TerminatedCString,GetModuleFileNameA,
+10008fd4,24,TerminatedCString,FreeEnvironmentStringsA,
+10008fee,24,TerminatedCString,FreeEnvironmentStringsW,
+10009008,20,TerminatedCString,WideCharToMultiByte,
+1000901e,22,TerminatedCString,GetEnvironmentStrings,
+10009036,23,TerminatedCString,GetEnvironmentStringsW,
+10009050,17,TerminatedCString,GetModuleHandleA,
+10009064,24,TerminatedCString,GetEnvironmentVariableA,
+1000907e,14,TerminatedCString,GetVersionExA,
+1000908e,12,TerminatedCString,HeapDestroy,
+1000909c,11,TerminatedCString,HeapCreate,
+100090aa,12,TerminatedCString,VirtualFree,
+100090b8,10,TerminatedCString,WriteFile,
+100090c4,13,TerminatedCString,VirtualAlloc,
+100090d4,14,TerminatedCString,IsBadWritePtr,
+100090e4,26,TerminatedCString,InitializeCriticalSection,
+10009100,21,TerminatedCString,EnterCriticalSection,
+10009118,21,TerminatedCString,LeaveCriticalSection,
+10009130,28,TerminatedCString,SetUnhandledExceptionFilter,
+1000914e,13,TerminatedCString,IsBadReadPtr,
+1000915e,13,TerminatedCString,IsBadCodePtr,
+1000916e,10,TerminatedCString,GetCPInfo,
+1000917a,7,TerminatedCString,GetACP,
+10009184,9,TerminatedCString,GetOEMCP,
+10009190,15,TerminatedCString,GetProcAddress,
+100091a2,13,TerminatedCString,LoadLibraryA,
+100091b2,20,TerminatedCString,MultiByteToWideChar,
+100091c8,13,TerminatedCString,LCMapStringA,
+100091d8,13,TerminatedCString,LCMapStringW,
+100091e8,15,TerminatedCString,GetStringTypeA,
+100091fa,15,TerminatedCString,GetStringTypeW,
+1000920c,21,TerminatedCString,InterlockedDecrement,
+10009224,21,TerminatedCString,InterlockedIncrement,
+1000923a,13,TerminatedCString,KERNEL32.dll,
+10009282,13,TerminatedCString,kadetect.dll,1000925c
+1000928f,12,TerminatedCString,supportsSSE,1000927c
+1000a058,16,char[16],.?AVexception@@,
+1000a070,24,char[24],.?AVlogic_error@std@@,
+1000a090,24,char[24],.?AVlength_error@std@@,
+1000a0b0,24,char[24],.?AVout_of_range@std@@,
+1000a0e8,16,char[16],.?AVtype_info@@,
+1000e0c2,30,TerminatedUnicode,StringFileInfo,
+1000e0e6,18,TerminatedUnicode,040904b0,
+1000e0fe,18,TerminatedUnicode,Comments,
+1000e110,86,TerminatedUnicode,Various Detection Routines for KA products,
+1000e16e,24,TerminatedUnicode,CompanyName,
+1000e188,40,TerminatedUnicode,Knowledge Adventure,
+1000e1b6,32,TerminatedUnicode,FileDescription,
+1000e1d8,160,TerminatedUnicode,"Detection Routines for KA Products, currently defined for Katmai SIMD detection",
+1000e27e,24,TerminatedUnicode,FileVersion,
+1000e298,22,TerminatedUnicode,"1, 0, 0, 1",
+1000e2b6,26,TerminatedUnicode,InternalName,
+1000e2d0,26,TerminatedUnicode,kadetect.dll,
+1000e2f2,30,TerminatedUnicode,LegalCopyright,
+1000e310,74,TerminatedUnicode,Copyright © 1999 Knowledge Adventure,
+1000e362,32,TerminatedUnicode,LegalTrademarks,
+1000e38a,34,TerminatedUnicode,OriginalFilename,
+1000e3ac,26,TerminatedUnicode,kadetect.exe,
+1000e3ce,26,TerminatedUnicode,PrivateBuild,
+1000e3ee,24,TerminatedUnicode,ProductName,
+1000e408,58,TerminatedUnicode,Knowledge Adventure Products,
+1000e44a,30,TerminatedUnicode,ProductVersion,
+1000e468,22,TerminatedUnicode,"1, 0, 0, 1",
+1000e486,26,TerminatedUnicode,SpecialBuild,
+1000e4a6,24,TerminatedUnicode,VarFileInfo,
+1000e4c6,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

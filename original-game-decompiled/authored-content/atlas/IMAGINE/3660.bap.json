@@ -1,0 +1,197 @@
+{
+  "file": "atlas/IMAGINE/3660.bap",
+  "size": 367,
+  "sha256": "2a4421cce98a7198d65c2792f450c14b30c381555efa44638a3a767f24d2d211",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcCementMixer",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcCementMixer",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcSpoolEnd",
+    "AniBcCerealBoxSide",
+    "AniBcTeaTin",
+    "AniBcFootBallSide",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 235,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 239,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcCementMixer"
+    },
+    {
+      "offset": 247,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 255,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcCementMixer"
+    },
+    {
+      "offset": 263,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 2,
+      "value": 2
+    },
+    {
+      "offset": 271,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 291,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65533
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          65534
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "value": [
+        "AniBcSpoolEnd",
+        65533,
+        1,
+        "AniBcSpoolEnd",
+        3,
+        1,
+        "AniBcCerealBoxSide",
+        65535,
+        3,
+        "AniBcTeaTin",
+        4,
+        3,
+        "AniBcFootBallSide",
+        65534,
+        5
+      ]
+    },
+    {
+      "offset": 359,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 363,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

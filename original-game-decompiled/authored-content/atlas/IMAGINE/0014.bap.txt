@@ -1,0 +1,12 @@
+00013d  BEGIN DATADICT
+000141    NAME = dBaCharCarnival
+000149    MAXSIZE = 10
+000151    TEMPLATE = ["SND", "DCT"]
+000161    FORMS
+            row[0] {"SND": "SndBaCarOjoStory", "DCT": "dPropCarnivalOjo"}
+            row[1] {"SND": "SndBaCarPipStory", "DCT": "dPropCarnivalPip"}
+            row[2] {"SND": "SndBaCarBearStory", "DCT": "dPropCarnivalBear"}
+            row[3] {"SND": "SndBaCarTreeloStory", "DCT": "dPropCarnivalTreelo"}
+            row[4] {"SND": "SndBaCarTutterStory", "DCT": "dPropCarnivalTutter"}
+000191  END DATADICT
+000195  EOF

@@ -1,0 +1,12 @@
+000074  BEGIN DATADICT
+000078    NAME = dRollerLocations
+000080    MAXSIZE = 10
+000088    TEMPLATE = ["XLOC", "YLOC"]
+000098    FORMS
+            row[0] {"XLOC": 72, "YLOC": 433}
+            row[1] {"XLOC": 161, "YLOC": 433}
+            row[2] {"XLOC": 250, "YLOC": 433}
+            row[3] {"XLOC": 337, "YLOC": 433}
+            row[4] {"XLOC": 426, "YLOC": 433}
+0000c8  END DATADICT
+0000cc  EOF

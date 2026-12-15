@@ -1,0 +1,105 @@
+{
+  "file": "atlas/IMAGINE/3675.bap",
+  "size": 183,
+  "sha256": "14982c9f3fa42ebffd8648196269a879c2f764cbe624159a66689915047a5532",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dCraftGrid",
+    "MAXSIZE",
+    "WIDTH",
+    "HEIGHT",
+    "SIZE",
+    "XLOC",
+    "YLOC",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 115,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 119,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dCraftGrid"
+    },
+    {
+      "offset": 127,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 11,
+      "value": 11
+    },
+    {
+      "offset": 135,
+      "op": "SET",
+      "name": "WIDTH",
+      "name_id": 6,
+      "type": 1,
+      "raw": 18,
+      "value": 18
+    },
+    {
+      "offset": 143,
+      "op": "SET",
+      "name": "HEIGHT",
+      "name_id": 7,
+      "type": 1,
+      "raw": 16,
+      "value": 16
+    },
+    {
+      "offset": 151,
+      "op": "SET",
+      "name": "SIZE",
+      "name_id": 8,
+      "type": 1,
+      "raw": 20,
+      "value": 20
+    },
+    {
+      "offset": 159,
+      "op": "SET",
+      "name": "XLOC",
+      "name_id": 9,
+      "type": 1,
+      "raw": 190,
+      "value": 190
+    },
+    {
+      "offset": 167,
+      "op": "SET",
+      "name": "YLOC",
+      "name_id": 10,
+      "type": 1,
+      "raw": 160,
+      "value": 160
+    },
+    {
+      "offset": 175,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 179,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

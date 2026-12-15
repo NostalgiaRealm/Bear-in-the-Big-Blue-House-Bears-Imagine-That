@@ -1,0 +1,10 @@
+0000f7  BEGIN DATADICT
+0000fb    NAME = dEC_Fridge
+000103    MAXSIZE = 10
+00010b    ROOM_BG = AniHoFridge
+000113    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00012b    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dKitchen", "CURSOR": "AniCoNavArrowLeft"}
+            row[1] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dKitchen", "CURSOR": "AniCoNavArrowRight"}
+000153  END DATADICT
+000157  EOF

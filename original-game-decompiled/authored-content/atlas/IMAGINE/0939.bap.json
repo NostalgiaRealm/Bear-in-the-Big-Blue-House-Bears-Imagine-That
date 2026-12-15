@@ -1,0 +1,223 @@
+{
+  "file": "atlas/IMAGINE/0939.bap",
+  "size": 469,
+  "sha256": "5ff52fd3dc21c9129d2e6ed44e4bb691d3dca7b07178afe1d71bd70b7f4b52af",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPpVidBG",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "MATTE",
+    "MATTE2",
+    "MATTE3",
+    "YOFF",
+    "FORMS",
+    "AniPpTub",
+    "SptPpShowTubA",
+    "SptPpShowTubB",
+    "SptPpShowTubC",
+    "AniPpShow1",
+    "SptPpShow1a",
+    "SptPpShow1b",
+    "null",
+    "AniPpShow2",
+    "SptPpShow2a",
+    "SptPpShow2b",
+    "AniPpShow3",
+    "SptPpShow3a",
+    "SptPpShow3b",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 325,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 329,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPpVidBG"
+    },
+    {
+      "offset": 337,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 345,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "MATTE",
+        "MATTE2",
+        "MATTE3",
+        "YOFF"
+      ]
+    },
+    {
+      "offset": 373,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          56
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          56
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          56
+        ]
+      ],
+      "value": [
+        "AniPpTub",
+        "SptPpShowTubA",
+        "SptPpShowTubB",
+        "SptPpShowTubC",
+        0,
+        "AniPpShow1",
+        "SptPpShow1a",
+        "SptPpShow1b",
+        "null",
+        56,
+        "AniPpShow2",
+        "SptPpShow2a",
+        "SptPpShow2b",
+        "null",
+        56,
+        "AniPpShow3",
+        "SptPpShow3a",
+        "SptPpShow3b",
+        "null",
+        56
+      ]
+    },
+    {
+      "offset": 461,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 465,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

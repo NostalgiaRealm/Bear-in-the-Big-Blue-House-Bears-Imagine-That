@@ -1,0 +1,126 @@
+{
+  "file": "atlas/IMAGINE/4409.bap",
+  "size": 268,
+  "sha256": "ad073f796e946ff952887e2ff65c2ca365079346161261e38e3eb56c88f8e2e1",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "bcmglobal",
+    "MAXSIZE",
+    "global",
+    "INDEX",
+    "TRY_EXTERNAL_DICTS_FIRST",
+    "false",
+    "TEMPLATE",
+    "ACTIVITY",
+    "ACTIVITY_DICT",
+    "SKILLS_DICT",
+    "FORMS",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 188,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 192,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "bcmglobal"
+    },
+    {
+      "offset": 200,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 40,
+      "value": 40
+    },
+    {
+      "offset": 208,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 6,
+      "value": "global"
+    },
+    {
+      "offset": 216,
+      "op": "SET",
+      "name": "INDEX",
+      "name_id": 7,
+      "type": 1,
+      "raw": 0,
+      "value": 0
+    },
+    {
+      "offset": 224,
+      "op": "SET",
+      "name": "TRY_EXTERNAL_DICTS_FIRST",
+      "name_id": 8,
+      "type": 2,
+      "raw": 9,
+      "value": "false"
+    },
+    {
+      "offset": 232,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 10,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "value": [
+        "ACTIVITY",
+        "ACTIVITY_DICT",
+        "SKILLS_DICT"
+      ]
+    },
+    {
+      "offset": 252,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 14,
+      "type": 4,
+      "raw": [],
+      "value": []
+    },
+    {
+      "offset": 260,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 264,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

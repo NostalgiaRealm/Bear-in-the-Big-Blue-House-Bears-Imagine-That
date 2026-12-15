@@ -1,0 +1,18 @@
+0001fe  BEGIN DATADICT
+000202    NAME = dBaPropSpace
+00020a    MAXSIZE = 10
+000212    TEMPLATE = ["SPRITE", "SND"]
+000222    FORMS
+            row[0] {"SPRITE": "AniBaPropAlien1", "SND": "SndBaPropGuy"}
+            row[1] {"SPRITE": "AniBaPropAlien2", "SND": "SndBaPropUnusual"}
+            row[2] {"SPRITE": "AniBaPropPlant", "SND": "SndBaPropPlant"}
+            row[3] {"SPRITE": "AniBaPropRocket", "SND": "SndBaPropSpaceShip"}
+            row[4] {"SPRITE": "AniBaPropBackPack", "SND": "SndBaPropBackPack"}
+            row[5] {"SPRITE": "AniBaPropHelmet", "SND": "SndBaPropHelmet"}
+            row[6] {"SPRITE": "AniBaPropRobot", "SND": "SndBaPropRobot"}
+            row[7] {"SPRITE": "AniBaPropBuggy", "SND": "SndBaPropBuggy"}
+            row[8] {"SPRITE": "AniBaPropLamp", "SND": "SndBaPropDifferent"}
+            row[9] {"SPRITE": "AniBaPropTalkies", "SND": "SndBaPropWalkyTalky"}
+            row[10] {"SPRITE": "AniBaPropFlag", "SND": "SndBaPropFlag"}
+000282  END DATADICT
+000286  EOF

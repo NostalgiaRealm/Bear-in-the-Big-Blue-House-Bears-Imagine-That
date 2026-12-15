@@ -1,0 +1,272 @@
+{
+  "file": "atlas/IMAGINE/2113.bap",
+  "size": 634,
+  "sha256": "11442489928d7341e47f1d1f4ca0f1c291eb8312341ecdcf3a2d7ebde33e9ce1",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBathroom",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoBathroomMS",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullRightSide",
+    "dUpStairs",
+    "AniCoNavArrowRight",
+    "SptHoBathToilet",
+    "AniHoTpaper",
+    "VidHoBathroomToilets",
+    "SptHoBathSink",
+    "AniHoLake",
+    "VidHoBathroomSink",
+    "SptHoBathShampoo",
+    "AniHoShampoo",
+    "VidHoBathroomShampoo",
+    "SptPpMusicStand",
+    "dBathroom2S",
+    "AniCoMagnaGlassCur",
+    "SptHoTub",
+    "null",
+    "SptHoSink",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 454,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 458,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBathroom"
+    },
+    {
+      "offset": 466,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 474,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoBathroomMS"
+    },
+    {
+      "offset": 482,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 506,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "value": [
+        "SptCoFullRightSide",
+        1,
+        "dUpStairs",
+        "AniCoNavArrowRight",
+        "SptHoBathToilet",
+        2,
+        "AniHoTpaper",
+        "VidHoBathroomToilets",
+        "SptHoBathSink",
+        2,
+        "AniHoLake",
+        "VidHoBathroomSink",
+        "SptHoBathShampoo",
+        2,
+        "AniHoShampoo",
+        "VidHoBathroomShampoo",
+        "SptPpMusicStand",
+        1,
+        "dBathroom2S",
+        "AniCoMagnaGlassCur",
+        "SptHoTub",
+        0,
+        "null",
+        "null",
+        "SptHoSink",
+        0,
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 626,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 630,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

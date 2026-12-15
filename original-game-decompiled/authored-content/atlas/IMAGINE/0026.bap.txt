@@ -1,0 +1,17 @@
+00015f  BEGIN DATADICT
+000163    NAME = dPropBeachTutter
+00016b    MAXSIZE = 10
+000173    FINAL = AniBaBeachFinalAll
+00017b    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+00018f    FORMS
+            row[0] {"Anim1": "AniBaPropHat", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropSunGlasses", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropVolleyBall", "Anim2": "AniBaPropBall", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropRug", "Anim2": "AniBaPropCrab", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropRug", "Anim2": "null", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropBasket", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropSkateBoard", "Anim2": "AniBaPropBall", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropSailBoats", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropSandCastle", "Anim2": "null", "Anim3": "null"}
+000203  END DATADICT
+000207  EOF

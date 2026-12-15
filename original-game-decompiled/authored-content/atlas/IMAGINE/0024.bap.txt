@@ -1,0 +1,12 @@
+000135  BEGIN DATADICT
+000139    NAME = dBaCharBeach
+000141    MAXSIZE = 10
+000149    TEMPLATE = ["SND", "DCT"]
+000159    FORMS
+            row[0] {"SND": "SndBaBeachOjoStory", "DCT": "dPropBeachOjo"}
+            row[1] {"SND": "SndBaBeachPipStory", "DCT": "dPropBeachPip"}
+            row[2] {"SND": "SndBaBeachBearStory", "DCT": "dPropBeachBear"}
+            row[3] {"SND": "SndBaBeachTreeloStory", "DCT": "dPropBeachTreelo"}
+            row[4] {"SND": "SndBaBeachTutterStory", "DCT": "dPropBeachTutter"}
+000189  END DATADICT
+00018d  EOF

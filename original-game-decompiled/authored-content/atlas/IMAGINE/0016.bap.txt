@@ -1,0 +1,16 @@
+000107  BEGIN DATADICT
+00010b    NAME = dBaStoryCarnival
+000113    MAXSIZE = 10
+00011b    PROPDICT = dBaPropCarnival
+000123    BACKDICT = dBaBgCarnival
+00012b    MUSIC = SndBaMusicCarnival
+000133    CHARDICT = dBaCharCarnival
+00013b    TEMPLATE = ["BACKG"]
+000147    FORMS
+            row[0] {"BACKG": "AniBaBkgCarn5"}
+            row[1] {"BACKG": "null"}
+            row[2] {"BACKG": "null"}
+            row[3] {"BACKG": "null"}
+            row[4] {"BACKG": "AniBaBkgCarn3"}
+000163  END DATADICT
+000167  EOF

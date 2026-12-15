@@ -1,0 +1,2922 @@
+{
+  "title": "Bear in the Big Blue House - Bear's Imagine That! (1999, PC)",
+  "disc_date": "2000-04-10",
+  "iso_tail_bytes": 622592,
+  "files": [
+    {
+      "path": "media/Bear's Imagine That!.iso",
+      "size": 594819072,
+      "sha256": "97dcb406b3777aa31d4aacb53e38386eb3ad1c17352657f38c5c4ba38cbd4560"
+    },
+    {
+      "path": "disc/AUTORUN.EXE",
+      "size": 86016,
+      "sha256": "f5799f3efa7a69bbe4929fb96739fbd3ae2f6af9489916656164906c6b485244"
+    },
+    {
+      "path": "disc/Autorun.inf",
+      "size": 7221,
+      "sha256": "a969bccc497bb202324f5f39902a1006e4a576b3fd83a7c8b5cce277ea05d3fa"
+    },
+    {
+      "path": "disc/DATA.TAG",
+      "size": 87,
+      "sha256": "5b018397f1e5b15c48297c2d34f8ed85bf30e23581fbbf94b1cbd20b5bac5d0a"
+    },
+    {
+      "path": "disc/DATA1.CAB",
+      "size": 2621,
+      "sha256": "cc2d9674773292759762953cfcfbfacd44c977ab8cf4a2891867148f63c4514f"
+    },
+    {
+      "path": "disc/EULA.TXT",
+      "size": 9491,
+      "sha256": "940b3c09a2d0466c1779492ec458621a9dbc50a264cd51325fc352c1f1a6722c"
+    },
+    {
+      "path": "disc/KAHELP.EXE",
+      "size": 39424,
+      "sha256": "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08"
+    },
+    {
+      "path": "disc/KAHELP.INI",
+      "size": 2130,
+      "sha256": "a4164df034b31efbbddb331e434ad2c3258905a0365a23a3caca14a3d55eacfc"
+    },
+    {
+      "path": "disc/LANG.DAT",
+      "size": 352,
+      "sha256": "bbd95bb34ea3e0218956828fe931de75efcd666b3d559f0c8fd1912be14833a3"
+    },
+    {
+      "path": "disc/LAYOUT.BIN",
+      "size": 334,
+      "sha256": "1b99d11a970a6216ade271ff4d2ae878dc381e770ffd1467d610aa2fb01c0746"
+    },
+    {
+      "path": "disc/OS.DAT",
+      "size": 419,
+      "sha256": "f0a23096deb887650dbb000c365d5936fa5aa90ba86b645e43b3fa1583384722"
+    },
+    {
+      "path": "disc/Resource/IMAGINE.BAP",
+      "size": 606911,
+      "sha256": "7cf8f262caef56c23af363f66d099c557b8f0fdb76c76b9483bce02f51fd55f9"
+    },
+    {
+      "path": "disc/Resource/IMAGINE.RES",
+      "size": 111147441,
+      "sha256": "76349745e488ce93295f1af5aa5113212c3445a3d32345c2c1b0e9102c506d66"
+    },
+    {
+      "path": "disc/Resource/LAGRZ2.BAP",
+      "size": 9041,
+      "sha256": "7fe4007628bd18a62189aeee18d73ceb9d193da83f28049de9491ae6b06e1961"
+    },
+    {
+      "path": "disc/Resource/LAGRZ2.RES",
+      "size": 1577045,
+      "sha256": "654cc1d4a60174633e511f1f5ead3141ae0d1a33af96b12fc2029300a43fb055"
+    },
+    {
+      "path": "disc/SETUP.BMP",
+      "size": 136206,
+      "sha256": "d378baaf5c98acb36a56568445838719396b76627dabb2bd6e7cae72216e9b2c"
+    },
+    {
+      "path": "disc/SETUP.DBG",
+      "size": 72215,
+      "sha256": "5fbec6d657234f7570374b77471879d3b7f2b8f447f74ef43b61bc8900982793"
+    },
+    {
+      "path": "disc/SETUP.EXE",
+      "size": 59392,
+      "sha256": "bf9c54e660c33313fe647b5c0647ba69f214a6dfa07dcde97fbc88318c99f0a7"
+    },
+    {
+      "path": "disc/SETUP.INI",
+      "size": 47,
+      "sha256": "50200bef51a259a8960363ffe2c0fa06d59df3f8875e8ecaf103d31234362f80"
+    },
+    {
+      "path": "disc/SETUP.LID",
+      "size": 47,
+      "sha256": "dff6dd773aeaedd00ba76d4f634ec3b63a10f30aae633e1be09861ce739bfd42"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/BEARBG.BMP",
+      "size": 308278,
+      "sha256": "81f71492f8f2f7e715cd103f86c67ada59c9a962b93948ce4a6d13df7bffbbb1"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Click.wav",
+      "size": 1124,
+      "sha256": "65c544adce9774de1e1a953b9f29cc45b89d5de7591831811e64b3e0f12e3a2e"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Exit.WAV",
+      "size": 30776,
+      "sha256": "c7fe5dab90680f20835079858dd62835450087a1f0715a3417d8fde9eceaf29d"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT001.BMP",
+      "size": 14774,
+      "sha256": "67834b2a92fd2124d6bb4134844def25266044d0e52cb416bba441d6ba1b3c08"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT002.BMP",
+      "size": 14774,
+      "sha256": "b6d82ac5f528addb66e44368d5ae737095af6e5ba9cbdcdaae32fa988d1e0cbf"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDEXT003.BMP",
+      "size": 14774,
+      "sha256": "0e3c7e1e8c421b9b5ab93e40c6876240788ac58e34816dc536a369cc5b210a5a"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP001.BMP",
+      "size": 14774,
+      "sha256": "ee864f379c5ed78283e3e66266547e0824d4556e257b7a9838df15ab9ab771dd"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP002.BMP",
+      "size": 14774,
+      "sha256": "58301daf2ab22f3bd48a5f96f6221e170e29c53577037f0c10695174ba736917"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDHLP003.BMP",
+      "size": 14774,
+      "sha256": "5738ac3d9082ae1a3a6d338b4ebf027f2113d070cbc147a6f4bd9cdcd543e941"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS001.BMP",
+      "size": 14774,
+      "sha256": "b85891ee7286de9ebe020470243e98d93c4ffd70b78cb922c90d841d5907fe33"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS002.BMP",
+      "size": 14774,
+      "sha256": "3d599a47857c64d5ef364fbea140c9f1b98286732235452b8c6917550aebfa1d"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDINS003.BMP",
+      "size": 14774,
+      "sha256": "4a99711012a88df26d3429f43f858eb03fd74671023d6451b779a807b788b1c5"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY001.BMP",
+      "size": 14774,
+      "sha256": "b468d1af05b76eb14209cfdf4e886f1439f56c3dbc9a267b41032456ec35dcb5"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY002.BMP",
+      "size": 14774,
+      "sha256": "446626f768ab5b4f53629f378794f9fb3478769453d40e13af5740f038f269a4"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDPLY003.BMP",
+      "size": 14774,
+      "sha256": "9e50f156c16b80fa648e3f592a714d86878e31b8d143012d3dab46c8c416dd07"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB001.BMP",
+      "size": 14774,
+      "sha256": "f87b12134f671fa471109a8999c2e688d8eee888016418efcaee57c59fb15728"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB002.BMP",
+      "size": 14774,
+      "sha256": "e7f77134102bc4d815814b6ab5c9a612a51a925d8f8c1d54ffcabc3f60543849"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/NDWEB003.BMP",
+      "size": 14774,
+      "sha256": "006c3dd0e45928b3ac79b456ca8b4d0f9b9b07490fb7f2e81b1d49095e45f1d5"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/Rollover.WAV",
+      "size": 66604,
+      "sha256": "a93ebe21b83de750a64fa61481f9ccff97373fb9919773963adb6361b34cd4db"
+    },
+    {
+      "path": "disc/SUPPORT/AUTORUN/STARTUP.WAV",
+      "size": 395406,
+      "sha256": "a378ee8018cc06b8437ce5179e9df36b550142ebb5837dfcea834fe90415e077"
+    },
+    {
+      "path": "disc/SUPPORT/Bear2.ico",
+      "size": 6254,
+      "sha256": "7c626a6083eb5917f31a4933ad677150746fdc534a9eb3f2c44b5a0dec9c14aa"
+    },
+    {
+      "path": "disc/SUPPORT/CMN/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG.DLL",
+      "size": 262144,
+      "sha256": "8bcc204164b83e9c9232b7d670df56e672c509852a2a909aee2fca4d64afe471"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG.EXE",
+      "size": 106912,
+      "sha256": "6c33edd2ae05c60380a9ee0b086ef6a6539f313ef1f21de1779e3b4a7c8de572"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG1601.DLL",
+      "size": 64864,
+      "sha256": "2664817fa2e2c4819b0c47fe2d48ab8497c153ffbc3c3d196a74bccb72c2542d"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREG3201.DLL",
+      "size": 201728,
+      "sha256": "90c30e28142972d05a774eaeeacc43bd4078cedb0270f795a7fc2151102c3cbe"
+    },
+    {
+      "path": "disc/SUPPORT/EREG/EREGLIB.DLL",
+      "size": 34320,
+      "sha256": "ff39e816b84739ff3c001e2c3ab660799141d441bf244304bab84bd027e9ef58"
+    },
+    {
+      "path": "disc/SUPPORT/INSTALL.INS",
+      "size": 32477,
+      "sha256": "653a9b01d453e0616e35dfa9e134e5fb69d19179e560db71c237eed689cdd102"
+    },
+    {
+      "path": "disc/SUPPORT/INSTIMG.BMP",
+      "size": 307320,
+      "sha256": "339a3a86a8006a3a8f9744cfb672218d68480c3c43f15b0e97198f850cabb344"
+    },
+    {
+      "path": "disc/SUPPORT/KADETECT.DLL",
+      "size": 61440,
+      "sha256": "01cd34117029cf2a211b69b278cd6cdde5e97af9231fa06d64583f3f70a760f4"
+    },
+    {
+      "path": "disc/SUPPORT/NOISP.TXT",
+      "size": 79,
+      "sha256": "b6a8a581b85df6dbf28e15cb670d0a301cdce4f75ea94efb1cc446e35ff943ec"
+    },
+    {
+      "path": "disc/SUPPORT/STRENG.INI",
+      "size": 14379,
+      "sha256": "e073fbd5dd8d559c8e3a5d19601e8a543e3c29cff4822ee41acdeff7931d9f1c"
+    },
+    {
+      "path": "disc/SUPPORT/Setup.ini",
+      "size": 9491,
+      "sha256": "29d3499240be592fe275d96ede812bb92310f58d38fb20f600cfe533ce90d303"
+    },
+    {
+      "path": "disc/SUPPORT/UNINW32S.EXE",
+      "size": 468307,
+      "sha256": "781d09fe80e786a235ce2fbc8f1017b32c952385a85798958cf32fedbf5db345"
+    },
+    {
+      "path": "disc/SUPPORT/UNINWING.EXE",
+      "size": 273920,
+      "sha256": "26aa8d2b0811db5fc3637c8511e1a58322dd1d4aa413d65a69af38b8bedd69a6"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/ATFIO32.DLL",
+      "size": 476540,
+      "sha256": "74d191a22d6d79813d2c9a5ea5b2e33797b199b961fac4c20dae017094a0cfc1"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/ATMSG32.DLL",
+      "size": 32768,
+      "sha256": "5dfaa5e0c29233f82cd38cba1d56ffbc9a27c1c2ba9e943b63385a4483d6234d"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/ATMSS32.DLL",
+      "size": 98304,
+      "sha256": "f88cbcf1745e37d91474d3af2417d09602447eaed3f4a8fa358c05edee9100cb"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/ATRES32.DLL",
+      "size": 405504,
+      "sha256": "1c27fdf1330abfa151e84bdc87ecc5a12c0b3e9dcbdd35dd6e279b7a8274d24b"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/BEAR2.EXE",
+      "size": 61440,
+      "sha256": "d383a58253e9e1d9c256bfac56c8b6ff26b419906b4eb3e0d2e0b63da978196f"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/BEAR2.INI",
+      "size": 3349,
+      "sha256": "47b188c9f6880e3bc210ec7aa795dd6a93a51f9b2f36782fe23a8c3bccedb7bd"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/Bear2.ico",
+      "size": 6254,
+      "sha256": "7c626a6083eb5917f31a4933ad677150746fdc534a9eb3f2c44b5a0dec9c14aa"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/IMAGINE.DLL",
+      "size": 319488,
+      "sha256": "00cb35884b854ba95f82f504e7caac585c85ed8f7568446162043fa970301121"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/IMAGINE.EXE",
+      "size": 524288,
+      "sha256": "e477ca73f4f0ae9f80741f2977b9d6d5e924db243b3984251db36abb21a118c2"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/IMAGINE.INI",
+      "size": 472,
+      "sha256": "eaf736e47eeaebecf3413790a4d90e6144e1de14b26da7cad3a585f61d8beaa6"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/KABLIT32.DLL",
+      "size": 110659,
+      "sha256": "d36ca66bae20e20b5a9b7143e47a512392e61f0bcd08fdeb86579e5d4da70fda"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/KAMENU.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/KAZLIB32.DLL",
+      "size": 53315,
+      "sha256": "cc059498c38f8965796cc49c9f504fef46818681cf34c2ba00b21e776438a119"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/Kamenu.ini",
+      "size": 2006,
+      "sha256": "61e454136e4edf2fc35bd42fbfa5c97fbf681c0b4d590714604e4a8deca5f1ec"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/LASIGN32.DLL",
+      "size": 188416,
+      "sha256": "bc1fa23f9a594ee60efd328938e6d8e5e7f24812212b5b043684fd09ec22211c"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/MP3DEC.ASI",
+      "size": 126976,
+      "sha256": "c42fa55d138d4f6616b0e962d122ac7d143cf1d41e09df8b4086dac00e814753"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/MSS32.DLL",
+      "size": 352256,
+      "sha256": "14fb663762695a02e06b144c487254b08163185fa009efb32df733882cd570de"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/MSSB16.TSK",
+      "size": 4640,
+      "sha256": "9e610c299313f5a95d31e779b0b846f7006758ae416a27a62fa2e2fb13884b7e"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/MSVCRT.DLL",
+      "size": 266293,
+      "sha256": "2d5670881a6d13a100e37da297f6eeb876f68b63073a28eb5d650625c60f9bf7"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/Resource/IMAGINE2.BAP",
+      "size": 1799,
+      "sha256": "6d9b983bc41cfbea876511cebbfb434a83754aa4d4a11d83a57bbb1d3df73df1"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/Resource/IMAGINE2.RES",
+      "size": 20831229,
+      "sha256": "ad0c892375bd4a67e597002fa2f4f1d190ce7da888097509ae8d0f64f8b2c5bb"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/SH33W32.DLL",
+      "size": 108032,
+      "sha256": "d0033f9b0960f10a91d081d152e3e863d1149c763c3a3347c030436644aa9185"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/SMACKW32.DLL",
+      "size": 129024,
+      "sha256": "843667438d5d155db2050ded46a1fb2b93284e77d5b27a286ebc4fdbc86851de"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/SaveData/temp.txt",
+      "size": 5,
+      "sha256": "d17af5d9b96db1c5a973c0d0d694a9074116c1896e8168f15905030d69c4c405"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/WinButtons.dct",
+      "size": 7642,
+      "sha256": "11004e194f28db36523763f502b5a3461ddb78c1c66a7af51604de8725549b9a"
+    },
+    {
+      "path": "disc/SUPPORT/W32/Bear2/XINTRO.DCT",
+      "size": 1808,
+      "sha256": "f25fee125558f19c505ac9828817a2c0ab9436bec76598b089a79c64e50d8a00"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/DVA.386",
+      "size": 1966,
+      "sha256": "19f9c5a1d8dd6a93758741b82578c126263b2892e2b219d6f92ef17f0848bfa7"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/DXMEDIA.EXE",
+      "size": 3747328,
+      "sha256": "5ee142c4acf5180b62f3f5f4480606f10313d174e84acd26b3292d81dc242648"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WING.DLL",
+      "size": 92208,
+      "sha256": "4d21333b4997beecb667181bee4c1081b32be8f1d54ce0e71eeee173fecd3f52"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WING32.DLL",
+      "size": 12800,
+      "sha256": "bb1f552e2525e784b61d2fe0ca23f3402adec05aa5f92f4c1dfbea3966a84cbb"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGDE.DLL",
+      "size": 188960,
+      "sha256": "e3fdd4ee8cb81c4a88371c84364d9aabe90ea0b4286a0a7705929b4189a54fb5"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGDIB.DRV",
+      "size": 6736,
+      "sha256": "26e2296e247eb7065a90eca42ee82bdb2df8d67d65b9f8f269ae6977223abf81"
+    },
+    {
+      "path": "disc/SUPPORT/WINSYS/WINGPAL.WND",
+      "size": 5024,
+      "sha256": "d845868b8dc3551b2b9a3a1c3cd21ec9b7148ef79eed30c82cba83a1d09547a7"
+    },
+    {
+      "path": "disc/Setup.Ins",
+      "size": 102294,
+      "sha256": "44da74ea86b4060d6fb9d6ff949261b3d0191d2e60e10e2308fa10bae0afb4b3"
+    },
+    {
+      "path": "disc/Smacker/FZTEXX02.SMK",
+      "size": 513512,
+      "sha256": "19cfc7b75458676843b1f42cd342b31834add6055789c9b44c8fa30ee85b340f"
+    },
+    {
+      "path": "disc/Smacker/MIXKAMOV.SMK",
+      "size": 360348,
+      "sha256": "e6ce8fa0da8f52be7eb8ac8cae3a5ef35c6e2e0b6354de44493b480ee8273a34"
+    },
+    {
+      "path": "disc/Smacker/New_Credit_.smk",
+      "size": 2632140,
+      "sha256": "5599fd88019397c7af51159b8205bc36227b0bfeb71eafa1105051b2ed2b80d0"
+    },
+    {
+      "path": "disc/Smacker/VIDPPBAT.SMK",
+      "size": 1828172,
+      "sha256": "fce39b558a9f0b9993eecd25d312535e2cdd710deee5861a8c2b594309f24751"
+    },
+    {
+      "path": "disc/Smacker/VIDPPBIB.SMK",
+      "size": 1243188,
+      "sha256": "c1d5d11f13dda1601e0b7bbd55100f7d18f8aca8efa9ac1d833ffd9715a25418"
+    },
+    {
+      "path": "disc/Smacker/VIDPPBOW.SMK",
+      "size": 992120,
+      "sha256": "2c3b5ab5753e6aca172fa3cb0a21d64be605f0c71932febe0d3d878bc6f0f8f4"
+    },
+    {
+      "path": "disc/Smacker/VIDPPBUG.SMK",
+      "size": 950512,
+      "sha256": "e855eee5ec7a62945c95dfc3e061a2f146f687663670933b059b9f5c1ca632a6"
+    },
+    {
+      "path": "disc/Smacker/VIDPPCAR.SMK",
+      "size": 1444808,
+      "sha256": "931e7a3ab8aae164dcb8e0104c341c0e88a6ad4d539a675721042d5d417d61bf"
+    },
+    {
+      "path": "disc/Smacker/VIDPPCAT.SMK",
+      "size": 1858028,
+      "sha256": "cc3f17446b8d14c3d25e4ad574b01dc5bfd22e3e1b9fef46d8b8bec8ce093c87"
+    },
+    {
+      "path": "disc/Smacker/VIDPPCUB.SMK",
+      "size": 1253308,
+      "sha256": "abf58e4f06b707cb854dcea984ef0668a5bd285339b457ba255587f87a52b6cf"
+    },
+    {
+      "path": "disc/Smacker/VIDPPDAY.SMK",
+      "size": 834068,
+      "sha256": "9e5600b7e636970101d3b4e4176c3f62b3baf1b2be991bcfc917c736150bf0c4"
+    },
+    {
+      "path": "disc/Smacker/VIDPPEAR.SMK",
+      "size": 922560,
+      "sha256": "3f9344449c9fdc658812d406d54bf48c87f4a39a373f513940049509c30411a9"
+    },
+    {
+      "path": "disc/Smacker/VIDPPEYE.SMK",
+      "size": 1752952,
+      "sha256": "77080cab1f2d62a7e1e2df398eda78de98743911f1782fc3d0e38627af2a9df9"
+    },
+    {
+      "path": "disc/Smacker/VIDPPFIN.SMK",
+      "size": 920820,
+      "sha256": "4c485caea1632e01a3d40f7d62f3f7cfee982ff9a3eb5cbd220cf7789314dba2"
+    },
+    {
+      "path": "disc/Smacker/VIDPPFLY.SMK",
+      "size": 1355000,
+      "sha256": "4b4501871e630420c7b371b09f48bceaed38427ed333b0542d3a62b1847ae988"
+    },
+    {
+      "path": "disc/Smacker/VIDPPHAM.SMK",
+      "size": 1001632,
+      "sha256": "f6ec568394fb6938e336145f18f336195d574bea580af32cbe3d863339f27211"
+    },
+    {
+      "path": "disc/Smacker/VIDPPHAT.SMK",
+      "size": 1276928,
+      "sha256": "5048448b891a02a88cd2393edd793f4549f0469c9d5535164776ac68545af057"
+    },
+    {
+      "path": "disc/Smacker/VIDPPHAY.SMK",
+      "size": 1010372,
+      "sha256": "1da69224d0aec5375e715c84834d590340bd25cb966d7f68ffa990a0d5f645b0"
+    },
+    {
+      "path": "disc/Smacker/VIDPPINK.SMK",
+      "size": 1378024,
+      "sha256": "4998476dc0aa1c3fbc43b96ee9d6d5be2d60d5c049abe38405627885070a0186"
+    },
+    {
+      "path": "disc/Smacker/VIDPPJAR.SMK",
+      "size": 1844732,
+      "sha256": "caa6a5fd712ffd3b8cd445cad78d80486d5c1faa65fdfba62e0b54a26bbc4e8b"
+    },
+    {
+      "path": "disc/Smacker/VIDPPKEY.SMK",
+      "size": 937272,
+      "sha256": "d981dafd3ac9461a66c58c145b78adc342a96df3ff7031aceca69deb737050de"
+    },
+    {
+      "path": "disc/Smacker/VIDPPPIE.SMK",
+      "size": 950772,
+      "sha256": "f2b7c41d80f04bc5a6d8deae813dc99cd838efeeec5469aae1d032a09ba8bc96"
+    },
+    {
+      "path": "disc/Smacker/VIDPPPIN.SMK",
+      "size": 1397772,
+      "sha256": "c9efe4672882af5f0c4c855bf213711856069ac0d5d49ce4ce2df213df5683a9"
+    },
+    {
+      "path": "disc/Smacker/VIDPPPOT.SMK",
+      "size": 1723092,
+      "sha256": "1aeeb892d0b8686c9b09deb8aae3c15635618c3839aa87eebbf06cc1b43b7dee"
+    },
+    {
+      "path": "disc/Smacker/VIDPPRIB.SMK",
+      "size": 1126524,
+      "sha256": "9bd836d83272a73686f4afcd4fe19494d047f5e6e6450c63a979eabb7ddba641"
+    },
+    {
+      "path": "disc/Smacker/VIDPPRUG.SMK",
+      "size": 1186624,
+      "sha256": "ffca2f47a40b7d3f78266ba9cddc8d01277ef2c0656e0b27d68d1dc79fd0896c"
+    },
+    {
+      "path": "disc/Smacker/VIDPPTOE.SMK",
+      "size": 1230192,
+      "sha256": "6fbdf77fd7dd0762abcbb5aca3a156b12e7cc53bcc2328af4da57abe64ec3e88"
+    },
+    {
+      "path": "disc/Smacker/VIDPPTUB.SMK",
+      "size": 1070244,
+      "sha256": "4f983cff369f65030f27671dff26f83fb0ab89a79232fe2adbe25e3a8dee4855"
+    },
+    {
+      "path": "disc/Smacker/VIDPPYAM.SMK",
+      "size": 871896,
+      "sha256": "452e2c00acf094613ad898ec9dfd0a8b89c1c3d96e89ecb1c18270d51fcf95a1"
+    },
+    {
+      "path": "disc/Smacker/VIDPPZOO.SMK",
+      "size": 1243052,
+      "sha256": "c405044cd94fed0826c0779a8668b3eba8424327b32c32d70d56524d417e3b8a"
+    },
+    {
+      "path": "disc/Smacker/VidBaChoiceLoop.smk",
+      "size": 137804,
+      "sha256": "41a739075e3dce6b118ead6c35e59b8dc88a1fb94d84f4482dadf4218f624d64"
+    },
+    {
+      "path": "disc/Smacker/VidBaChoiceTreelo.smk",
+      "size": 879000,
+      "sha256": "aaf742d464207de444e9befaaf9d97da13f24021f6f536a478127e5dc682152f"
+    },
+    {
+      "path": "disc/Smacker/VidBaExit.smk",
+      "size": 449964,
+      "sha256": "7c06bc512969db4afa1de3779c57e03e8bda1e9c59f0c135db936b38cea8ebcf"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitFirst.smk",
+      "size": 649672,
+      "sha256": "d1564f26a5424bb635f5b425e468337e59b30f398b6c1e04f9dd614c06bb4335"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitFirstIdle.smk",
+      "size": 493440,
+      "sha256": "0b8cb56a587242162e3ea9806a6a25015376f280fb87619b1203cbc11497e1c9"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitFirstLoop.smk",
+      "size": 83600,
+      "sha256": "0a1b8d6c9c4bbebe02922730e0fb713ea7b42df4bf5a40f5f00dc92fc60330b5"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitIdle.smk",
+      "size": 307436,
+      "sha256": "8ace1a473ebbfc311de5255be06ef80fafb44c8b5e5393601f8b55fc6ba14c00"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitLoop.smk",
+      "size": 71500,
+      "sha256": "e532a8928cc1b3f564db0792ef333b2080b0ba28bc9acd1e8c2e8ed403b6f899"
+    },
+    {
+      "path": "disc/Smacker/VidBaExitSketch.smk",
+      "size": 649780,
+      "sha256": "1b02177ca01969d7e7a4121f5c17c948c6e25656a4bb82cdbe8c3f983486a948"
+    },
+    {
+      "path": "disc/Smacker/VidBaFlipCoverBeach.smk",
+      "size": 382080,
+      "sha256": "8e0d662437d825af985be3efd6f6f8c50647af7d9da31389a48937238a0a48da"
+    },
+    {
+      "path": "disc/Smacker/VidBaFlipCoverCarnival.smk",
+      "size": 384200,
+      "sha256": "7233919628b6beddf21f621d07b2d22cbba024663d039155f990383c8e9b6d59"
+    },
+    {
+      "path": "disc/Smacker/VidBaFlipCoverCastle.smk",
+      "size": 385012,
+      "sha256": "3dbe2fbbd3089b64fc47bc486ccbecfde37ae31ec1f9ab86a02796d2c14d934d"
+    },
+    {
+      "path": "disc/Smacker/VidBaFlipCoverSpace.smk",
+      "size": 387748,
+      "sha256": "b2b910cab27686185d76394724f93ba817886c30ed4eef15ab739db1f14aba2f"
+    },
+    {
+      "path": "disc/Smacker/VidBaLongIntro.smk",
+      "size": 3230764,
+      "sha256": "2cd23f342dec9d3db88a8bb2c66ecf8df2e96beff794ec7a43ec40964c2163e3"
+    },
+    {
+      "path": "disc/Smacker/VidBaShortIntro.smk",
+      "size": 384708,
+      "sha256": "307a6f88b349b53d2549b523f98bd3db6e9fbeb5f4643f2c11a17f0ca0446954"
+    },
+    {
+      "path": "disc/Smacker/VidBcExit.smk",
+      "size": 427632,
+      "sha256": "6d560b60215027429dfa6e191685634c448283ecd9f7544a04fd980c6fa34b22"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitFirst.smk",
+      "size": 1936652,
+      "sha256": "23c6b69a8edd4006e03d08f5ae03649557f6cc64ff790bb82ac0e61c19d69d2c"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitFirstIdleBear.smk",
+      "size": 337876,
+      "sha256": "9fc49f0d79d9582186f8abd4c67c3d59503d4064293e5ed93728a2938a261837"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitFirstIdleOjo.smk",
+      "size": 369388,
+      "sha256": "63570ebeb03f7d13d78191eed302ae6c4234c7161c1eda883e4654523e540936"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitFirstLoopOjo.smk",
+      "size": 80900,
+      "sha256": "599abb25622a477abf44248c8e913797ef9fae447119eb8b3629fb6fcfe5288f"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitLoop.smk",
+      "size": 35172,
+      "sha256": "1f26ce3543f60b9d08b4eb646bdf81a69c75f88cbec1371a241d8c54107fb577"
+    },
+    {
+      "path": "disc/Smacker/VidBcExitSketch.smk",
+      "size": 823636,
+      "sha256": "9fe5cf46dc79040921dbbf4e5db765a408e80a300dc8da299f6afda46d080dce"
+    },
+    {
+      "path": "disc/Smacker/VidBcLongIntro.smk",
+      "size": 3320104,
+      "sha256": "66a0d86ddb4925dcca6137b11f69ff8417a0a1692813ae780c33870a0dbe0684"
+    },
+    {
+      "path": "disc/Smacker/VidBcOjosWork.smk",
+      "size": 577572,
+      "sha256": "e67ae2f4f8bc2738038a84a7fd9bf8746672503ea22d533807359b2ef57d7999"
+    },
+    {
+      "path": "disc/Smacker/VidBcShortIntro.smk",
+      "size": 1202208,
+      "sha256": "7d811cd40751b270a21546c874631836978b6fa7762ad76b08e8afedfa54bd63"
+    },
+    {
+      "path": "disc/Smacker/VidClay01.smk",
+      "size": 219688,
+      "sha256": "1e8b8690d7ca49f5f5742dc0dde25b9b2e4f7119fa4b0c100c3e20f7d8e20fee"
+    },
+    {
+      "path": "disc/Smacker/VidClay02.smk",
+      "size": 161472,
+      "sha256": "163a4d8de2241e6a029973202e1d8c24a3e6438ac188f91675dad8c56990a6b3"
+    },
+    {
+      "path": "disc/Smacker/VidClay03.smk",
+      "size": 165320,
+      "sha256": "30acb6bbfeeb89745ffbe56bdc7ae24940ddd72998e6909874cd486fdd05991e"
+    },
+    {
+      "path": "disc/Smacker/VidClay04.smk",
+      "size": 217536,
+      "sha256": "1b57a33b19f891ea82501f8afc79534cd22647094709d8b02a835fd8860d697e"
+    },
+    {
+      "path": "disc/Smacker/VidClay05.smk",
+      "size": 218144,
+      "sha256": "4aa2522090703c61a4f5a61de23be4fa98c8ca8beddac0d4169ccf2bc0787ec1"
+    },
+    {
+      "path": "disc/Smacker/VidClay06.smk",
+      "size": 101504,
+      "sha256": "27cf4ca48d05d234f95dbf6feb0434293e17b078c155713d802c9142ba599cd1"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticEnding.smk",
+      "size": 13123264,
+      "sha256": "3bfc7e1e4a9ada3e2d92e3349d6110450694972e711a1cafb03f1e5bb4799d68"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticFirst.smk",
+      "size": 2536576,
+      "sha256": "b0450224d96a4d4ed5ca748ca51aa1a12b0b49e48e09d58b954d94fd146ac1f6"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticFirstIdleBear.smk",
+      "size": 343300,
+      "sha256": "67f2c8ccbf245a2330e730c2f6a6877c216938132aab3ab834ff5b124f5c1fe1"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticFirstIdleOjo.smk",
+      "size": 376408,
+      "sha256": "044ba322b8a60b7263a158faad3a99568f5fa2865161a9c6e9cacf44a0213e1e"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticFirstLoopOjo.smk",
+      "size": 74808,
+      "sha256": "649f1bd6fe64fcbf04177e0b658a885eba50713f2171bed390cb5f4758a2f657"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticRtn.smk",
+      "size": 86544,
+      "sha256": "6fc3a3734b8f43522ca42b953f67da3f61685d09068d2dc16df3d76b6595c418"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticRtnIdle.smk",
+      "size": 522232,
+      "sha256": "0767b4db3ea850d2cccc368da68fd18646e1de480ace603d0ecb4eeebf52aafd"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticRtnLoop.smk",
+      "size": 63476,
+      "sha256": "b9e2f2fc1719be8952f0e7c5cfb138cddd498bfb483bbfb19b0d645dc56fb3c4"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticSled.smk",
+      "size": 2567224,
+      "sha256": "aed68b2d77f111a08c67102042da56c9e0adf894d12b75521c09d9bf13e14520"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticTelescope.smk",
+      "size": 1890964,
+      "sha256": "2d39ce5a8e03c62cf3b7d074562c6fcaefdca400a603c662b7207e1cffdc4ce6"
+    },
+    {
+      "path": "disc/Smacker/VidHoAtticTrain.smk",
+      "size": 1854564,
+      "sha256": "1f4eb87b7f2a2442c2ab846c2c01ff047841a55180201170423bed0530880248"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomFirst.smk",
+      "size": 1994840,
+      "sha256": "a1dda17220a44ad4bebfaed5c6810096097e2468ee975eaa5dc0a8708172875d"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomFirstIdleOjo.smk",
+      "size": 655012,
+      "sha256": "496da0852cd08f340be7ecda6f3679ca1dd875bcbf05f8585a77189f2910e24a"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomFirstIdlePp.smk",
+      "size": 124512,
+      "sha256": "46df17f6c47266ebd2c5e4ff2760d8ebab2e1e6cbcd40f27da7b3198b21e6fa4"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomFirstLoop.smk",
+      "size": 163992,
+      "sha256": "64af7abcf0c1b3f2c4aeb20fafa51892055415e53f0271c0c1f57d14a9950df5"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomRtn.smk",
+      "size": 343176,
+      "sha256": "3244bcb10496c0af761c3a95b40b79aa4bc58a14c6181c0f8536bb148fac8418"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomRtnIdle.smk",
+      "size": 750224,
+      "sha256": "d0d208bf63899ddbf18e51f985ad2112e0cc7154d4fb20a06681e30c2c80192c"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomRtnLoop.smk",
+      "size": 156052,
+      "sha256": "6c8417409169989a54dfd9d3bf32af83b48571a9a92153d4e54c0613549d98de"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomShampoo.smk",
+      "size": 1730044,
+      "sha256": "e7f723cd4ed97c3e9b4ed28ef03b815253b1171b28b36f97bedae8720356efcb"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomSink.smk",
+      "size": 1405216,
+      "sha256": "8d4d10a1799b810abc3a6bbf99086c366634fbc92b19690b627187cd8ec8436a"
+    },
+    {
+      "path": "disc/Smacker/VidHoBathroomToilets.smk",
+      "size": 1299816,
+      "sha256": "6c10212b68d6353f9484185477b0516a7c318cf3eb4b3c912265955aa95a8e62"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomClock.smk",
+      "size": 1267924,
+      "sha256": "9bf1f844b4efd242c50e75a88966a10a3271b00d88da05de0ad508bfd0d85248"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomFirst.smk",
+      "size": 2638272,
+      "sha256": "2fd5c940d06b011e1ecbf03bc5a608dc8ca2e48e4c6666d03f60760105adaa6b"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomFirstIdleOjo.smk",
+      "size": 477908,
+      "sha256": "2f0628f7fb70a37cbbc6e66c61c351d24155fad8723321baaea68fc2693b09ee"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomFirstIdleTreelo.smk",
+      "size": 57952,
+      "sha256": "3807dd29eda6faf6d5914a2e9e119e2a977c21b4d0b5560cadf4de179dc5e194"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomFirstLoopOjo.smk",
+      "size": 66544,
+      "sha256": "7f734edbbe4c9bbebedaf683bfadbdafe06281b428a1c4416670ac42038a5948"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomFirstLoopTree.smk",
+      "size": 54524,
+      "sha256": "341c453cd6b571f70d8e97547c0ebe85633bcbefb8e91c42e3edc2dd497f795f"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomRockingHorse.smk",
+      "size": 2125948,
+      "sha256": "bddb2029de60a879d0e018d96d6a507cfb06e856b0cf7ad62ffce81db104c055"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomRtn.smk",
+      "size": 62720,
+      "sha256": "ade04a47c1d2f66f4a9fd982476ee8f5b701d5dbecca3eb396bb57cdf73935d4"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomRtnIdle.smk",
+      "size": 405644,
+      "sha256": "385948cebb01e74e68aca6f1c1dd837d9b247c73c69fc86bfdd4e64e466d8f6e"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomRtnLoop.smk",
+      "size": 73396,
+      "sha256": "b4ad428cc72703c6d3c1c5367e8fc3cb7ce2e8f040bcfcce8e88600269f42f22"
+    },
+    {
+      "path": "disc/Smacker/VidHoBedroomToyCar.smk",
+      "size": 1701484,
+      "sha256": "088fbd888898eef317f01d50f0581c463f3ede59ea53b7babae6fe3c3095ded4"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks01.smk",
+      "size": 261680,
+      "sha256": "8c3c07b965bcfffd8cfa6f2a11a9adb3eea438832c346527a9548045f248845e"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks02.smk",
+      "size": 279240,
+      "sha256": "6734a0fd67fbe04e31b3fc2871e4d906c4b9675f362de700ee67918a9ae53b9a"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks03.smk",
+      "size": 302500,
+      "sha256": "2e346c120a0505f9bf9005ef71cca3e1e4cbdeb1e3ca12c8d1dc4f5076189dd7"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks04.smk",
+      "size": 315336,
+      "sha256": "8c819aab340832ad6fb98a5ee22eebb2cacde133fb256fc696fafc31c0d9284a"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks05.smk",
+      "size": 249264,
+      "sha256": "f6fdde8eb41abbe9cb4dc51562fab29bb2aca57082db3c04c8e942fa8c0efebf"
+    },
+    {
+      "path": "disc/Smacker/VidHoBlocks06.smk",
+      "size": 284944,
+      "sha256": "c6777cb1d4b621e5e70ea20494ca300f6204833e49d754e471f6b136744f17d8"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallPaintings.smk",
+      "size": 978248,
+      "sha256": "68c131c92c53661e9d1cfe8ee7473799ce31eec3a0a51fed3cf5e71bf8e214db"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallRtn.smk",
+      "size": 335424,
+      "sha256": "d145761e70e5bdcdfde2b3d5a5acee988863f9aaf67112f06bc0ebf147721ddf"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallRtnIdle.smk",
+      "size": 1310344,
+      "sha256": "5bdf3e372c78f1de66a9d283207dc6275e5b59665456e030256ba730abcb4376"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallRtnLoop.smk",
+      "size": 201220,
+      "sha256": "4747273aa555a628487584df16a3c545e8f3d71464fef636b402bbab3b2f072c"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallSculpture.smk",
+      "size": 953312,
+      "sha256": "869c5bf2a66321283c665f0b1e322c90126efa17325d913fc36ac5f51708369d"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallSketchFull.smk",
+      "size": 823312,
+      "sha256": "e640995f94c824969dee1bc6c6eadeb9d0e7463b105dc95ee702f5e472652d5f"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallUmbrella.smk",
+      "size": 893640,
+      "sha256": "56d77f06101ab540035f89a976037add9e031b75e4f99fb3e6b8ebb8cc7e3043"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallWBackIdle.smk",
+      "size": 1072344,
+      "sha256": "fd0498d0db9a5a0a73ae57976aeb2856c67d8f0729ba66b06aa95bf916c0433b"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallWBackLoop.smk",
+      "size": 184748,
+      "sha256": "3e5f42019d853b1160da29da4a01834493e8d25a86f70528a3119c5c03c346d1"
+    },
+    {
+      "path": "disc/Smacker/VidHoFrontHallWelcomeBack.smk",
+      "size": 1143176,
+      "sha256": "867fbee5b88c4f96b290f33e48c3adc09490804bc82ce90f33279c2b26668032"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenCabinetsLeft.smk",
+      "size": 1225688,
+      "sha256": "dd9262a3b6271a39d61ec78db4e80dcccaa4b52c48aaba6d48a5f1f37fdf3458"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenCabinetsRefrig.smk",
+      "size": 1330600,
+      "sha256": "0839d31a1d499faadd2cd60787b18c050f66dc7db538b9a1727810487cabe28e"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenDrawers.smk",
+      "size": 1819244,
+      "sha256": "6ef58713bfdc281ae2b1c25a01f5e46b635497af84a87aebcf56daf419314ea8"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenFirst.smk",
+      "size": 486812,
+      "sha256": "866d76e99c1e520b27ab8afc1d822512821fe2444e616b56901ff1af445cbc11"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenFirstIdle.smk",
+      "size": 354624,
+      "sha256": "595cfa89122da9014f72f0d47b48b850bd60f98c488c196ed63474eab7e5662a"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenFirstLoop.smk",
+      "size": 81168,
+      "sha256": "3d180cfa19fe9399f06e73bcda880da15658f7d5576a15d316fda9eb88e51b44"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenRtn.smk",
+      "size": 40812,
+      "sha256": "044a7b200af89793a3486e99a2ae0ee1094677ef3d6b114022820d9c5c83fe46"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenRtnIdle.smk",
+      "size": 347412,
+      "sha256": "cc1cc3f076e876895228f778f12168a620f222c02947967c3bdf7477b6b51a23"
+    },
+    {
+      "path": "disc/Smacker/VidHoKitchenRtnLoop.smk",
+      "size": 83508,
+      "sha256": "b39332a3ca6c7faa2dd4ef91d6500170de8731d51ee086902ce6e93c38ecee2e"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomFirst.smk",
+      "size": 991388,
+      "sha256": "a89da50cff70c1def0692319e9972b8fdafa86ba300eb57ab2c207ad8f46222d"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomFirstLoop.smk",
+      "size": 87548,
+      "sha256": "8829d1963e5e2faeb167b6414317e4da11cfde14b0538162b1654efb367c6be5"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomGlobe.smk",
+      "size": 1376528,
+      "sha256": "0fdccd24a709acdb40910dd08eb851ebf6e7211fdc10d922b8aab998fa703e4c"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomPillows.smk",
+      "size": 1317396,
+      "sha256": "0d65c76ba951ce757580fdc55ace93b53303641f59d95b95bc09a11bb393f2c8"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomRtn.smk",
+      "size": 70804,
+      "sha256": "dd3324d472c734a119c0e98ad2ef8129db888a0a36b0ecf3a3df4e2398ad3d95"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomRtnIdle.smk",
+      "size": 489136,
+      "sha256": "0459b2bb02184e62eef50d84dadc52ef56b6205fd63fe82c040986dc4f8eaac6"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomRtnLoop.smk",
+      "size": 93092,
+      "sha256": "2f8e0be554904c3bef3026e292878b039f8283fdb0999677d080ec366d50bafe"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomSong.smk",
+      "size": 917848,
+      "sha256": "3d1dd4ee76a36fbe6de19899fda34f7e6347109fbebe25052247814b28f842a4"
+    },
+    {
+      "path": "disc/Smacker/VidHoLivingRoomWindow.smk",
+      "size": 1373828,
+      "sha256": "8457857a50ee5609e5af7967ef86fcef8f3b8404641983ddabb448f45ba272c9"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondBeeHive.smk",
+      "size": 1417480,
+      "sha256": "c2d1becb65e474c344e4672ad990811545eedc39424bbd35a2e03e4097df88d9"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondBerryBush.smk",
+      "size": 2210300,
+      "sha256": "dbdf1518cc8f34a09a2f9e9ad421fa815c8476efd17e46eab4794114343d47a6"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondBridge.smk",
+      "size": 1800912,
+      "sha256": "e83c8c4cfb33b62813f91231d7997f924a8e58d9160cd7ac5f4997f1024f35d9"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondFirst.smk",
+      "size": 2065508,
+      "sha256": "0de54486d623682c1bd7b9f79e5b03949ebc9e35e668d7914d970aa54aa318a0"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondFirstIdle.smk",
+      "size": 914424,
+      "sha256": "793893f86e413a4b89739631ce4a71f78c33d7cc84d3ee9b4353360432bef275"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondFirstLoop.smk",
+      "size": 169444,
+      "sha256": "0dec0fc660117b15f2020da0b0bce7f1c249f9f9319d53d713039e218011a9a9"
+    },
+    {
+      "path": "disc/Smacker/VidHoOtterPondPond.smk",
+      "size": 1764512,
+      "sha256": "4591f3649afe0085feb7c01bdcbaecddaa2e9e9957821630a84d0528fce5b454"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitConfirm.smk",
+      "size": 1468444,
+      "sha256": "04b331af90b0a3da04c2cce5f77b5426b9bf704af70f0fa114a2d39d3ae8ba3b"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitConfirmLoop.smk",
+      "size": 225304,
+      "sha256": "e5a2c71ee9b326633189c0cfcef8c67090609e77974b236ac614f4288d63c358"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitNo.smk",
+      "size": 1080372,
+      "sha256": "c1a777aab94a272e8a1ef3da8abe5bc746eda8ed9116c59d5ec1a3e9b13b8e1c"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitNoLoop.smk",
+      "size": 207292,
+      "sha256": "b6e048c345fd3b91e9dd585d9602dd8e3c16b79bf455b9b875612a44a840e15e"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitYes.smk",
+      "size": 832720,
+      "sha256": "33a92be92f6b9599ff08dd55f2f293c0fe168b1cd53b71c129b63acf19b10a4f"
+    },
+    {
+      "path": "disc/Smacker/VidHoQuitYesLoop.smk",
+      "size": 206652,
+      "sha256": "7fa9438c49c04220650ac0842435b52aecdac47b7d95756a3937378c75e7550d"
+    },
+    {
+      "path": "disc/Smacker/VidHoTitle.smk",
+      "size": 350520,
+      "sha256": "0e1fcd20a2b925eea512fec3c1bb6c3ca6a59140ca6c3a89cb92a18ef916466d"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpHallRtn.smk",
+      "size": 280864,
+      "sha256": "e1554001be3d43b9e66cbc3783ecefed34d22b9399d3acbbd2d3cc71486f23c8"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpHallRtnIdle.smk",
+      "size": 688248,
+      "sha256": "0c405adf6122daaee3056423f92a1288a4a26c9b8bab419694b56761fc83a72f"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsHallRtn.smk",
+      "size": 280864,
+      "sha256": "e1554001be3d43b9e66cbc3783ecefed34d22b9399d3acbbd2d3cc71486f23c8"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsHallRtnIdle.smk",
+      "size": 688248,
+      "sha256": "0c405adf6122daaee3056423f92a1288a4a26c9b8bab419694b56761fc83a72f"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsHallRtnLoop.smk",
+      "size": 173900,
+      "sha256": "5c27ec1022c84c4ff19f5bb5cf90f12970eb2edbf9126dedba334b6a6edfe565"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsKaleidoscope.smk",
+      "size": 1535644,
+      "sha256": "0a793bafdf7c66a1e7e16302e4f59b194ced77fde8ec0931eacd5d1d1a3fa876"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsLamp.smk",
+      "size": 648064,
+      "sha256": "648c01b8c785a2a90c0ce655318cc5f2fb2ff7e0f6fdafe1249b6e2e01f89234"
+    },
+    {
+      "path": "disc/Smacker/VidHoUpstairsWindow.smk",
+      "size": 943132,
+      "sha256": "76aab3bdff9002220804d55c9e3f328acf37a04357ddd81c5f99c531003b92e3"
+    },
+    {
+      "path": "disc/Smacker/VidInFrontDoorBear.smk",
+      "size": 11056188,
+      "sha256": "80c85fc1750d3e29c26869a5b47c11c743689760c724f9ba5b840d959809e11b"
+    },
+    {
+      "path": "disc/Smacker/VidInLivingRoom.smk",
+      "size": 22350960,
+      "sha256": "e07940649a5f97ad8af64074ed4e54e6f3f8ccf27c116ed9ed07a6e8ae799db6"
+    },
+    {
+      "path": "disc/Smacker/VidInLivingRoom2.smk",
+      "size": 4796448,
+      "sha256": "b558c91332d94f54151de2d9de08f81acd669bebcc93feee35d085e8e92151c9"
+    },
+    {
+      "path": "disc/Smacker/VidInSong.smk",
+      "size": 20431640,
+      "sha256": "7e7ed68bd9f6f6bc7ca87281fe0341c1a19f23f1fd0d544f71fe65531fe3895d"
+    },
+    {
+      "path": "disc/Smacker/VidPpAnts.smk",
+      "size": 1066656,
+      "sha256": "b724007c152f4a781536c89b4f80392e14b9511f5f408ef967bd2486de0af5de"
+    },
+    {
+      "path": "disc/Smacker/VidPpBall.smk",
+      "size": 1082116,
+      "sha256": "defdba833f557e77c49edbbca34df7748ebba7e02ed02da93aa5f76248659365"
+    },
+    {
+      "path": "disc/Smacker/VidPpBall2.smk",
+      "size": 1459516,
+      "sha256": "542fed3212c8dafcbcab2d556b5fa7f2e9c603ba82c1df7ed6ad653e5332c784"
+    },
+    {
+      "path": "disc/Smacker/VidPpBark.smk",
+      "size": 1335636,
+      "sha256": "89af7680eec70ad3fe5eafba85584399d93db4869502e828f4a4107f823f0e10"
+    },
+    {
+      "path": "disc/Smacker/VidPpBeak.smk",
+      "size": 1493316,
+      "sha256": "03bb599f34d3c23dcd8042e0fd51fc5650e8559a5f909d7d806edd82c13a6e06"
+    },
+    {
+      "path": "disc/Smacker/VidPpBear.smk",
+      "size": 1205520,
+      "sha256": "be9b760d48e51145d427201acfbcb1838b1997f8ff7257f6825f61fa4182f7a8"
+    },
+    {
+      "path": "disc/Smacker/VidPpBees.smk",
+      "size": 1075496,
+      "sha256": "469452e751690c20a7d53edc7cd82acdfd969350d545e8a236c67488257176a3"
+    },
+    {
+      "path": "disc/Smacker/VidPpBeet.smk",
+      "size": 1488184,
+      "sha256": "7dca0690dc24799062294d3da073b34287336954bb56b98450fe12e17c3b7af6"
+    },
+    {
+      "path": "disc/Smacker/VidPpBerriesStanza1.smk",
+      "size": 1180772,
+      "sha256": "9925a759fd6e6788d564eec9a2afbdb74830687c9e3d19b618a8fdfb5971edfa"
+    },
+    {
+      "path": "disc/Smacker/VidPpBerriesStanza2.smk",
+      "size": 863736,
+      "sha256": "42f63a2609f5530a5493b9e7a6e63bb60bffc98d45e2959baf90881d80f233ae"
+    },
+    {
+      "path": "disc/Smacker/VidPpBerriesStanza3.smk",
+      "size": 1031984,
+      "sha256": "83f762d2216c667ed07979b9a7ba10b4fc93e52b7feae97fc1a21fc4663bade2"
+    },
+    {
+      "path": "disc/Smacker/VidPpBite.smk",
+      "size": 1143288,
+      "sha256": "704bb93af54dfd88274a6ce0539325b309ce5ebeec2991504b30c7ba2f49f3dd"
+    },
+    {
+      "path": "disc/Smacker/VidPpBlimp.smk",
+      "size": 1041032,
+      "sha256": "22ada0b04d6f05e8b76ab7910f860f3d7d3a305c5ff46f7cb2fd6d9a925ba49b"
+    },
+    {
+      "path": "disc/Smacker/VidPpBlouse.smk",
+      "size": 1359860,
+      "sha256": "2352c2a969fa8279bdfa61ec06bf6ee2f5815ec52fedbf499257302974fa8ab0"
+    },
+    {
+      "path": "disc/Smacker/VidPpBlue.smk",
+      "size": 1261480,
+      "sha256": "4dbd4049ba0df7e7665d3e47bfd995ddf0dc2126ff0bd6632d6e7940d91bd865"
+    },
+    {
+      "path": "disc/Smacker/VidPpBread.smk",
+      "size": 1101360,
+      "sha256": "f3c911da7e4f711a35d1e14f1a0a2d45a9fbf338101afdc184faa3dc7049e5d7"
+    },
+    {
+      "path": "disc/Smacker/VidPpBristle.smk",
+      "size": 872880,
+      "sha256": "8d0c4277303f248842f91a93b1ffb620a86a9af122cca6c6516a44306a6f2edd"
+    },
+    {
+      "path": "disc/Smacker/VidPpChair.smk",
+      "size": 1063056,
+      "sha256": "0ba56b997bf3eec1deff44d0d208d13ba6cf9a0d066cd9cf91f0732683ade2d6"
+    },
+    {
+      "path": "disc/Smacker/VidPpCheese.smk",
+      "size": 1402760,
+      "sha256": "e2173d58363ae71ec433e4a86783038b72871a00bad445d5239f0d272344b8b2"
+    },
+    {
+      "path": "disc/Smacker/VidPpChimp.smk",
+      "size": 1024920,
+      "sha256": "7ed13f042eaff0e94c0089d8d3335bc1fb5bc396ea5f6eabae2d6c4622b5837c"
+    },
+    {
+      "path": "disc/Smacker/VidPpChin.smk",
+      "size": 1338404,
+      "sha256": "0ceee999849037fdfa50359fe697bf8d2c7c05eabc0a6b60b68cee52d7feb885"
+    },
+    {
+      "path": "disc/Smacker/VidPpClam.smk",
+      "size": 693152,
+      "sha256": "7069013e192e962b3a8ae4296994c9d2f3a3801bbb8ff43ee6fb7508da0b7dac"
+    },
+    {
+      "path": "disc/Smacker/VidPpClay.smk",
+      "size": 1034636,
+      "sha256": "328f30bdb2f8e5b0a9d28e6fd47ac87cf413e6a2568e3eb671c65b05ab2ee2df"
+    },
+    {
+      "path": "disc/Smacker/VidPpClocks.smk",
+      "size": 1490088,
+      "sha256": "5f2bfd5c9158a8237a733d2118546176f735719c75fcd77a398da24932d6dca4"
+    },
+    {
+      "path": "disc/Smacker/VidPpClown.smk",
+      "size": 1585112,
+      "sha256": "89501bdbd9ca4a396b8ea4d26d7bf217eacb8045bc335941a6a6eee0674baf20"
+    },
+    {
+      "path": "disc/Smacker/VidPpClub.smk",
+      "size": 1052108,
+      "sha256": "615cc2121fba0649a4e0dce82b3c788ba9d307319a92268ddea58d955b433284"
+    },
+    {
+      "path": "disc/Smacker/VidPpCord.smk",
+      "size": 1046932,
+      "sha256": "451e7da036004cbaba4971f1c888a4a4a03c3746df845c89caf77770a3e5eccd"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryDanceStanza1.smk",
+      "size": 1081636,
+      "sha256": "619e5b61e18762aa51eb2236bb9f19c706be5ab66689fcae226a11f2d705db3d"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryDanceStanza2.smk",
+      "size": 907520,
+      "sha256": "2334359de78786848eafe455d8686937ac5e68dfe81fff6ce50b544e4c609c0d"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryDanceStanza3.smk",
+      "size": 955316,
+      "sha256": "af6c34ee759c26cde1edcd6bbe0bdf7ab7ba6baae883c2a992afda231df11af9"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryHouseStanza1.smk",
+      "size": 1097064,
+      "sha256": "bb6566aa2223c7a1060b8be12a694f5fa2963e44512a34333e40a6458aaa15b3"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryHouseStanza2.smk",
+      "size": 898196,
+      "sha256": "d8a9f346bdc62dec7c6a7e66477f617e5d73870a01b0a8563f0c34c43d9255a5"
+    },
+    {
+      "path": "disc/Smacker/VidPpCountryHouseStanza3.smk",
+      "size": 920332,
+      "sha256": "b2055e9912a89ba23a70d5e3a477d21d9fa7cab83d72c80f90ad68c5cd9cec66"
+    },
+    {
+      "path": "disc/Smacker/VidPpCreek.smk",
+      "size": 984488,
+      "sha256": "994200c870f95db56c002e6f87c49e8cb2270f890a56a0fbd8256940fd121b83"
+    },
+    {
+      "path": "disc/Smacker/VidPpCrew.smk",
+      "size": 908712,
+      "sha256": "9162fe02be073d7204a2f6692dcdfd5d2d903670a78fb6a0d6aaefd61663be74"
+    },
+    {
+      "path": "disc/Smacker/VidPpCrib.smk",
+      "size": 990884,
+      "sha256": "227119febae43740fa772aa8ab741cc9e7fdbb9048d0ee56a5070b6944f219eb"
+    },
+    {
+      "path": "disc/Smacker/VidPpCrow.smk",
+      "size": 915824,
+      "sha256": "7a0a50bb26af4823d7c6a5bfddfaeeccab4fd5be5b684326cdf09721e7d17e24"
+    },
+    {
+      "path": "disc/Smacker/VidPpCrown.smk",
+      "size": 1207616,
+      "sha256": "4fd95c8981fdc437d26ffaab38cdf334ab2e479ffdd6c89680cab5ff49cc3ba0"
+    },
+    {
+      "path": "disc/Smacker/VidPpCrumb.smk",
+      "size": 1267840,
+      "sha256": "48d60612f6949aa5278e956132a09bc253b3fa2321977b8a4ecf1b14b1745505"
+    },
+    {
+      "path": "disc/Smacker/VidPpDance.smk",
+      "size": 1005076,
+      "sha256": "ab6686e1d63ff10fed669c3922f04920863dca5c5aba8406fbe7961fd3396e7a"
+    },
+    {
+      "path": "disc/Smacker/VidPpDeer.smk",
+      "size": 1152772,
+      "sha256": "5d6bcda7bfc4daf8b20786689a29272670f75b7e3cc5781977967bfb01ff1f95"
+    },
+    {
+      "path": "disc/Smacker/VidPpDime.smk",
+      "size": 1508684,
+      "sha256": "a17d730ff0e4bf5a573f7693c3974704997639c811bbda5bd82f757329c3081b"
+    },
+    {
+      "path": "disc/Smacker/VidPpDrink.smk",
+      "size": 1234724,
+      "sha256": "8ae99d275b2e1ccb8b4ea6f1e2e8fa0a26f331415ef35d65777e893f5313b209"
+    },
+    {
+      "path": "disc/Smacker/VidPpExit.smk",
+      "size": 889232,
+      "sha256": "31df738d5fd75749a69df680b8d83e15a018c880b79d7079d0297ceffa5d46e1"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitFirst.smk",
+      "size": 1070224,
+      "sha256": "927c1324b61ffe5800ef336c744a681fc2e1e2c19c153fea472c4987d6708f47"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitFirstIdle.smk",
+      "size": 831816,
+      "sha256": "2814cf4c7b4bf33eec87527a2962388b938be43783c7d6e350ae5ea61a4a351c"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitFirstLoop.smk",
+      "size": 148784,
+      "sha256": "8fac104157a0a251c2e99f7c17cc2fc8c05ce65f5f8a4c7109cb9ee1ba4b184a"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitIdle.smk",
+      "size": 731924,
+      "sha256": "93db2cf0ba2e6f8d26d6c187dc76ab9b128e6c1c48f0cafd80faa908d7d069dc"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitLoop.smk",
+      "size": 150140,
+      "sha256": "cc1372b5747f962934ba754a24af3a9b97fbe2640d218b0f56f536e0d47ec9f1"
+    },
+    {
+      "path": "disc/Smacker/VidPpExitSketch.smk",
+      "size": 1334192,
+      "sha256": "07d6f38b52db860527b30b47ecc8514ffb123ba874a690f943c28a44b0024462"
+    },
+    {
+      "path": "disc/Smacker/VidPpEyes.smk",
+      "size": 860948,
+      "sha256": "311bfc48f3c736c4f2486612e2efb881cd3d6700ab2c07edcad555ee0a2fc7b5"
+    },
+    {
+      "path": "disc/Smacker/VidPpFace.smk",
+      "size": 1573180,
+      "sha256": "eeba63c9fa9370e5f14b60e6201358ef23f576f2ed623405efdc37adf3e9f95a"
+    },
+    {
+      "path": "disc/Smacker/VidPpFall.smk",
+      "size": 1596684,
+      "sha256": "a598982e52342754fb5aa39c4134a93b37f8cdce9dac5c2aa0d65d345d03db60"
+    },
+    {
+      "path": "disc/Smacker/VidPpFeet.smk",
+      "size": 1291060,
+      "sha256": "d1b23b4b72df568a6f989a8ad0514b2b9672e6343d673750ebcefea0f7207213"
+    },
+    {
+      "path": "disc/Smacker/VidPpFile.smk",
+      "size": 965804,
+      "sha256": "719c5bfda3479b4c62f7f7461f6987d3ec53731b6887f81ca774371ff69eba33"
+    },
+    {
+      "path": "disc/Smacker/VidPpFlea.smk",
+      "size": 1101192,
+      "sha256": "98c14a337fd3ea42a7646a21e6b290f3fd6ce05ac960485f5b3b2739191434c0"
+    },
+    {
+      "path": "disc/Smacker/VidPpFlies.smk",
+      "size": 1278896,
+      "sha256": "d2dd95610ae059e09224213d09988a55fb0fb2ce65cef87b759cebd0deecbb4e"
+    },
+    {
+      "path": "disc/Smacker/VidPpFloss.smk",
+      "size": 1296108,
+      "sha256": "79f3990fc86afe5bb7229f56cf1a4bd8297e94c812b6655b20d263ce0625148f"
+    },
+    {
+      "path": "disc/Smacker/VidPpFrown.smk",
+      "size": 1206880,
+      "sha256": "5971e87165b3cd1a1eba01903ff437ce60735297ceb468c433590ce1adfa97c4"
+    },
+    {
+      "path": "disc/Smacker/VidPpGlue.smk",
+      "size": 1424716,
+      "sha256": "8af93941cf5f8a73aa95ac69e24f83985bae0a6d715f534b248c1c2805fd1d37"
+    },
+    {
+      "path": "disc/Smacker/VidPpGourd.smk",
+      "size": 1160728,
+      "sha256": "2c35b490c24bfaec6f9aa29a53651ee2c3e040182a8ad6ecfdd65e43d5059cdd"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopBoastsStanza1.smk",
+      "size": 1131148,
+      "sha256": "6cd7f769f6fb0f5f8aa18195478b8fe82a4118f9fa4fbf2a2bb5312efc7a92d7"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopBoastsStanza2.smk",
+      "size": 974684,
+      "sha256": "4bd04232fb135d8995cfcbb6fdf04dee6df6fcbadf4827270af07c47e650ca67"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopBoastsStanza3.smk",
+      "size": 909020,
+      "sha256": "6f890f1d6a25de074e886a63b1e9fdb8158e58ac4a386704d368df3812a44360"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopHideSeekStanza1.smk",
+      "size": 1111460,
+      "sha256": "94100e5dab2abadb11ba6cd8fc03af9423e56e1aabdd5b1cb27ce7357bdfd140"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopHideSeekStanza2.smk",
+      "size": 968116,
+      "sha256": "af22b25fac0ca6838f68c1319531c96523b6dbef5f9fc7848a369a941518685c"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopHideSeekStanza3.smk",
+      "size": 917176,
+      "sha256": "769ac74cbfff3ef4c8c4952dfe34cf75a38d2c61eb8a92d220878ec50fce03fb"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopRhymeStanza1.smk",
+      "size": 1061116,
+      "sha256": "09b9b55861e2e2c2e424c22762e20ca97aae550b218221f72f7354f80aa2f692"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopRhymeStanza2.smk",
+      "size": 899308,
+      "sha256": "ad9c8ddb7ca92f0f3cf9707088ef8cee42c50fe7c36377ff89bbb469c6112f9d"
+    },
+    {
+      "path": "disc/Smacker/VidPpHipHopRhymeStanza3.smk",
+      "size": 954268,
+      "sha256": "f96f9522796102eaa70c692f6e93c37cf3620c03914c8b95603e7cc164b72a02"
+    },
+    {
+      "path": "disc/Smacker/VidPpHose.smk",
+      "size": 1300000,
+      "sha256": "f0773257fbf1e2230b13920d2a57ebb45732bb1f3bb168288d2ebc946c111a95"
+    },
+    {
+      "path": "disc/Smacker/VidPpHungryBluesStanza1.smk",
+      "size": 1279112,
+      "sha256": "d75f00b2638d2c69f9041910146e645cc743a18f810325d407dfb689f1e2d924"
+    },
+    {
+      "path": "disc/Smacker/VidPpHungryBluesStanza2.smk",
+      "size": 1392396,
+      "sha256": "ee49b1060f0950df8aa098e263d40158e76682e99d44eab12160fc6351d8f700"
+    },
+    {
+      "path": "disc/Smacker/VidPpHungryBluesStanza3.smk",
+      "size": 1308224,
+      "sha256": "70f1e23a48f539408014bcceb9ae9a2177b8d11ef5b464a2056b6edc64b60990"
+    },
+    {
+      "path": "disc/Smacker/VidPpKing.smk",
+      "size": 1149752,
+      "sha256": "0e4cdb7950456ba7627137f0517bdc0691aa1175e2e2c5be00f83425785e0eb8"
+    },
+    {
+      "path": "disc/Smacker/VidPpKing2.smk",
+      "size": 1357556,
+      "sha256": "dd34bdfb7019e1888ecf3a60a1b0c8eff99723b8e14aa3ceaf96167b62ce2464"
+    },
+    {
+      "path": "disc/Smacker/VidPpKite.smk",
+      "size": 1140032,
+      "sha256": "35ea20dfbed1e982034ddbcd968b7b8a705596c5942001b538dc4bfce36e541a"
+    },
+    {
+      "path": "disc/Smacker/VidPpKite2.smk",
+      "size": 1717272,
+      "sha256": "f8565cff31342758fa4705be115582a0bf3d466a0c4ee09c316ad24f813de5f0"
+    },
+    {
+      "path": "disc/Smacker/VidPpKnot.smk",
+      "size": 1322176,
+      "sha256": "4c7beccdc491a13d60180765201a9ee9a2f4cf0f9e02b1504d4cd7f9e288f6ab"
+    },
+    {
+      "path": "disc/Smacker/VidPpLace.smk",
+      "size": 1238268,
+      "sha256": "78d063bc08dcd931b5556991ff1b785464ef729e7fb0605dfa5ef14b3026e606"
+    },
+    {
+      "path": "disc/Smacker/VidPpLark.smk",
+      "size": 1512168,
+      "sha256": "cac83a62007bec2e8525070f33c618537348a493084b533ca742edaf3e262168"
+    },
+    {
+      "path": "disc/Smacker/VidPpLateAtNightStanza1.smk",
+      "size": 1525652,
+      "sha256": "361c2d104e0dbf35f4f4e4e6a4b0a339c7c98057bc37811ea4389d68e9be7e68"
+    },
+    {
+      "path": "disc/Smacker/VidPpLateAtNightStanza2.smk",
+      "size": 1607336,
+      "sha256": "48f1e33ef21c4ebba61f857354814813e631a4fd37efe7025f18e0cc315f22a9"
+    },
+    {
+      "path": "disc/Smacker/VidPpLateAtNightStanza3.smk",
+      "size": 1497072,
+      "sha256": "39a70b15ab26eac9ea4d280877189799a303556bb9a39e418a6243d92335cdab"
+    },
+    {
+      "path": "disc/Smacker/VidPpLight.smk",
+      "size": 1121280,
+      "sha256": "494501e0f863ba0652190482f3e582e7afe85b539272cc6d739b937f50c8637c"
+    },
+    {
+      "path": "disc/Smacker/VidPpLight2.smk",
+      "size": 837136,
+      "sha256": "b8fddc231f84ff8471097d0cb694353e35598dcf5552b972b917ef5607b6e921"
+    },
+    {
+      "path": "disc/Smacker/VidPpLime.smk",
+      "size": 862040,
+      "sha256": "132d024dbdff7f309a4d5d834eadf226a6a6d0ef8b171f04c678f5b36f964d53"
+    },
+    {
+      "path": "disc/Smacker/VidPpLocks.smk",
+      "size": 1174060,
+      "sha256": "a0e21d0bdaa7b98e6e87e4c0ad77c9d4b3da83164d8745e81f2b78957c314c60"
+    },
+    {
+      "path": "disc/Smacker/VidPpLongIntro.smk",
+      "size": 4820832,
+      "sha256": "0974f4a537db152a9e0af22fdd7ef7172951d07937742796bf55055976ef2faa"
+    },
+    {
+      "path": "disc/Smacker/VidPpLouse.smk",
+      "size": 927348,
+      "sha256": "4f935a52f72c66c0c3f73c75cc17c1d3d1f485205768e22dbbaad437a49b7f67"
+    },
+    {
+      "path": "disc/Smacker/VidPpMoss.smk",
+      "size": 1291460,
+      "sha256": "b60a22a9a522d7559a87634c1046d8d128c707c16c61bd6b09c8f382f6f4a392"
+    },
+    {
+      "path": "disc/Smacker/VidPpMouse.smk",
+      "size": 838024,
+      "sha256": "aa7ad56be8e263f436e2f6bd7defc1658742cb8861fa2d2882ad985b9dd7ae39"
+    },
+    {
+      "path": "disc/Smacker/VidPpNight.smk",
+      "size": 933644,
+      "sha256": "45f8cdcedc1a0704c2d1b5dcd727989a584e57a950b267c961184a2eb3cac41d"
+    },
+    {
+      "path": "disc/Smacker/VidPpNose.smk",
+      "size": 1163628,
+      "sha256": "7b9e93c34b13b95ffab15c418f8fe44a05f10749a49a0891ccca1059c103b8f9"
+    },
+    {
+      "path": "disc/Smacker/VidPpOtterPondStanza1.smk",
+      "size": 1128408,
+      "sha256": "fdc7982edc95de650276033bdaba6f996d0875ecfaa3d456ada5b2e4cac1e852"
+    },
+    {
+      "path": "disc/Smacker/VidPpOtterPondStanza2.smk",
+      "size": 1225096,
+      "sha256": "ef378efd770f2c2159877b4912c4eb075824c9a30994f1cc1c9d0c3a32e99ff6"
+    },
+    {
+      "path": "disc/Smacker/VidPpOtterPondStanza3.smk",
+      "size": 1204864,
+      "sha256": "d3629a16999fb936893c0a46d6a984dbe18ad9dcbc154ffbc1229a3ea5304213"
+    },
+    {
+      "path": "disc/Smacker/VidPpPail.smk",
+      "size": 829416,
+      "sha256": "623ea9773838ee72bcbccc0c137d403774ffaaa6d66a28e78a192ed724eae7e4"
+    },
+    {
+      "path": "disc/Smacker/VidPpPants.smk",
+      "size": 1496764,
+      "sha256": "b3c7de6213f4c744aa1932b7313dbba69f4b67d611bc0b2ea50f134ae169b036"
+    },
+    {
+      "path": "disc/Smacker/VidPpParkStanza1.smk",
+      "size": 1202180,
+      "sha256": "8c4b304a80b12fe76eca02b7bb43ed069bf9ff2c94bfc44e96044bacb6b506d1"
+    },
+    {
+      "path": "disc/Smacker/VidPpParkStanza2.smk",
+      "size": 1161236,
+      "sha256": "b0f57a88d2b4f043208ba19aac9ea66e8bd4477bd16fd23e861dd294326417c0"
+    },
+    {
+      "path": "disc/Smacker/VidPpParkStanza3.smk",
+      "size": 1224804,
+      "sha256": "4b466013f000ace4776e28f4438f522af6d43acc7b7b2511fad141b68520932e"
+    },
+    {
+      "path": "disc/Smacker/VidPpPear.smk",
+      "size": 880140,
+      "sha256": "8d9184b24c275ffa23eb93e891c5ab053c676c29d9ad152ae2f9cafe4a041b40"
+    },
+    {
+      "path": "disc/Smacker/VidPpPlum.smk",
+      "size": 1488280,
+      "sha256": "02ec86b4de8287377f9f3ee4b4a7badc360528d63335db1cfda2cfca18faca5a"
+    },
+    {
+      "path": "disc/Smacker/VidPpPost.smk",
+      "size": 822460,
+      "sha256": "711f6e374afec5f98abb74310b9a403b238da29a13337e9187cfe1137cd2321e"
+    },
+    {
+      "path": "disc/Smacker/VidPpRash.smk",
+      "size": 1112176,
+      "sha256": "b4df112363454399da1d0350d0aa7066bd04973904d2823796ba4bea619a491e"
+    },
+    {
+      "path": "disc/Smacker/VidPpRing.smk",
+      "size": 1054864,
+      "sha256": "b899a309c8a92f7e67d7379d47a9d7d9a9f317ae07e35724e8da4b0be610e54e"
+    },
+    {
+      "path": "disc/Smacker/VidPpRing2.smk",
+      "size": 969864,
+      "sha256": "8067063710a82e8891d8f15cf3af24941cbeb0ac11344626d1ae0bd4fd88f817"
+    },
+    {
+      "path": "disc/Smacker/VidPpRoast.smk",
+      "size": 841648,
+      "sha256": "ad704c448f250fdc1852cefcf952e66368c073eb9cc39be5b988a3c0e616cfd7"
+    },
+    {
+      "path": "disc/Smacker/VidPpSash.smk",
+      "size": 1165112,
+      "sha256": "961c9cfd5033f3d20a2bfd69967c44b9d2a69e88dcc26606d0f132ac0fc5fa12"
+    },
+    {
+      "path": "disc/Smacker/VidPpSauce.smk",
+      "size": 1406812,
+      "sha256": "97ab5aea5008843abb484c9a093a6c7f68e3a7c72979ad726ab1c330cb865e4d"
+    },
+    {
+      "path": "disc/Smacker/VidPpShampoo.smk",
+      "size": 1013024,
+      "sha256": "7e4acc7d358eb800c127b47636252e9c8d198d68ea4f720eb23e82960993ff66"
+    },
+    {
+      "path": "disc/Smacker/VidPpShark.smk",
+      "size": 1623580,
+      "sha256": "4ccfdf6a146e9da453c989878d2ee531af355a72cbfc7acfef12f8e856e2c884"
+    },
+    {
+      "path": "disc/Smacker/VidPpShawl.smk",
+      "size": 1063116,
+      "sha256": "205029ee920830e3a55c880749d7756f0d6cd1e8ae8dcb18bdb695f1d150af63"
+    },
+    {
+      "path": "disc/Smacker/VidPpShoe.smk",
+      "size": 1217188,
+      "sha256": "da78bbbde53c9f5fe2310b61e54c92f3f2495b9d799a09583d67a9a070e1ff50"
+    },
+    {
+      "path": "disc/Smacker/VidPpShortIntro.smk",
+      "size": 811792,
+      "sha256": "6a6d17a99d7d1d3dc4fd56ced425af8c4105ff9cd32779ca168e44b4f7898781"
+    },
+    {
+      "path": "disc/Smacker/VidPpShrimp.smk",
+      "size": 1159012,
+      "sha256": "c7840f627a6c572b46ca8690701f33b179faceb2761fef1a72dc7066ba958bc5"
+    },
+    {
+      "path": "disc/Smacker/VidPpSkis.smk",
+      "size": 1442624,
+      "sha256": "aa9ece42064ff58860bfbcc0de42c013736fdac0610be4af0cf74952d0477ee8"
+    },
+    {
+      "path": "disc/Smacker/VidPpSled.smk",
+      "size": 1014840,
+      "sha256": "5e5bde44fb17b94e1b09fa6f8d888e0e27ecf26f8470c77402dab3e2c54baa61"
+    },
+    {
+      "path": "disc/Smacker/VidPpSlug.smk",
+      "size": 1006416,
+      "sha256": "e9ee33f37fdb2a54ec71846b718fcbc0623a5f6a7f0b81b0c6e45baae36c1868"
+    },
+    {
+      "path": "disc/Smacker/VidPpSmile.smk",
+      "size": 924684,
+      "sha256": "d9629daa5f969980af890cb82e0db3e6d463181522e2e14200e18f4c78c7c698"
+    },
+    {
+      "path": "disc/Smacker/VidPpSnail.smk",
+      "size": 1188596,
+      "sha256": "edab263bb5d9c751f77e0ae62152d4ed21cec0086dcea6cbea7d0ac0163d9eec"
+    },
+    {
+      "path": "disc/Smacker/VidPpSocks.smk",
+      "size": 1165124,
+      "sha256": "4eb5e5e1849a0e38f6e98df739043855bef800b66b63c0b6dd1d14b06a1d49e4"
+    },
+    {
+      "path": "disc/Smacker/VidPpSongIntro1.smk",
+      "size": 1002928,
+      "sha256": "35d2fc9464a178c941dc3894337b4ebd80a8dcd50916c3e355ffb975f9f3de02"
+    },
+    {
+      "path": "disc/Smacker/VidPpSongIntro2.smk",
+      "size": 337776,
+      "sha256": "ffc5086a64e9680c9874a720a4a7880f4d3dabff4be6e7c332b2616c8ddfcb34"
+    },
+    {
+      "path": "disc/Smacker/VidPpSongIntro3.smk",
+      "size": 765704,
+      "sha256": "4b6b33f4eb2ed4332e0a9e677c18c0b0bef4276e17163d75a36837fd510d50e0"
+    },
+    {
+      "path": "disc/Smacker/VidPpSongIntro4.smk",
+      "size": 709792,
+      "sha256": "de28e380b36a540bc6ed9714a41a6cdbe3a185681a95555754a2d0132b9bc752"
+    },
+    {
+      "path": "disc/Smacker/VidPpSplash.smk",
+      "size": 893276,
+      "sha256": "9ca98fe918ad7140673e382de90ceb39ae363bd12c68deaaf0f95a90b760c8b7"
+    },
+    {
+      "path": "disc/Smacker/VidPpSpot.smk",
+      "size": 883868,
+      "sha256": "58cd079c2391a7079164481f730dc3ce181535ec5739c4fd2286fc5b8f2027ca"
+    },
+    {
+      "path": "disc/Smacker/VidPpSpring.smk",
+      "size": 895440,
+      "sha256": "48b9cd2fc14aad8c5df62ba92f6ad1eb348202109852d9facc9d0d387ce33b96"
+    },
+    {
+      "path": "disc/Smacker/VidPpStar.smk",
+      "size": 993364,
+      "sha256": "03cdc4a8038ed86b62719be30c01c842baf18e1e4096f4fa28357bd60327a9bc"
+    },
+    {
+      "path": "disc/Smacker/VidPpSwing.smk",
+      "size": 1008080,
+      "sha256": "bc6e8e2fb5380e92f7eb06128e18240c3ed6e625f8c6250f4aa0e921ac2f1189"
+    },
+    {
+      "path": "disc/Smacker/VidPpSword.smk",
+      "size": 1408308,
+      "sha256": "ec9e5354c5537ce993c963430a97e9dbdfd7635f56be69a92c6d3f6c6801c0df"
+    },
+    {
+      "path": "disc/Smacker/VidPpTear.smk",
+      "size": 1258740,
+      "sha256": "faebf2be1daf6062235ddb09bc11c07b22031413d701ed41a0bb51897d2c8528"
+    },
+    {
+      "path": "disc/Smacker/VidPpTeethBluesStanza1.smk",
+      "size": 1478808,
+      "sha256": "9188bc1be001d3aef049ddd4f90a2658221d58009b73ca39dba6a0ba2a890d0d"
+    },
+    {
+      "path": "disc/Smacker/VidPpTeethBluesStanza2.smk",
+      "size": 1411208,
+      "sha256": "57699baffda267d0e58d80d4bb4b5d04279cd487326f4820bc20b2d5237c994d"
+    },
+    {
+      "path": "disc/Smacker/VidPpTeethBluesStanza3.smk",
+      "size": 1476092,
+      "sha256": "9ff6b9d9623a356dcf6acf9016c7e8c62ed8464d965c63c499706c6f4e19fe9b"
+    },
+    {
+      "path": "disc/Smacker/VidPpThistle.smk",
+      "size": 1942788,
+      "sha256": "8f54810e3d1e1227059f92356cf276712d26427fdc768ced2e0637c6a850bb89"
+    },
+    {
+      "path": "disc/Smacker/VidPpThread.smk",
+      "size": 1156152,
+      "sha256": "8c07d7a95cb7fd510e6d390fb29efe597c813e8cb775c575fba63bcf03ca678b"
+    },
+    {
+      "path": "disc/Smacker/VidPpThumb.smk",
+      "size": 1616508,
+      "sha256": "289618bfb425d1275a781185afaf3c55485ae37e1dae7cc2a99ed391755fdeb5"
+    },
+    {
+      "path": "disc/Smacker/VidPpTies.smk",
+      "size": 1488576,
+      "sha256": "c583381d65111164e64c439e4a94f323c15ec5d3eaf01779de0611d86998bbcb"
+    },
+    {
+      "path": "disc/Smacker/VidPpTile.smk",
+      "size": 1026788,
+      "sha256": "0787aef850995e93a2baae432e7c5ea5eb7f9346a79cacb5d3e5c2080d9bc0a3"
+    },
+    {
+      "path": "disc/Smacker/VidPpTime.smk",
+      "size": 581512,
+      "sha256": "10aef1d8cd84278bbb855b4ba722b7069cc966b4458a56a423367c2865ed32ad"
+    },
+    {
+      "path": "disc/Smacker/VidPpToast.smk",
+      "size": 1822692,
+      "sha256": "1431c668928c1045a17910f808ee0d0cb1e5e185de396412d5706e14689abb87"
+    },
+    {
+      "path": "disc/Smacker/VidPpToes.smk",
+      "size": 946588,
+      "sha256": "690b83934f1f9c2c5737c7f8b561b1151f2480a4affabc5e4fe048170823588d"
+    },
+    {
+      "path": "disc/Smacker/VidPpTree.smk",
+      "size": 775948,
+      "sha256": "102b020fc3c073b41a976eb152b78713571498329c43fe12e9f626495f0634fa"
+    },
+    {
+      "path": "disc/Smacker/VidPpTreeloSwingsStanza1.smk",
+      "size": 1525164,
+      "sha256": "697700f081e573054810029e08cd381175ebdfe055b11093da6eaa2f6aab5e95"
+    },
+    {
+      "path": "disc/Smacker/VidPpTreeloSwingsStanza2.smk",
+      "size": 1431244,
+      "sha256": "6fc5ff8501213ca0591a94002f8203d30c765c23849f5e9074ec69dfa8dc776a"
+    },
+    {
+      "path": "disc/Smacker/VidPpTreeloSwingsStanza3.smk",
+      "size": 1412284,
+      "sha256": "36f1b37158d77b25d91c2c16ec13f31c338752f9282426480b4b73ecf984120b"
+    },
+    {
+      "path": "disc/Smacker/VidPpTutterBluesStanza1.smk",
+      "size": 1300508,
+      "sha256": "7a07ff3103061001d39121663a4e924d8396787f0586b156af3566b229204148"
+    },
+    {
+      "path": "disc/Smacker/VidPpTutterBluesStanza2.smk",
+      "size": 1384664,
+      "sha256": "5a25764e9aa0aedd5213e684d4301c82f55a6b1f129075c2ce662d704c406e0d"
+    },
+    {
+      "path": "disc/Smacker/VidPpTutterBluesStanza3.smk",
+      "size": 1399808,
+      "sha256": "e22be15153af067ffb058471ddbef45f58192f2655dd047cb762bbc0c00b29a3"
+    },
+    {
+      "path": "disc/Smacker/VidPpVase.smk",
+      "size": 1153884,
+      "sha256": "297ae3e48a4ae9564afde6784a6dcf7d31d86dd34d1362cc91785fb01121cec5"
+    },
+    {
+      "path": "disc/Smacker/VidPpWall.smk",
+      "size": 1178264,
+      "sha256": "e9adb6ff5d8aa879a1b4cfbf6429aae63315de6289949b4e1e11269bcd7f9766"
+    },
+    {
+      "path": "disc/Smacker/VidPpWall2.smk",
+      "size": 1108744,
+      "sha256": "5f95fbf416843290ae6334de4bd690a3a3e4edc8b68449ec1fdabea37a5bd1d0"
+    },
+    {
+      "path": "disc/Smacker/VidPpWaterStanza1.smk",
+      "size": 1184568,
+      "sha256": "1b0ca5b8d25063501c6bfbcd4c5f501a302065630bcaff96ae8fe80b77df92d9"
+    },
+    {
+      "path": "disc/Smacker/VidPpWaterStanza2.smk",
+      "size": 1258712,
+      "sha256": "dd35054668240f9fa18095b821deef84f9a8ebf03f4e93f1e5b74dccad8a0292"
+    },
+    {
+      "path": "disc/Smacker/VidPpWaterStanza3.smk",
+      "size": 1320604,
+      "sha256": "d73a45fc49db112e44b0b476241b050a338e7b10eedc6ef61425257fbd3d03c3"
+    },
+    {
+      "path": "disc/Smacker/VidPpWeek.smk",
+      "size": 615968,
+      "sha256": "0c4ee11a14b45b42890d1cbd810950408ab9a3534d1b9e3c22fd419e889e26bf"
+    },
+    {
+      "path": "disc/Smacker/VidPpWhale.smk",
+      "size": 1212012,
+      "sha256": "e6caf34c03be829d570ffb682ed4bc5a983802a41973b1302bb7559fe8957a06"
+    },
+    {
+      "path": "disc/Smacker/VidPpWheat.smk",
+      "size": 1014116,
+      "sha256": "b2f3e413b790a5134eaa752500e6a4ff0fd93ff2ab0232a1349ada0f5af2a7b9"
+    },
+    {
+      "path": "disc/Smacker/VidPpWhistle.smk",
+      "size": 1092380,
+      "sha256": "5aa7590c58cecdaf266baa0adb53dc0f50f563fa8ca0c3bd1657aeee643d1f01"
+    },
+    {
+      "path": "disc/Smacker/VidPpWhoThatBearStanza1.smk",
+      "size": 1473216,
+      "sha256": "723f20574aa66b38c714af03fc8da782cb095573b85b70265c8be0f02a2b2dbd"
+    },
+    {
+      "path": "disc/Smacker/VidPpWhoThatBearStanza2.smk",
+      "size": 1602796,
+      "sha256": "67838364404780cc49c260b530d999857ec5d94f464e35446c8f43e6238b74e5"
+    },
+    {
+      "path": "disc/Smacker/VidPpWhoThatBearStanza3.smk",
+      "size": 1454944,
+      "sha256": "e00a3e2f8d7bcc689cd7c77e1a53d3d151c03b107b0796b6a67b6ee9ad80b1d1"
+    },
+    {
+      "path": "disc/Smacker/VidPpWink.smk",
+      "size": 1430676,
+      "sha256": "ddde0cd894aaeb594e5654040f83fe26cc9c022c9431da27a075b69529819867"
+    },
+    {
+      "path": "disc/Smacker/VidPtBearReady.smk",
+      "size": 1257500,
+      "sha256": "00fd920c4faf5f9ec4d3967fe968c3c702aa24912f47d6852b8ffb8184093196"
+    },
+    {
+      "path": "disc/Smacker/VidPtCurtainClosed.smk",
+      "size": 175052,
+      "sha256": "5a43332af2285857609444973173eaa980c5caf97a0d5fff150e0f8c13850dc5"
+    },
+    {
+      "path": "disc/Smacker/VidPtCurtainClosing.smk",
+      "size": 178272,
+      "sha256": "510a9e0bf3639d0d8aaa0646318f6b7263a41a9ae746d8468d66672656a16b1f"
+    },
+    {
+      "path": "disc/Smacker/VidPtCurtainOpen.smk",
+      "size": 262984,
+      "sha256": "77ddb2f92148013f1148beef0f220b743337f2c9cb49bd76541f304e8a5a140e"
+    },
+    {
+      "path": "disc/Smacker/VidPtCurtainOpening.smk",
+      "size": 265680,
+      "sha256": "e4599026d6041054cec0190af9d3f23b8145898126d671e095547630b165e2c9"
+    },
+    {
+      "path": "disc/Smacker/VidPtExit.smk",
+      "size": 463404,
+      "sha256": "fc6f3c8c3292b3b8ac368a1322baac707365684188dcfebd1980ec798a704067"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitFirst.smk",
+      "size": 770036,
+      "sha256": "32c0ede7405f966f394c410a6ae7bf0890670cb1e629a303774dbdd7f0b60259"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitFirstIdle.smk",
+      "size": 326108,
+      "sha256": "e65bfb2f4bc721cccb52f67ab4dd39d86a20527c75b0e2c50327d24079191cd4"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitFirstLoop.smk",
+      "size": 86176,
+      "sha256": "a41c8e459ed01ef112ed6aed19811511723a40c28c674cf52ff9ef015d23d11d"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitIdle.smk",
+      "size": 409112,
+      "sha256": "c51dbd50530b772f9a5859995d5ab15388947270cb45e168277b890df2bb14a2"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitLoop.smk",
+      "size": 85692,
+      "sha256": "f5bfb05f9827a7c7d9e683708282c58da56ae678c3771d2383d1e484921996df"
+    },
+    {
+      "path": "disc/Smacker/VidPtExitSketch.smk",
+      "size": 987188,
+      "sha256": "c62f04db97a082195fa77155f1b1fd106b3b8c51cc5c219e87cebb96049cae75"
+    },
+    {
+      "path": "disc/Smacker/VidPtInstructOjo.smk",
+      "size": 4064780,
+      "sha256": "631f5e937e25c34cb67eb546bd934c5be84f4758ef0643d79262b18ce1235314"
+    },
+    {
+      "path": "disc/Smacker/VidPtInstructTutter.smk",
+      "size": 3909860,
+      "sha256": "f8822b4bdbbb706c67abae3d3401781d63e2a4cb056a56e887d97b98e38987c2"
+    },
+    {
+      "path": "disc/Smacker/VidPtLongIntro.smk",
+      "size": 5376760,
+      "sha256": "fda07c45e08a6b24cea063b986c425a4aa6e5b899dde0dd630f17de7c9162ddf"
+    },
+    {
+      "path": "disc/Smacker/VidPtPipPopReady.smk",
+      "size": 1617972,
+      "sha256": "ef50051742d0c8f1243385dda6d63e2c3f910b6d6b32ea69125042066b36244f"
+    },
+    {
+      "path": "disc/Smacker/VidPtShortIntro.smk",
+      "size": 586412,
+      "sha256": "59d70c0012afdc8b2ef1ab03727309ba753129a82c8a01dfedb49099d24107c9"
+    },
+    {
+      "path": "disc/Smacker/VidPtTreeloReady.smk",
+      "size": 1707060,
+      "sha256": "1b887cbbf17532b816b67a38c8db6c63b1c6679866030b9d39bc665237df8328"
+    },
+    {
+      "path": "disc/Smacker/VidPtTutterEnter.smk",
+      "size": 146944,
+      "sha256": "08a415ba717103007938980b595e9f25206a15076c23e4db18be6f251c971be3"
+    },
+    {
+      "path": "disc/Smacker/VidPtTutterReady.smk",
+      "size": 2032192,
+      "sha256": "d4ad092ba4b2e94fb6050b35e005ddc0dce19af135f20e3ac80177b53f227bb4"
+    },
+    {
+      "path": "disc/Smacker/VidPtTutterSilhouette.smk",
+      "size": 179432,
+      "sha256": "3e59ae34e5534f923630b06f0ca1e3c4d6fa586413464c5ac62da01d4eba4dba"
+    },
+    {
+      "path": "disc/Smacker/VidPtTutterTalk.smk",
+      "size": 375260,
+      "sha256": "8781a2b27640fd70c0920ba6fb625f1768de036d60d101bc9948eea0802f82c2"
+    },
+    {
+      "path": "disc/Smacker/VidSbBowlsTutter.smk",
+      "size": 104820,
+      "sha256": "9aba5ae47d5518b9e8a8633a58942608b908657337817155f8350ca699aaed73"
+    },
+    {
+      "path": "disc/Smacker/VidSbCatapultTutter.smk",
+      "size": 43356,
+      "sha256": "7cef1e79ad4cb3a7cc3de231142ac80019a99220d90b8c8d1f149e1c77c984eb"
+    },
+    {
+      "path": "disc/Smacker/VidSbCatapultTutterLaunch.smk",
+      "size": 109116,
+      "sha256": "2736d85e36218a2b039dc3c471b514c43a376cee3ab52f72ad7422d046db6f64"
+    },
+    {
+      "path": "disc/Smacker/VidSbCutSceneTutter.smk",
+      "size": 948996,
+      "sha256": "533035e33c0bcdf27dfb8537bbd1048ed7291218b7d96c1bd5f6e4dee0743ab7"
+    },
+    {
+      "path": "disc/Smacker/VidSbExit.smk",
+      "size": 485540,
+      "sha256": "9bd12abb7c97615264cf6e9889404aac382f3f2ce2ad844e293d99191542faeb"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitFirst.smk",
+      "size": 1064568,
+      "sha256": "1f6373af1c47bb65db56f282d48135733182acfdbb24c9b42789420865feed9b"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitFirstIdle.smk",
+      "size": 382384,
+      "sha256": "ddc416d7fe6b258545eee221ef57d96a265ab63abf759c4f3630ad4b14aa0e29"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitFirstLoop.smk",
+      "size": 87332,
+      "sha256": "0d1c87a6142123d88645f514abedc6c52ff3815173dc990f4ba4d265978c65af"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitIdle.smk",
+      "size": 413116,
+      "sha256": "e0fbc2f9c9945b369c8d7bd39ce0eb1ff4cba8554e6566f592a4c31183563671"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitLoop.smk",
+      "size": 90420,
+      "sha256": "8fbe521ec927af65c25b1e756396066628094add8743b3ec3b79c08575d43eda"
+    },
+    {
+      "path": "disc/Smacker/VidSbExitSketch.smk",
+      "size": 938716,
+      "sha256": "63a895bc189ddfa666c08eb5ad638c9e4bac36010aa86656af77c3252647ed21"
+    },
+    {
+      "path": "disc/Smacker/VidSbLongIntro.smk",
+      "size": 4369396,
+      "sha256": "804b238f8567fa1dcc75cb4f7aa9cdd766079f5b282a77137d0421d46291bf83"
+    },
+    {
+      "path": "disc/Smacker/VidSbShortIntro.smk",
+      "size": 342684,
+      "sha256": "c9d974868621ca575d770eb58a83f6926216363ce8549eb86063ad6dfaf88685"
+    },
+    {
+      "path": "disc/Smacker/VidSbSpoonTutter.smk",
+      "size": 1962824,
+      "sha256": "22afd894036a62bd8796e79301f916444b420265b1a6c2300ff5100c9cdf8857"
+    },
+    {
+      "path": "disc/Smacker/VidSbSundaeFinishAltTutter.smk",
+      "size": 1216124,
+      "sha256": "2897402b2c8320c97f9c2a37e6496ca40eb66787083bc2dad32a6b1dcc74b25b"
+    },
+    {
+      "path": "disc/Smacker/VidWelcomeSong.smk",
+      "size": 9752004,
+      "sha256": "6979072623764b623bd64b652149d20a8cf70d9cb203092722ac0aee93d86af1"
+    },
+    {
+      "path": "disc/WEBSITE.EXE",
+      "size": 39424,
+      "sha256": "06b10333c7ced3c3ce9a6157cad2dce016fa8861a7f88c8a966a1bfb1d7d1f08"
+    },
+    {
+      "path": "disc/WEBSITE.INI",
+      "size": 1927,
+      "sha256": "6aac7dc4890f2795ed6bae27f5b9aeb7412f9334f92d958d9670b721be5a5bea"
+    },
+    {
+      "path": "disc/_INST16.EX_",
+      "size": 280100,
+      "sha256": "7c26b7c256d120460ebc3fcc0a19a9aaad3dd2dd6d055437d069fec5efe5a2e6"
+    },
+    {
+      "path": "disc/_INST32I.EX_",
+      "size": 316937,
+      "sha256": "c026ceea2f2e5d898dbd7a233853026668573391a7df128a03d5cdab8f34e6ba"
+    },
+    {
+      "path": "disc/_ISDEL.EXE",
+      "size": 8192,
+      "sha256": "5d7ae29bc460914b7ee2129b51ef68b3235d17227f185c89f05a4336d60dddab"
+    },
+    {
+      "path": "disc/_SETUP.DLL",
+      "size": 11264,
+      "sha256": "15fa40906b3be8e3901729ca732db02e48ca430135858e195d5aa9444812e1ae"
+    },
+    {
+      "path": "disc/_SYS1.CAB",
+      "size": 386786,
+      "sha256": "426ab66ed755bdf1578070a4d8a4a82a9512835aa73bb82c2a55417f86c67913"
+    },
+    {
+      "path": "disc/_USER1.CAB",
+      "size": 8075,
+      "sha256": "f42abc4cfc25747e4297d93d4d43ae1f5a0a78531084ee6e1b931998023504f1"
+    },
+    {
+      "path": "disc/help/Credits.htm",
+      "size": 5408,
+      "sha256": "cf6e5db24e63b965d3fcf4d5c0c633004049e5e10738be666c7eb38beee517f0"
+    },
+    {
+      "path": "disc/help/Eula.htm",
+      "size": 10535,
+      "sha256": "94861fa359a6965ffb5e8816cb2ce1721ace322ca50264116e81ff6f17034c4d"
+    },
+    {
+      "path": "disc/help/Game.htm",
+      "size": 22367,
+      "sha256": "f678ffbce18e4dbd30dc866053dd71671ba472a850fa57d7254dc280e2dcc47e"
+    },
+    {
+      "path": "disc/help/Help.htm",
+      "size": 3452,
+      "sha256": "c15bf3a130abbe1d9c7feacc0f4d541a0c758875294f2f031111733ec5dbe465"
+    },
+    {
+      "path": "disc/help/IMAGES/BANNER.GIF",
+      "size": 2685,
+      "sha256": "b3926f501208f8c67865cadf56e02e195d8537e1eda18b5b3432cbcbe69e8de6"
+    },
+    {
+      "path": "disc/help/IMAGES/BaChoice.GIF",
+      "size": 53784,
+      "sha256": "b26c2ca2de7b2d40c602fad6b13110a57bb68decf51d411b66ec9f330ac33dfb"
+    },
+    {
+      "path": "disc/help/IMAGES/BaGame.GIF",
+      "size": 50620,
+      "sha256": "3f5b410851935ccffeb1b5a2682797566b9205316e7a32f93e417d5753de362e"
+    },
+    {
+      "path": "disc/help/IMAGES/Back.gif",
+      "size": 771,
+      "sha256": "1fb4852a50bc017930d8137f0972a3830180772fa4236132d87de127811b85ee"
+    },
+    {
+      "path": "disc/help/IMAGES/Back2.gif",
+      "size": 759,
+      "sha256": "c6b75388e68c82fc9d1e2191996845576fa6f1377c9c230887536d270ad4d257"
+    },
+    {
+      "path": "disc/help/IMAGES/BcCraft1.GIF",
+      "size": 25464,
+      "sha256": "219f47ab9f0a6b242dfd028773398ac9a8a77e65d33801d1ed21b47ebb108781"
+    },
+    {
+      "path": "disc/help/IMAGES/BcCraft2.GIF",
+      "size": 26197,
+      "sha256": "cfae22af743c49ff0676ded525ee083955c33eef04a5e4b47c66e51d19af44ba"
+    },
+    {
+      "path": "disc/help/IMAGES/BcGizmo.GIF",
+      "size": 5491,
+      "sha256": "96701bcda97d270044798180404728d3d926f9a6186521c70ab7e1bd86a94cf7"
+    },
+    {
+      "path": "disc/help/IMAGES/BcMode.gif",
+      "size": 43631,
+      "sha256": "0680dde697e23c04e4ed034c30aa723059024644aeb9151b5f6f9e35eed7f433"
+    },
+    {
+      "path": "disc/help/IMAGES/BcPrint.gif",
+      "size": 2972,
+      "sha256": "34b16e9c7f403be15d66fc4ba2747e668b8caef2fc334fa71b16f7178644c374"
+    },
+    {
+      "path": "disc/help/IMAGES/Bear1.GIF",
+      "size": 40225,
+      "sha256": "7a97b4208b1c6ff4995cffa3c1103e27b6b0cc51029a5b6fbc094c67577bbfca"
+    },
+    {
+      "path": "disc/help/IMAGES/BearIcon.GIF",
+      "size": 2894,
+      "sha256": "fb02884dda56aabafd6fa279ff046f4003bc1128efac87ccbddcf1c6f9f33978"
+    },
+    {
+      "path": "disc/help/IMAGES/BluePrint.GIF",
+      "size": 3235,
+      "sha256": "2b42b2cb851a0d5fc1787b89c1ee11198075516c4ca487e8fe14bd0d36304d6d"
+    },
+    {
+      "path": "disc/help/IMAGES/BluePrint2.gif",
+      "size": 2480,
+      "sha256": "974af9b1dd03f19c20d90ca5e919b6bdb24b791ace70fbbebfcb0d23b43b156f"
+    },
+    {
+      "path": "disc/help/IMAGES/BookIcon.gif",
+      "size": 2578,
+      "sha256": "2411e9bc962a59385ed72f34e53531a0fd546f28996787968c076d160fbf4381"
+    },
+    {
+      "path": "disc/help/IMAGES/Bookmark.GIF",
+      "size": 9687,
+      "sha256": "899f0eb179c488ff9ac71932c3fa9461634770edb0f6e3531c371d071734b582"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBAFlip.GIF",
+      "size": 2245,
+      "sha256": "9bf7696cc9c5a61235a06a767ee355b1b378d12c24f8722130376463398f5684"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBAMagnifying.GIF",
+      "size": 2367,
+      "sha256": "ad24356e25a1045c2327eba5d4cfa50602ff32542764cc4cac0c3692c83d2d5e"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBAPrint.GIF",
+      "size": 1921,
+      "sha256": "c3e93fb6ca6e44e32be4525cc2094b41e88b12f74a171d6a0ba4e04acdffc18f"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBARec.GIF",
+      "size": 1644,
+      "sha256": "a6f20e3a27aa36bb2ffed1823c70501267a589d11ae9b1719bbd68e3652dea6c"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBaNarration.GIF",
+      "size": 2280,
+      "sha256": "f0c10e8bc01120f17cd5ceee423961a886df6f074fc67e7c0cd2ddda20f68e86"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBaPlayAgain.GIF",
+      "size": 2288,
+      "sha256": "7756cd6c538e2763815d9bbd6fb0e749d488b4111b39694e6dc307a58d9c077b"
+    },
+    {
+      "path": "disc/help/IMAGES/BtnBaReplay.GIF",
+      "size": 2187,
+      "sha256": "3281d6f61ad33852d518236942a78f42fe0efe850d50e351788ba19b51b92bd6"
+    },
+    {
+      "path": "disc/help/IMAGES/CraftIcon.GIF",
+      "size": 3535,
+      "sha256": "85c89cbf4bc98fc97c050f0d6b7e2cef189731a661677af842011191c3cdef5a"
+    },
+    {
+      "path": "disc/help/IMAGES/CraftIcon2.gif",
+      "size": 2576,
+      "sha256": "d0425d268a7f1add37b7d98683fe218fee6b34afbf6d8af1c79a6db45817135e"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor1.GIF",
+      "size": 1394,
+      "sha256": "dfc33082cea4f73e698e8b1d82727e35ab00520efd1730feb36c1f3f2c652757"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor2.GIF",
+      "size": 428,
+      "sha256": "c4d8c8cc7e845ca7d114c5fc02699df5f9ef983c0da99aeb6512e45c2b83c65e"
+    },
+    {
+      "path": "disc/help/IMAGES/Cursor3.GIF",
+      "size": 636,
+      "sha256": "7f69f1c71d7b123c2c28c1ed951866f56bef3f7ad11f430f3769fbf52ec16421"
+    },
+    {
+      "path": "disc/help/IMAGES/Easel.gif",
+      "size": 48123,
+      "sha256": "d58c3a3ddc80183c67466b46d411f4e2b49482c49f468b4404db6225db978398"
+    },
+    {
+      "path": "disc/help/IMAGES/Exit.GIF",
+      "size": 47093,
+      "sha256": "db1b781a6c3731e0a4db8e83f0b1ccae134e71cb1604575fae923cdfce2c4fd6"
+    },
+    {
+      "path": "disc/help/IMAGES/Group 2.tif",
+      "size": 1490692,
+      "sha256": "30fceefcc20625bc3e65ed52088e4429166e05ee7b58ebdfbaa19031d6262b59"
+    },
+    {
+      "path": "disc/help/IMAGES/Group Painting Pictures.tif",
+      "size": 1812284,
+      "sha256": "61645efed03e45da12793e3a19489e3ed69cdaf0adca5640c3d87845ec9f3f18"
+    },
+    {
+      "path": "disc/help/IMAGES/Group Painting Picturesblk.tif",
+      "size": 1810986,
+      "sha256": "0f544c0acadf2f15808e6b3b31cc22bc2b95a715f8d8eb6f25780349945fb7bb"
+    },
+    {
+      "path": "disc/help/IMAGES/House1.GIF",
+      "size": 44969,
+      "sha256": "c419060159a8f0e4e7c494ff9fd79b0b5058b12c303aca951d04797189052ca5"
+    },
+    {
+      "path": "disc/help/IMAGES/Ojo Singing.tif",
+      "size": 943024,
+      "sha256": "d12ba08184eedc622150b09fbdfc58a8d01311b9c9d1219a234f2949954c82a2"
+    },
+    {
+      "path": "disc/help/IMAGES/Ojo1.GIF",
+      "size": 11093,
+      "sha256": "144dbf8d05d68f48a95b161ba1813cc3835045cdccae5bf7289cae81ff7863a7"
+    },
+    {
+      "path": "disc/help/IMAGES/Ojo1.PCX",
+      "size": 17364,
+      "sha256": "31cfdffcaf5c4c0f8cc55f0ba2f082fe6e8c9904427c3d433c446fab29d2caee"
+    },
+    {
+      "path": "disc/help/IMAGES/OjoIcon.GIF",
+      "size": 1450,
+      "sha256": "3b6ea5a276b7d6963ec8744679eb02d1d8ef81aa89327c65eea85be22fcf585e"
+    },
+    {
+      "path": "disc/help/IMAGES/OjoWelcome.GIF",
+      "size": 66601,
+      "sha256": "0d63ec230793a3520588f75e5a4e4965aa33176a512baee405719ad70e315b00"
+    },
+    {
+      "path": "disc/help/IMAGES/PIPIcon.GIF",
+      "size": 1772,
+      "sha256": "22049d06f862b14dcfb163dd07f70623a4ab03b6ee4ef2c19ffdca5d949e0f00"
+    },
+    {
+      "path": "disc/help/IMAGES/PipPop.GIF",
+      "size": 18613,
+      "sha256": "0bbd7f1647e18761c6dc8bd74a179d9e7af4c9325cb45564882e55619a96a323"
+    },
+    {
+      "path": "disc/help/IMAGES/PipPop1.GIF",
+      "size": 19816,
+      "sha256": "c5758d3d97b178cb24127c96bfaeeaf4d6007a7e22044ab68423f51d103cffd9"
+    },
+    {
+      "path": "disc/help/IMAGES/PpGame.gif",
+      "size": 48980,
+      "sha256": "e043e85442ff96f5fd39650ff756a00b995e922f78c9732139d1a3e5cb4edf6e"
+    },
+    {
+      "path": "disc/help/IMAGES/PpHandStamp.GIF",
+      "size": 5659,
+      "sha256": "b481030d9c3fcc1a55c76a745e95215f5d3e16d408d0eabdc45f4efb75369a26"
+    },
+    {
+      "path": "disc/help/IMAGES/PpPerform.gif",
+      "size": 52077,
+      "sha256": "6083ba359f8a0e67b3d2ef1ac228e17bfad07582dc46860c50f59f7d945270cd"
+    },
+    {
+      "path": "disc/help/IMAGES/PpRuler.GIF",
+      "size": 10669,
+      "sha256": "6a84bb35e9b40d379906face989a7d20d744958d01f375ad896dfff9a5d7440c"
+    },
+    {
+      "path": "disc/help/IMAGES/PtIcon.gif",
+      "size": 2918,
+      "sha256": "9db687c611ff8c30572866d4ef79cdcf05dca7da5b8235523329173672cae610"
+    },
+    {
+      "path": "disc/help/IMAGES/Ptgame.jpg",
+      "size": 48343,
+      "sha256": "c47c5983ea1c96f72b6b76a746cf005060b8e98580c4ba7ebafda8e774f25d23"
+    },
+    {
+      "path": "disc/help/IMAGES/Ptselect.jpg",
+      "size": 45514,
+      "sha256": "2d2abb38d3a23429cb6cafae2245ecbdaef85874465fdde4f11fe41a9bee0ed1"
+    },
+    {
+      "path": "disc/help/IMAGES/PuppetTheatreIcon.GIF",
+      "size": 4119,
+      "sha256": "908254ea8ff0bb4f8f7936073698b51d21d48d9aeed96114557ea5fde235a3ce"
+    },
+    {
+      "path": "disc/help/IMAGES/RapIcon.GIF",
+      "size": 2844,
+      "sha256": "811955394db695ec2dcebcd462d3ccd7ee3dded8ed29f92c1aa6ee01b8a41af5"
+    },
+    {
+      "path": "disc/help/IMAGES/RapIcon2.gif",
+      "size": 2193,
+      "sha256": "c1f7c68f9031d2de60679fbd0eefd9f1b6690f4785c4594206f7d1a8a7be908d"
+    },
+    {
+      "path": "disc/help/IMAGES/SbBell.GIF",
+      "size": 2586,
+      "sha256": "2b701e79fa467f36b140dd43b802c38ebd39eb82a74fe4f554786e147a5a716a"
+    },
+    {
+      "path": "disc/help/IMAGES/SbBowls.GIF",
+      "size": 44439,
+      "sha256": "b75405516fb971ea9dc876ef41c5f50080bdc6ece2ee2cb32dd6fcfc78527c2d"
+    },
+    {
+      "path": "disc/help/IMAGES/SbCatapult.GIF",
+      "size": 11917,
+      "sha256": "4f051ca9ce28155b9aab8d8856731ed7327d8076aa99b2f26f0f37ee10922764"
+    },
+    {
+      "path": "disc/help/IMAGES/SbDecorate.jpg",
+      "size": 49137,
+      "sha256": "6bd47eda90305bd8d1687870e0c6cb9e3d72afd4b18e33e475fe485efd048245"
+    },
+    {
+      "path": "disc/help/IMAGES/SbIcon.gif",
+      "size": 3815,
+      "sha256": "d067a45f9b08e67eeb6b5278fe960946bd55ef16567a5aaa2418216c3e758fb4"
+    },
+    {
+      "path": "disc/help/IMAGES/SbScoops.jpg",
+      "size": 45107,
+      "sha256": "874bfbbb0b5935d30fc6a3306e806897b4176d84f392ba34c36e99098f45f1ee"
+    },
+    {
+      "path": "disc/help/IMAGES/Signin.jpg",
+      "size": 46413,
+      "sha256": "fbb358f8f99327ee9c2fd41d5f12167f030995bbd2bf2df0a9032e60e4267339"
+    },
+    {
+      "path": "disc/help/IMAGES/Sketch.gif",
+      "size": 19708,
+      "sha256": "1d858febd971d4fc5d3d619df9648b6dedc278a8e70947bc952b728113037107"
+    },
+    {
+      "path": "disc/help/IMAGES/SundaeBarIcon.GIF",
+      "size": 5518,
+      "sha256": "42e9e39f4c1b8feb61e1545c90ddebaa956360200110b9c863936ff14e846525"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool1.gif",
+      "size": 1478,
+      "sha256": "deea01f13150b01120aaf4810f80fc19bc573411ec44fc23e5ce58a34bfc9adb"
+    },
+    {
+      "path": "disc/help/IMAGES/Tool4.GIF",
+      "size": 1689,
+      "sha256": "8bbd44d3fd260c3b734ce4c7b97fd3aa53d7ff6ada1d5b30f5ae4b50eb2711b9"
+    },
+    {
+      "path": "disc/help/IMAGES/Treelo1.GIF",
+      "size": 24150,
+      "sha256": "470ebdb032ee8da2a88492c66ba25205b44edef86767ad7d79340542455d9599"
+    },
+    {
+      "path": "disc/help/IMAGES/TreeloIcon.GIF",
+      "size": 2852,
+      "sha256": "0e5a4daca3ab593a348bf16190b068b45916a089cb50d8ca8a8b11a33d66e85f"
+    },
+    {
+      "path": "disc/help/IMAGES/Tutter1.GIF",
+      "size": 10124,
+      "sha256": "f303500ee6b160e3f9e3a957219fed19bc69e1a8c59b859c185cb831d390ee92"
+    },
+    {
+      "path": "disc/help/IMAGES/TutterIcon.GIF",
+      "size": 2255,
+      "sha256": "feb65f1b710f1347833decc8aaeb53758bb837db9a961cd21655f61fd8879990"
+    },
+    {
+      "path": "disc/help/IMAGES/bear2.GIF",
+      "size": 13434,
+      "sha256": "25ad20bdbde25b9562fa67cae13edfd0a8ca95b7385a82356c61ce205f39cf65"
+    },
+    {
+      "path": "disc/help/IMAGES/blocks.GIF",
+      "size": 41168,
+      "sha256": "6c0acffacff34677f2437dd9492a049d96fcb9d39b84fe94212ddd493d6b943d"
+    },
+    {
+      "path": "disc/help/IMAGES/clay.gif",
+      "size": 41637,
+      "sha256": "09c5822df7b87ab78b70490a89f08e55061143684532d33a44ae83ce6aab6a63"
+    },
+    {
+      "path": "disc/help/IMAGES/ojo2.GIF",
+      "size": 20968,
+      "sha256": "3347b053afc6826fcb865a145fc66410acdbb5a4edeba5db38856cd41653d697"
+    },
+    {
+      "path": "disc/help/IMAGES/paint.GIF",
+      "size": 140710,
+      "sha256": "a5999c22f5dcc9c011d8e5c91930f5d85eb6c880d222b474903d13030aa592b6"
+    },
+    {
+      "path": "disc/help/IMAGES/paint2.GIF",
+      "size": 36579,
+      "sha256": "667b840673ae0d8af38fa159c8b6737b7b33255748e2d24ed82e33c905da4b63"
+    },
+    {
+      "path": "disc/help/IMAGES/paw.GIF",
+      "size": 1522,
+      "sha256": "b64a2ec0903358edc3055a41e6059ff2e5693423ae8409ea83d2562eb5e877b1"
+    },
+    {
+      "path": "disc/help/IMAGES/pix.GIF",
+      "size": 799,
+      "sha256": "8a27ab0e666627c2808840c3f4fec01c96783abd9023d8a0351dbb33aa4efa6f"
+    },
+    {
+      "path": "disc/help/IMAGES/refrig.GIF",
+      "size": 35842,
+      "sha256": "1780ce45dc914c270d9de534816a4ff8e0fea44b075fbbbae7baa5270c63308b"
+    },
+    {
+      "path": "disc/help/IMAGES/sketchicon.GIF",
+      "size": 1371,
+      "sha256": "a5b99dc8dbe2803e94fe6c05eac71d5e837455842b0120a045577b14f6337d2c"
+    },
+    {
+      "path": "disc/help/IMAGES/title.gif",
+      "size": 20079,
+      "sha256": "a3b03a0dda0d0914b4293ae473a4250358eeb8ccc3a53e5e527d13d7da7053cc"
+    },
+    {
+      "path": "disc/help/Ojo1.gif",
+      "size": 11093,
+      "sha256": "144dbf8d05d68f48a95b161ba1813cc3835045cdccae5bf7289cae81ff7863a7"
+    },
+    {
+      "path": "disc/help/STYLE.CSS",
+      "size": 507,
+      "sha256": "48698f04ebbdd0bb401389b2f75c6a313e00d2485719280bc1688d3200be65b5"
+    },
+    {
+      "path": "disc/help/Start.htm",
+      "size": 4613,
+      "sha256": "c68d68ef53c711b755193e602bdb2ff7e4616f12af879c571bbc17dccc5a787b"
+    },
+    {
+      "path": "disc/help/Tech.htm",
+      "size": 34602,
+      "sha256": "21c9425e826b4c366e4c88398334ee92d59772f021916ca022d5f8fce4df38b5"
+    },
+    {
+      "path": "disc/help/Text/Credits.txt",
+      "size": 9005,
+      "sha256": "2dc9e12cb5fe19170c7791e9a1193903034a071b06813fd7208b391aa8b05f4d"
+    },
+    {
+      "path": "disc/help/Text/EULA.txt",
+      "size": 9612,
+      "sha256": "e558e26f8e59dc8bfe4b68797e8f92b552b9bccae783a61bffbc7af5efa069aa"
+    },
+    {
+      "path": "disc/help/Text/Game.txt",
+      "size": 17304,
+      "sha256": "9ee8c0f1c5bf5f0831e59253f4649a42606ba2591b3eb8a2177c58c12b563365"
+    },
+    {
+      "path": "disc/help/Text/Start.txt",
+      "size": 2341,
+      "sha256": "42768f2d8ca72281765c3f83e9b83883dad3378822c3bf7e8b7431d60c90976e"
+    },
+    {
+      "path": "disc/help/Text/TECH.txt",
+      "size": 26355,
+      "sha256": "3b321a38918086b3707c44d9063dbf40c5d42ad53d2d3449dd0290305af809f6"
+    },
+    {
+      "path": "disc/help/Text/Visit.txt",
+      "size": 1336,
+      "sha256": "b959762bfc085490455062036475dd62381c3a32f2d093728d0fab07b4011c64"
+    },
+    {
+      "path": "disc/help/Tutter1.gif",
+      "size": 10124,
+      "sha256": "f303500ee6b160e3f9e3a957219fed19bc69e1a8c59b859c185cb831d390ee92"
+    },
+    {
+      "path": "disc/help/Visit.htm",
+      "size": 2403,
+      "sha256": "86233e1b244351fc06ec990e74fd412818b9a76242688de022873ad7e08f7e6d"
+    },
+    {
+      "path": "disc/help/back.GIF",
+      "size": 771,
+      "sha256": "1fb4852a50bc017930d8137f0972a3830180772fa4236132d87de127811b85ee"
+    },
+    {
+      "path": "disc/help/banner.GIF",
+      "size": 2685,
+      "sha256": "b3926f501208f8c67865cadf56e02e195d8537e1eda18b5b3432cbcbe69e8de6"
+    },
+    {
+      "path": "disc/web/KAYOUNG.GIF",
+      "size": 5980,
+      "sha256": "6fb169cc412a075c7a320d8fa053b9fff738feaa588e6790b3d3f8ded0777cf7"
+    },
+    {
+      "path": "disc/web/PURPLEB.GIF",
+      "size": 354,
+      "sha256": "117867abd7d79369b90b9122c68f0c4ecb0849aa812dc23519fb9811ce356e47"
+    },
+    {
+      "path": "disc/web/PZ.GIF",
+      "size": 36139,
+      "sha256": "b78c0e346a0356b5efdad85ea1d5eb6bee0f135e138dc3a9bde570f531314ade"
+    },
+    {
+      "path": "disc/web/Playzone.htm",
+      "size": 1067,
+      "sha256": "afb57ad142ba9008751007f4052bbd6bbd45d9c49efa20828fb9be4f7fece880"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/ATFIO32.DLL",
+      "size": 476540,
+      "sha256": "74d191a22d6d79813d2c9a5ea5b2e33797b199b961fac4c20dae017094a0cfc1"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/ATMSG32.DLL",
+      "size": 32768,
+      "sha256": "5dfaa5e0c29233f82cd38cba1d56ffbc9a27c1c2ba9e943b63385a4483d6234d"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/ATMSS32.DLL",
+      "size": 98304,
+      "sha256": "f88cbcf1745e37d91474d3af2417d09602447eaed3f4a8fa358c05edee9100cb"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/ATRES32.DLL",
+      "size": 405504,
+      "sha256": "1c27fdf1330abfa151e84bdc87ecc5a12c0b3e9dcbdd35dd6e279b7a8274d24b"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/BEAR2.EXE",
+      "size": 61440,
+      "sha256": "d383a58253e9e1d9c256bfac56c8b6ff26b419906b4eb3e0d2e0b63da978196f"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/BEAR2.INI",
+      "size": 3349,
+      "sha256": "47b188c9f6880e3bc210ec7aa795dd6a93a51f9b2f36782fe23a8c3bccedb7bd"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/BEAR2.key",
+      "size": 29,
+      "sha256": "2de3e798c4d34003526fa24bca3462c539a713382a9140fb981c9bcfb0a50b96"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/Bear2.ico",
+      "size": 6254,
+      "sha256": "7c626a6083eb5917f31a4933ad677150746fdc534a9eb3f2c44b5a0dec9c14aa"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/IMAGINE.DLL",
+      "size": 319488,
+      "sha256": "00cb35884b854ba95f82f504e7caac585c85ed8f7568446162043fa970301121"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/IMAGINE.EXE",
+      "size": 524288,
+      "sha256": "e477ca73f4f0ae9f80741f2977b9d6d5e924db243b3984251db36abb21a118c2"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/IMAGINE.INI",
+      "size": 518,
+      "sha256": "b38c4ce77ddac4f1e0ab713ad4fdc9f929e061be9cd98d67db78055d66fdf125"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/KABLIT32.DLL",
+      "size": 110659,
+      "sha256": "d36ca66bae20e20b5a9b7143e47a512392e61f0bcd08fdeb86579e5d4da70fda"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/KAMENU.EXE",
+      "size": 61440,
+      "sha256": "d17261bdf101e8c65237e7a761bf1a6ba02b63af34160f5658e26e645b9e829d"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/KAZLIB32.DLL",
+      "size": 53315,
+      "sha256": "cc059498c38f8965796cc49c9f504fef46818681cf34c2ba00b21e776438a119"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/Kamenu.ini",
+      "size": 2006,
+      "sha256": "61e454136e4edf2fc35bd42fbfa5c97fbf681c0b4d590714604e4a8deca5f1ec"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/LASIGN32.DLL",
+      "size": 188416,
+      "sha256": "bc1fa23f9a594ee60efd328938e6d8e5e7f24812212b5b043684fd09ec22211c"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/MP3DEC.ASI",
+      "size": 126976,
+      "sha256": "c42fa55d138d4f6616b0e962d122ac7d143cf1d41e09df8b4086dac00e814753"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/MSS32.DLL",
+      "size": 352256,
+      "sha256": "14fb663762695a02e06b144c487254b08163185fa009efb32df733882cd570de"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/MSSB16.TSK",
+      "size": 4640,
+      "sha256": "9e610c299313f5a95d31e779b0b846f7006758ae416a27a62fa2e2fb13884b7e"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/MSVCRT.DLL",
+      "size": 266293,
+      "sha256": "2d5670881a6d13a100e37da297f6eeb876f68b63073a28eb5d650625c60f9bf7"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/Resource/IMAGINE2.BAP",
+      "size": 1799,
+      "sha256": "6d9b983bc41cfbea876511cebbfb434a83754aa4d4a11d83a57bbb1d3df73df1"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/Resource/IMAGINE2.RES",
+      "size": 20831229,
+      "sha256": "ad0c892375bd4a67e597002fa2f4f1d190ce7da888097509ae8d0f64f8b2c5bb"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/SH33W32.DLL",
+      "size": 108032,
+      "sha256": "d0033f9b0960f10a91d081d152e3e863d1149c763c3a3347c030436644aa9185"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/SMACKW32.DLL",
+      "size": 129024,
+      "sha256": "843667438d5d155db2050ded46a1fb2b93284e77d5b27a286ebc4fdbc86851de"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/SaveData/temp.txt",
+      "size": 5,
+      "sha256": "d17af5d9b96db1c5a973c0d0d694a9074116c1896e8168f15905030d69c4c405"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/WinButtons.dct",
+      "size": 7642,
+      "sha256": "11004e194f28db36523763f502b5a3461ddb78c1c66a7af51604de8725549b9a"
+    },
+    {
+      "path": "retail/installed/KA/Bear2/XINTRO.DCT",
+      "size": 1808,
+      "sha256": "f25fee125558f19c505ac9828817a2c0ab9436bec76598b089a79c64e50d8a00"
+    },
+    {
+      "path": "retail/installed/KA/KA.ICO",
+      "size": 766,
+      "sha256": "6506364edfc4085437b52ede77c1832fcfc8517a7ea20173fe80c2de34fec12b"
+    },
+    {
+      "path": "retail/installed/windows/KA.INI",
+      "size": 137,
+      "sha256": "c591360392dc24246e407ca6ac609b38a5b73902c539d60509de21391f396da8"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "file": "atlas/IMAGINE/1002.bap",
+  "size": 654,
+  "sha256": "2a2c6f139301f54a92264da423101122840f2bad9ac8d27dd52bbc6c35f7feb4",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPpSong1",
+    "MAXSIZE",
+    "SND",
+    "SndPpVOStory15",
+    "TEMPLATE",
+    "SPRITE",
+    "ICON",
+    "SMACK",
+    "FORMS",
+    "AniPpSong1P1L1",
+    "null",
+    "AniPpSong1P1L2",
+    "AniPpSong1P1L3",
+    "AniPpSong1P1L4",
+    "dStanzaS1P1",
+    "VidPpCountryHouseStanza1",
+    "AniPpSong1P2L1",
+    "AniPpSong1P2L2",
+    "AniPpSong1P2L3",
+    "dStanzaS1P2",
+    "VidPpCountryHouseStanza2",
+    "AniPpSong1P3L1",
+    "AniPpSong1P3L2",
+    "AniPpSong1P3L3",
+    "AniPpSong1P3L4",
+    "dStanzaS1P3",
+    "VidPpCountryHouseStanza3",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 458,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 462,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPpSong1"
+    },
+    {
+      "offset": 470,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 478,
+      "op": "SET",
+      "name": "SND",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "SndPpVOStory15"
+    },
+    {
+      "offset": 486,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "ICON",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 506,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "value": [
+        "AniPpSong1P1L1",
+        "null",
+        "null",
+        "AniPpSong1P1L2",
+        "null",
+        "null",
+        "AniPpSong1P1L3",
+        "null",
+        "null",
+        "AniPpSong1P1L4",
+        "dStanzaS1P1",
+        "VidPpCountryHouseStanza1",
+        "AniPpSong1P2L1",
+        "null",
+        "null",
+        "AniPpSong1P2L2",
+        "null",
+        "null",
+        "AniPpSong1P2L3",
+        "dStanzaS1P2",
+        "VidPpCountryHouseStanza2",
+        "AniPpSong1P3L1",
+        "null",
+        "null",
+        "AniPpSong1P3L2",
+        "null",
+        "null",
+        "AniPpSong1P3L3",
+        "null",
+        "null",
+        "AniPpSong1P3L4",
+        "dStanzaS1P3",
+        "VidPpCountryHouseStanza3"
+      ]
+    },
+    {
+      "offset": 646,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 650,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

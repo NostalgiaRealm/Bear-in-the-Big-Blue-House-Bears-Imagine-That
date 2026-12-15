@@ -1,0 +1,64 @@
+address,length,type,value,referenced_from_functions
+100040ea,12,TerminatedCString,timeGetTime,
+100040f6,10,TerminatedCString,WINMM.dll,
+10004102,8,TerminatedCString,strncmp,
+1000410c,13,TerminatedCString,??3@YAXPAX@Z,
+1000411c,13,TerminatedCString,??2@YAPAXI@Z,
+1000412c,8,TerminatedCString,sprintf,
+10004136,7,TerminatedCString,malloc,
+10004140,5,TerminatedCString,free,
+10004146,11,TerminatedCString,MSVCRT.dll,
+10004154,12,TerminatedCString,__dllonexit,
+10004162,8,TerminatedCString,_onexit,
+1000416c,10,TerminatedCString,_initterm,
+10004178,13,TerminatedCString,_adjust_fdiv,
+100042a8,12,TerminatedCString,AtMsg32.dll,1000419c
+100042b4,16,TerminatedCString,_AtPortAttach@8,10004218
+100042c4,20,TerminatedCString,_AtPortAttachLock@8,1000421c
+100042d8,15,TerminatedCString,_AtPortClose@0,10004220
+100042e7,15,TerminatedCString,_AtPortDebug@4,10004224
+100042f6,16,TerminatedCString,_AtPortDetach@8,10004228
+10004306,20,TerminatedCString,_AtPortDetachLock@8,1000422c
+1000431a,14,TerminatedCString,_AtPortFull@0,10004230
+10004328,20,TerminatedCString,_AtPortInitialize@0,10004234
+1000433c,15,TerminatedCString,_AtPortPost@12,10004238
+1000434b,14,TerminatedCString,_AtPortSend@8,1000423c
+10004359,19,TerminatedCString,_AtPortTimeSlice@0,10004240
+1000436c,20,TerminatedCString,_AtPortTimeSliver@0,10004244
+10004380,15,TerminatedCString,_AtTimeStamp@8,10004248
+1000438f,15,TerminatedCString,_DaNameClear@0,1000424c
+1000439e,14,TerminatedCString,_DaNameDump@0,10004250
+100043ac,19,TerminatedCString,_DaNameDumpStats@0,10004254
+100043bf,15,TerminatedCString,_DaNameForce@8,10004258
+100043ce,13,TerminatedCString,_DaNameGet@4,1000425c
+100043db,19,TerminatedCString,_DaNameGetString@4,10004260
+100043ee,19,TerminatedCString,_DaNameGetUnique@0,10004264
+10004401,13,TerminatedCString,_DaNamePut@4,10004268
+1000440e,11,TerminatedCString,_PSClear@0,1000426c
+10004419,9,TerminatedCString,_PSGet@4,10004270
+10004422,9,TerminatedCString,_PSPut@8,10004274
+10005040,12,string,PORTNAME,10001040
+100465ba,30,TerminatedUnicode,StringFileInfo,
+100465de,18,TerminatedUnicode,040904b0,
+100465f6,18,TerminatedUnicode,Comments,
+10046608,70,TerminatedUnicode,Atlas Messaging and Name Subsystem,
+10046656,24,TerminatedUnicode,CompanyName,
+10046670,56,TerminatedUnicode,"Davidson & Associates, Inc.",
+100466ae,32,TerminatedUnicode,FileDescription,
+100466d0,52,TerminatedUnicode,Atlas Messaging Subsystem,
+1004670a,26,TerminatedUnicode,InternalName,
+10046724,18,TerminatedUnicode,DaMessag,
+1004673e,30,TerminatedUnicode,LegalCopyright,
+1004675c,44,TerminatedUnicode,Copyright © 1994-1997,
+1004678e,24,TerminatedUnicode,ProductName,
+100467a8,68,TerminatedUnicode,"Davidson & Associates, Inc. Atlas",
+100467f2,34,TerminatedUnicode,OriginalFilename,
+10046814,24,TerminatedUnicode,AtMsg32.dll,
+10046832,24,TerminatedUnicode,FileVersion,
+1004684c,10,TerminatedUnicode,5.02,
+1004685e,30,TerminatedUnicode,ProductVersion,
+1004687c,8,TerminatedUnicode,5.0,
+1004688a,24,TerminatedUnicode,VarFileInfo,
+100468aa,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

@@ -1,0 +1,7 @@
+start,end_inclusive,bytes,finding,pointer_candidates
+10003b09,10003b30,40,embedded addresses and switch data,10
+10004164,1000418b,40,embedded addresses and switch data,10
+10004917,1000494e,56,embedded addresses and switch data,14
+10006b36,10006b3f,10,fill,0
+10006b6f,10006b6f,1,fill,0
+10006d4c,10006fff,692,fill,0

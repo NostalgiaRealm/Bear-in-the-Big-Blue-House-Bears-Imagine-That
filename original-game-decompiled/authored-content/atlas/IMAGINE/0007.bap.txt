@@ -1,0 +1,14 @@
+0001a1  BEGIN DATADICT
+0001a5    NAME = dBaBgCastle
+0001ad    MAXSIZE = 10
+0001b5    TEMPLATE = ["SPRITE", "BG", "SPEC_MATTE", "SPEC_SPOT"]
+0001cd    FORMS
+            row[0] {"SPRITE": "AniBaBkgIconCas2", "BG": "AniBaBkgCas2", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[1] {"SPRITE": "AniBaBkgIconCas3", "BG": "AniBaBkgCas3", "SPEC_MATTE": "SptBaCasTableMask", "SPEC_SPOT": "SptBaCasTable"}
+            row[2] {"SPRITE": "AniBaBkgIconCas4", "BG": "AniBaBkgCas4", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[3] {"SPRITE": "AniBaBkgIconCas6", "BG": "AniBaBkgCas6", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[4] {"SPRITE": "AniBaBkgIconCas7", "BG": "AniBaBkgCas7", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[5] {"SPRITE": "AniBaBkgIconCas1", "BG": "AniBaBkgCas1", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[6] {"SPRITE": "AniBaBkgIconCas5", "BG": "AniBaBkgCas5", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+000245  END DATADICT
+000249  EOF

@@ -1,0 +1,307 @@
+{
+  "file": "atlas/IMAGINE/0995.bap",
+  "size": 683,
+  "sha256": "2e115b17da245e031d538e011da760386942116f4b4349bfbf59d21130ee1935",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPpSong2",
+    "MAXSIZE",
+    "SND",
+    "SndPpVOStory12",
+    "TEMPLATE",
+    "SPRITE",
+    "ICON",
+    "SMACK",
+    "FORMS",
+    "AniPpSong2P1L1",
+    "null",
+    "AniPpSong2P1L2",
+    "AniPpSong2P1L3",
+    "AniPpSong2P1L4",
+    "dStanzaS2P1",
+    "VidPpHipHopBoastsStanza1",
+    "AniPpSong2P2L1",
+    "AniPpSong2P2L2",
+    "AniPpSong2P2L3",
+    "AniPpSong2P2L4",
+    "dStanzaS2P2",
+    "VidPpHipHopBoastsStanza2",
+    "AniPpSong2P3L1",
+    "AniPpSong2P3L2",
+    "AniPpSong2P3L3",
+    "AniPpSong2P3L4",
+    "dStanzaS2P3",
+    "VidPpHipHopBoastsStanza3",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 475,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 479,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPpSong2"
+    },
+    {
+      "offset": 487,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 495,
+      "op": "SET",
+      "name": "SND",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "SndPpVOStory12"
+    },
+    {
+      "offset": 503,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "ICON",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 523,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ]
+      ],
+      "value": [
+        "AniPpSong2P1L1",
+        "null",
+        "null",
+        "AniPpSong2P1L2",
+        "null",
+        "null",
+        "AniPpSong2P1L3",
+        "null",
+        "null",
+        "AniPpSong2P1L4",
+        "dStanzaS2P1",
+        "VidPpHipHopBoastsStanza1",
+        "AniPpSong2P2L1",
+        "null",
+        "null",
+        "AniPpSong2P2L2",
+        "null",
+        "null",
+        "AniPpSong2P2L3",
+        "null",
+        "null",
+        "AniPpSong2P2L4",
+        "dStanzaS2P2",
+        "VidPpHipHopBoastsStanza2",
+        "AniPpSong2P3L1",
+        "null",
+        "null",
+        "AniPpSong2P3L2",
+        "null",
+        "null",
+        "AniPpSong2P3L3",
+        "null",
+        "null",
+        "AniPpSong2P3L4",
+        "dStanzaS2P3",
+        "VidPpHipHopBoastsStanza3"
+      ]
+    },
+    {
+      "offset": 675,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 679,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

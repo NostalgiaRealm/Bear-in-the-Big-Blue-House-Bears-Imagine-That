@@ -1,0 +1,275 @@
+{
+  "file": "atlas/IMAGINE/3661.bap",
+  "size": 475,
+  "sha256": "8837bca87c95b2430991ad9f042755e055551b212f446a584700da0b15920217",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcCity",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcCity",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcSaltineBoxVer",
+    "AniBcTissue",
+    "AniBcPaperTowelRollVer",
+    "AniBcFunnelDownUp",
+    "AniBcMilkCarton",
+    "AniBcSpongeEnd",
+    "AniBcPaperPlate",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 283,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 287,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcCity"
+    },
+    {
+      "offset": 295,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 303,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcCity"
+    },
+    {
+      "offset": 311,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 319,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 339,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65534
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          65531
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          65534
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          65531
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "value": [
+        "AniBcSaltineBoxVer",
+        2,
+        1,
+        "AniBcTissue",
+        6,
+        1,
+        "AniBcTissue",
+        65534,
+        1,
+        "AniBcPaperTowelRollVer",
+        65531,
+        1,
+        "AniBcFunnelDownUp",
+        6,
+        5,
+        "AniBcMilkCarton",
+        65534,
+        5,
+        "AniBcSpongeEnd",
+        2,
+        9,
+        "AniBcSpongeEnd",
+        0,
+        9,
+        "AniBcSpongeEnd",
+        4,
+        9,
+        "AniBcPaperPlate",
+        65531,
+        9
+      ]
+    },
+    {
+      "offset": 467,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 471,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

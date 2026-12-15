@@ -1,0 +1,14 @@
+0001d8  BEGIN DATADICT
+0001dc    NAME = dOtterPond
+0001e4    MAXSIZE = 10
+0001ec    ROOM_BG = AniHoOtterPondMS
+0001f4    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00020c    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dKitchen", "CURSOR": "AniCoNavArrowLeft"}
+            row[1] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dKitchen", "CURSOR": "AniCoNavArrowRight"}
+            row[2] {"SPRITE": "SptHoOtterBeehive", "TYPE": 2, "TARGET": "AniHoHoney", "CURSOR": "VidHoOtterPondBeeHive"}
+            row[3] {"SPRITE": "SptHoOtterBridge", "TYPE": 2, "TARGET": "AniHoBalloon", "CURSOR": "VidHoOtterPondBridge"}
+            row[4] {"SPRITE": "SptHoOtterFlower", "TYPE": 2, "TARGET": "AniHoPie", "CURSOR": "VidHoOtterPondBerryBush"}
+            row[5] {"SPRITE": "SptHoOtterPond", "TYPE": 2, "TARGET": "AniHoFish", "CURSOR": "VidHoOtterPondPond"}
+000274  END DATADICT
+000278  EOF

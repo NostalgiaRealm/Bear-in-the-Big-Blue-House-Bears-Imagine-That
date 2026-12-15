@@ -1,0 +1,147 @@
+{
+  "file": "atlas/IMAGINE/0043.bap",
+  "size": 293,
+  "sha256": "e14af955913ba0611d9408683811915b6354d17ba93fa160038492eca5b761b2",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dAdvToolbar",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "CURSOR",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "BtnBaMagnifying",
+    "AniBaMagnifyingCursor",
+    "BtnBaFlip",
+    "AniBaFlipCursor",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 201,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 205,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dAdvToolbar"
+    },
+    {
+      "offset": 213,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 221,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "CURSOR",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 245,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "value": [
+        "BtnBaMagnifying",
+        "AniBaMagnifyingCursor",
+        0,
+        0,
+        "BtnBaFlip",
+        "AniBaFlipCursor",
+        0,
+        0
+      ]
+    },
+    {
+      "offset": 285,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 289,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+00020b  BEGIN DATADICT
+00020f    NAME = dMapSettings
+000217    MAXSIZE = 10
+00021f    BG = AniCoMapBG
+000227    TEMPLATE = ["SPRITE", "LINK"]
+000237    FORMS
+            row[0] {"SPRITE": "AniCoMapLinkToAttic", "LINK": "dAttic"}
+            row[1] {"SPRITE": "AniCoMapLinkToBath", "LINK": "dBathroom"}
+            row[2] {"SPRITE": "AniCoMapLinkToBed", "LINK": "dBedroom"}
+            row[3] {"SPRITE": "AniCoMapLinkToKitchen", "LINK": "dKitchen"}
+            row[4] {"SPRITE": "AniCoMapLinkToLiving", "LINK": "dLivingRoom"}
+            row[5] {"SPRITE": "BtnCoBearAdven", "LINK": "dBedroom2S"}
+            row[6] {"SPRITE": "BtnCoBearCraft", "LINK": "dAttic2S"}
+            row[7] {"SPRITE": "BtnCoPipPopRap", "LINK": "dBathroom2S"}
+            row[8] {"SPRITE": "BtnCoPuppetTheatre", "LINK": "dLivingRoom2S"}
+            row[9] {"SPRITE": "BtnCoSundaeBar", "LINK": "dKitchen2S"}
+            row[10] {"SPRITE": "AniCoMapLinkToDoor", "LINK": "dFrontHall"}
+            row[11] {"SPRITE": "AniCoMapLinkToPond", "LINK": "dOtterPond"}
+00029f  END DATADICT
+0002a3  EOF

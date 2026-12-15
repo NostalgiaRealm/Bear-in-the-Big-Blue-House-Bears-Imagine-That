@@ -1,0 +1,4 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+1000df40,"_exit",18,false,true,1
+10013960,"_abort",31,false,true,2
+1001f1aa,"KERNEL32.DLL::ExitProcess",6,false,false,0

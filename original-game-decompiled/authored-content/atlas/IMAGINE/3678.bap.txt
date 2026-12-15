@@ -1,0 +1,72 @@
+0006b6  BEGIN DATADICT
+0006ba    NAME = dObjectSize
+0006c2    MAXSIZE = 65
+0006ca    TEMPLATE = ["SPRITE", "WIDTH", "OFFSET", "SNDFX"]
+0006e2    FORMS
+            row[0] {"SPRITE": "AniBcBeachBall", "WIDTH": 125, "OFFSET": 0, "SNDFX": "Beach"}
+            row[1] {"SPRITE": "AniBcBowl", "WIDTH": 125, "OFFSET": 11, "SNDFX": "Bowl"}
+            row[2] {"SPRITE": "AniBcCerealBoxEnd", "WIDTH": 45, "OFFSET": 0, "SNDFX": "Cereal"}
+            row[3] {"SPRITE": "AniBcCerealBoxFront", "WIDTH": 85, "OFFSET": 0, "SNDFX": "Cereal"}
+            row[4] {"SPRITE": "AniBcCerealBoxSide", "WIDTH": 125, "OFFSET": 0, "SNDFX": "Cereal"}
+            row[5] {"SPRITE": "AniBcCoffeeCanSide", "WIDTH": 125, "OFFSET": 0, "SNDFX": "Coffee"}
+            row[6] {"SPRITE": "AniBcCoffeeCanUp", "WIDTH": 89, "OFFSET": 5, "SNDFX": "Coffee"}
+            row[7] {"SPRITE": "AniBcCoffeeFilterDownUp", "WIDTH": 85, "OFFSET": 0, "SNDFX": "Filter"}
+            row[8] {"SPRITE": "AniBcCoffeeFilterSideL", "WIDTH": 958, "OFFSET": 0, "SNDFX": "Filter"}
+            row[9] {"SPRITE": "AniBcCoffeeFilterSideR", "WIDTH": 1042, "OFFSET": 0, "SNDFX": "Filter"}
+            row[10] {"SPRITE": "AniBcCoffeeFilterUpDown", "WIDTH": 80, "OFFSET": 4, "SNDFX": "Filter"}
+            row[11] {"SPRITE": "AniBcCottonBall", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Cotton"}
+            row[12] {"SPRITE": "AniBcDeckCardsF", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Cards"}
+            row[13] {"SPRITE": "AniBcDeckCardsS", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Cards"}
+            row[14] {"SPRITE": "AniBcEyeBall", "WIDTH": 25, "OFFSET": 11, "SNDFX": "null"}
+            row[15] {"SPRITE": "AniBcFootBallSide", "WIDTH": 150, "OFFSET": 0, "SNDFX": "Football"}
+            row[16] {"SPRITE": "AniBcFootBallUp", "WIDTH": 84, "OFFSET": 0, "SNDFX": "Football"}
+            row[17] {"SPRITE": "AniBcFunnelDownUp", "WIDTH": 78, "OFFSET": 5, "SNDFX": "Funnel"}
+            row[18] {"SPRITE": "AniBcFunnelSideL", "WIDTH": 960, "OFFSET": 0, "SNDFX": "Funnel"}
+            row[19] {"SPRITE": "AniBcFunnelSideR", "WIDTH": 1040, "OFFSET": 0, "SNDFX": "Funnel"}
+            row[20] {"SPRITE": "AniBcFunnelUpDown", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Funnel"}
+            row[21] {"SPRITE": "AniBcLaundryDetBoxEnd", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Laundry"}
+            row[22] {"SPRITE": "AniBcLaundryDetBoxSide", "WIDTH": 120, "OFFSET": 0, "SNDFX": "Laundry"}
+            row[23] {"SPRITE": "AniBcLaundryDetBoxUp", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Laundry"}
+            row[24] {"SPRITE": "AniBcLTriangleBlockDownL", "WIDTH": 960, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[25] {"SPRITE": "AniBcLTriangleBlockDownR", "WIDTH": 960, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[26] {"SPRITE": "AniBcLTriangleBlockUpL", "WIDTH": 1040, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[27] {"SPRITE": "AniBcLTriangleBlockUpR", "WIDTH": 1040, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[28] {"SPRITE": "AniBcMilkCarton", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Milk"}
+            row[29] {"SPRITE": "AniBcOatBoxSide", "WIDTH": 120, "OFFSET": 0, "SNDFX": "Oatmeal"}
+            row[30] {"SPRITE": "AniBcOatBoxUp", "WIDTH": 80, "OFFSET": 5, "SNDFX": "Oatmeal"}
+            row[31] {"SPRITE": "AniBcPaperCupSideL", "WIDTH": 980, "OFFSET": 19, "SNDFX": "Cup"}
+            row[32] {"SPRITE": "AniBcPaperCupSideR", "WIDTH": 1020, "OFFSET": 19, "SNDFX": "Cup"}
+            row[33] {"SPRITE": "AniBcPaperCupUp", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Cup"}
+            row[34] {"SPRITE": "AniBcPaperPlate", "WIDTH": 80, "OFFSET": 0, "SNDFX": "PaperPlate"}
+            row[35] {"SPRITE": "AniBcPaperPlateDown", "WIDTH": 80, "OFFSET": 7, "SNDFX": "PaperPlate"}
+            row[36] {"SPRITE": "AniBcPaperTowelRollHor", "WIDTH": 160, "OFFSET": 10, "SNDFX": "Towel"}
+            row[37] {"SPRITE": "AniBcPaperTowelRollVer", "WIDTH": 20, "OFFSET": 2, "SNDFX": "Towel"}
+            row[38] {"SPRITE": "AniBcPipeCleanerBal1", "WIDTH": 80, "OFFSET": 0, "SNDFX": "PipeCleaner"}
+            row[39] {"SPRITE": "AniBcPipeCleanerBugAnt", "WIDTH": 1015, "OFFSET": 12, "SNDFX": "PipeCleaner"}
+            row[40] {"SPRITE": "AniBcPipeCleanerBugFoot", "WIDTH": 990, "OFFSET": 40, "SNDFX": "PipeCleaner"}
+            row[41] {"SPRITE": "AniBcPipeCleanerDino", "WIDTH": 1030, "OFFSET": 0, "SNDFX": "PipeCleaner"}
+            row[42] {"SPRITE": "AniBcPipeCleanerDinoTail", "WIDTH": 970, "OFFSET": 40, "SNDFX": "PipeCleaner"}
+            row[43] {"SPRITE": "AniBcPipeCleanerLeft", "WIDTH": 985, "OFFSET": 40, "SNDFX": "PipeCleaner"}
+            row[44] {"SPRITE": "AniBcPipeCleanerPig", "WIDTH": 965, "OFFSET": 40, "SNDFX": "PipeCleaner"}
+            row[45] {"SPRITE": "AniBcPipeCleanerRight", "WIDTH": 1015, "OFFSET": 40, "SNDFX": "PipeCleaner"}
+            row[46] {"SPRITE": "AniBcPipeCleanerSub", "WIDTH": 1010, "OFFSET": 0, "SNDFX": "PipeCleaner"}
+            row[47] {"SPRITE": "AniBcQtip", "WIDTH": 8, "OFFSET": 0, "SNDFX": "null"}
+            row[48] {"SPRITE": "AniBcSaltineBoxHor", "WIDTH": 160, "OFFSET": 0, "SNDFX": "Cracker"}
+            row[49] {"SPRITE": "AniBcSaltineBoxVer", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Cracker"}
+            row[50] {"SPRITE": "AniBcSpongeEnd", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Sponge"}
+            row[51] {"SPRITE": "AniBcSpongeHor", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Sponge"}
+            row[52] {"SPRITE": "AniBcSpoolEnd", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Spool"}
+            row[53] {"SPRITE": "AniBcSpoolHor", "WIDTH": 40, "OFFSET": 0, "SNDFX": "Spool"}
+            row[54] {"SPRITE": "AniBcSpoolVer", "WIDTH": 40, "OFFSET": 3, "SNDFX": "Spool"}
+            row[55] {"SPRITE": "AniBcTeaTin", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Tea"}
+            row[56] {"SPRITE": "AniBcTennisBall", "WIDTH": 40, "OFFSET": 0, "SNDFX": "null"}
+            row[57] {"SPRITE": "AniBcTissue", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Tissue"}
+            row[58] {"SPRITE": "AniBcToiletPaperRoliHor", "WIDTH": 80, "OFFSET": 0, "SNDFX": "Toilet"}
+            row[59] {"SPRITE": "AniBcToiletPaperRollVer", "WIDTH": 20, "OFFSET": 0, "SNDFX": "Toilet"}
+            row[60] {"SPRITE": "AniBcToyWheel", "WIDTH": 80, "OFFSET": 0, "SNDFX": "ToyWheel"}
+            row[61] {"SPRITE": "AniBcTriangleBlockDownL", "WIDTH": 1020, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[62] {"SPRITE": "AniBcTriangleBlockDownR", "WIDTH": 980, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[63] {"SPRITE": "AniBcTriangleBlockUpL", "WIDTH": 980, "OFFSET": 0, "SNDFX": "Wooden"}
+            row[64] {"SPRITE": "AniBcTriangleBlockUpR", "WIDTH": 1020, "OFFSET": 0, "SNDFX": "Wooden"}
+000afa  END DATADICT
+000afe  EOF

@@ -1,0 +1,88 @@
+{
+  "checked": {
+    "scenes": 16,
+    "sprite_bindings": 2808,
+    "FX_bindings": 4836,
+    "dictionary_string_cells": 7250,
+    "native_string_matches": 599,
+    "symbols": 3773
+  },
+  "anomalies": [
+    {
+      "bap": "IMAGINE",
+      "path": "AniBaTreeloAction2/Still",
+      "offset": 169787,
+      "duplicate_properties": [
+        "SEQUENCEREG"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "path": "AniHoFish/Anim",
+      "offset": 322399,
+      "duplicate_properties": [
+        "SEQUENCEREG"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "path": "AniHoHoney/Anim",
+      "offset": 324119,
+      "out_of_range_frames": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "path": "AniHoHoney/Anim",
+      "offset": 324119,
+      "duplicate_properties": [
+        "SEQUENCEREG"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "id": 4406,
+      "path": "Balloon",
+      "offset": 797,
+      "duplicate_properties": [
+        "NAME"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "id": 4407,
+      "path": "BalloonIndex",
+      "offset": 664,
+      "duplicate_properties": [
+        "NAME"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "id": 4408,
+      "path": "bcmdefault",
+      "offset": 147,
+      "duplicate_properties": [
+        "NAME"
+      ]
+    },
+    {
+      "bap": "IMAGINE",
+      "id": 4409,
+      "path": "bcmglobal",
+      "offset": 188,
+      "duplicate_properties": [
+        "NAME"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+0000dc  BEGIN DATADICT
+0000e0    NAME = dSbCharDict
+0000e8    MAXSIZE = 10
+0000f0    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000104    FORMS
+            row[0] {"SPRITE": "AniSbSundaeIcon", "XLOC": 515, "YLOC": 235}
+            row[1] {"SPRITE": "AniSbPIPIcon", "XLOC": 560, "YLOC": 87}
+            row[2] {"SPRITE": "AniSbBearIcon", "XLOC": 517, "YLOC": 144}
+            row[3] {"SPRITE": "AniSbOJOIcon", "XLOC": 473, "YLOC": 95}
+            row[4] {"SPRITE": "AniSbTutterIcon", "XLOC": 460, "YLOC": 192}
+            row[5] {"SPRITE": "AniSbTreeloIcon", "XLOC": 575, "YLOC": 185}
+000154  END DATADICT
+000158  EOF

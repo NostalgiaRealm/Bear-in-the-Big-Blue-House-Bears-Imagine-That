@@ -1,0 +1,105 @@
+{
+  "file": "atlas/IMAGINE/4136.bap",
+  "size": 207,
+  "sha256": "5ee0d226af0e198a1efc18d2fb736b4b0636fe46f3937b49006a5d672d691c5b",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dCatapultSettings",
+    "MAXSIZE",
+    "XLOC",
+    "YLOC",
+    "SHOOTDELAY",
+    "NOTESPEED",
+    "FOLLOWMOUSEDX",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 139,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 143,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dCatapultSettings"
+    },
+    {
+      "offset": 151,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 159,
+      "op": "SET",
+      "name": "XLOC",
+      "name_id": 6,
+      "type": 1,
+      "raw": 236,
+      "value": 236
+    },
+    {
+      "offset": 167,
+      "op": "SET",
+      "name": "YLOC",
+      "name_id": 7,
+      "type": 1,
+      "raw": 47,
+      "value": 47
+    },
+    {
+      "offset": 175,
+      "op": "SET",
+      "name": "SHOOTDELAY",
+      "name_id": 8,
+      "type": 1,
+      "raw": 4000,
+      "value": 4000
+    },
+    {
+      "offset": 183,
+      "op": "SET",
+      "name": "NOTESPEED",
+      "name_id": 9,
+      "type": 1,
+      "raw": 500,
+      "value": 500
+    },
+    {
+      "offset": 191,
+      "op": "SET",
+      "name": "FOLLOWMOUSEDX",
+      "name_id": 10,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 199,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 203,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,1095 @@
+owner,site,instruction,basis,targets
+100010cd,1000110f,CALL dword ptr [0x10019000],IAT,ADVAPI32.DLL!RegOpenKeyExA
+100010cd,10001136,CALL dword ptr [0x10019018],IAT,ADVAPI32.DLL!RegQueryValueExA
+100010cd,1000114a,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+100010cd,1000117d,CALL dword ptr [0x10019408],IAT,OLE32.DLL!CoCreateGuid
+100010cd,1000118c,CALL dword ptr [0x1001940c],IAT,OLE32.DLL!CoTaskMemAlloc
+100010cd,100011a5,CALL dword ptr [0x10019410],IAT,OLE32.DLL!StringFromGUID2
+100010cd,100011cb,CALL dword ptr [0x1001917c],IAT,KERNEL32.DLL!WideCharToMultiByte
+100010cd,100011d8,CALL dword ptr [0x10019414],IAT,OLE32.DLL!CoTaskMemFree
+100010cd,10001213,CALL dword ptr [0x10019008],IAT,ADVAPI32.DLL!RegCreateKeyExA
+100010cd,10001246,CALL dword ptr [0x1001900c],IAT,ADVAPI32.DLL!RegSetValueExA
+100010cd,10001256,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+100010cd,1000125f,CALL dword ptr [0x10019414],IAT,OLE32.DLL!CoTaskMemFree
+100010cd,1000127c,CALL dword ptr [0x1001921c],IAT,KERNEL32.DLL!WritePrivateProfileStringA
+100010cd,10001282,CALL dword ptr [0x10019418],IAT,OLE32.DLL!CoUninitialize
+100012ad,1000143a,CALL dword ptr [EAX + 0xb8],runtime,
+100012ad,100014a3,CALL dword ptr [0x10019258],IAT,SHELL32.DLL!ShellExecuteA
+100012ad,1000152b,CALL dword ptr [EAX + 0x4],runtime,
+100012ad,10001540,CALL dword ptr [EAX + 0x4],runtime,
+100012ad,10001550,CALL dword ptr [EAX + 0x4],runtime,
+100012ad,10001560,CALL dword ptr [EAX + 0x4],runtime,
+100012ad,10001570,CALL dword ptr [EAX + 0x4],runtime,
+100012ad,10001580,CALL dword ptr [EAX + 0x4],runtime,
+10001600,100016a1,CALL dword ptr [0x100193c0],IAT,USER32.DLL!MessageBoxA
+10001600,100016cf,CALL dword ptr [0x100193c0],IAT,USER32.DLL!MessageBoxA
+10001600,10001718,CALL dword ptr [0x10019008],IAT,ADVAPI32.DLL!RegCreateKeyExA
+10001600,1000173d,CALL dword ptr [0x1001900c],IAT,ADVAPI32.DLL!RegSetValueExA
+10001600,10001746,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+10001800,100018ca,CALL dword ptr [EAX + 0x58],runtime,
+10001800,100018db,CALL dword ptr [EAX + 0x4],runtime,
+10001901,10001926,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,1000193a,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,1000194e,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001962,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001976,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,1000198a,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,1000199e,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,100019b2,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,100019c6,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,100019da,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,100019ee,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001a02,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001a16,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001a2a,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001a3e,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001901,10001a60,CALL ESI,local register candidate,KERNEL32.DLL!WritePrivateProfileStringA
+10001a66,10001af8,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+10001a66,10001d73,CALL dword ptr [0x10019008],IAT,ADVAPI32.DLL!RegCreateKeyExA
+10001a66,10001d98,CALL dword ptr [0x1001900c],IAT,ADVAPI32.DLL!RegSetValueExA
+10001a66,10001da1,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+10001db6,10001e28,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+100020f5,10002102,CALL dword ptr [EDX + 0x74],runtime,
+10002185,100021b4,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+100021bf,100021c4,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+100021cb,100021d0,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+1000236f,1000239b,CALL dword ptr [EAX + 0x4],runtime,
+1000242c,10002461,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+1000242c,1000247b,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+1000242c,100024a3,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+1000242c,100024ae,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100024be,100024d7,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100024be,100024e7,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100025b5,100025ca,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+100028a9,100028e0,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+10002bda,10002c13,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+10002bda,10002c5e,CALL EDI,runtime,
+10002bda,10002c7d,CALL EDI,runtime,
+10002bda,10002d47,CALL EDI,runtime,
+10002bda,10002dd9,CALL EDI,runtime,
+10002bda,10002e55,CALL EDI,runtime,
+10002bda,10002e77,CALL EDI,runtime,
+10002bda,10002e94,CALL EDI,runtime,
+10002bda,10002f20,CALL EDI,runtime,
+100032bf,100032e4,CALL dword ptr [0x10019174],IAT,KERNEL32.DLL!GetPrivateProfileStringA
+1000348d,100034bc,CALL dword ptr [0x100193b0],IAT,USER32.DLL!SetWindowPos
+1000367d,1000372f,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+1000367d,10003758,CALL dword ptr [0x10019008],IAT,ADVAPI32.DLL!RegCreateKeyExA
+1000367d,10003776,CALL dword ptr [0x10019010],IAT,ADVAPI32.DLL!RegDeleteKeyA
+1000367d,1000379c,CALL dword ptr [0x1001901c],IAT,ADVAPI32.DLL!RegQueryInfoKeyA
+1000367d,100037cb,CALL dword ptr [0x10019004],IAT,ADVAPI32.DLL!RegEnumKeyExA
+1000367d,100037f0,CALL dword ptr [0x10019000],IAT,ADVAPI32.DLL!RegOpenKeyExA
+1000367d,10003820,CALL ESI,local register candidate,ADVAPI32.DLL!RegQueryValueExA
+1000367d,10003842,CALL ESI,local register candidate,ADVAPI32.DLL!RegQueryValueExA
+1000367d,100038e8,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+1000367d,10003904,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+1000367d,10003920,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+1000367d,1000393c,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+1000367d,100039f3,CALL dword ptr [0x10019174],IAT,KERNEL32.DLL!GetPrivateProfileStringA
+1000367d,10003a33,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+1000367d,10003a5e,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+10003c07,10003c38,CALL dword ptr [EAX],runtime,
+10003c64,10003d19,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003c64,10003d31,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003c64,10003d49,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003c64,10003d61,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003c64,10003d79,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003c64,10003e3e,CALL ESI,local register candidate,KERNEL32.DLL!GetPrivateProfileStringA
+10003e74,10003e74,JMP dword ptr [0x10019040],IAT,EREG3201.DLL!#37
+10003e7a,10003e7a,JMP dword ptr [0x10019048],IAT,EREG3201.DLL!#22
+10003e80,10003e80,JMP dword ptr [0x10019044],IAT,EREG3201.DLL!#1
+10003e86,10003e86,JMP dword ptr [0x10019038],IAT,EREG3201.DLL!#23
+10003e8c,10003e8c,JMP dword ptr [0x1001903c],IAT,EREG3201.DLL!#4
+10003e92,10003ed7,CALL dword ptr [EAX + 0x50],runtime,
+10003e92,10003ee2,CALL dword ptr [EAX + 0x68],runtime,
+10003e92,10003f1a,CALL dword ptr [EDX + 0x68],runtime,
+10003f8a,10003f96,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10003fa3,10003fa5,JMP dword ptr [EAX + 0xc4],runtime,
+10003fab,10003fad,JMP dword ptr [EAX + 0xc8],runtime,
+10004170,10004192,CALL dword ptr [0x100191e8],IAT,KERNEL32.DLL!GetModuleHandleA
+10004170,100041aa,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004170,100041bb,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004170,100041cc,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004170,100041dd,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004170,100041ee,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004170,100041ff,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10004248,1000425b,CALL dword ptr [0x100229d8],runtime,
+10004248,10004281,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+10004248,10004289,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+1000429e,100042b3,CALL dword ptr [0x100229d4],runtime,
+1000429e,100042cb,CALL dword ptr [0x100192c8],IAT,USER32.DLL!IsIconic
+1000429e,100042dc,CALL dword ptr [0x100192cc],IAT,USER32.DLL!GetWindowPlacement
+1000429e,100042eb,CALL dword ptr [0x10019308],IAT,USER32.DLL!GetWindowRect
+10004309,10004320,CALL dword ptr [0x100229e0],runtime,
+10004309,10004347,CALL dword ptr [0x100193f0],IAT,USER32.DLL!SystemParametersInfoA
+10004309,1000435f,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+10004309,10004366,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+10004309,1000438a,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+1000439c,100043a6,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10004503,1000450e,CALL dword ptr [0x10019098],IAT,GDI32.DLL!PtVisible
+10004517,1000451e,CALL dword ptr [0x10019090],IAT,GDI32.DLL!RectVisible
+10004527,1000453a,CALL dword ptr [0x10019094],IAT,GDI32.DLL!TextOutA
+10004543,1000455e,CALL dword ptr [0x100190a0],IAT,GDI32.DLL!ExtTextOutA
+10004568,10004583,CALL dword ptr [0x10019268],IAT,USER32.DLL!TabbedTextOutA
+100045a0,100045b3,CALL dword ptr [0x1001926c],IAT,USER32.DLL!DrawTextA
+100045bc,100045e2,CALL dword ptr [0x10019270],IAT,USER32.DLL!GrayStringA
+100045ec,100045ff,CALL dword ptr [0x1001909c],IAT,GDI32.DLL!Escape
+100046a2,100046be,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+100046ca,100046d6,CALL dword ptr [0x100191c8],IAT,KERNEL32.DLL!DeleteCriticalSection
+100046de,100046e6,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+100046de,100046fd,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10004706,10004722,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10004706,10004768,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+1000477f,10004786,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10004795,100047a6,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10004795,100047b5,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+100049e0,10004a0b,JMP EAX,runtime,
+10004a14,10004a19,JMP EAX,runtime,
+10004a1b,10004a20,JMP EAX,runtime,
+10004b20,10004b9f,CALL dword ptr [EAX + 0x68],runtime,
+10004bd6,10004c40,JMP dword ptr [EBX + 0x18],runtime,
+10004d0a,10004d5e,CALL dword ptr [EBX + ESI*0x4 + 0x8],runtime,
+10004e6d,10004e71,CALL dword ptr [0x100190cc],IAT,KERNEL32.DLL!DeleteFileA
+10004e6d,10004e7b,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000518e,1000519b,CALL dword ptr [0x100190c4],IAT,KERNEL32.DLL!GetLocalTime
+10005602,1000560f,CALL dword ptr [0x100191e0],IAT,KERNEL32.DLL!GetVersion
+10005602,10005666,CALL dword ptr [0x100190c8],IAT,KERNEL32.DLL!GetCommandLineA
+100056db,1000570d,CALL EAX,runtime,
+100056db,10005769,CALL EAX,runtime,
+10005778,100057a2,CALL dword ptr [0x1001fe00],initial pointer,10005848
+1000581b,10005824,CALL EAX,runtime,
+10005868,1000587d,CALL dword ptr [0x1001918c],IAT,KERNEL32.DLL!GetCurrentProcess
+10005868,10005884,CALL dword ptr [0x100190fc],IAT,KERNEL32.DLL!TerminateProcess
+10005868,100058bf,CALL EAX,runtime,
+10005868,10005905,CALL dword ptr [0x100190f8],IAT,KERNEL32.DLL!ExitProcess
+1000591f,10005930,CALL EAX,runtime,
+10005939,10005979,CALL dword ptr [0x100190d4],IAT,KERNEL32.DLL!HeapFree
+10005ada,10005b1f,CALL dword ptr [0x10019100],IAT,KERNEL32.DLL!HeapAlloc
+10005b30,10005b65,JMP dword ptr [EDX*0x4 + 0x10005c78],indexed candidates,10005c88 10005c90 10005c9c 10005cb0
+10005b30,10005b7d,JMP dword ptr [EAX*0x4 + 0x10005b90],runtime,
+10005b30,10005b84,JMP dword ptr [ECX*0x4 + 0x10005c88],runtime,
+10005b30,10005b8c,JMP dword ptr [ECX*0x4 + 0x10005c0c],indexed candidates,10005c6f 10005c5c 10005c54 10005c4c 10005c44 10005c3c 10005c34 10005c2c
+10005b30,10005bc2,JMP dword ptr [EDX*0x4 + 0x10005c78],indexed candidates,10005c88 10005c90 10005c9c 10005cb0
+10005bc9,10005be8,JMP dword ptr [EDX*0x4 + 0x10005c78],indexed candidates,10005c88 10005c90 10005c9c 10005cb0
+10005bf0,10005c02,JMP dword ptr [EDX*0x4 + 0x10005c78],indexed candidates,10005c88 10005c90 10005c9c 10005cb0
+10005bf0,10005c6f,JMP dword ptr [EDX*0x4 + 0x10005c78],indexed candidates,10005c88 10005c90 10005c9c 10005cb0
+10005b30,10005ce7,JMP dword ptr [EDX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005cee,10005cf2,JMP dword ptr [ECX*0x4 + 0x10005dc0],indexed candidates,10005e07
+10005cf9,10005d0d,JMP dword ptr [EAX*0x4 + 0x10005d18],runtime,
+10005cf9,10005d14,JMP dword ptr [ECX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005cf9,10005d3e,JMP dword ptr [EDX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005d45,10005d68,JMP dword ptr [EDX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005d70,10005d9a,JMP dword ptr [EDX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005d70,10005e07,JMP dword ptr [EDX*0x4 + 0x10005e10],indexed candidates,10005e20 10005e28 10005e38 10005e4c
+10005fb0,10005fe5,JMP dword ptr [EDX*0x4 + 0x100060f8],indexed candidates,10006108 10006110 1000611c 10006130
+10005fb0,10005ffd,JMP dword ptr [EAX*0x4 + 0x10006010],runtime,
+10005fb0,10006004,JMP dword ptr [ECX*0x4 + 0x10006108],runtime,
+10005fb0,1000600c,JMP dword ptr [ECX*0x4 + 0x1000608c],indexed candidates,100060ef 100060dc 100060d4 100060cc 100060c4 100060bc 100060b4 100060ac
+10005fb0,10006042,JMP dword ptr [EDX*0x4 + 0x100060f8],indexed candidates,10006108 10006110 1000611c 10006130
+10006049,10006068,JMP dword ptr [EDX*0x4 + 0x100060f8],indexed candidates,10006108 10006110 1000611c 10006130
+10006070,10006082,JMP dword ptr [EDX*0x4 + 0x100060f8],indexed candidates,10006108 10006110 1000611c 10006130
+10006070,100060ef,JMP dword ptr [EDX*0x4 + 0x100060f8],indexed candidates,10006108 10006110 1000611c 10006130
+10005fb0,10006167,JMP dword ptr [EDX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+1000616e,10006172,JMP dword ptr [ECX*0x4 + 0x10006240],indexed candidates,10006287
+10006179,1000618d,JMP dword ptr [EAX*0x4 + 0x10006198],runtime,
+10006179,10006194,JMP dword ptr [ECX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+10006179,100061be,JMP dword ptr [EDX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+100061c5,100061e8,JMP dword ptr [EDX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+100061f0,1000621a,JMP dword ptr [EDX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+100061f0,10006287,JMP dword ptr [EDX*0x4 + 0x10006290],indexed candidates,100062a0 100062a8 100062b8 100062cc
+10006357,10006385,CALL dword ptr [0x100190dc],IAT,KERNEL32.DLL!RaiseException
+100063f7,10006404,CALL dword ptr [0x100190c4],IAT,KERNEL32.DLL!GetLocalTime
+100063f7,1000640e,CALL dword ptr [0x100190e4],IAT,KERNEL32.DLL!GetSystemTime
+100063f7,10006463,CALL dword ptr [0x100190e0],IAT,KERNEL32.DLL!GetTimeZoneInformation
+10006633,1000666c,CALL dword ptr [0x100190e8],IAT,KERNEL32.DLL!HeapSize
+10006678,100066e6,CALL dword ptr [0x100190ec],IAT,KERNEL32.DLL!HeapReAlloc
+100066ef,10006740,CALL dword ptr [0x100190b8],IAT,KERNEL32.DLL!GetCPInfo
+1000689c,100068b6,JMP dword ptr [0x100190bc],IAT,KERNEL32.DLL!GetOEMCP
+1000689c,100068cb,JMP dword ptr [0x100190f0],IAT,KERNEL32.DLL!GetACP
+10006942,10006956,CALL dword ptr [0x100190b8],IAT,KERNEL32.DLL!GetCPInfo
+10006e64,10006f19,CALL dword ptr [0x10019100],IAT,KERNEL32.DLL!HeapAlloc
+10006e64,10006f6c,CALL dword ptr [0x100190ec],IAT,KERNEL32.DLL!HeapReAlloc
+10006f9c,1000700d,CALL ECX,runtime,
+100077c0,100077e5,CALL EAX,runtime,
+1000780c,10007812,CALL dword ptr [0x100191cc],IAT,KERNEL32.DLL!TlsAlloc
+1000780c,1000783a,CALL dword ptr [0x100191b0],IAT,KERNEL32.DLL!TlsSetValue
+1000780c,1000784b,CALL dword ptr [0x10019168],IAT,KERNEL32.DLL!GetCurrentThreadId
+10007860,10007870,CALL dword ptr [0x100191c0],IAT,KERNEL32.DLL!TlsFree
+10007891,10007893,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+10007891,100078a1,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+10007891,100078c5,CALL dword ptr [0x100191b0],IAT,KERNEL32.DLL!TlsSetValue
+10007891,100078d6,CALL dword ptr [0x10019168],IAT,KERNEL32.DLL!GetCurrentThreadId
+10007891,100078ed,CALL dword ptr [0x10019194],IAT,KERNEL32.DLL!SetLastError
+100078f8,10007910,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+100078f8,10007990,CALL dword ptr [0x100191b0],IAT,KERNEL32.DLL!TlsSetValue
+10007998,100079d8,CALL dword ptr [EAX + 0x60],runtime,
+100079f9,10007a32,CALL EAX,runtime,
+10007bc0,10007be8,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10007bef,10007c0b,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10007c12,10007c3a,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10007c41,10007c5d,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10007cc1,10007cfb,CALL dword ptr [0x1001914c],IAT,KERNEL32.DLL!CloseHandle
+10007cc1,10007d05,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+10007ea6,10007eb3,CALL ESI,local register candidate,KERNEL32.DLL!InitializeCriticalSection
+10007ea6,10007ebb,CALL ESI,local register candidate,KERNEL32.DLL!InitializeCriticalSection
+10007ea6,10007ec3,CALL ESI,local register candidate,KERNEL32.DLL!InitializeCriticalSection
+10007ea6,10007ecb,CALL ESI,local register candidate,KERNEL32.DLL!InitializeCriticalSection
+10007ecf,10007f03,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+10007ecf,10007f1e,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+10007ecf,10007f26,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+10007ecf,10007f2e,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+10007ecf,10007f36,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+10007f3b,10007f78,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+10007f3b,10007f93,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10007f9c,10007fa9,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10008068,100080d6,JMP dword ptr [EAX*0x4 + 0x10008789],indexed candidates,10008207 100080dd 100080f8 10008144 1000817b 10008183 100081b8 1000824b
+10008068,10008412,CALL dword ptr [0x100206c8],initial pointer,1000cdea
+10008068,10008433,CALL dword ptr [0x100206d4],initial pointer,1000cdea
+10008068,1000844a,CALL dword ptr [0x100206cc],initial pointer,1000cdea
+100089e2,10008a66,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+100089e2,10008a78,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10008c01,10008c24,CALL EBX,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+10008c01,10008c46,CALL EBX,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+10008cbf,10008cc4,CALL dword ptr [0x100191e8],IAT,KERNEL32.DLL!GetModuleHandleA
+10008cbf,10008cd4,CALL dword ptr [0x100191f8],IAT,KERNEL32.DLL!GetProcAddress
+10008cbf,10008ce0,CALL EAX,runtime,
+1000910e,10009150,CALL dword ptr [0x10019248],IAT,KERNEL32.DLL!LCMapStringW
+1000910e,1000916c,CALL dword ptr [0x100190f4],IAT,KERNEL32.DLL!LCMapStringA
+1000910e,100091b5,CALL dword ptr [0x100190f4],IAT,KERNEL32.DLL!LCMapStringA
+1000910e,100091ed,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+10009222,10009245,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+10009222,1000925b,CALL dword ptr [0x10019248],IAT,KERNEL32.DLL!LCMapStringW
+10009222,1000928e,CALL dword ptr [0x10019248],IAT,KERNEL32.DLL!LCMapStringW
+100092d6,100092f6,CALL dword ptr [0x10019248],IAT,KERNEL32.DLL!LCMapStringW
+100092d6,1000931b,CALL dword ptr [0x1001917c],IAT,KERNEL32.DLL!WideCharToMultiByte
+100094aa,10009508,CALL dword ptr [0x10019108],IAT,KERNEL32.DLL!GetStartupInfoA
+100094aa,100095b3,CALL dword ptr [0x10019104],IAT,KERNEL32.DLL!GetFileType
+100094aa,10009616,CALL dword ptr [0x10019250],IAT,KERNEL32.DLL!GetStdHandle
+100094aa,10009624,CALL dword ptr [0x10019104],IAT,KERNEL32.DLL!GetFileType
+100094aa,1000965b,CALL dword ptr [0x1001924c],IAT,KERNEL32.DLL!SetHandleCount
+10009666,10009689,CALL dword ptr [0x100191c8],IAT,KERNEL32.DLL!DeleteCriticalSection
+10009773,10009796,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+100099c0,100099db,CALL EBP,local register candidate,KERNEL32.DLL!GetEnvironmentStringsW
+100099c0,100099ef,CALL dword ptr [0x10019114],IAT,KERNEL32.DLL!GetEnvironmentStrings
+100099c0,10009a1b,CALL EBP,runtime,
+100099c0,10009a53,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+100099c0,10009a75,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+100099c0,10009a8e,CALL dword ptr [0x10019110],IAT,KERNEL32.DLL!FreeEnvironmentStringsW
+100099c0,10009aa1,CALL dword ptr [0x10019114],IAT,KERNEL32.DLL!GetEnvironmentStrings
+100099c0,10009adf,CALL dword ptr [0x1001910c],IAT,KERNEL32.DLL!FreeEnvironmentStringsA
+10009af2,10009b03,CALL dword ptr [0x10019210],IAT,KERNEL32.DLL!HeapCreate
+10009af2,10009b21,CALL dword ptr [0x1001911c],IAT,KERNEL32.DLL!HeapDestroy
+10009b2e,10009b5c,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+10009b2e,10009b67,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+10009b2e,10009b74,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+10009b2e,10009b92,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+10009b2e,10009b9a,CALL dword ptr [0x1001911c],IAT,KERNEL32.DLL!HeapDestroy
+10009ba3,10009bce,CALL EAX,runtime,
+10009bdc,10009c49,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+10009bdc,10009d1f,CALL dword ptr [0x10019250],IAT,KERNEL32.DLL!GetStdHandle
+10009bdc,10009d26,CALL dword ptr [0x10019188],IAT,KERNEL32.DLL!WriteFile
+10009d2f,10009d3c,CALL dword ptr [0x10019100],IAT,KERNEL32.DLL!HeapAlloc
+10009d98,10009fef,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+10009d98,1000a04a,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+10009d98,1000a05c,CALL dword ptr [0x100190d4],IAT,KERNEL32.DLL!HeapFree
+1000a3cc,1000a3f4,CALL dword ptr [0x100190ec],IAT,KERNEL32.DLL!HeapReAlloc
+1000a3cc,1000a428,CALL dword ptr [0x10019100],IAT,KERNEL32.DLL!HeapAlloc
+1000a3cc,1000a442,CALL dword ptr [0x10019244],IAT,KERNEL32.DLL!VirtualAlloc
+1000a3cc,1000a459,CALL dword ptr [0x100190d4],IAT,KERNEL32.DLL!HeapFree
+1000a47d,1000a4ce,CALL dword ptr [0x10019244],IAT,KERNEL32.DLL!VirtualAlloc
+1000a86e,1000a8c3,CALL dword ptr [0x10019100],IAT,KERNEL32.DLL!HeapAlloc
+1000a904,1000a94b,CALL dword ptr [EDI + ECX*0x4 + 0x4],runtime,
+1000a904,1000a987,CALL dword ptr [EDI + ECX*0x4 + 0x8],runtime,
+1000a9dc,1000a9e9,CALL EAX,runtime,
+1000aca8,1000ace7,CALL dword ptr [0x1001912c],IAT,KERNEL32.DLL!GetStringTypeW
+1000aca8,1000ad01,CALL dword ptr [0x10019128],IAT,KERNEL32.DLL!GetStringTypeA
+1000aca8,1000ad35,CALL dword ptr [0x10019128],IAT,KERNEL32.DLL!GetStringTypeA
+1000aca8,1000ad6d,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+1000ada5,1000adc3,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+1000ada5,1000add5,CALL dword ptr [0x1001912c],IAT,KERNEL32.DLL!GetStringTypeW
+1000adf1,1000ae29,CALL dword ptr [0x100231bc],runtime,
+1000ae37,1000ae3c,CALL dword ptr [0x10019130],IAT,KERNEL32.DLL!SetUnhandledExceptionFilter
+1000ae48,1000ae4e,CALL dword ptr [0x10019130],IAT,KERNEL32.DLL!SetUnhandledExceptionFilter
+1000af45,1000af93,CALL dword ptr [0x100190e0],IAT,KERNEL32.DLL!GetTimeZoneInformation
+1000af45,1000b029,CALL ESI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+1000af45,1000b062,CALL ESI,runtime,
+1000b5c5,1000b5d1,CALL dword ptr [0x10019134],IAT,KERNEL32.DLL!IsBadReadPtr
+1000b5e1,1000b5ed,CALL dword ptr [0x10019124],IAT,KERNEL32.DLL!IsBadWritePtr
+1000b5fd,1000b605,CALL dword ptr [0x10019138],IAT,KERNEL32.DLL!IsBadCodePtr
+1000b62c,1000b679,CALL dword ptr [0x100191c8],IAT,KERNEL32.DLL!DeleteCriticalSection
+1000b6ad,1000b700,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+1000b6ad,1000b715,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+1000b6ad,1000b722,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+1000b7d0,1000b823,CALL dword ptr [0x1001913c],IAT,KERNEL32.DLL!SetStdHandle
+1000b84c,1000b8a2,CALL dword ptr [0x1001913c],IAT,KERNEL32.DLL!SetStdHandle
+1000b90d,1000b94a,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+1000b90d,1000b962,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+1000b96c,1000b987,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+1000b98e,1000b9d5,CALL dword ptr [0x10019120],IAT,KERNEL32.DLL!FlushFileBuffers
+1000b98e,1000b9df,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000ba86,1000bb4d,CALL dword ptr [0x10019188],IAT,KERNEL32.DLL!WriteFile
+1000ba86,1000bb9a,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000ba86,1000bbb2,CALL dword ptr [0x10019188],IAT,KERNEL32.DLL!WriteFile
+1000ba86,1000bbc7,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000bc3a,1000bc46,CALL dword ptr [0x1001923c],IAT,KERNEL32.DLL!InterlockedIncrement
+1000bc3a,1000bc5d,CALL EDI,local register candidate,KERNEL32.DLL!InterlockedDecrement
+1000bc3a,1000bc89,CALL EDI,runtime,
+1000bc93,1000bcdc,CALL dword ptr [0x1001917c],IAT,KERNEL32.DLL!WideCharToMultiByte
+1000bcfc,1000beaf,CALL dword ptr [0x10019204],IAT,KERNEL32.DLL!CreateFileA
+1000bcfc,1000bebb,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000bcfc,1000bed0,CALL dword ptr [0x10019104],IAT,KERNEL32.DLL!GetFileType
+1000bcfc,1000bedb,CALL dword ptr [0x1001914c],IAT,KERNEL32.DLL!CloseHandle
+1000c030,1000c05a,CALL dword ptr [0x10019184],IAT,KERNEL32.DLL!SetFilePointer
+1000c030,1000c067,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000c0e7,1000c125,CALL dword ptr [0x10019144],IAT,KERNEL32.DLL!CompareStringW
+1000c0e7,1000c142,CALL dword ptr [0x10019140],IAT,KERNEL32.DLL!CompareStringA
+1000c0e7,1000c1a0,CALL dword ptr [0x10019140],IAT,KERNEL32.DLL!CompareStringA
+1000c0e7,1000c1f1,CALL dword ptr [0x100190b8],IAT,KERNEL32.DLL!GetCPInfo
+1000c0e7,1000c270,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+1000c2a2,1000c2d1,CALL ESI,local register candidate,KERNEL32.DLL!MultiByteToWideChar
+1000c2a2,1000c2e4,CALL ESI,local register candidate,KERNEL32.DLL!MultiByteToWideChar
+1000c311,1000c330,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+1000c311,1000c348,CALL dword ptr [0x10019144],IAT,KERNEL32.DLL!CompareStringW
+1000c38f,1000c502,CALL dword ptr [0x10019148],IAT,KERNEL32.DLL!SetEnvironmentVariableA
+1000c73b,1000c761,CALL dword ptr [0x1001923c],IAT,KERNEL32.DLL!InterlockedIncrement
+1000c73b,1000c776,CALL EDI,local register candidate,KERNEL32.DLL!InterlockedDecrement
+1000c73b,1000c7a0,CALL EDI,runtime,
+1000cefe,1000cf10,CALL dword ptr [0x100191d8],IAT,KERNEL32.DLL!LoadLibraryA
+1000cefe,1000cf28,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+1000cefe,1000cf39,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+1000cefe,1000cf46,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+1000cefe,1000cf56,CALL EAX,runtime,
+1000cefe,1000cf68,CALL EAX,runtime,
+1000cefe,1000cf79,CALL dword ptr [0x100232b0],runtime,
+1000cf87,1000d0d8,CALL EBX,runtime,
+1000cf87,1000d0e1,CALL EBX,runtime,
+1000d146,1000d223,CALL dword ptr [0x100190d8],IAT,KERNEL32.DLL!SetEndOfFile
+1000d146,1000d241,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000d26b,1000d2e5,CALL dword ptr [0x10019180],IAT,KERNEL32.DLL!ReadFile
+1000d26b,1000d2ef,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000d26b,1000d3b5,CALL dword ptr [0x10019180],IAT,KERNEL32.DLL!ReadFile
+1000d26b,1000d3bf,CALL dword ptr [0x1001920c],IAT,KERNEL32.DLL!GetLastError
+1000d5e5,1000d648,JMP dword ptr [EAX*0x4 + 0x1000da86],indexed candidates,1000d64f 1000d69e 1000d6f5 1000d71f 1000d77a 1000d7f1 1000d827 1000d871 1000d850 1000d8d5 1000d8bf 1000d88b
+1000e14e,1000e14e,JMP dword ptr [0x100190c0],IAT,KERNEL32.DLL!RtlUnwind
+1000e154,1000e154,JMP dword ptr [0x10019400],IAT,WINSPOOL.DRV!ClosePrinter
+1000e15a,1000e15a,JMP dword ptr [0x100193f8],IAT,WINSPOOL.DRV!DocumentPropertiesA
+1000e160,1000e160,JMP dword ptr [0x100193fc],IAT,WINSPOOL.DRV!OpenPrinterA
+1000e1fb,1000e228,CALL dword ptr [0x10019218],IAT,KERNEL32.DLL!lstrcpynA
+1000e308,1000e318,CALL dword ptr [0x100191fc],IAT,KERNEL32.DLL!FileTimeToLocalFileTime
+1000e308,1000e32a,CALL dword ptr [0x100191f4],IAT,KERNEL32.DLL!FileTimeToSystemTime
+1000e85a,1000e877,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+1000e85a,1000e889,CALL dword ptr [EAX + 0x6c],runtime,
+1000e891,1000e8f1,CALL dword ptr [EAX + 0x10],runtime,
+1000e908,1000e92c,CALL dword ptr [EAX + 0x10],runtime,
+1000e908,1000e942,CALL dword ptr [EAX + 0x14],runtime,
+1000e908,1000e949,CALL dword ptr [EDX + 0x88],runtime,
+1000e972,1000e992,CALL EBX,local register candidate,KERNEL32.DLL!GlobalLock
+1000e972,1000e99e,CALL dword ptr [0x1001915c],IAT,KERNEL32.DLL!lstrcmpA
+1000e972,1000e9db,CALL dword ptr [0x10019154],IAT,KERNEL32.DLL!GlobalAlloc
+1000e972,1000e9e8,CALL EBX,local register candidate,KERNEL32.DLL!GlobalLock
+1000ea34,1000ea47,CALL dword ptr [0x10019168],IAT,KERNEL32.DLL!GetCurrentThreadId
+1000ea34,1000ea57,CALL dword ptr [0x10019388],IAT,USER32.DLL!SetWindowsHookExA
+1000ea34,1000ea7f,CALL dword ptr [ESI + 0x14],runtime,
+1000ea93,1000eac3,CALL dword ptr [EAX + 0x58],runtime,
+1000ea93,1000ead4,CALL dword ptr [EAX + 0x4],runtime,
+1000eaf7,1000eb05,CALL dword ptr [EAX + 0x4],runtime,
+1000eb09,1000eb25,CALL dword ptr [0x10019380],IAT,USER32.DLL!PeekMessageA
+1000eb09,1000eb3c,CALL dword ptr [EDX + 0x60],runtime,
+1000eb09,1000eb4d,CALL dword ptr [EAX + 0x5c],runtime,
+1000eb09,1000eb5c,CALL dword ptr [EAX + 0x64],runtime,
+1000eb09,1000eb6f,CALL dword ptr [0x10019380],IAT,USER32.DLL!PeekMessageA
+1000eb09,1000eb7f,CALL dword ptr [EAX + 0x68],runtime,
+1000ebe5,1000ec09,CALL dword ptr [0x1001937c],IAT,USER32.DLL!IsWindowVisible
+1000ebe5,1000ec6c,CALL dword ptr [0x1001937c],IAT,USER32.DLL!IsWindowVisible
+1000ecf0,1000ecfb,CALL dword ptr [EAX + 0x28],runtime,
+1000ecf0,1000ed59,CALL dword ptr [EAX + 0x14],runtime,
+1000ed6b,1000edb9,CALL dword ptr [EAX + 0x90],runtime,
+1000edc8,1000ede2,CALL dword ptr [0x10019378],IAT,USER32.DLL!ValidateRect
+1000eded,1000ee1b,CALL dword ptr [EDX + 0x70],runtime,
+1000eded,1000ee3b,CALL dword ptr [0x10019360],IAT,USER32.DLL!CallNextHookEx
+1000ee45,1000ee6c,CALL ESI,local register candidate,USER32.DLL!GetKeyState
+1000ee45,1000ee75,CALL ESI,local register candidate,USER32.DLL!GetKeyState
+1000ee45,1000ee7e,CALL ESI,local register candidate,USER32.DLL!GetKeyState
+1000ee90,1000ef1a,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1000ee90,1000efb7,CALL dword ptr [EAX + 0x58],runtime,
+1000efda,1000efe8,CALL dword ptr [0x10019358],IAT,USER32.DLL!GetActiveWindow
+1000eff5,1000f002,CALL dword ptr [0x1001934c],IAT,USER32.DLL!GetMessageA
+1000eff5,1000f01a,CALL dword ptr [EAX + 0x58],runtime,
+1000eff5,1000f022,CALL dword ptr [0x10019350],IAT,USER32.DLL!TranslateMessage
+1000eff5,1000f029,CALL dword ptr [0x10019354],IAT,USER32.DLL!DispatchMessageA
+1000f04f,1000f06b,CALL dword ptr [EAX + 0x1c],runtime,
+1000f07a,1000f0c7,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f0da,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f0e5,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f0f5,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f10d,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f12f,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f13a,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f149,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f161,CALL dword ptr [EBP + 0x14],runtime,
+1000f07a,1000f174,CALL dword ptr [EBP + 0x14],runtime,
+1000f181,1000f1aa,CALL dword ptr [EDX + 0x4],runtime,
+1000f181,1000f1c8,CALL dword ptr [EAX + 0x2c],runtime,
+1000f181,1000f24d,CALL dword ptr [EAX + 0x28],runtime,
+1000f29e,1000f2ac,CALL dword ptr [EDX + 0x90],runtime,
+1000f2b3,1000f2c1,CALL dword ptr [EDX + 0x90],runtime,
+1000f2e0,1000f2ee,CALL dword ptr [EAX + 0x20],runtime,
+1000f2e0,1000f30d,CALL dword ptr [EAX + 0x4],runtime,
+1000f348,1000f370,CALL dword ptr [0x10019340],IAT,USER32.DLL!EnableMenuItem
+1000f348,1000f383,CALL dword ptr [0x10019344],IAT,USER32.DLL!GetFocus
+1000f348,1000f391,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+1000f348,1000f3ad,CALL dword ptr [0x10019348],IAT,USER32.DLL!GetNextDlgTabItem
+1000f3d8,1000f3fe,CALL dword ptr [0x1001933c],IAT,USER32.DLL!CheckMenuItem
+1000f3d8,1000f41b,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+1000f3d8,1000f433,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+1000f43a,1000f44e,CALL dword ptr [EAX + 0x4],runtime,
+1000f43a,1000f485,CALL dword ptr [0x10019338],IAT,USER32.DLL!SetMenuItemBitmaps
+1000f490,1000f4ae,CALL dword ptr [0x10019330],IAT,USER32.DLL!GetMenuState
+1000f490,1000f4cb,CALL dword ptr [0x10019334],IAT,USER32.DLL!ModifyMenuA
+1000f501,1000f51e,CALL EAX,runtime,
+1000f535,1000f54a,CALL dword ptr [0x1001923c],IAT,KERNEL32.DLL!InterlockedIncrement
+1000f6f7,1000f70b,CALL dword ptr [0x10019238],IAT,KERNEL32.DLL!InterlockedDecrement
+1000f728,1000f736,CALL dword ptr [0x10019238],IAT,KERNEL32.DLL!InterlockedDecrement
+1000f7c0,1000f7d4,CALL dword ptr [0x10019238],IAT,KERNEL32.DLL!InterlockedDecrement
+1000f7ea,1000f814,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+1000f869,1000f8ac,CALL dword ptr [0x1001923c],IAT,KERNEL32.DLL!InterlockedIncrement
+1000f8b9,1000f8ca,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+1000f97d,1000f98e,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+1000fa0b,1000fa1e,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+1000fa8c,1000fab8,CALL dword ptr [0x1001916c],IAT,KERNEL32.DLL!FindFirstFileA
+1000fa8c,1000faca,CALL dword ptr [0x10019214],IAT,KERNEL32.DLL!FindClose
+1000fbc2,1000fbd9,CALL dword ptr [0x10019304],IAT,USER32.DLL!LoadStringA
+1000fbe9,1000fbfa,CALL dword ptr [EAX + 0x54],runtime,
+1000fc00,1000fc0e,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+1000fc00,1000fc24,CALL dword ptr [EDX + 0x70],runtime,
+1000fc2a,1000fc38,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+1000fc2a,1000fc52,CALL dword ptr [EDX + 0x6c],runtime,
+1000fc58,1000fc6e,CALL dword ptr [0x10019300],IAT,USER32.DLL!GetDlgItemTextA
+1000fc58,1000fc83,CALL dword ptr [EDX + 0x78],runtime,
+1000fc8a,1000fca3,CALL dword ptr [0x100192fc],IAT,USER32.DLL!SendDlgItemMessageA
+1000fc8a,1000fcbb,CALL dword ptr [EDX + 0x7c],runtime,
+1000fcc2,1000fcd4,CALL dword ptr [0x100192f8],IAT,USER32.DLL!SetDlgItemTextA
+1000fcc2,1000fce8,CALL dword ptr [EDX + 0x84],runtime,
+1000fcf1,1000fd0e,CALL dword ptr [EDX + 0x24],runtime,
+1000fcf1,1000fd1a,CALL dword ptr [0x100193e8],IAT,USER32.DLL!IsDialogMessageA
+1000fd24,1000fd30,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1000fd24,1000fd3b,JMP dword ptr [EDX + 0x70],runtime,
+1000fd3e,1000fd4a,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1000fd3e,1000fd55,JMP dword ptr [EDX + 0x74],runtime,
+1000fd58,1000fd82,CALL dword ptr [EDX + 0x7c],runtime,
+1000fd89,1000fd97,CALL dword ptr [0x100193e0],IAT,USER32.DLL!SetWindowTextA
+1000fd89,1000fda7,CALL dword ptr [EDX + 0x80],runtime,
+1000fdb0,1000fdd7,CALL dword ptr [0x100193b0],IAT,USER32.DLL!SetWindowPos
+1000fdb0,1000fdf5,CALL dword ptr [EDX + 0x9c],runtime,
+1000fdff,1000fe0d,CALL dword ptr [0x10019310],IAT,USER32.DLL!ShowWindow
+1000fdff,1000fe1d,CALL dword ptr [EDX + 0xa0],runtime,
+1000fe26,1000fe30,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+1000fe26,1000fe3b,JMP dword ptr [EDX + 0xa4],runtime,
+1000fe41,1000fe4f,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+1000fe41,1000fe5f,CALL dword ptr [EDX + 0xa8],runtime,
+1000fe68,1000fe72,CALL dword ptr [0x10019320],IAT,USER32.DLL!SetFocus
+1000fe68,1000fe83,JMP dword ptr [EDX + 0xac],runtime,
+1000fe89,1000fe99,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+1000fe89,1000febc,CALL dword ptr [EDX + 0x8c],runtime,
+1000fec6,1000fedc,CALL dword ptr [EDX + 0x8c],runtime,
+1000fee5,1000ff0d,CALL dword ptr [EDX + 0xbc],runtime,
+1000ff25,1000ff66,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1000ff25,1000ff85,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+1000ff25,1000ff90,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+1000ff25,1000ffa6,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1000ffbe,1000fff6,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+1000ffbe,10010012,CALL dword ptr [EDX + 0xc],runtime,
+1000ffbe,1001002e,CALL dword ptr [EDX + 0xc],runtime,
+100100bf,100100ed,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+100100bf,100100f5,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+1001010e,10010115,CALL dword ptr [0x10019228],IAT,KERNEL32.DLL!LockResource
+1001015c,100101ba,CALL dword ptr [EAX + 0xb4],runtime,
+1001015c,100101d6,CALL dword ptr [EAX + 0x10],runtime,
+1001015c,10010212,CALL dword ptr [0x100192dc],IAT,USER32.DLL!GetSystemMetrics
+1001015c,1001029c,CALL dword ptr [0x10019150],IAT,KERNEL32.DLL!GlobalLock
+1001015c,100102ce,CALL dword ptr [0x100192e0],IAT,USER32.DLL!CreateDialogIndirectParamA
+10010301,10010311,CALL dword ptr [EAX + 0x14],runtime,
+10010301,1001031e,CALL dword ptr [EAX + 0xb4],runtime,
+10010301,10010331,CALL dword ptr [EAX + 0xa4],runtime,
+10010301,10010345,CALL dword ptr [0x100192e4],IAT,USER32.DLL!DestroyWindow
+10010301,10010356,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+10010301,1001035f,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+100103fe,10010410,CALL dword ptr [0x100192d8],IAT,USER32.DLL!IsWindow
+100103fe,1001041f,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10010440,1001047d,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+10010440,10010485,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+10010440,10010492,CALL dword ptr [0x10019228],IAT,KERNEL32.DLL!LockResource
+10010440,100104c5,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+10010440,100104d3,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10010553,10010561,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10010553,1001056c,CALL dword ptr [0x10019358],IAT,USER32.DLL!GetActiveWindow
+10010553,1001057a,CALL dword ptr [0x10019318],IAT,USER32.DLL!SetActiveWindow
+10010553,10010584,CALL dword ptr [EAX + 0x58],runtime,
+100105a0,100105af,CALL dword ptr [EAX + 0x74],runtime,
+100105a0,100105b9,CALL dword ptr [0x100192d4],IAT,USER32.DLL!EndDialog
+100105c3,100105d5,CALL dword ptr [EDI + 0xc0],runtime,
+100105e7,100105ed,CALL dword ptr [EAX + 0xcc],runtime,
+100105e7,10010615,CALL dword ptr [EDI + 0x1c],runtime,
+100105e7,10010621,CALL dword ptr [EDX + 0x20],runtime,
+100105e7,1001064f,CALL dword ptr [0x10019348],IAT,USER32.DLL!GetNextDlgTabItem
+1001066f,1001069f,CALL dword ptr [EDX + 0xc],runtime,
+1001066f,100106be,CALL dword ptr [EDX + 0xc],runtime,
+1001074e,1001076d,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+1001074e,10010775,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+1001074e,10010781,CALL dword ptr [0x10019228],IAT,KERNEL32.DLL!LockResource
+100107de,1001080b,CALL dword ptr [EDX + 0x98],runtime,
+10010834,10010839,CALL dword ptr [0x100192c4],IAT,USER32.DLL!RegisterWindowMessageA
+100109a7,100109b0,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+100109a7,100109cf,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+100109a7,100109e9,CALL dword ptr [0x100193b0],IAT,USER32.DLL!SetWindowPos
+10010a2a,10010a36,CALL dword ptr [0x10019308],IAT,USER32.DLL!GetWindowRect
+10010a4d,10010a72,CALL dword ptr [0x10019308],IAT,USER32.DLL!GetWindowRect
+10010a4d,10010a8f,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+10010a4d,10010aae,CALL dword ptr [EAX + 0xac],runtime,
+10010ac6,10010b1a,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10010b27,10010b5b,CALL dword ptr [0x10019390],IAT,USER32.DLL!GetLastActivePopup
+10010b27,10010b6d,CALL dword ptr [0x100192b8],IAT,USER32.DLL!GetForegroundWindow
+10010b27,10010b8b,CALL dword ptr [0x100192bc],IAT,USER32.DLL!SetForegroundWindow
+10010b9d,10010bff,CALL dword ptr [EAX + 0x5c],runtime,
+10010b9d,10010c27,CALL dword ptr [EAX + 0x98],runtime,
+10010c47,10010c5a,CALL dword ptr [EDX + 0x6c],runtime,
+10010c90,10010ca2,CALL dword ptr [0x100192b0],IAT,USER32.DLL!GetMessageTime
+10010c90,10010cab,CALL dword ptr [0x100192b4],IAT,USER32.DLL!GetMessagePos
+10010cc5,10010ce4,CALL dword ptr [EDX + 0xa0],runtime,
+10010e3f,10010e5c,CALL dword ptr [0x100192a4],IAT,USER32.DLL!GetPropA
+10010e3f,10010eba,CALL dword ptr [0x100192a8],IAT,USER32.DLL!CallWindowProcA
+10010e3f,10010eea,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+10010e3f,10010ef2,CALL dword ptr [0x100192ac],IAT,USER32.DLL!RemovePropA
+10010e3f,10010ef9,CALL dword ptr [0x100191f0],IAT,KERNEL32.DLL!GlobalFindAtomA
+10010e3f,10010f00,CALL dword ptr [0x10019158],IAT,KERNEL32.DLL!GlobalDeleteAtom
+10010e3f,10010f54,CALL dword ptr [0x100192a8],IAT,USER32.DLL!CallWindowProcA
+10010f62,10010f8a,CALL dword ptr [EDX + 0x6c],runtime,
+1001101a,10011044,CALL dword ptr [0x10019360],IAT,USER32.DLL!CallNextHookEx
+1001101a,1001108b,CALL dword ptr [0x1001929c],IAT,USER32.DLL!GetClassLongA
+1001101a,100110b7,CALL dword ptr [0x100191dc],IAT,KERNEL32.DLL!GlobalGetAtomNameA
+1001101a,100110c6,CALL dword ptr [0x10019160],IAT,KERNEL32.DLL!lstrcmpiA
+1001101a,100110e8,CALL dword ptr [EAX + 0x50],runtime,
+1001101a,100110ef,CALL dword ptr [EAX + 0x80],runtime,
+1001101a,10011139,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1001101a,1001114d,CALL dword ptr [EDI + 0x20],runtime,
+1001101a,1001115a,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+1001101a,1001116d,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+1001101a,10011188,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1001101a,100111a2,CALL EDI,local register candidate,USER32.DLL!GetPropA
+1001101a,100111ad,CALL dword ptr [0x100192a0],IAT,USER32.DLL!SetPropA
+1001101a,100111b5,CALL EDI,local register candidate,USER32.DLL!GetPropA
+1001101a,100111bd,CALL dword ptr [0x100191ec],IAT,KERNEL32.DLL!GlobalAddAtomA
+1001101a,100111da,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+1001101a,100111ec,CALL dword ptr [0x10019360],IAT,USER32.DLL!CallNextHookEx
+1001101a,100111fd,CALL dword ptr [0x100192d0],IAT,USER32.DLL!UnhookWindowsHookEx
+10011210,10011232,CALL dword ptr [0x10019168],IAT,KERNEL32.DLL!GetCurrentThreadId
+10011210,10011242,CALL dword ptr [0x10019388],IAT,USER32.DLL!SetWindowsHookExA
+1001125c,10011281,CALL dword ptr [0x100192d0],IAT,USER32.DLL!UnhookWindowsHookEx
+1001129e,100112fc,CALL dword ptr [EAX + 0x5c],runtime,
+1001129e,10011307,CALL dword ptr [EAX + 0xa4],runtime,
+1001129e,1001133c,CALL dword ptr [0x100192e8],IAT,USER32.DLL!CreateWindowExA
+1001129e,10011351,CALL dword ptr [EAX + 0xa4],runtime,
+100113d0,10011421,CALL dword ptr [EAX + 0x4],runtime,
+1001144c,1001145a,CALL dword ptr [EAX + 0x4],runtime,
+1001146a,100114be,CALL dword ptr [EAX + 0x50],runtime,
+1001146a,100114d1,CALL dword ptr [EAX + 0x4],runtime,
+1001146a,10011523,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1001146a,10011534,CALL EDI,local register candidate,USER32.DLL!GetWindowLongA
+1001146a,10011544,CALL EDI,local register candidate,USER32.DLL!GetWindowLongA
+1001146a,1001154e,CALL dword ptr [EAX + 0x80],runtime,
+1001146a,10011560,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+1001146a,10011571,CALL dword ptr [EAX + 0xa4],runtime,
+1001157d,10011585,JMP dword ptr [EAX + 0x58],runtime,
+1001157d,10011588,JMP dword ptr [EAX + 0xa4],runtime,
+1001158e,100115bb,CALL dword ptr [0x100192e4],IAT,USER32.DLL!DestroyWindow
+1001158e,100115c5,CALL dword ptr [EAX + 0x50],runtime,
+100115db,100115ea,CALL dword ptr [EAX + 0x80],runtime,
+100115db,10011602,CALL dword ptr [0x100192f4],IAT,USER32.DLL!DefWindowProcA
+100115db,10011617,CALL dword ptr [0x100192a8],IAT,USER32.DLL!CallWindowProcA
+10011626,1001163d,CALL EAX,runtime,
+10011645,10011668,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10011645,10011681,CALL dword ptr [0x1001935c],IAT,USER32.DLL!GetKeyState
+10011645,10011692,CALL dword ptr [EAX + 0xdc],runtime,
+1001169c,100116b9,CALL dword ptr [0x100192ec],IAT,USER32.DLL!GetDlgCtrlID
+1001169c,100116ec,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1001170d,1001171a,CALL dword ptr [0x100192f0],IAT,USER32.DLL!GetWindowTextLengthA
+1001170d,10011732,CALL dword ptr [0x100193ec],IAT,USER32.DLL!GetWindowTextA
+1001170d,1001174b,CALL dword ptr [EAX + 0x88],runtime,
+10011755,10011773,CALL dword ptr [EDX + 0xc],runtime,
+10011807,10011811,CALL dword ptr [0x10019290],IAT,USER32.DLL!GetMenuItemCount
+10011807,10011823,CALL dword ptr [0x10019294],IAT,USER32.DLL!GetSubMenu
+10011807,10011847,CALL dword ptr [0x10019298],IAT,USER32.DLL!GetMenuItemID
+10011893,10011894,CALL dword ptr [0x1001928c],IAT,USER32.DLL!GetMenu
+10011893,100118b2,CALL dword ptr [EDX + 0x10],runtime,
+100118e2,10011902,CALL dword ptr [0x10019284],IAT,USER32.DLL!GetClassInfoA
+100118e2,1001190d,CALL dword ptr [0x10019288],IAT,USER32.DLL!RegisterClassA
+100118e2,10011944,CALL ESI,local register candidate,KERNEL32.DLL!lstrcatA
+100118e2,10011952,CALL ESI,local register candidate,KERNEL32.DLL!lstrcatA
+,100119be,CALL dword ptr [EAX + 0x98],runtime,
+100119c9,100119f9,CALL dword ptr [EAX + 0xb0],runtime,
+100119c9,10011a07,CALL dword ptr [EAX + 0xf0],runtime,
+100119c9,10011a1b,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100119c9,10011a3d,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100119c9,10011a4f,CALL dword ptr [0x10019314],IAT,USER32.DLL!GetCapture
+100119c9,10011a5e,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100119c9,10011a72,CALL dword ptr [0x100193d8],IAT,USER32.DLL!WinHelpA
+10011af1,10011b0d,CALL dword ptr [EAX + 0x9c],runtime,
+10011af1,10011b24,CALL dword ptr [EAX + 0xa0],runtime,
+10011b35,10011b5e,CALL dword ptr [EAX + 0x78],runtime,
+10011b35,10011b8b,CALL dword ptr [EDX + 0x7c],runtime,
+10011b35,10011bd4,CALL dword ptr [EAX + 0x28],runtime,
+10011b35,10011ced,CALL dword ptr [0x100191e0],IAT,KERNEL32.DLL!GetVersion
+10011b35,10011d09,JMP dword ptr [EAX*0x4 + 0x10011fe3],indexed candidates,10011d10 10011d1e 10011d26 10011d4b 10011dc1 10011df9 10011e08 10011d26 10011e18 10011fc4 10011e22 10011e3e 10011e47 10011f37 10011e4f 10011e61 10011e61 10011f37 10011e6f 10011e8d 10011e9b 10011ea5 10011eb9 10011ec6 10011ed1 10011ee6 10011ef4 10011efd 10011f0c 10011f0c 10011f57 10011f83 10011fc4 10011f44 10011f51 10011f57 10011f37 10011fcf 10011fcf 10011fcf 10011fcf 10011e18 10011f83 10011ebe 10011d3d 10011f94 10011f37 10011f5e 10011f6f
+10011b35,10011d9f,CALL EBX,runtime,
+10011b35,10011ddf,CALL EBX,runtime,
+10011b35,10011e1b,CALL EBX,runtime,
+10011b35,10011e37,CALL EBX,runtime,
+10011b35,10011e40,CALL EBX,runtime,
+10011b35,10011f3d,CALL EBX,runtime,
+10011b35,10011f53,CALL EBX,runtime,
+10011b35,10011f5a,CALL EBX,runtime,
+10011b35,10011f7f,CALL EBX,runtime,
+10011b35,10011f89,CALL EBX,runtime,
+10011b35,10011faa,CALL EBX,runtime,
+10011b35,10011fca,CALL EBX,runtime,
+100120d1,1001210a,CALL dword ptr [EAX + 0xc],runtime,
+100120d1,1001211f,CALL dword ptr [EAX + 0xc],runtime,
+1001215d,1001216e,CALL dword ptr [0x100192ec],IAT,USER32.DLL!GetDlgCtrlID
+1001215d,100121cd,CALL dword ptr [EAX + 0xc],runtime,
+100121d7,100121eb,CALL EDI,local register candidate,USER32.DLL!GetParent
+100121d7,100121fd,CALL dword ptr [EAX + 0xb0],runtime,
+10012215,10012237,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10012215,10012245,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012215,10012250,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+10012282,10012297,CALL dword ptr [EAX + 0xb0],runtime,
+100122c3,100122eb,CALL dword ptr [0x100193c0],IAT,USER32.DLL!MessageBoxA
+100122f5,10012300,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+100122f5,10012313,CALL EDI,local register candidate,USER32.DLL!GetTopWindow
+100122f5,10012343,CALL EDI,runtime,
+100122f5,1001235e,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+1001236e,1001237c,CALL EDI,local register candidate,USER32.DLL!GetTopWindow
+1001236e,100123b2,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1001236e,100123bf,CALL EDI,runtime,
+1001236e,100123dd,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+100123eb,1001240c,CALL dword ptr [0x100193ac],IAT,USER32.DLL!AdjustWindowRectEx
+10012416,10012431,CALL dword ptr [EDX + 0x90],runtime,
+10012416,10012442,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012458,1001247b,CALL dword ptr [EDX + 0xa8],runtime,
+10012485,100124b2,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012529,10012546,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100126bb,1001270d,CALL EAX,runtime,
+10012738,10012772,CALL EAX,runtime,
+100127d6,100127fa,CALL EDI,local register candidate,USER32.DLL!GetKeyState
+100127d6,10012803,CALL EDI,local register candidate,USER32.DLL!GetKeyState
+100127d6,1001280c,CALL EDI,local register candidate,USER32.DLL!GetKeyState
+100127d6,10012822,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100128ce,100128ee,CALL EDI,local register candidate,USER32.DLL!PeekMessageA
+100128ce,100128f8,CALL dword ptr [0x10019354],IAT,USER32.DLL!DispatchMessageA
+100129a2,100129e0,CALL dword ptr [0x10019054],IAT,GDI32.DLL!GetObjectA
+100129a2,100129ec,CALL dword ptr [0x100190a8],IAT,GDI32.DLL!SetBkColor
+100129a2,100129fc,CALL dword ptr [0x100193c8],IAT,USER32.DLL!GetSysColor
+100129a2,10012a06,CALL dword ptr [0x10019050],IAT,GDI32.DLL!SetTextColor
+10012a1f,10012a6e,CALL dword ptr [EAX + 0x84],runtime,
+10012a83,10012a91,CALL dword ptr [EAX + 0x10],runtime,
+10012ad7,10012b02,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012ad7,10012b0f,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+10012ad7,10012b25,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10012ad7,10012b3e,CALL EBX,local register candidate,USER32.DLL!GetWindowRect
+10012ad7,10012b51,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10012ad7,10012b9e,CALL ESI,local register candidate,USER32.DLL!CopyRect
+10012ad7,10012ba8,CALL ESI,local register candidate,USER32.DLL!CopyRect
+10012ad7,10012bb1,CALL EBX,runtime,
+10012ad7,10012bcd,CALL dword ptr [0x100193d0],IAT,USER32.DLL!CopyRect
+10012ad7,10012bd8,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012ad7,10012beb,CALL ESI,local register candidate,USER32.DLL!GetClientRect
+10012ad7,10012bf2,CALL ESI,local register candidate,USER32.DLL!GetClientRect
+10012ad7,10012bfc,CALL dword ptr [0x100193c4],IAT,USER32.DLL!MapWindowPoints
+10012c8c,10012cab,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+10012c8c,10012cb7,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+10012c8c,10012cc6,CALL dword ptr [0x10019228],IAT,KERNEL32.DLL!LockResource
+10012cdc,10012d73,CALL EDI,runtime,
+10012dde,10012e12,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10012dde,10012e3b,CALL dword ptr [0x10019380],IAT,USER32.DLL!PeekMessageA
+10012dde,10012e57,CALL EBX,local register candidate,USER32.DLL!UpdateWindow
+10012dde,10012e7d,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10012dde,10012e9c,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10012dde,10012eb5,CALL dword ptr [EDX + 0x5c],runtime,
+10012dde,10012edf,CALL EBX,runtime,
+10012dde,10012ee9,CALL dword ptr [EAX + 0x70],runtime,
+10012dde,10012efa,CALL dword ptr [EDX + 0x64],runtime,
+10012dde,10012f12,CALL dword ptr [0x10019380],IAT,USER32.DLL!PeekMessageA
+10012f44,10012f5f,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+10012f6d,10012f8f,CALL EDI,local register candidate,USER32.DLL!LoadIconA
+10012f6d,10012f9e,CALL EDI,local register candidate,USER32.DLL!LoadIconA
+10012fae,10012fb7,CALL dword ptr [0x100191e8],IAT,KERNEL32.DLL!GetModuleHandleA
+10012fae,10012fc0,CALL dword ptr [0x100191d8],IAT,KERNEL32.DLL!LoadLibraryA
+10012fae,10012fd4,CALL dword ptr [0x100191f8],IAT,KERNEL32.DLL!GetProcAddress
+10012fae,10012fef,CALL dword ptr [0x10019024],IAT,COMCTL32.DLL!#17
+10012fae,10012ffd,CALL EAX,runtime,
+10012fae,1001300b,CALL dword ptr [0x10019024],IAT,COMCTL32.DLL!#17
+10012fae,10013017,CALL dword ptr [0x100191d0],IAT,KERNEL32.DLL!FreeLibrary
+100132fe,10013312,CALL dword ptr [EAX + 0x50],runtime,
+100132fe,10013319,CALL dword ptr [EAX + 0x80],runtime,
+100132fe,1001332d,CALL dword ptr [0x100193a8],IAT,USER32.DLL!SetWindowLongA
+10013359,1001339c,CALL EAX,runtime,
+10013577,100135c7,CALL dword ptr [EAX + 0x4],runtime,
+100135dc,100135de,CALL dword ptr [EAX],runtime,
+1001360e,1001362e,CALL dword ptr [ECX + 0xc],runtime,
+10013679,10013687,CALL dword ptr [EAX + 0x4],runtime,
+1001368b,100136a6,CALL dword ptr [EAX + 0xc],runtime,
+100136e0,100136ec,CALL EDI,local register candidate,USER32.DLL!GetSysColor
+100136e0,100136f3,CALL EDI,local register candidate,USER32.DLL!GetSysColor
+100136e0,100136fa,CALL EDI,local register candidate,USER32.DLL!GetSysColor
+100136e0,10013701,CALL EDI,local register candidate,USER32.DLL!GetSysColor
+100136e0,10013708,CALL EDI,local register candidate,USER32.DLL!GetSysColor
+100136e0,10013715,CALL EDI,local register candidate,USER32.DLL!GetSysColorBrush
+100136e0,1001371c,CALL EDI,local register candidate,USER32.DLL!GetSysColorBrush
+10013724,10013731,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+10013724,10013738,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+10013724,10013751,CALL dword ptr [0x10019264],IAT,USER32.DLL!GetDC
+10013724,10013762,CALL EBX,local register candidate,GDI32.DLL!GetDeviceCaps
+10013724,1001376a,CALL EBX,local register candidate,GDI32.DLL!GetDeviceCaps
+10013724,10013772,CALL dword ptr [0x10019260],IAT,USER32.DLL!ReleaseDC
+100137ab,100137bb,CALL dword ptr [0x10019154],IAT,KERNEL32.DLL!GlobalAlloc
+100137ab,100137c9,CALL dword ptr [0x10019150],IAT,KERNEL32.DLL!GlobalLock
+100137ab,100137fd,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+1001380b,10013812,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+1001392d,10013986,CALL dword ptr [0x1001917c],IAT,KERNEL32.DLL!WideCharToMultiByte
+1001399c,100139b8,CALL dword ptr [0x10019150],IAT,KERNEL32.DLL!GlobalLock
+1001399c,10013a0b,CALL dword ptr [0x10019230],IAT,KERNEL32.DLL!MultiByteToWideChar
+1001399c,10013aa2,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+10013ab6,10013ad2,CALL ESI,local register candidate,GDI32.DLL!GetStockObject
+10013ab6,10013ada,CALL ESI,local register candidate,GDI32.DLL!GetStockObject
+10013ab6,10013ae7,CALL dword ptr [0x10019054],IAT,GDI32.DLL!GetObjectA
+10013ab6,10013af6,CALL dword ptr [0x10019264],IAT,USER32.DLL!GetDC
+10013ab6,10013b0d,CALL dword ptr [0x1001908c],IAT,GDI32.DLL!GetDeviceCaps
+10013ab6,10013b19,CALL dword ptr [0x10019198],IAT,KERNEL32.DLL!MulDiv
+10013ab6,10013b24,CALL dword ptr [0x10019260],IAT,USER32.DLL!ReleaseDC
+10013b47,10013b6a,CALL dword ptr [0x100190d0],IAT,KERNEL32.DLL!GetFullPathNameA
+10013b47,10013b79,CALL dword ptr [0x10019218],IAT,KERNEL32.DLL!lstrcpynA
+10013b47,10013bad,CALL dword ptr [0x100190b4],IAT,KERNEL32.DLL!GetVolumeInformationA
+10013b47,10013bbe,CALL dword ptr [0x1001927c],IAT,USER32.DLL!CharUpperA
+10013b47,10013bd4,CALL dword ptr [0x1001916c],IAT,KERNEL32.DLL!FindFirstFileA
+10013b47,10013be0,CALL dword ptr [0x10019214],IAT,KERNEL32.DLL!FindClose
+10013b47,10013bf0,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+10013c17,10013c3e,CALL dword ptr [0x10019218],IAT,KERNEL32.DLL!lstrcpynA
+10013dac,10013dbb,CALL dword ptr [0x10019280],IAT,USER32.DLL!DestroyMenu
+10013dc2,10013dce,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10013dd5,10013de6,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10013dd5,10013e01,CALL dword ptr [0x10019368],IAT,USER32.DLL!GetClassNameA
+10013dd5,10013e10,CALL dword ptr [0x10019160],IAT,KERNEL32.DLL!lstrcmpiA
+10013e1f,10013e2e,CALL dword ptr [0x10019368],IAT,USER32.DLL!GetClassNameA
+10013e1f,10013e3b,CALL dword ptr [0x10019160],IAT,KERNEL32.DLL!lstrcmpiA
+10013e4a,10013e59,CALL dword ptr [0x100193a4],IAT,USER32.DLL!ClientToScreen
+10013e4a,10013e6a,CALL EDI,local register candidate,USER32.DLL!GetWindow
+10013e4a,10013e73,CALL dword ptr [0x100192ec],IAT,USER32.DLL!GetDlgCtrlID
+10013e4a,10013e82,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10013e4a,10013e94,CALL dword ptr [0x10019308],IAT,USER32.DLL!GetWindowRect
+10013e4a,10013ea4,CALL dword ptr [0x10019364],IAT,USER32.DLL!PtInRect
+10013ebf,10013ecc,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+10013ebf,10013ee8,CALL dword ptr [0x100193ec],IAT,USER32.DLL!GetWindowTextA
+10013ebf,10013efc,CALL dword ptr [0x1001915c],IAT,KERNEL32.DLL!lstrcmpA
+10013ebf,10013f0c,CALL dword ptr [0x100193e0],IAT,USER32.DLL!SetWindowTextA
+10013f17,10013f23,CALL dword ptr [0x10019058],IAT,GDI32.DLL!DeleteObject
+10013f30,10013f3a,CALL dword ptr [0x1001919c],IAT,KERNEL32.DLL!GlobalFlags
+10013f30,10013f51,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+10013f30,10013f5c,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+1001406f,10014094,CALL dword ptr [EAX + 0x14],runtime,
+100140a0,100140c4,CALL dword ptr [0x1001905c],IAT,GDI32.DLL!DeleteDC
+100140f4,10014109,CALL EDI,local register candidate,GDI32.DLL!SaveDC
+100140f4,10014116,CALL EDI,local register candidate,GDI32.DLL!SaveDC
+10014125,1001413f,CALL EDI,local register candidate,GDI32.DLL!RestoreDC
+10014125,10014151,CALL EDI,local register candidate,GDI32.DLL!RestoreDC
+10014163,1001416c,CALL dword ptr [0x1001906c],IAT,GDI32.DLL!GetStockObject
+10014163,10014186,CALL EDI,local register candidate,GDI32.DLL!SelectObject
+10014163,10014191,CALL EDI,local register candidate,GDI32.DLL!SelectObject
+1001419f,100141c1,CALL EDI,local register candidate,GDI32.DLL!SelectObject
+1001419f,100141d7,CALL EDI,runtime,
+100141e5,100141ff,CALL EDI,local register candidate,GDI32.DLL!SetBkColor
+100141e5,1001420d,CALL EDI,local register candidate,GDI32.DLL!SetBkColor
+10014214,1001422e,CALL EDI,local register candidate,GDI32.DLL!SetTextColor
+10014214,1001423c,CALL EDI,local register candidate,GDI32.DLL!SetTextColor
+10014243,1001425c,CALL EDI,local register candidate,GDI32.DLL!SetMapMode
+10014243,1001426a,CALL EDI,local register candidate,GDI32.DLL!SetMapMode
+10014271,10014293,CALL EDI,local register candidate,GDI32.DLL!SetViewportOrgEx
+10014271,100142a7,CALL EDI,local register candidate,GDI32.DLL!SetViewportOrgEx
+100142bd,100142df,CALL EDI,local register candidate,GDI32.DLL!OffsetViewportOrgEx
+100142bd,100142f3,CALL EDI,local register candidate,GDI32.DLL!OffsetViewportOrgEx
+10014309,1001432b,CALL EDI,local register candidate,GDI32.DLL!SetViewportExtEx
+10014309,1001433f,CALL EDI,local register candidate,GDI32.DLL!SetViewportExtEx
+10014355,1001437d,CALL EDI,local register candidate,GDI32.DLL!ScaleViewportExtEx
+10014355,10014397,CALL EDI,local register candidate,GDI32.DLL!ScaleViewportExtEx
+100143ad,100143cf,CALL EDI,local register candidate,GDI32.DLL!SetWindowExtEx
+100143ad,100143e3,CALL EDI,local register candidate,GDI32.DLL!SetWindowExtEx
+100143f9,10014421,CALL EDI,local register candidate,GDI32.DLL!ScaleWindowExtEx
+100143f9,1001443b,CALL EDI,local register candidate,GDI32.DLL!ScaleWindowExtEx
+10014451,10014458,CALL dword ptr [0x100190a4],IAT,GDI32.DLL!GetClipBox
+10014461,10014475,CALL EBP,local register candidate,USER32.DLL!ScreenToClient
+10014461,1001447e,CALL EBP,local register candidate,USER32.DLL!ScreenToClient
+1001454e,1001455d,CALL dword ptr [0x10019058],IAT,GDI32.DLL!DeleteObject
+1001457d,100145a2,CALL dword ptr [0x1001939c],IAT,USER32.DLL!SetCursor
+1001457d,100145ca,CALL dword ptr [0x1001939c],IAT,USER32.DLL!SetCursor
+100145dc,100145e8,JMP dword ptr [EAX + 0x20],runtime,
+100145ef,100145ff,CALL dword ptr [EAX + 0x4],runtime,
+10014605,10014611,CALL dword ptr [EAX + 0x1c],runtime,
+10014617,10014629,CALL dword ptr [EAX],runtime,
+10014617,10014633,CALL dword ptr [EAX + 0x8],runtime,
+10014639,10014649,CALL dword ptr [EAX + 0x30],runtime,
+10014653,10014670,CALL dword ptr [EDX + 0x7c],runtime,
+10014653,1001467c,CALL dword ptr [EAX],runtime,
+10014686,10014696,CALL dword ptr [EAX + 0xb0],runtime,
+10014686,100146ad,CALL dword ptr [EAX + 0x64],runtime,
+100146b4,100146ea,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100146b4,10014758,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+100146b4,10014766,CALL dword ptr [0x100193c0],IAT,USER32.DLL!MessageBoxA
+100146b4,10014782,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+1001479b,100147b7,CALL dword ptr [EDX + 0x8c],runtime,
+1001482c,1001485f,CALL EBX,local register candidate,USER32.DLL!GetParent
+1001482c,1001486e,CALL dword ptr [0x10019390],IAT,USER32.DLL!GetLastActivePopup
+1001482c,10014883,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+1001482c,10014896,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+1001482c,100148a8,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+1001482c,100148b6,CALL EBX,runtime,
+1001491a,1001492a,CALL dword ptr [0x10019320],IAT,USER32.DLL!SetFocus
+1001491a,10014942,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+1001494f,10014969,CALL dword ptr [0x100192f0],IAT,USER32.DLL!GetWindowTextLengthA
+1001494f,1001497e,CALL dword ptr [0x100193ec],IAT,USER32.DLL!GetWindowTextA
+100149a1,100149c0,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100149a1,100149e8,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100149f3,10014a25,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100149f3,10014a3b,CALL EDI,local register candidate,USER32.DLL!SendMessageA
+100149f3,10014a5b,CALL EDI,runtime,
+100149f3,10014a61,CALL dword ptr [0x100192c0],IAT,USER32.DLL!GetWindow
+100149f3,10014a70,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10014a84,10014a9e,CALL dword ptr [0x100192f0],IAT,USER32.DLL!GetWindowTextLengthA
+10014a84,10014acb,CALL dword ptr [0x100193ec],IAT,USER32.DLL!GetWindowTextA
+10014a84,10014aea,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10014b03,10014b34,CALL dword ptr [0x100193e4],IAT,USER32.DLL!wsprintfA
+10014b03,10014b99,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10014baf,10014be3,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10014bfb,10014c27,CALL dword ptr [0x1001900c],IAT,ADVAPI32.DLL!RegSetValueExA
+10014bfb,10014c30,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+10014bfb,10014c4c,CALL dword ptr [0x100193e4],IAT,USER32.DLL!wsprintfA
+10014bfb,10014c65,CALL dword ptr [0x1001921c],IAT,KERNEL32.DLL!WritePrivateProfileStringA
+10014caa,10014cf9,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+10014caa,10014d6f,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+10014caa,10014d76,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+10014f1c,10014f47,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+10014f74,10014f92,CALL dword ptr [EDX + 0x14],runtime,
+10015088,100150b1,CALL dword ptr [EDX + 0x10],runtime,
+100150b8,100150d6,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+100150b8,100150e0,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+100150b8,100150e7,CALL dword ptr [0x10019228],IAT,KERNEL32.DLL!LockResource
+100150b8,1001511b,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+1001513f,10015141,CALL dword ptr [EAX + 0xc4],runtime,
+1001514b,1001514d,JMP dword ptr [EAX + 0xc8],runtime,
+10015183,10015196,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+100151fd,10015204,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+100151fd,1001520b,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+100151fd,10015216,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+1001521f,1001524c,CALL EBX,local register candidate,USER32.DLL!GetParent
+1001521f,10015268,JMP dword ptr [EAX*0x4 + 0x1001536c],indexed candidates,100152e7 10015333 100152f3 10015317 10015349 10015363 100152db 100152c7 100152bb 1001526f
+1001521f,10015272,CALL EBX,runtime,
+1001521f,100152a9,CALL dword ptr [EAX + 0xd8],runtime,
+1001521f,100152bf,CALL dword ptr [EAX + 0xdc],runtime,
+1001521f,100152cb,CALL dword ptr [EAX + 0xd0],runtime,
+1001521f,100152df,CALL dword ptr [EAX + 0xd4],runtime,
+1001521f,100152eb,CALL dword ptr [EAX + 0xe0],runtime,
+1001521f,10015307,CALL dword ptr [EAX + 0xe8],runtime,
+1001521f,1001532b,CALL dword ptr [EAX + 0xe4],runtime,
+1001521f,10015337,CALL dword ptr [EAX + 0xec],runtime,
+1001521f,10015358,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015413,10015416,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+10015467,10015488,CALL EDI,local register candidate,USER32.DLL!GetDlgItem
+10015467,10015499,CALL EBP,local register candidate,USER32.DLL!GetWindowLongA
+10015467,100154a3,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+10015467,100154bc,CALL EDI,local register candidate,USER32.DLL!GetDlgItem
+10015467,100154c5,CALL EBP,local register candidate,USER32.DLL!GetWindowLongA
+10015467,100154d2,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+10015467,100154fa,CALL dword ptr [0x10019344],IAT,USER32.DLL!GetFocus
+10015467,10015501,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+10015467,1001550f,CALL dword ptr [0x10019320],IAT,USER32.DLL!SetFocus
+10015467,1001552d,CALL dword ptr [EAX + 0xa0],runtime,
+1001565c,10015679,CALL dword ptr [0x1001931c],IAT,USER32.DLL!GetAsyncKeyState
+1001565c,100156a1,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100156bd,100156f5,CALL dword ptr [0x1001938c],IAT,USER32.DLL!GetParent
+100156bd,10015711,CALL dword ptr [EDX + 0xc],runtime,
+100156bd,1001572d,CALL dword ptr [EDX + 0xc],runtime,
+10015742,10015756,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015773,1001578d,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015795,100157b1,CALL dword ptr [EAX + 0xbc],runtime,
+10015795,10015803,CALL dword ptr [0x10019394],IAT,USER32.DLL!IsWindowEnabled
+10015795,1001580f,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10015795,1001581d,CALL dword ptr [0x10019314],IAT,USER32.DLL!GetCapture
+10015795,1001582c,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015795,10015848,CALL dword ptr [0x1001902c],IAT,COMCTL32.DLL!PropertySheetA
+10015795,1001586f,CALL dword ptr [EAX + 0x70],runtime,
+10015795,100158b1,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10015795,100158bb,CALL dword ptr [0x10019358],IAT,USER32.DLL!GetActiveWindow
+10015795,100158c7,CALL dword ptr [0x10019318],IAT,USER32.DLL!SetActiveWindow
+10015795,100158d1,CALL dword ptr [EAX + 0x58],runtime,
+10015795,100158f1,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10015976,10015991,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015998,100159b8,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+100159bf,100159e3,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015a37,10015ac1,CALL dword ptr [0x10019028],IAT,COMCTL32.DLL!CreatePropertySheetPageA
+10015a37,10015add,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015a37,10015ae8,CALL dword ptr [0x10019030],IAT,COMCTL32.DLL!DestroyPropertySheetPage
+10015af9,10015b12,CALL dword ptr [EAX + 0x58],runtime,
+10015af9,10015b23,CALL dword ptr [0x100193bc],IAT,USER32.DLL!PostMessageA
+10015b2d,10015b3f,JMP dword ptr [EAX + 0x58],runtime,
+10015b47,10015b6f,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015b7f,10015b9b,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+10015b7f,10015bd4,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+10015b7f,10015be2,CALL EDI,local register candidate,USER32.DLL!GetWindowRect
+10015b7f,10015c06,CALL dword ptr [0x1001930c],IAT,USER32.DLL!MapDialogRect
+10015b7f,10015c33,CALL dword ptr [0x100193b0],IAT,USER32.DLL!SetWindowPos
+10015b7f,10015c48,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+10015b7f,10015c5a,CALL EDI,local register candidate,USER32.DLL!GetWindowRect
+10015b7f,10015c79,CALL dword ptr [0x100193b0],IAT,USER32.DLL!SetWindowPos
+10015b7f,10015c93,CALL EDI,local register candidate,USER32.DLL!GetWindowRect
+10015b7f,10015cda,CALL EDI,local register candidate,USER32.DLL!GetWindowRect
+10015b7f,10015ce1,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+10015b7f,10015cec,CALL EDI,local register candidate,USER32.DLL!GetWindowRect
+10015b7f,10015d12,CALL dword ptr [0x10019324],IAT,USER32.DLL!GetDlgItem
+10015b7f,10015d21,CALL dword ptr [0x10019310],IAT,USER32.DLL!ShowWindow
+10015b7f,10015d2b,CALL dword ptr [0x100193b8],IAT,USER32.DLL!EnableWindow
+10015d76,10015d78,CALL dword ptr [EAX + 0xc0],runtime,
+10015d81,10015dba,CALL dword ptr [0x100193b4],IAT,USER32.DLL!SendMessageA
+10015d81,10015dc9,CALL dword ptr [0x10019398],IAT,USER32.DLL!GetWindowLongA
+10015f01,10015f35,CALL dword ptr [EAX + 0xc0],runtime,
+10015f01,10015f4b,CALL dword ptr [EAX + 0xcc],runtime,
+10015f01,10015f66,CALL dword ptr [EAX + 0xc8],runtime,
+10015f01,10015f73,CALL dword ptr [EAX + 0xc4],runtime,
+10015f01,10015f80,CALL dword ptr [EAX + 0xbc],runtime,
+10015f01,10015f8d,CALL dword ptr [EAX + 0xb8],runtime,
+10015f9a,10015fb2,CALL ESI,local register candidate,USER32.DLL!SendMessageA
+10015f9a,10015fcb,CALL ESI,local register candidate,USER32.DLL!SendMessageA
+1001601a,1001606d,CALL dword ptr [0x10019164],IAT,KERNEL32.DLL!GetCurrentThread
+1001601a,10016076,CALL dword ptr [0x10019168],IAT,KERNEL32.DLL!GetCurrentThreadId
+10016120,10016150,CALL dword ptr [EAX + 0xc],runtime,
+10016164,1001618f,CALL dword ptr [EAX + 0x4],runtime,
+10016164,100161a0,CALL dword ptr [EAX + 0x14],runtime,
+10016164,100161bb,CALL dword ptr [EAX + 0x4],runtime,
+10016164,100161d2,CALL dword ptr [EAX + 0x4],runtime,
+10016164,1001620f,CALL EDI,local register candidate,KERNEL32.DLL!GlobalDeleteAtom
+10016164,1001621e,CALL EDI,local register candidate,KERNEL32.DLL!GlobalDeleteAtom
+10016164,1001622f,CALL dword ptr [EAX + 0x4],runtime,
+1001629a,100162a9,CALL dword ptr [EAX + 0x10],runtime,
+100162ca,100162f9,CALL EAX,runtime,
+100163b6,100163d2,CALL dword ptr [0x10019384],IAT,USER32.DLL!GetCursorPos
+10016482,1001648e,CALL dword ptr [0x10019328],IAT,USER32.DLL!GetMenuCheckMarkDimensions
+10016482,1001653d,CALL dword ptr [0x100190ac],IAT,GDI32.DLL!CreateBitmap
+10016482,10016555,CALL dword ptr [0x1001932c],IAT,USER32.DLL!LoadBitmapA
+100165a6,100165d4,CALL dword ptr [EAX + 0x58],runtime,
+100165a6,100165e1,CALL dword ptr [EAX + 0x4],runtime,
+100165a6,100165f2,CALL EDI,local register candidate,USER32.DLL!UnhookWindowsHookEx
+100165a6,100165fc,CALL EDI,local register candidate,USER32.DLL!UnhookWindowsHookEx
+100166c9,100166f6,CALL dword ptr [EAX],runtime,
+100166c9,10016711,CALL dword ptr [EAX + 0xc],runtime,
+100166c9,1001671e,CALL dword ptr [EAX + 0x4],runtime,
+10016778,100167a1,CALL dword ptr [EAX],runtime,
+10016778,100167ad,CALL dword ptr [EAX],runtime,
+10016778,100167b9,CALL dword ptr [EAX],runtime,
+10016778,100167c5,CALL dword ptr [EAX],runtime,
+10016778,100167d1,CALL dword ptr [EAX],runtime,
+10016778,100167fb,CALL dword ptr [EAX + 0x4],runtime,
+10016778,10016808,CALL dword ptr [EAX + 0x4],runtime,
+10016778,10016815,CALL dword ptr [EAX + 0x4],runtime,
+10016884,1001688b,CALL dword ptr [0x10019238],IAT,KERNEL32.DLL!InterlockedDecrement
+10016884,1001689f,CALL dword ptr [ECX + 0x8],runtime,
+10016884,100168b0,CALL dword ptr [ECX + 0x8],runtime,
+10016a80,10016a87,CALL dword ptr [0x100191d4],IAT,KERNEL32.DLL!LocalAlloc
+10016a9e,10016aa9,CALL dword ptr [0x10019208],IAT,KERNEL32.DLL!LocalFree
+10016ab2,10016ad4,CALL dword ptr [0x100191cc],IAT,KERNEL32.DLL!TlsAlloc
+10016ab2,10016aea,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+10016af4,10016b00,CALL dword ptr [0x100191c0],IAT,KERNEL32.DLL!TlsFree
+10016af4,10016b28,CALL dword ptr [0x100191b8],IAT,KERNEL32.DLL!GlobalHandle
+10016af4,10016b31,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+10016af4,10016b38,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+10016af4,10016b42,CALL dword ptr [0x100191c8],IAT,KERNEL32.DLL!DeleteCriticalSection
+10016b4b,10016b5a,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016b4b,10016baf,CALL dword ptr [0x10019154],IAT,KERNEL32.DLL!GlobalAlloc
+10016b4b,10016bb8,CALL dword ptr [0x100191b8],IAT,KERNEL32.DLL!GlobalHandle
+10016b4b,10016bc1,CALL dword ptr [0x10019200],IAT,KERNEL32.DLL!GlobalUnlock
+10016b4b,10016bd3,CALL dword ptr [0x100191ac],IAT,KERNEL32.DLL!GlobalReAlloc
+10016b4b,10016bea,CALL dword ptr [0x100191b8],IAT,KERNEL32.DLL!GlobalHandle
+10016b4b,10016bf1,CALL EBX,local register candidate,KERNEL32.DLL!GlobalLock
+10016b4b,10016bf7,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016b4b,10016c06,CALL EBX,local register candidate,KERNEL32.DLL!GlobalLock
+10016b4b,10016c4f,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016c5d,10016c6d,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016c5d,10016c90,CALL dword ptr [EAX],runtime,
+10016c5d,10016cad,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016cba,10016cc5,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+10016cba,10016d14,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016cba,10016d27,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016cba,10016d3d,CALL dword ptr [0x100191d4],IAT,KERNEL32.DLL!LocalAlloc
+10016cba,10016d4f,CALL dword ptr [0x100191a0],IAT,KERNEL32.DLL!LocalReAlloc
+10016cba,10016d8b,CALL dword ptr [0x100191b0],IAT,KERNEL32.DLL!TlsSetValue
+10016dc0,10016dc8,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016dc0,10016df6,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016e01,10016e45,CALL dword ptr [EAX],runtime,
+10016e01,10016e5e,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016e01,10016e6e,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016e01,10016e77,CALL dword ptr [0x10019208],IAT,KERNEL32.DLL!LocalFree
+10016e01,10016e87,CALL dword ptr [EAX],runtime,
+10016e01,10016e8d,CALL dword ptr [0x100191b0],IAT,KERNEL32.DLL!TlsSetValue
+10016e9a,10016ea2,CALL dword ptr [0x100191b4],IAT,KERNEL32.DLL!EnterCriticalSection
+10016e9a,10016eb1,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+10016e9a,10016ee8,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+10016ef3,10016f32,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+10016ef3,10016f4f,CALL dword ptr [ESP + 0xc],runtime,
+10016f6a,10016f7c,CALL dword ptr [0x100191a8],IAT,KERNEL32.DLL!TlsGetValue
+10016fb5,10016fdd,CALL dword ptr [EBP + 0x8],runtime,
+10017010,10017031,CALL dword ptr [EAX],runtime,
+10017094,1001709d,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10017094,100170a4,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+100170f7,10017128,CALL dword ptr [0x10019178],IAT,KERNEL32.DLL!GetModuleFileNameA
+100170f7,100171c9,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+100170f7,100171f6,CALL dword ptr [0x100191e4],IAT,KERNEL32.DLL!lstrcatA
+10017214,1001724b,CALL dword ptr [0x10019234],IAT,KERNEL32.DLL!lstrlenA
+10017214,1001725d,CALL dword ptr [0x10019218],IAT,KERNEL32.DLL!lstrcpynA
+1001726a,1001727d,CALL dword ptr [0x100191e0],IAT,KERNEL32.DLL!GetVersion
+1001726a,100172a2,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+100172af,100172d5,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+100172af,100172e7,CALL EDI,local register candidate,KERNEL32.DLL!DeleteCriticalSection
+100172fd,10017338,CALL EBX,local register candidate,KERNEL32.DLL!EnterCriticalSection
+100172fd,1001734a,CALL dword ptr [0x100191c4],IAT,KERNEL32.DLL!InitializeCriticalSection
+100172fd,10017353,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+100172fd,10017365,CALL EBX,local register candidate,KERNEL32.DLL!EnterCriticalSection
+1001736d,10017385,CALL dword ptr [0x100191bc],IAT,KERNEL32.DLL!LeaveCriticalSection
+1001738e,100173bc,CALL dword ptr [0x10019000],IAT,ADVAPI32.DLL!RegOpenKeyExA
+1001738e,100173df,CALL EBX,local register candidate,ADVAPI32.DLL!RegCreateKeyExA
+1001738e,100173fe,CALL EBX,local register candidate,ADVAPI32.DLL!RegCreateKeyExA
+1001738e,1001740e,CALL ESI,local register candidate,ADVAPI32.DLL!RegCloseKey
+1001738e,10017418,CALL ESI,local register candidate,ADVAPI32.DLL!RegCloseKey
+10017422,10017452,CALL dword ptr [0x10019008],IAT,ADVAPI32.DLL!RegCreateKeyExA
+10017422,10017459,CALL dword ptr [0x10019014],IAT,ADVAPI32.DLL!RegCloseKey
+100176eb,100176fd,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+100176eb,10017707,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+1001771b,10017724,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+1001771b,1001772d,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+1001773d,10017742,CALL dword ptr [0x100191e0],IAT,KERNEL32.DLL!GetVersion
+1001773d,1001777f,CALL dword ptr [0x10019190],IAT,KERNEL32.DLL!GetProcessVersion
+1001773d,100177ad,CALL EDI,local register candidate,USER32.DLL!LoadCursorA
+1001773d,100177b8,CALL EDI,local register candidate,USER32.DLL!LoadCursorA
+100177d8,100177fc,CALL EAX,runtime,
+100177d8,10017806,CALL dword ptr [0x100191d0],IAT,KERNEL32.DLL!FreeLibrary
+10017819,10017841,CALL EAX,runtime,
+100178b7,100178e0,CALL dword ptr [0x100191e8],IAT,KERNEL32.DLL!GetModuleHandleA
+100178b7,10017904,CALL dword ptr [0x10019220],IAT,KERNEL32.DLL!FindResourceA
+100178b7,1001790e,CALL dword ptr [0x10019224],IAT,KERNEL32.DLL!LoadResource
+100178b7,1001792c,CALL dword ptr [0x10019154],IAT,KERNEL32.DLL!GlobalAlloc
+100178b7,10017938,CALL dword ptr [0x10019170],IAT,KERNEL32.DLL!lstrcpyA
+100179a0,100179a9,CALL dword ptr [0x1001922c],IAT,KERNEL32.DLL!GlobalFree
+100179b6,100179c0,CALL dword ptr [0x100190bc],IAT,KERNEL32.DLL!GetOEMCP
+100179b6,100179c7,CALL dword ptr [0x100190b8],IAT,KERNEL32.DLL!GetCPInfo
+10017ae1,10017af5,CALL EAX,runtime,
+10017ae1,10017afb,CALL dword ptr [0x100193a0],IAT,USER32.DLL!PostQuitMessage
+10017b04,10017b27,CALL dword ptr [0x1001914c],IAT,KERNEL32.DLL!CloseHandle
+10017b53,10017b87,CALL dword ptr [0x1001936c],IAT,USER32.DLL!UnregisterClassA
+10017b53,10017bb2,CALL EAX,runtime,
+10017b53,10017bcd,CALL dword ptr [EAX + 0xb8],runtime,
+10017b53,10017bf1,CALL EDI,local register candidate,USER32.DLL!UnhookWindowsHookEx
+10017b53,10017bfe,CALL EDI,local register candidate,USER32.DLL!UnhookWindowsHookEx

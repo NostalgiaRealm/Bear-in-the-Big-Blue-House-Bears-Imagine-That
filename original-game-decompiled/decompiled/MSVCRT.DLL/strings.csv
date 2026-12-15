@@ -1,0 +1,1301 @@
+address,length,type,value,referenced_from_functions
+7802e35b,9,string,xLC_TIME,
+7802e364,11,string,LC_NUMERIC,780375f0
+7802e370,12,string,LC_MONETARY,780375e4
+7802e37c,9,string,LC_CTYPE,7800543f;780124dc;780375d8
+7802e388,11,string,LC_COLLATE,7800543f;780124dc;780375cc
+7802e394,8,string,LC_ALL,
+7802e3b7,25,string,x__MSVCRT_HEAP_SELECT,
+7802e3e7,29,string,xIsProcessorFeaturePresent,
+7802e404,9,string,KERNEL32,780042a3
+7802e42c,8,string,H:mm:ss,78013c0f;78039220
+7802e434,20,string,"dddd, MMMM dd, yyyy",78013c0f;7803921c
+7802e448,7,string,M/d/yy,78013c0f;78039218
+7802e458,9,string,December,7803920c
+7802e464,9,string,November,78039208
+7802e470,8,string,October,78039204
+7802e478,10,string,September,78039200
+7802e484,7,string,August,780391fc
+7802e49c,6,string,April,780391ec
+7802e4a4,6,string,March,780391e8
+7802e4ac,12,string,February,78013b7a;78013c0f;780391e4
+7802e4b8,8,string,January,78013b7a;78013c0f;780391e0
+7802e4f0,9,string,Saturday,780391ac
+7802e4fc,7,string,Friday,780391a8
+7802e504,9,string,Thursday,780391a4
+7802e510,10,string,Wednesday,780391a0
+7802e51c,8,string,Tuesday,7803919c
+7802e524,7,string,Monday,78013aeb;78013c0f;78039198
+7802e52c,7,string,Sunday,78013aeb;78013c0f;78039194
+7802e554,12,string,new_p == 0,7800592b
+7802e560,12,string,setnewh.cpp,7800592b
+7802e6c0,26,string, Complete Object Locator',7802e6bc
+7802e6dc,29,string, Class Hierarchy Descriptor',7802e6b8
+7802e6fc,19,string, Base Class Array',7802e6b4
+7802e710,28,string, Base Class Descriptor at (,7802e6b0
+7802e72c,18,string, Type Descriptor',7802e6ac
+7802e740,29,string,`placement delete[] closure',7802e6a4
+7802e760,27,string,`placement delete closure',7802e6a0
+7802e77c,15,string,`omni callsig',7802e69c
+7802e78c,10,string, delete[],7802e698
+7802e798,7,string, new[],7802e694
+7802e7a0,36,string,`local vftable constructor closure',7802e690
+7802e7c4,16,string,`local vftable',7802e68c
+7802e7d4,6,string,`RTTI,7802e688
+7802e7e0,16,string,`udt returning',7802e680
+7802e7f0,27,string,`copy constructor closure',7802e67c
+7802e80c,39,string,`eh vector vbase constructor iterator',7802e678
+7802e834,32,string,`eh vector destructor iterator',7802e674
+7802e854,33,string,`eh vector constructor iterator',7802e670
+7802e878,26,string,`virtual displacement map,7802e66c
+7802e894,36,string,`vector vbase constructor iterator',7802e668
+7802e8b8,29,string,`vector destructor iterator',7802e664
+7802e8d8,30,string,`vector constructor iterator',7802e660
+7802e8f8,29,string,`scalar deleting destructor',7802e65c
+7802e918,30,string,`default constructor closure',7802e658
+7802e938,29,string,`vector deleting destructor',7802e654
+7802e958,19,string,`vbase destructor',7802e650
+7802e96c,9,string,`string',7802e64c
+7802e978,21,string,`local static guard',7802e648
+7802e990,9,string,`typeof',7802e644
+7802e99c,8,string,`vcall',7802e640
+7802e9a4,10,string,`vbtable',7802e63c
+7802e9b0,10,string,`vftable',7802e638
+7802ea20,9,string,operator,78005e3d;7802e5b8
+7802ea40,8,string, delete,7802e598
+7802ea50,11,string,__restrict,7802e58c
+7802ea5c,8,string,__ptr64,7802e588
+7802ea64,11,string,__com3call,7802e584
+7802ea70,11,string,__fastcall,7802e580
+7802ea7c,11,string,__thiscall,7802e57c
+7802ea88,10,string,__stdcall,7802e578
+7802ea94,9,string,__pascal,7802e574
+7802eaa0,8,string,__cdecl,7802e570
+7802eaa8,9,string,__based(,7802e56c
+7802eac0,22,string,`anonymous namespace',78006232
+7802eae0,20,string,`template-parameter,7800676e;78006949
+7802eafc,9,string,[thunk]:,78006b32
+7802eb08,9,string,public: ,78006b32
+7802eb14,12,string,protected: ,78006b32
+7802eb20,10,string,private: ,78006b32
+7802eb2c,9,string,virtual ,78006b32
+7802eb38,8,string,static ,78006b32
+7802eb40,48,string,`template static data member destructor helper',78006b32
+7802eb70,49,string,`template static data member constructor helper',78006b32
+7802eba4,33,string,`local static destructor helper',78006b32
+7802ebcc,11,string,`adjustor{,78006b32
+7802ebd8,11,string,`vtordisp{,78006b32
+7802ebf0,6,string,void ,78007ce0;78009133
+7802ebf8,9,string,volatile,78007dcf;7800817f
+7802ec10,8,string, throw(,780080ee
+7802ec18,10,string, volatile,7800817f
+7802ec24,6,string,const,7800817f
+7802ec2c,8,string,signed ,7800817f
+7802ec34,8,string,UNKNOWN,7800817f
+7802ec3c,8,string,wchar_t,7800817f
+7802ec44,9,string,__int128,7800817f
+7802ec50,8,string,__int64,7800817f
+7802ec58,8,string,__int32,7800817f
+7802ec60,8,string,__int16,7800817f
+7802ec68,7,string,__int8,7800817f
+7802ec78,10,string,unsigned ,7800817f;78008634
+7802ec84,7,string,double,7800817f
+7802ec8c,6,string,long ,7800817f;78008634
+7802ec94,6,string,float,7800817f
+7802eca8,6,string,short,7800817f
+7802ecb8,16,string,`unknown ecsu',
+7802ecc8,7,string,union ,7800850e
+7802ecd0,8,string,struct ,7800850e
+7802ecd8,7,string,class ,7800850e
+7802ece0,6,string,enum ,7800850e
+7802ecf0,7,string,short ,78008634
+7802ecf8,6,string,char ,78008634
+7802ed00,7,string,const ,78008c80
+7802ed08,10,string,volatile ,78008c80
+7802ed18,7,string,{flat},7800941a
+7802ed24,6,string,{for ,7800945f
+7802ee33,17,string,xruntime error ,
+7802ee48,16,string,"TLOSS error
+",
+7802ee58,16,string,"SING error
+",
+7802ee68,16,string,"DOMAIN error
+",
+7802ee78,40,string,"R6028
+- unable to initialize heap
+",
+7802eea0,56,string,"R6027
+- not enough space for lowio initialization
+",
+7802eed8,56,string,"R6026
+- not enough space for stdio initialization
+",
+7802ef10,40,string,"R6025
+- pure virtual function call
+",
+7802ef38,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+7802ef70,44,string,"R6019
+- unable to open console device
+",
+7802ef9c,36,string,"R6018
+- unexpected heap error
+",
+7802efc0,48,string,"R6017
+- unexpected multithread lock error
+",
+7802eff0,44,string,"R6016
+- not enough space for thread data
+",
+7802f01c,36,string,"
+abnormal program termination
+",
+7802f040,44,string,"R6009
+- not enough space for environment
+",7800b901;780392d4
+7802f06c,44,string,"R6008
+- not enough space for arguments
+",
+7802f098,40,string,"R6002
+- floating point not loaded
+",
+7802f0c0,37,string,Microsoft Visual C++ Runtime Library,780017fd;7800b901;7800eb11
+7802f0ec,26,string,"Runtime Error!
+
+Program: ",7800b901
+7802f108,23,string,<program name unknown>,7800b901;7800eb11
+7802f120,71,string,"MSVCRT.DLL for Win32
+
+Error: MSVCRT.DLL is not compatible with Win32s.",780017fd
+7802f19b,21,string,xUnknown exception,
+7802f1cb,25,string,x__GLOBAL_HEAP_SELECTED,
+7802f1e8,61,string,(Press Retry to debug the application - JIT must be enabled),7800eb11
+7802f228,112,string,"For information on how your program can cause an assertion
+failure, see the Visual C++ documentation on asserts",7800eb11
+7802f298,13,string,Expression: ,7800eb11
+7802f2a8,7,string,Line: ,7800eb11
+7802f2b0,7,string,File: ,7800eb11
+7802f2b8,10,string,Program: ,7800eb11
+7802f2c4,18,string,Assertion failed!,7800eb11
+7802f2d8,19,string,GetLastActivePopup,7800efdb
+7802f2ec,16,string,GetActiveWindow,7800efdb
+7802f2fc,12,string,MessageBoxA,7800efdb
+7802f308,11,string,user32.dll,7800efdb
+7802f31a,12,unicode,null),7800fc9b;7801f76f
+7802f329,6,string,null),7800fc9b;7801f76f
+7802f330,24,string,SunMonTueWedThuFriSat,78026e98;7802710e
+7802f348,37,string,JanFebMarAprMayJunJulAugSepOctNovDec,78026e98;7802710e
+7802f38f,13,string,xParaguay,
+7802f3a4,8,string,Chile,
+7802f3ac,8,string,Ecuador,
+7802f3b4,12,string,Argentina,
+7802f3c8,12,string,Colombia,
+7802f3d4,12,string,Venezuela,
+7802f3e0,20,string,Dominican Republic,
+7802f3f4,16,string,South Africa,
+7802f404,8,string,Panama,
+7802f40c,12,string,Luxembourg,
+7802f418,12,string,Costa Rica,
+7802f424,12,string,Switzerland,
+7802f430,12,string,Guatemala,
+7802f43c,8,string,Canada,
+7802f444,24,string,Spanish - Modern Sort,
+7802f45c,12,string,Australia,
+7802f468,8,string,English,
+7802f470,8,string,Austria,
+7802f478,8,string,German,
+7802f480,8,string,Belgium,
+7802f488,7,string,Mexico,78013701;78039704
+7802f490,8,string,Spanish,78013701;780396fc
+7802f498,8,string,Basque,
+7802f4a0,8,string,Sweden,
+7802f4a8,8,string,Swedish,
+7802f4b0,8,string,Iceland,
+7802f4b8,12,string,Icelandic,
+7802f4c4,8,string,France,
+7802f4cc,8,string,French,
+7802f4d4,8,string,Finland,
+7802f4dc,8,string,Finnish,
+7802f4e4,8,string,Spain,
+7802f4ec,28,string,Spanish - Traditional Sort,
+7802f508,16,string,united-states,
+7802f518,16,string,united-kingdom,
+7802f528,20,string,trinidad & tobago,
+7802f53c,12,string,south-korea,
+7802f548,16,string,south-africa,
+7802f558,12,string,south korea,
+7802f564,16,string,south africa,
+7802f57c,12,string,puerto-rico,
+7802f588,12,string,pr-china,
+7802f594,9,string,pr china,
+7802f5a4,12,string,new-zealand,
+7802f5b0,12,string,hong-kong,
+7802f5bc,8,string,holland,
+7802f5c4,16,string,great britain,
+7802f5d4,8,string,england,
+7802f5e4,8,string,china,
+7802f5ec,8,string,britain,
+7802f5f4,8,string,america,78039aa0
+7802f608,8,string,swiss,
+7802f610,16,string,swedish-finland,
+7802f620,20,string,spanish-venezuela,
+7802f634,16,string,spanish-uruguay,
+7802f644,20,string,spanish-puerto rico,
+7802f658,16,string,spanish-peru,
+7802f668,20,string,spanish-paraguay,
+7802f67c,16,string,spanish-panama,
+7802f68c,20,string,spanish-nicaragua,
+7802f6a0,16,string,spanish-modern,
+7802f6b0,16,string,spanish-mexican,
+7802f6c0,20,string,spanish-honduras,
+7802f6d4,20,string,spanish-guatemala,
+7802f6e8,20,string,spanish-el salvador,
+7802f6fc,16,string,spanish-ecuador,
+7802f70c,28,string,spanish-dominican republic,
+7802f728,20,string,spanish-costa rica,
+7802f73c,20,string,spanish-colombia,
+7802f750,16,string,spanish-chile,
+7802f760,16,string,spanish-bolivia,
+7802f770,20,string,spanish-argentina,
+7802f784,24,string,portuguese-brazilian,
+7802f79c,20,string,norwegian-nynorsk,
+7802f7b0,20,string,norwegian-bokmal,
+7802f7c4,12,string,norwegian,
+7802f7d0,16,string,italian-swiss,
+7802f7e0,16,string,irish-english,
+7802f7f0,16,string,german-swiss,
+7802f800,20,string,german-luxembourg,
+7802f814,20,string,german-lichtenstein,
+7802f828,16,string,german-austrian,
+7802f838,16,string,french-swiss,
+7802f848,20,string,french-luxembourg,
+7802f85c,16,string,french-canadian,
+7802f86c,16,string,french-belgian,
+7802f87c,12,string,english-usa,
+7802f888,12,string,english-us,
+7802f894,12,string,english-uk,
+7802f8a0,28,string,english-trinidad y tobago,
+7802f8bc,24,string,english-south africa,
+7802f8d4,12,string,english-nz,
+7802f8e0,16,string,english-jamaica,
+7802f8f0,12,string,english-ire,
+7802f8fc,20,string,english-caribbean,
+7802f910,12,string,english-can,
+7802f91c,16,string,english-belize,
+7802f92c,12,string,english-aus,
+7802f938,20,string,english-american,
+7802f94c,16,string,dutch-belgian,
+7802f95c,20,string,chinese-traditional,
+7802f970,20,string,chinese-singapore,
+7802f984,20,string,chinese-simplified,
+7802f998,20,string,chinese-hongkong,
+7802f9ac,8,string,chinese,
+7802f9bc,12,string,canadian,
+7802f9c8,8,string,belgian,
+7802f9d0,12,string,australian,
+7802f9dc,20,string,american-english,
+7802f9f0,20,string,american english,
+7802fa04,9,string,american,78039b58
+7802fa1c,6,string,am/pm,7801442e
+7802fa68,10,unicode,.com,78017b4a;780190f6;7801948f;78039e10;78039e20
+7802fa74,10,unicode,.bat,78017b4a
+7802fa80,10,unicode,.cmd,78017b4a;78039e04;78039e14
+7802fa8c,10,unicode,.exe,78017b4a;780190f6;7801948f;78039e0c;78039e1c
+7802faa8,36,string,Access violation - no RTTI data!,7801836a;78018430;78018544
+7802fadb,37,string,xBad read pointer - no RTTI data!,
+7802fb00,36,string,Attempted a typeid of NULL pointer!,78018388
+7802fb33,21,string,xBad dynamic_cast!,
+7802fb70,10,unicode,PATH,7801929d;78019641
+7802fb7c,16,unicode,cmd.exe,78019782;78021858
+7802fb8c,24,unicode,command.com,78019782;78021858
+7802fbac,16,unicode,COMSPEC,78019782;78021858
+7802fbbc,8,string,cmd.exe,78019824;78020df2
+7802fbc4,12,string,command.com,78019824;78020df2
+7802fbd4,8,string,COMSPEC,78019824;78020df2
+7802fc34,7,string,CONIN$,7801c566
+7802fc3c,8,string,CONOUT$,7801c585
+7802fc48,22,string,Illegal byte sequence,7803a4d0
+7802fc60,20,string,Directory not empty,7803a4cc
+7802fc74,25,string,Function not implemented,7803a4c8
+7802fc90,19,string,No locks available,7803a4c4
+7802fca4,18,string,Filename too long,7803a4c0
+7802fcb8,26,string,Resource deadlock avoided,7803a4b8
+7802fcd4,17,string,Result too large,7803a4b0
+7802fce8,13,string,Domain error,7803a4ac
+7802fcf8,12,string,Broken pipe,7803a4a8
+7802fd04,15,string,Too many links,7803a4a4
+7802fd14,22,string,Read-only file system,7803a4a0
+7802fd2c,13,string,Invalid seek,7803a49c
+7802fd3c,24,string,No space left on device,7803a498
+7802fd54,15,string,File too large,7803a494
+7802fd64,36,string,Inappropriate I/O control operation,7803a48c
+7802fd88,20,string,Too many open files,7803a488
+7802fd9c,30,string,Too many open files in system,7803a484
+7802fdbc,17,string,Invalid argument,7803a480
+7802fdd0,15,string,Is a directory,7803a47c
+7802fde0,16,string,Not a directory,7803a478
+7802fdf0,15,string,No such device,7803a474
+7802fe00,14,string,Improper link,7803a470
+7802fe10,12,string,File exists,7803a46c
+7802fe1c,16,string,Resource device,7803a468
+7802fe2c,14,string,Unknown error,7801e9a6;7801eb96;7801f1a5;7801f42d;7803a464;7803a490;7803a4b4;7803a4bc;7803a4d4
+7802fe3c,12,string,Bad address,7803a460
+7802fe48,18,string,Permission denied,7803a45c
+7802fe5c,17,string,Not enough space,7803a458
+7802fe70,33,string,Resource temporarily unavailable,7803a454
+7802fe94,19,string,No child processes,7803a450
+7802fea8,20,string,Bad file descriptor,7803a44c
+7802febc,18,string,Exec format error,7803a448
+7802fed0,18,string,Arg list too long,7803a444
+7802fee4,26,string,No such device or address,7803a440
+7802ff00,19,string,Input/output error,7803a43c
+7802ff14,26,string,Interrupted function call,7803a438
+7802ff30,16,string,No such process,7803a434
+7802ff40,26,string,No such file or directory,7803a430
+7802ff5c,24,string,Operation not permitted,7803a42c
+7802ff74,9,string,No error,7803a428
+7802ff98,7,string,1#QNAN,78027939
+7802ffa0,6,string,1#INF,78027939
+7802ffa8,6,string,1#IND,78027939
+7802ffb0,7,string,1#SNAN,78027939
+7802ffc0,6,string,e+000,78028491
+780300dc,8,string,floor,
+7803218e,11,TerminatedCString,MSVCRT.dll,780303cc
+78032199,34,TerminatedCString,??0__non_rtti_object@@QAE@ABV0@@Z,78030fc8
+780321bb,32,TerminatedCString,??0__non_rtti_object@@QAE@PBD@Z,78030fcc
+780321db,25,TerminatedCString,??0bad_cast@@QAE@ABQBD@Z,78030fd0
+780321f4,25,TerminatedCString,??0bad_cast@@QAE@ABV0@@Z,78030fd4
+7803220d,27,TerminatedCString,??0bad_typeid@@QAE@ABV0@@Z,78030fd8
+78032228,25,TerminatedCString,??0bad_typeid@@QAE@PBD@Z,78030fdc
+78032241,26,TerminatedCString,??0exception@@QAE@ABQBD@Z,78030fe0
+7803225b,26,TerminatedCString,??0exception@@QAE@ABV0@@Z,78030fe4
+78032275,21,TerminatedCString,??0exception@@QAE@XZ,78030fe8
+7803228a,29,TerminatedCString,??1__non_rtti_object@@UAE@XZ,78030fec
+780322a7,20,TerminatedCString,??1bad_cast@@UAE@XZ,78030ff0
+780322bb,22,TerminatedCString,??1bad_typeid@@UAE@XZ,78030ff4
+780322d1,21,TerminatedCString,??1exception@@UAE@XZ,78030ff8
+780322e6,21,TerminatedCString,??1type_info@@UAE@XZ,78030ffc
+780322fb,13,TerminatedCString,??2@YAPAXI@Z,78031000
+78032308,13,TerminatedCString,??3@YAXPAX@Z,78031004
+78032315,38,TerminatedCString,??4__non_rtti_object@@QAEAAV0@ABV0@@Z,78031008
+7803233b,29,TerminatedCString,??4bad_cast@@QAEAAV0@ABV0@@Z,7803100c
+78032358,31,TerminatedCString,??4bad_typeid@@QAEAAV0@ABV0@@Z,78031010
+78032377,30,TerminatedCString,??4exception@@QAEAAV0@ABV0@@Z,78031014
+78032395,26,TerminatedCString,??8type_info@@QBEHABV0@@Z,78031018
+780323af,26,TerminatedCString,??9type_info@@QBEHABV0@@Z,7803101c
+780323c9,27,TerminatedCString,??_7__non_rtti_object@@6B@,78031020
+780323e4,18,TerminatedCString,??_7bad_cast@@6B@,78031024
+780323f6,20,TerminatedCString,??_7bad_typeid@@6B@,78031028
+7803240a,19,TerminatedCString,??_7exception@@6B@,7803102c
+7803241d,33,TerminatedCString,??_E__non_rtti_object@@UAEPAXI@Z,78031030
+7803243e,24,TerminatedCString,??_Ebad_cast@@UAEPAXI@Z,78031034
+78032456,26,TerminatedCString,??_Ebad_typeid@@UAEPAXI@Z,78031038
+78032470,25,TerminatedCString,??_Eexception@@UAEPAXI@Z,7803103c
+78032489,33,TerminatedCString,??_G__non_rtti_object@@UAEPAXI@Z,78031040
+780324aa,24,TerminatedCString,??_Gbad_cast@@UAEPAXI@Z,78031044
+780324c2,26,TerminatedCString,??_Gbad_typeid@@UAEPAXI@Z,78031048
+780324dc,25,TerminatedCString,??_Gexception@@UAEPAXI@Z,7803104c
+780324f5,33,TerminatedCString,?_query_new_handler@@YAP6AHI@ZXZ,78031050
+78032516,24,TerminatedCString,?_query_new_mode@@YAHXZ,78031054
+7803252e,38,TerminatedCString,?_set_new_handler@@YAP6AHI@ZP6AHI@Z@Z,78031058
+78032554,23,TerminatedCString,?_set_new_mode@@YAHH@Z,7803105c
+7803256b,65,TerminatedCString,?_set_se_translator@@YAP6AXIPAU_EXCEPTION_POINTERS@@@ZP6AXI0@Z@Z,78031060
+780325ac,31,TerminatedCString,?before@type_info@@QBEHABV1@@Z,78031064
+780325cb,26,TerminatedCString,?name@type_info@@QBEPBDXZ,78031068
+780325e5,30,TerminatedCString,?raw_name@type_info@@QBEPBDXZ,7803106c
+78032603,35,TerminatedCString,?set_new_handler@@YAP6AXXZP6AXXZ@Z,78031070
+78032626,33,TerminatedCString,?set_terminate@@YAP6AXXZP6AXXZ@Z,78031074
+78032647,34,TerminatedCString,?set_unexpected@@YAP6AXXZP6AXXZ@Z,78031078
+78032669,18,TerminatedCString,?terminate@@YAXXZ,7803107c
+7803267b,19,TerminatedCString,?unexpected@@YAXXZ,78031080
+7803268e,26,TerminatedCString,?what@exception@@UBEPBDXZ,78031084
+780326a8,12,TerminatedCString,$I10_OUTPUT,78030fc4
+780326b4,8,TerminatedCString,_CIacos,78031088
+780326bc,8,TerminatedCString,_CIasin,7803108c
+780326c4,8,TerminatedCString,_CIatan,78031090
+780326cc,9,TerminatedCString,_CIatan2,78031094
+780326d5,7,TerminatedCString,_CIcos,78031098
+780326dc,8,TerminatedCString,_CIcosh,7803109c
+780326e4,7,TerminatedCString,_CIexp,780310a0
+780326eb,8,TerminatedCString,_CIfmod,780310a4
+780326f3,7,TerminatedCString,_CIlog,780310a8
+780326fa,9,TerminatedCString,_CIlog10,780310ac
+78032703,7,TerminatedCString,_CIpow,780310b0
+7803270a,7,TerminatedCString,_CIsin,780310b4
+78032711,8,TerminatedCString,_CIsinh,780310b8
+78032719,8,TerminatedCString,_CIsqrt,780310bc
+78032721,7,TerminatedCString,_CItan,780310c0
+78032728,8,TerminatedCString,_CItanh,780310c4
+78032730,19,TerminatedCString,_CxxThrowException,780310c8
+78032743,11,TerminatedCString,_EH_prolog,780310cc
+7803274e,9,TerminatedCString,_Getdays,780310d0
+78032757,11,TerminatedCString,_Getmonths,780310d4
+78032762,11,TerminatedCString,_Gettnames,780310d8
+7803276d,6,TerminatedCString,_HUGE,780310dc
+78032773,10,TerminatedCString,_Strftime,780310e0
+7803277d,12,TerminatedCString,_XcptFilter,780310e4
+78032789,18,TerminatedCString,__CxxFrameHandler,780310e8
+7803279b,19,TerminatedCString,__CxxLongjmpUnwind,780310ec
+780327ae,15,TerminatedCString,__RTCastToVoid,780310f0
+780327bd,16,TerminatedCString,__RTDynamicCast,780310f4
+780327cd,11,TerminatedCString,__RTtypeid,780310f8
+780327d8,13,TerminatedCString,__STRINGTOLD,780310fc
+780327e5,7,TerminatedCString,__argc,78031100
+780327ec,7,TerminatedCString,__argv,78031104
+780327f3,12,TerminatedCString,__badioinfo,78031108
+780327ff,20,TerminatedCString,__crtCompareStringA,7803110c
+78032813,20,TerminatedCString,__crtGetLocaleInfoW,78031110
+78032827,18,TerminatedCString,__crtLCMapStringA,78031114
+78032839,12,TerminatedCString,__dllonexit,78031118
+78032845,11,TerminatedCString,__doserrno,7803111c
+78032850,10,TerminatedCString,__fpecode,78031120
+7803285a,14,TerminatedCString,__getmainargs,78031124
+78032868,10,TerminatedCString,__initenv,78031128
+78032872,10,TerminatedCString,__isascii,7803112c
+7803287c,9,TerminatedCString,__iscsym,78031130
+78032885,10,TerminatedCString,__iscsymf,78031134
+7803288f,14,TerminatedCString,__lc_codepage,78031138
+7803289d,16,TerminatedCString,__lc_collate_cp,7803113c
+780328ad,12,TerminatedCString,__lc_handle,78031140
+780328b9,13,TerminatedCString,__lconv_init,78031144
+780328c6,13,TerminatedCString,__mb_cur_max,78031148
+780328d3,11,TerminatedCString,__p___argc,7803114c
+780328de,11,TerminatedCString,__p___argv,78031150
+780328e9,14,TerminatedCString,__p___initenv,78031154
+780328f7,17,TerminatedCString,__p___mb_cur_max,78031158
+78032908,12,TerminatedCString,__p___wargv,7803115c
+78032914,15,TerminatedCString,__p___winitenv,78031160
+78032923,12,TerminatedCString,__p__acmdln,78031164
+7803292f,14,TerminatedCString,__p__amblksiz,78031168
+7803293d,13,TerminatedCString,__p__commode,7803116c
+7803294a,14,TerminatedCString,__p__daylight,78031170
+78032958,13,TerminatedCString,__p__dstbias,78031174
+78032965,13,TerminatedCString,__p__environ,78031178
+78032972,14,TerminatedCString,__p__fileinfo,7803117c
+78032980,11,TerminatedCString,__p__fmode,78031180
+7803298b,9,TerminatedCString,__p__iob,78031184
+78032994,15,TerminatedCString,__p__mbcasemap,78031188
+780329a3,13,TerminatedCString,__p__mbctype,7803118c
+780329b0,11,TerminatedCString,__p__osver,78031190
+780329bb,12,TerminatedCString,__p__pctype,78031194
+780329c7,12,TerminatedCString,__p__pgmptr,78031198
+780329d3,13,TerminatedCString,__p__pwctype,7803119c
+780329e0,14,TerminatedCString,__p__timezone,780311a0
+780329ee,12,TerminatedCString,__p__tzname,780311a4
+780329fa,12,TerminatedCString,__p__wcmdln,780311a8
+78032a06,14,TerminatedCString,__p__wenviron,780311ac
+78032a14,14,TerminatedCString,__p__winmajor,780311b0
+78032a22,14,TerminatedCString,__p__winminor,780311b4
+78032a30,12,TerminatedCString,__p__winver,780311b8
+78032a3c,13,TerminatedCString,__p__wpgmptr,780311bc
+78032a49,10,TerminatedCString,__pioinfo,780311c0
+78032a53,16,TerminatedCString,__pxcptinfoptrs,780311c4
+78032a63,15,TerminatedCString,__set_app_type,780311c8
+78032a72,15,TerminatedCString,__setlc_active,780311cc
+78032a81,17,TerminatedCString,__setusermatherr,780311d0
+78032a92,15,TerminatedCString,__threadhandle,780311d4
+78032aa1,11,TerminatedCString,__threadid,780311d8
+78032aac,10,TerminatedCString,__toascii,780311dc
+78032ab6,10,TerminatedCString,__unDName,780311e0
+78032ac0,12,TerminatedCString,__unDNameEx,780311e4
+78032acc,26,TerminatedCString,__unguarded_readlc_active,780311e8
+78032ae6,8,TerminatedCString,__wargv,780311ec
+78032aee,15,TerminatedCString,__wgetmainargs,780311f0
+78032afd,11,TerminatedCString,__winitenv,780311f4
+78032b08,22,TerminatedCString,_abnormal_termination,780311f8
+78032b1e,8,TerminatedCString,_access,780311fc
+78032b26,8,TerminatedCString,_acmdln,78031200
+78032b2e,15,TerminatedCString,_adj_fdiv_m16i,78031204
+78032b3d,14,TerminatedCString,_adj_fdiv_m32,78031208
+78032b4b,15,TerminatedCString,_adj_fdiv_m32i,7803120c
+78032b5a,14,TerminatedCString,_adj_fdiv_m64,78031210
+78032b68,12,TerminatedCString,_adj_fdiv_r,78031214
+78032b74,16,TerminatedCString,_adj_fdivr_m16i,78031218
+78032b84,15,TerminatedCString,_adj_fdivr_m32,7803121c
+78032b93,16,TerminatedCString,_adj_fdivr_m32i,78031220
+78032ba3,15,TerminatedCString,_adj_fdivr_m64,78031224
+78032bb2,12,TerminatedCString,_adj_fpatan,78031228
+78032bbe,11,TerminatedCString,_adj_fprem,7803122c
+78032bc9,12,TerminatedCString,_adj_fprem1,78031230
+78032bd5,11,TerminatedCString,_adj_fptan,78031234
+78032be0,13,TerminatedCString,_adjust_fdiv,78031238
+78032bed,11,TerminatedCString,_aexit_rtn,7803123c
+78032bf8,11,TerminatedCString,_amsg_exit,78031240
+78032c03,8,TerminatedCString,_assert,78031244
+78032c0b,8,TerminatedCString,_atodbl,78031248
+78032c13,8,TerminatedCString,_atoi64,7803124c
+78032c1b,9,TerminatedCString,_atoldbl,78031250
+78032c24,6,TerminatedCString,_beep,78031254
+78032c2a,13,TerminatedCString,_beginthread,78031258
+78032c37,15,TerminatedCString,_beginthreadex,7803125c
+78032c46,8,TerminatedCString,_c_exit,78031260
+78032c4e,6,TerminatedCString,_cabs,78031264
+78032c54,10,TerminatedCString,_callnewh,78031268
+78032c5e,7,TerminatedCString,_cexit,7803126c
+78032c65,7,TerminatedCString,_cgets,78031270
+78032c6c,7,TerminatedCString,_chdir,78031274
+78032c73,9,TerminatedCString,_chdrive,78031278
+78032c7c,9,TerminatedCString,_chgsign,7803127c
+78032c85,8,TerminatedCString,_chkesp,78031280
+78032c8d,7,TerminatedCString,_chmod,78031284
+78032c94,8,TerminatedCString,_chsize,78031288
+78032c9c,9,TerminatedCString,_clearfp,7803128c
+78032ca5,7,TerminatedCString,_close,78031290
+78032cac,8,TerminatedCString,_commit,78031294
+78032cb4,9,TerminatedCString,_commode,78031298
+78032cbd,11,TerminatedCString,_control87,7803129c
+78032cc8,11,TerminatedCString,_controlfp,780312a0
+78032cd3,10,TerminatedCString,_copysign,780312a4
+78032cdd,9,TerminatedCString,_cprintf,780312a8
+78032ce6,7,TerminatedCString,_cputs,780312ac
+78032ced,7,TerminatedCString,_creat,780312b0
+78032cf4,8,TerminatedCString,_cscanf,780312b4
+78032cfc,7,TerminatedCString,_ctype,780312b8
+78032d03,7,TerminatedCString,_cwait,780312bc
+78032d0a,10,TerminatedCString,_daylight,780312c0
+78032d14,9,TerminatedCString,_dstbias,780312c4
+78032d1d,5,TerminatedCString,_dup,780312c8
+78032d22,6,TerminatedCString,_dup2,780312cc
+78032d28,6,TerminatedCString,_ecvt,780312d0
+78032d2e,11,TerminatedCString,_endthread,780312d4
+78032d39,13,TerminatedCString,_endthreadex,780312d8
+78032d46,9,TerminatedCString,_environ,780312dc
+78032d4f,5,TerminatedCString,_eof,780312e0
+78032d54,7,TerminatedCString,_errno,780312e4
+78032d5b,17,TerminatedCString,_except_handler2,780312e8
+78032d6c,17,TerminatedCString,_except_handler3,780312ec
+78032d7d,7,TerminatedCString,_execl,780312f0
+78032d84,8,TerminatedCString,_execle,780312f4
+78032d8c,8,TerminatedCString,_execlp,780312f8
+78032d94,9,TerminatedCString,_execlpe,780312fc
+78032d9d,7,TerminatedCString,_execv,78031300
+78032da4,8,TerminatedCString,_execve,78031304
+78032dac,8,TerminatedCString,_execvp,78031308
+78032db4,9,TerminatedCString,_execvpe,7803130c
+78032dbd,6,TerminatedCString,_exit,78031310
+78032dc3,8,TerminatedCString,_expand,78031314
+78032dcb,11,TerminatedCString,_fcloseall,78031318
+78032dd6,6,TerminatedCString,_fcvt,7803131c
+78032ddc,8,TerminatedCString,_fdopen,78031320
+78032de4,10,TerminatedCString,_fgetchar,78031324
+78032dee,11,TerminatedCString,_fgetwchar,78031328
+78032df9,8,TerminatedCString,_filbuf,7803132c
+78032e01,10,TerminatedCString,_fileinfo,78031330
+78032e0b,12,TerminatedCString,_filelength,78031334
+78032e17,15,TerminatedCString,_filelengthi64,78031338
+78032e26,8,TerminatedCString,_fileno,7803133c
+78032e2e,11,TerminatedCString,_findclose,78031340
+78032e39,11,TerminatedCString,_findfirst,78031344
+78032e44,14,TerminatedCString,_findfirsti64,78031348
+78032e52,10,TerminatedCString,_findnext,7803134c
+78032e5c,13,TerminatedCString,_findnexti64,78031350
+78032e69,8,TerminatedCString,_finite,78031354
+78032e71,8,TerminatedCString,_flsbuf,78031358
+78032e79,10,TerminatedCString,_flushall,7803135c
+78032e83,7,TerminatedCString,_fmode,78031360
+78032e8a,9,TerminatedCString,_fpclass,78031364
+78032e93,12,TerminatedCString,_fpieee_flt,78031368
+78032e9f,9,TerminatedCString,_fpreset,7803136c
+78032ea8,10,TerminatedCString,_fputchar,78031370
+78032eb2,11,TerminatedCString,_fputwchar,78031374
+78032ebd,8,TerminatedCString,_fsopen,78031378
+78032ec5,7,TerminatedCString,_fstat,7803137c
+78032ecc,10,TerminatedCString,_fstati64,78031380
+78032ed6,7,TerminatedCString,_ftime,78031384
+78032edd,6,TerminatedCString,_ftol,78031388
+78032ee3,10,TerminatedCString,_fullpath,7803138c
+78032eed,8,TerminatedCString,_futime,78031390
+78032ef5,6,TerminatedCString,_gcvt,78031394
+78032efb,15,TerminatedCString,_get_osfhandle,78031398
+78032f0a,19,TerminatedCString,_get_sbh_threshold,7803139c
+78032f1d,7,TerminatedCString,_getch,780313a0
+78032f24,8,TerminatedCString,_getche,780313a4
+78032f2c,8,TerminatedCString,_getcwd,780313a8
+78032f34,9,TerminatedCString,_getdcwd,780313ac
+78032f3d,13,TerminatedCString,_getdiskfree,780313b0
+78032f4a,16,TerminatedCString,_getdllprocaddr,780313b4
+78032f5a,10,TerminatedCString,_getdrive,780313b8
+78032f64,11,TerminatedCString,_getdrives,780313bc
+78032f6f,13,TerminatedCString,_getmaxstdio,780313c0
+78032f7c,9,TerminatedCString,_getmbcp,780313c4
+78032f85,8,TerminatedCString,_getpid,780313c8
+78032f8d,12,TerminatedCString,_getsystime,780313cc
+78032f99,6,TerminatedCString,_getw,780313d0
+78032f9f,7,TerminatedCString,_getws,780313d4
+78032fa6,16,TerminatedCString,_global_unwind2,780313d8
+78032fb6,9,TerminatedCString,_heapadd,780313dc
+78032fbf,9,TerminatedCString,_heapchk,780313e0
+78032fc8,9,TerminatedCString,_heapmin,780313e4
+78032fd1,9,TerminatedCString,_heapset,780313e8
+78032fda,10,TerminatedCString,_heapused,780313ec
+78032fe4,10,TerminatedCString,_heapwalk,780313f0
+78032fee,7,TerminatedCString,_hypot,780313f4
+78032ff5,8,TerminatedCString,_i64toa,780313f8
+78032ffd,8,TerminatedCString,_i64tow,780313fc
+78033005,10,TerminatedCString,_initterm,78031400
+7803300f,5,TerminatedCString,_inp,78031404
+78033014,6,TerminatedCString,_inpd,78031408
+7803301a,6,TerminatedCString,_inpw,7803140c
+78033020,5,TerminatedCString,_iob,78031410
+78033025,8,TerminatedCString,_isatty,78031414
+7803302d,9,TerminatedCString,_isctype,78031418
+78033036,12,TerminatedCString,_ismbbalnum,7803141c
+78033042,12,TerminatedCString,_ismbbalpha,78031420
+7803304e,12,TerminatedCString,_ismbbgraph,78031424
+7803305a,13,TerminatedCString,_ismbbkalnum,78031428
+78033067,11,TerminatedCString,_ismbbkana,7803142c
+78033072,13,TerminatedCString,_ismbbkprint,78031430
+7803307f,13,TerminatedCString,_ismbbkpunct,78031434
+7803308c,11,TerminatedCString,_ismbblead,78031438
+78033097,12,TerminatedCString,_ismbbprint,7803143c
+780330a3,12,TerminatedCString,_ismbbpunct,78031440
+780330af,12,TerminatedCString,_ismbbtrail,78031444
+780330bb,12,TerminatedCString,_ismbcalnum,78031448
+780330c7,12,TerminatedCString,_ismbcalpha,7803144c
+780330d3,12,TerminatedCString,_ismbcdigit,78031450
+780330df,12,TerminatedCString,_ismbcgraph,78031454
+780330eb,11,TerminatedCString,_ismbchira,78031458
+780330f6,11,TerminatedCString,_ismbckata,7803145c
+78033101,9,TerminatedCString,_ismbcl0,78031460
+7803310a,9,TerminatedCString,_ismbcl1,78031464
+78033113,9,TerminatedCString,_ismbcl2,78031468
+7803311c,12,TerminatedCString,_ismbclegal,7803146c
+78033128,12,TerminatedCString,_ismbclower,78031470
+78033134,12,TerminatedCString,_ismbcprint,78031474
+78033140,12,TerminatedCString,_ismbcpunct,78031478
+7803314c,12,TerminatedCString,_ismbcspace,7803147c
+78033158,13,TerminatedCString,_ismbcsymbol,78031480
+78033165,12,TerminatedCString,_ismbcupper,78031484
+78033171,11,TerminatedCString,_ismbslead,78031488
+7803317c,12,TerminatedCString,_ismbstrail,7803148c
+78033188,7,TerminatedCString,_isnan,78031490
+7803318f,6,TerminatedCString,_itoa,78031494
+78033195,6,TerminatedCString,_itow,78031498
+7803319b,4,TerminatedCString,_j0,7803149c
+7803319f,4,TerminatedCString,_j1,780314a0
+780331a3,4,TerminatedCString,_jn,780314a4
+780331a7,7,TerminatedCString,_kbhit,780314a8
+780331ae,7,TerminatedCString,_lfind,780314ac
+780331b5,9,TerminatedCString,_loaddll,780314b0
+780331be,15,TerminatedCString,_local_unwind2,780314b4
+780331cd,6,TerminatedCString,_lock,780314b8
+780331d3,9,TerminatedCString,_locking,780314bc
+780331dc,6,TerminatedCString,_logb,780314c0
+780331e2,11,TerminatedCString,_longjmpex,780314c4
+780331ed,7,TerminatedCString,_lrotl,780314c8
+780331f4,7,TerminatedCString,_lrotr,780314cc
+780331fb,9,TerminatedCString,_lsearch,780314d0
+78033204,7,TerminatedCString,_lseek,780314d4
+7803320b,10,TerminatedCString,_lseeki64,780314d8
+78033215,6,TerminatedCString,_ltoa,780314dc
+7803321b,6,TerminatedCString,_ltow,780314e0
+78033221,10,TerminatedCString,_makepath,780314e4
+7803322b,10,TerminatedCString,_mbbtombc,780314e8
+78033235,9,TerminatedCString,_mbbtype,780314ec
+7803323e,11,TerminatedCString,_mbcasemap,780314f0
+78033249,8,TerminatedCString,_mbccpy,780314f4
+78033251,13,TerminatedCString,_mbcjistojms,780314f8
+7803325e,13,TerminatedCString,_mbcjmstojis,780314fc
+7803326b,8,TerminatedCString,_mbclen,78031500
+78033273,11,TerminatedCString,_mbctohira,78031504
+7803327e,11,TerminatedCString,_mbctokata,78031508
+78033289,12,TerminatedCString,_mbctolower,7803150c
+78033295,10,TerminatedCString,_mbctombb,78031510
+7803329f,12,TerminatedCString,_mbctoupper,78031514
+780332ab,9,TerminatedCString,_mbctype,78031518
+780332b4,10,TerminatedCString,_mbsbtype,7803151c
+780332be,8,TerminatedCString,_mbscat,78031520
+780332c6,8,TerminatedCString,_mbschr,78031524
+780332ce,8,TerminatedCString,_mbscmp,78031528
+780332d6,9,TerminatedCString,_mbscoll,7803152c
+780332df,8,TerminatedCString,_mbscpy,78031530
+780332e7,9,TerminatedCString,_mbscspn,78031534
+780332f0,8,TerminatedCString,_mbsdec,78031538
+780332f8,8,TerminatedCString,_mbsdup,7803153c
+78033300,9,TerminatedCString,_mbsicmp,78031540
+78033309,10,TerminatedCString,_mbsicoll,78031544
+78033313,8,TerminatedCString,_mbsinc,78031548
+7803331b,8,TerminatedCString,_mbslen,7803154c
+78033323,8,TerminatedCString,_mbslwr,78031550
+7803332b,10,TerminatedCString,_mbsnbcat,78031554
+78033335,10,TerminatedCString,_mbsnbcmp,78031558
+7803333f,10,TerminatedCString,_mbsnbcnt,7803155c
+78033349,11,TerminatedCString,_mbsnbcoll,78031560
+78033354,10,TerminatedCString,_mbsnbcpy,78031564
+7803335e,11,TerminatedCString,_mbsnbicmp,78031568
+78033369,12,TerminatedCString,_mbsnbicoll,7803156c
+78033375,10,TerminatedCString,_mbsnbset,78031570
+7803337f,9,TerminatedCString,_mbsncat,78031574
+78033388,10,TerminatedCString,_mbsnccnt,78031578
+78033392,9,TerminatedCString,_mbsncmp,7803157c
+7803339b,10,TerminatedCString,_mbsncoll,78031580
+780333a5,9,TerminatedCString,_mbsncpy,78031584
+780333ae,10,TerminatedCString,_mbsnextc,78031588
+780333b8,10,TerminatedCString,_mbsnicmp,7803158c
+780333c2,11,TerminatedCString,_mbsnicoll,78031590
+780333cd,9,TerminatedCString,_mbsninc,78031594
+780333d6,9,TerminatedCString,_mbsnset,78031598
+780333df,9,TerminatedCString,_mbspbrk,7803159c
+780333e8,9,TerminatedCString,_mbsrchr,780315a0
+780333f1,8,TerminatedCString,_mbsrev,780315a4
+780333f9,8,TerminatedCString,_mbsset,780315a8
+78033401,8,TerminatedCString,_mbsspn,780315ac
+78033409,9,TerminatedCString,_mbsspnp,780315b0
+78033412,8,TerminatedCString,_mbsstr,780315b4
+7803341a,8,TerminatedCString,_mbstok,780315b8
+78033422,10,TerminatedCString,_mbstrlen,780315bc
+7803342c,8,TerminatedCString,_mbsupr,780315c0
+78033434,9,TerminatedCString,_memccpy,780315c4
+7803343d,9,TerminatedCString,_memicmp,780315c8
+78033446,7,TerminatedCString,_mkdir,780315cc
+7803344d,8,TerminatedCString,_mktemp,780315d0
+78033455,7,TerminatedCString,_msize,780315d4
+7803345c,11,TerminatedCString,_nextafter,780315d8
+78033467,8,TerminatedCString,_onexit,780315dc
+7803346f,6,TerminatedCString,_open,780315e0
+78033475,16,TerminatedCString,_open_osfhandle,780315e4
+78033485,7,TerminatedCString,_osver,780315e8
+7803348c,6,TerminatedCString,_outp,780315ec
+78033492,7,TerminatedCString,_outpd,780315f0
+78033499,7,TerminatedCString,_outpw,780315f4
+780334a0,8,TerminatedCString,_pclose,780315f8
+780334a8,8,TerminatedCString,_pctype,780315fc
+780334b0,8,TerminatedCString,_pgmptr,78031600
+780334b8,6,TerminatedCString,_pipe,78031604
+780334be,7,TerminatedCString,_popen,78031608
+780334c5,10,TerminatedCString,_purecall,7803160c
+780334cf,7,TerminatedCString,_putch,78031610
+780334d6,8,TerminatedCString,_putenv,78031614
+780334de,6,TerminatedCString,_putw,78031618
+780334e4,7,TerminatedCString,_putws,7803161c
+780334eb,9,TerminatedCString,_pwctype,78031620
+780334f4,6,TerminatedCString,_read,78031624
+780334fa,7,TerminatedCString,_rmdir,78031628
+78033501,7,TerminatedCString,_rmtmp,7803162c
+78033508,6,TerminatedCString,_rotl,78031630
+7803350e,6,TerminatedCString,_rotr,78031634
+78033514,11,TerminatedCString,_safe_fdiv,78031638
+7803351f,12,TerminatedCString,_safe_fdivr,7803163c
+7803352b,12,TerminatedCString,_safe_fprem,78031640
+78033537,13,TerminatedCString,_safe_fprem1,78031644
+78033544,7,TerminatedCString,_scalb,78031648
+7803354b,11,TerminatedCString,_searchenv,7803164c
+78033556,20,TerminatedCString,_seh_longjmp_unwind,78031650
+7803356a,16,TerminatedCString,_set_error_mode,78031654
+7803357a,19,TerminatedCString,_set_sbh_threshold,78031658
+7803358d,14,TerminatedCString,_seterrormode,7803165c
+7803359b,8,TerminatedCString,_setjmp,78031660
+780335a3,9,TerminatedCString,_setjmp3,78031664
+780335ac,13,TerminatedCString,_setmaxstdio,78031668
+780335b9,9,TerminatedCString,_setmbcp,7803166c
+780335c2,9,TerminatedCString,_setmode,78031670
+780335cb,12,TerminatedCString,_setsystime,78031674
+780335d7,7,TerminatedCString,_sleep,78031678
+780335de,10,TerminatedCString,_snprintf,7803167c
+780335e8,11,TerminatedCString,_snwprintf,78031680
+780335f3,7,TerminatedCString,_sopen,78031684
+780335fa,8,TerminatedCString,_spawnl,78031688
+78033602,9,TerminatedCString,_spawnle,7803168c
+7803360b,9,TerminatedCString,_spawnlp,78031690
+78033614,10,TerminatedCString,_spawnlpe,78031694
+7803361e,8,TerminatedCString,_spawnv,78031698
+78033626,9,TerminatedCString,_spawnve,7803169c
+7803362f,9,TerminatedCString,_spawnvp,780316a0
+78033638,10,TerminatedCString,_spawnvpe,780316a4
+78033642,11,TerminatedCString,_splitpath,780316a8
+7803364d,6,TerminatedCString,_stat,780316ac
+78033653,9,TerminatedCString,_stati64,780316b0
+7803365c,10,TerminatedCString,_statusfp,780316b4
+78033666,9,TerminatedCString,_strcmpi,780316b8
+7803366f,9,TerminatedCString,_strdate,780316bc
+78033678,8,TerminatedCString,_strdup,780316c0
+78033680,10,TerminatedCString,_strerror,780316c4
+7803368a,9,TerminatedCString,_stricmp,780316c8
+78033693,10,TerminatedCString,_stricoll,780316cc
+7803369d,8,TerminatedCString,_strlwr,780316d0
+780336a5,10,TerminatedCString,_strncoll,780316d4
+780336af,10,TerminatedCString,_strnicmp,780316d8
+780336b9,11,TerminatedCString,_strnicoll,780316dc
+780336c4,9,TerminatedCString,_strnset,780316e0
+780336cd,8,TerminatedCString,_strrev,780316e4
+780336d5,8,TerminatedCString,_strset,780316e8
+780336dd,9,TerminatedCString,_strtime,780316ec
+780336e6,8,TerminatedCString,_strupr,780316f0
+780336ee,6,TerminatedCString,_swab,780316f4
+780336f4,13,TerminatedCString,_sys_errlist,780316f8
+78033701,10,TerminatedCString,_sys_nerr,780316fc
+7803370b,6,TerminatedCString,_tell,78031700
+78033711,9,TerminatedCString,_telli64,78031704
+7803371a,9,TerminatedCString,_tempnam,78031708
+78033723,10,TerminatedCString,_timezone,7803170c
+7803372d,9,TerminatedCString,_tolower,78031710
+78033736,9,TerminatedCString,_toupper,78031714
+7803373f,8,TerminatedCString,_tzname,78031718
+78033747,7,TerminatedCString,_tzset,7803171c
+7803374e,9,TerminatedCString,_ui64toa,78031720
+78033757,9,TerminatedCString,_ui64tow,78031724
+78033760,7,TerminatedCString,_ultoa,78031728
+78033767,7,TerminatedCString,_ultow,7803172c
+7803376e,7,TerminatedCString,_umask,78031730
+78033775,9,TerminatedCString,_ungetch,78031734
+7803377e,8,TerminatedCString,_unlink,78031738
+78033786,11,TerminatedCString,_unloaddll,7803173c
+78033791,8,TerminatedCString,_unlock,78031740
+78033799,7,TerminatedCString,_utime,78031744
+780337a0,11,TerminatedCString,_vsnprintf,78031748
+780337ab,12,TerminatedCString,_vsnwprintf,7803174c
+780337b7,9,TerminatedCString,_waccess,78031750
+780337c0,10,TerminatedCString,_wasctime,78031754
+780337ca,8,TerminatedCString,_wchdir,78031758
+780337d2,8,TerminatedCString,_wchmod,7803175c
+780337da,8,TerminatedCString,_wcmdln,78031760
+780337e2,8,TerminatedCString,_wcreat,78031764
+780337ea,8,TerminatedCString,_wcsdup,78031768
+780337f2,9,TerminatedCString,_wcsicmp,7803176c
+780337fb,10,TerminatedCString,_wcsicoll,78031770
+78033805,8,TerminatedCString,_wcslwr,78031774
+7803380d,10,TerminatedCString,_wcsncoll,78031778
+78033817,10,TerminatedCString,_wcsnicmp,7803177c
+78033821,11,TerminatedCString,_wcsnicoll,78031780
+7803382c,9,TerminatedCString,_wcsnset,78031784
+78033835,8,TerminatedCString,_wcsrev,78031788
+7803383d,8,TerminatedCString,_wcsset,7803178c
+78033845,8,TerminatedCString,_wcsupr,78031790
+7803384d,8,TerminatedCString,_wctime,78031794
+78033855,10,TerminatedCString,_wenviron,78031798
+7803385f,8,TerminatedCString,_wexecl,7803179c
+78033867,9,TerminatedCString,_wexecle,780317a0
+78033870,9,TerminatedCString,_wexeclp,780317a4
+78033879,10,TerminatedCString,_wexeclpe,780317a8
+78033883,8,TerminatedCString,_wexecv,780317ac
+7803388b,9,TerminatedCString,_wexecve,780317b0
+78033894,9,TerminatedCString,_wexecvp,780317b4
+7803389d,10,TerminatedCString,_wexecvpe,780317b8
+780338a7,9,TerminatedCString,_wfdopen,780317bc
+780338b0,12,TerminatedCString,_wfindfirst,780317c0
+780338bc,15,TerminatedCString,_wfindfirsti64,780317c4
+780338cb,11,TerminatedCString,_wfindnext,780317c8
+780338d6,14,TerminatedCString,_wfindnexti64,780317cc
+780338e4,8,TerminatedCString,_wfopen,780317d0
+780338ec,10,TerminatedCString,_wfreopen,780317d4
+780338f6,9,TerminatedCString,_wfsopen,780317d8
+780338ff,11,TerminatedCString,_wfullpath,780317dc
+7803390a,9,TerminatedCString,_wgetcwd,780317e0
+78033913,10,TerminatedCString,_wgetdcwd,780317e4
+7803391d,9,TerminatedCString,_wgetenv,780317e8
+78033926,10,TerminatedCString,_winmajor,780317ec
+78033930,10,TerminatedCString,_winminor,780317f0
+7803393a,8,TerminatedCString,_winver,780317f4
+78033942,11,TerminatedCString,_wmakepath,780317f8
+7803394d,8,TerminatedCString,_wmkdir,780317fc
+78033955,9,TerminatedCString,_wmktemp,78031800
+7803395e,7,TerminatedCString,_wopen,78031804
+78033965,9,TerminatedCString,_wperror,78031808
+7803396e,9,TerminatedCString,_wpgmptr,7803180c
+78033977,8,TerminatedCString,_wpopen,78031810
+7803397f,9,TerminatedCString,_wputenv,78031814
+78033988,9,TerminatedCString,_wremove,78031818
+78033991,9,TerminatedCString,_wrename,7803181c
+7803399a,7,TerminatedCString,_write,78031820
+780339a1,8,TerminatedCString,_wrmdir,78031824
+780339a9,12,TerminatedCString,_wsearchenv,78031828
+780339b5,12,TerminatedCString,_wsetlocale,7803182c
+780339c1,8,TerminatedCString,_wsopen,78031830
+780339c9,9,TerminatedCString,_wspawnl,78031834
+780339d2,10,TerminatedCString,_wspawnle,78031838
+780339dc,10,TerminatedCString,_wspawnlp,7803183c
+780339e6,11,TerminatedCString,_wspawnlpe,78031840
+780339f1,9,TerminatedCString,_wspawnv,78031844
+780339fa,10,TerminatedCString,_wspawnve,78031848
+78033a04,10,TerminatedCString,_wspawnvp,7803184c
+78033a0e,11,TerminatedCString,_wspawnvpe,78031850
+78033a19,12,TerminatedCString,_wsplitpath,78031854
+78033a25,7,TerminatedCString,_wstat,78031858
+78033a2c,10,TerminatedCString,_wstati64,7803185c
+78033a36,10,TerminatedCString,_wstrdate,78031860
+78033a40,10,TerminatedCString,_wstrtime,78031864
+78033a4a,9,TerminatedCString,_wsystem,78031868
+78033a53,10,TerminatedCString,_wtempnam,7803186c
+78033a5d,9,TerminatedCString,_wtmpnam,78031870
+78033a66,6,TerminatedCString,_wtoi,78031874
+78033a6c,8,TerminatedCString,_wtoi64,78031878
+78033a74,6,TerminatedCString,_wtol,7803187c
+78033a7a,9,TerminatedCString,_wunlink,78031880
+78033a83,8,TerminatedCString,_wutime,78031884
+78033a8b,4,TerminatedCString,_y0,78031888
+78033a8f,4,TerminatedCString,_y1,7803188c
+78033a93,4,TerminatedCString,_yn,78031890
+78033a97,6,TerminatedCString,abort,78031894
+78033a9d,4,TerminatedCString,abs,78031898
+78033aa1,5,TerminatedCString,acos,7803189c
+78033aa6,8,TerminatedCString,asctime,780318a0
+78033aae,5,TerminatedCString,asin,780318a4
+78033ab3,5,TerminatedCString,atan,780318a8
+78033ab8,6,TerminatedCString,atan2,780318ac
+78033abe,7,TerminatedCString,atexit,780318b0
+78033ac5,5,TerminatedCString,atof,780318b4
+78033aca,5,TerminatedCString,atoi,780318b8
+78033acf,5,TerminatedCString,atol,780318bc
+78033ad4,8,TerminatedCString,bsearch,780318c0
+78033adc,7,TerminatedCString,calloc,780318c4
+78033ae3,5,TerminatedCString,ceil,780318c8
+78033ae8,9,TerminatedCString,clearerr,780318cc
+78033af1,6,TerminatedCString,clock,780318d0
+78033af7,4,TerminatedCString,cos,780318d4
+78033afb,5,TerminatedCString,cosh,780318d8
+78033b00,6,TerminatedCString,ctime,780318dc
+78033b06,9,TerminatedCString,difftime,780318e0
+78033b0f,4,TerminatedCString,div,780318e4
+78033b13,5,TerminatedCString,exit,780318e8
+78033b18,4,TerminatedCString,exp,780318ec
+78033b1c,5,TerminatedCString,fabs,780318f0
+78033b21,7,TerminatedCString,fclose,780318f4
+78033b28,5,TerminatedCString,feof,780318f8
+78033b2d,7,TerminatedCString,ferror,780318fc
+78033b34,7,TerminatedCString,fflush,78031900
+78033b3b,6,TerminatedCString,fgetc,78031904
+78033b41,8,TerminatedCString,fgetpos,78031908
+78033b49,6,TerminatedCString,fgets,7803190c
+78033b4f,7,TerminatedCString,fgetwc,78031910
+78033b56,7,TerminatedCString,fgetws,78031914
+78033b5d,6,TerminatedCString,floor,78031918
+78033b63,5,TerminatedCString,fmod,7803191c
+78033b68,6,TerminatedCString,fopen,78031920
+78033b6e,8,TerminatedCString,fprintf,78031924
+78033b76,6,TerminatedCString,fputc,78031928
+78033b7c,6,TerminatedCString,fputs,7803192c
+78033b82,7,TerminatedCString,fputwc,78031930
+78033b89,7,TerminatedCString,fputws,78031934
+78033b90,6,TerminatedCString,fread,78031938
+78033b96,5,TerminatedCString,free,7803193c
+78033b9b,8,TerminatedCString,freopen,78031940
+78033ba3,6,TerminatedCString,frexp,78031944
+78033ba9,7,TerminatedCString,fscanf,78031948
+78033bb0,6,TerminatedCString,fseek,7803194c
+78033bb6,8,TerminatedCString,fsetpos,78031950
+78033bbe,6,TerminatedCString,ftell,78031954
+78033bc4,9,TerminatedCString,fwprintf,78031958
+78033bcd,7,TerminatedCString,fwrite,7803195c
+78033bd4,8,TerminatedCString,fwscanf,78031960
+78033bdc,5,TerminatedCString,getc,78031964
+78033be1,8,TerminatedCString,getchar,78031968
+78033be9,7,TerminatedCString,getenv,7803196c
+78033bf0,5,TerminatedCString,gets,78031970
+78033bf5,6,TerminatedCString,getwc,78031974
+78033bfb,9,TerminatedCString,getwchar,78031978
+78033c04,7,TerminatedCString,gmtime,7803197c
+78033c0b,10,TerminatedCString,is_wctype,78031980
+78033c15,8,TerminatedCString,isalnum,78031984
+78033c1d,8,TerminatedCString,isalpha,78031988
+78033c25,8,TerminatedCString,iscntrl,7803198c
+78033c2d,8,TerminatedCString,isdigit,78031990
+78033c35,8,TerminatedCString,isgraph,78031994
+78033c3d,11,TerminatedCString,isleadbyte,78031998
+78033c48,8,TerminatedCString,islower,7803199c
+78033c50,8,TerminatedCString,isprint,780319a0
+78033c58,8,TerminatedCString,ispunct,780319a4
+78033c60,8,TerminatedCString,isspace,780319a8
+78033c68,8,TerminatedCString,isupper,780319ac
+78033c70,9,TerminatedCString,iswalnum,780319b0
+78033c79,9,TerminatedCString,iswalpha,780319b4
+78033c82,9,TerminatedCString,iswascii,780319b8
+78033c8b,9,TerminatedCString,iswcntrl,780319bc
+78033c94,9,TerminatedCString,iswctype,780319c0
+78033c9d,9,TerminatedCString,iswdigit,780319c4
+78033ca6,9,TerminatedCString,iswgraph,780319c8
+78033caf,9,TerminatedCString,iswlower,780319cc
+78033cb8,9,TerminatedCString,iswprint,780319d0
+78033cc1,9,TerminatedCString,iswpunct,780319d4
+78033cca,9,TerminatedCString,iswspace,780319d8
+78033cd3,9,TerminatedCString,iswupper,780319dc
+78033cdc,10,TerminatedCString,iswxdigit,780319e0
+78033ce6,9,TerminatedCString,isxdigit,780319e4
+78033cef,5,TerminatedCString,labs,780319e8
+78033cf4,6,TerminatedCString,ldexp,780319ec
+78033cfa,5,TerminatedCString,ldiv,780319f0
+78033cff,11,TerminatedCString,localeconv,780319f4
+78033d0a,10,TerminatedCString,localtime,780319f8
+78033d14,4,TerminatedCString,log,780319fc
+78033d18,6,TerminatedCString,log10,78031a00
+78033d1e,8,TerminatedCString,longjmp,78031a04
+78033d26,7,TerminatedCString,malloc,78031a08
+78033d2d,6,TerminatedCString,mblen,78031a0c
+78033d33,9,TerminatedCString,mbstowcs,78031a10
+78033d3c,7,TerminatedCString,mbtowc,78031a14
+78033d43,7,TerminatedCString,memchr,78031a18
+78033d4a,7,TerminatedCString,memcmp,78031a1c
+78033d51,7,TerminatedCString,memcpy,78031a20
+78033d58,8,TerminatedCString,memmove,78031a24
+78033d60,7,TerminatedCString,memset,78031a28
+78033d67,7,TerminatedCString,mktime,78031a2c
+78033d6e,5,TerminatedCString,modf,78031a30
+78033d73,7,TerminatedCString,perror,78031a34
+78033d7a,4,TerminatedCString,pow,78031a38
+78033d7e,7,TerminatedCString,printf,78031a3c
+78033d85,5,TerminatedCString,putc,78031a40
+78033d8a,8,TerminatedCString,putchar,78031a44
+78033d92,5,TerminatedCString,puts,78031a48
+78033d97,6,TerminatedCString,putwc,78031a4c
+78033d9d,9,TerminatedCString,putwchar,78031a50
+78033da6,6,TerminatedCString,qsort,78031a54
+78033dac,6,TerminatedCString,raise,78031a58
+78033db2,5,TerminatedCString,rand,78031a5c
+78033db7,8,TerminatedCString,realloc,78031a60
+78033dbf,7,TerminatedCString,remove,78031a64
+78033dc6,7,TerminatedCString,rename,78031a68
+78033dcd,7,TerminatedCString,rewind,78031a6c
+78033dd4,6,TerminatedCString,scanf,78031a70
+78033dda,7,TerminatedCString,setbuf,78031a74
+78033de1,10,TerminatedCString,setlocale,78031a78
+78033deb,8,TerminatedCString,setvbuf,78031a7c
+78033df3,7,TerminatedCString,signal,78031a80
+78033dfa,4,TerminatedCString,sin,78031a84
+78033dfe,5,TerminatedCString,sinh,78031a88
+78033e03,8,TerminatedCString,sprintf,78031a8c
+78033e0b,5,TerminatedCString,sqrt,78031a90
+78033e10,6,TerminatedCString,srand,78031a94
+78033e16,7,TerminatedCString,sscanf,78031a98
+78033e1d,7,TerminatedCString,strcat,78031a9c
+78033e24,7,TerminatedCString,strchr,78031aa0
+78033e2b,7,TerminatedCString,strcmp,78031aa4
+78033e32,8,TerminatedCString,strcoll,78031aa8
+78033e3a,7,TerminatedCString,strcpy,78031aac
+78033e41,8,TerminatedCString,strcspn,78031ab0
+78033e49,9,TerminatedCString,strerror,78031ab4
+78033e52,9,TerminatedCString,strftime,78031ab8
+78033e5b,7,TerminatedCString,strlen,78031abc
+78033e62,8,TerminatedCString,strncat,78031ac0
+78033e6a,8,TerminatedCString,strncmp,78031ac4
+78033e72,8,TerminatedCString,strncpy,78031ac8
+78033e7a,8,TerminatedCString,strpbrk,78031acc
+78033e82,8,TerminatedCString,strrchr,78031ad0
+78033e8a,7,TerminatedCString,strspn,78031ad4
+78033e91,7,TerminatedCString,strstr,78031ad8
+78033e98,7,TerminatedCString,strtod,78031adc
+78033e9f,7,TerminatedCString,strtok,78031ae0
+78033ea6,7,TerminatedCString,strtol,78031ae4
+78033ead,8,TerminatedCString,strtoul,78031ae8
+78033eb5,8,TerminatedCString,strxfrm,78031aec
+78033ebd,9,TerminatedCString,swprintf,78031af0
+78033ec6,8,TerminatedCString,swscanf,78031af4
+78033ece,7,TerminatedCString,system,78031af8
+78033ed5,4,TerminatedCString,tan,78031afc
+78033ed9,5,TerminatedCString,tanh,78031b00
+78033ede,5,TerminatedCString,time,78031b04
+78033ee3,8,TerminatedCString,tmpfile,78031b08
+78033eeb,7,TerminatedCString,tmpnam,78031b0c
+78033ef2,8,TerminatedCString,tolower,78031b10
+78033efa,8,TerminatedCString,toupper,78031b14
+78033f02,9,TerminatedCString,towlower,78031b18
+78033f0b,9,TerminatedCString,towupper,78031b1c
+78033f14,7,TerminatedCString,ungetc,78031b20
+78033f1b,8,TerminatedCString,ungetwc,78031b24
+78033f23,9,TerminatedCString,vfprintf,78031b28
+78033f2c,10,TerminatedCString,vfwprintf,78031b2c
+78033f36,8,TerminatedCString,vprintf,78031b30
+78033f3e,9,TerminatedCString,vsprintf,78031b34
+78033f47,10,TerminatedCString,vswprintf,78031b38
+78033f51,9,TerminatedCString,vwprintf,78031b3c
+78033f5a,7,TerminatedCString,wcscat,78031b40
+78033f61,7,TerminatedCString,wcschr,78031b44
+78033f68,7,TerminatedCString,wcscmp,78031b48
+78033f6f,8,TerminatedCString,wcscoll,78031b4c
+78033f77,7,TerminatedCString,wcscpy,78031b50
+78033f7e,8,TerminatedCString,wcscspn,78031b54
+78033f86,9,TerminatedCString,wcsftime,78031b58
+78033f8f,7,TerminatedCString,wcslen,78031b5c
+78033f96,8,TerminatedCString,wcsncat,78031b60
+78033f9e,8,TerminatedCString,wcsncmp,78031b64
+78033fa6,8,TerminatedCString,wcsncpy,78031b68
+78033fae,8,TerminatedCString,wcspbrk,78031b6c
+78033fb6,8,TerminatedCString,wcsrchr,78031b70
+78033fbe,7,TerminatedCString,wcsspn,78031b74
+78033fc5,7,TerminatedCString,wcsstr,78031b78
+78033fcc,7,TerminatedCString,wcstod,78031b7c
+78033fd3,7,TerminatedCString,wcstok,78031b80
+78033fda,7,TerminatedCString,wcstol,78031b84
+78033fe1,9,TerminatedCString,wcstombs,78031b88
+78033fea,8,TerminatedCString,wcstoul,78031b8c
+78033ff2,8,TerminatedCString,wcsxfrm,78031b90
+78033ffa,7,TerminatedCString,wctomb,78031b94
+78034001,8,TerminatedCString,wprintf,78031b98
+78034009,7,TerminatedCString,wscanf,78031b9c
+780340c8,13,TerminatedCString,KERNEL32.dll,
+78034346,15,TerminatedCString,RaiseException,
+78034358,10,TerminatedCString,RtlUnwind,
+78034364,13,TerminatedCString,IsBadReadPtr,
+78034374,14,TerminatedCString,IsBadWritePtr,
+78034384,13,TerminatedCString,IsBadCodePtr,
+78034394,28,TerminatedCString,SetUnhandledExceptionFilter,
+780343b2,19,TerminatedCString,GetModuleFileNameA,
+780343c8,19,TerminatedCString,GetModuleFileNameW,
+780343de,12,TerminatedCString,ExitProcess,
+780343ec,17,TerminatedCString,TerminateProcess,
+78034400,18,TerminatedCString,GetCurrentProcess,
+78034414,10,TerminatedCString,WriteFile,
+78034420,13,TerminatedCString,GetStdHandle,
+78034430,16,TerminatedCString,GetCommandLineA,
+78034442,11,TerminatedCString,GetVersion,
+78034450,26,TerminatedCString,InitializeCriticalSection,
+7803446c,22,TerminatedCString,DeleteCriticalSection,
+78034484,21,TerminatedCString,EnterCriticalSection,
+7803449c,21,TerminatedCString,LeaveCriticalSection,
+780344b4,13,TerminatedCString,GetLastError,
+780344c4,13,TerminatedCString,ResumeThread,
+780344d4,13,TerminatedCString,CreateThread,
+780344e4,12,TerminatedCString,TlsSetValue,
+780344f2,11,TerminatedCString,ExitThread,
+78034500,12,TerminatedCString,CloseHandle,
+7803450e,19,TerminatedCString,GetCurrentThreadId,
+78034524,9,TerminatedCString,TlsAlloc,
+78034530,8,TerminatedCString,TlsFree,
+7803453a,13,TerminatedCString,SetLastError,
+7803454a,12,TerminatedCString,TlsGetValue,
+78034558,17,TerminatedCString,GetCurrentThread,
+7803456c,14,TerminatedCString,FindNextFileA,
+7803457c,15,TerminatedCString,FindFirstFileA,
+7803458e,10,TerminatedCString,FindClose,
+7803459a,14,TerminatedCString,FindNextFileW,
+780345aa,15,TerminatedCString,FindFirstFileW,
+780345bc,9,TerminatedCString,HeapFree,
+780345c8,10,TerminatedCString,HeapAlloc,
+780345d4,17,TerminatedCString,GetModuleHandleA,
+780345e8,24,TerminatedCString,GetEnvironmentVariableA,
+78034602,14,TerminatedCString,GetVersionExA,
+78034612,12,TerminatedCString,HeapDestroy,
+78034620,11,TerminatedCString,HeapCreate,
+7803462e,12,TerminatedCString,VirtualFree,
+7803463c,13,TerminatedCString,VirtualAlloc,
+7803464c,12,TerminatedCString,HeapReAlloc,
+7803465a,15,TerminatedCString,SetHandleCount,
+7803466c,12,TerminatedCString,GetFileType,
+7803467a,16,TerminatedCString,GetStartupInfoA,
+7803468c,10,TerminatedCString,GetCPInfo,
+78034698,7,TerminatedCString,GetACP,
+780346a2,9,TerminatedCString,GetOEMCP,
+780346ae,15,TerminatedCString,GetProcAddress,
+780346c0,13,TerminatedCString,LoadLibraryA,
+780346d0,20,TerminatedCString,MultiByteToWideChar,
+780346e6,16,TerminatedCString,GetCommandLineW,
+780346f8,24,TerminatedCString,FreeEnvironmentStringsA,
+78034712,24,TerminatedCString,FreeEnvironmentStringsW,
+7803472c,20,TerminatedCString,WideCharToMultiByte,
+78034742,22,TerminatedCString,GetEnvironmentStrings,
+7803475a,23,TerminatedCString,GetEnvironmentStringsW,
+78034774,25,TerminatedCString,UnhandledExceptionFilter,
+78034790,15,TerminatedCString,GetStringTypeA,
+780347a2,15,TerminatedCString,GetStringTypeW,
+780347b4,13,TerminatedCString,LCMapStringA,
+780347c4,13,TerminatedCString,LCMapStringW,
+780347d4,22,TerminatedCString,SetConsoleCtrlHandler,
+780347ec,24,TerminatedCString,SetEnvironmentVariableW,
+78034806,21,TerminatedCString,InterlockedDecrement,
+7803481e,21,TerminatedCString,InterlockedIncrement,
+78034836,17,TerminatedCString,FlushFileBuffers,
+7803484a,15,TerminatedCString,SetFilePointer,
+7803485c,13,TerminatedCString,SetStdHandle,
+7803486c,6,TerminatedCString,Sleep,
+78034874,15,TerminatedCString,CompareStringA,
+78034886,15,TerminatedCString,CompareStringW,
+78034898,14,TerminatedCString,IsValidLocale,
+780348a8,16,TerminatedCString,IsValidCodePage,
+780348ba,15,TerminatedCString,GetLocaleInfoA,
+780348cc,19,TerminatedCString,EnumSystemLocalesA,
+780348e2,19,TerminatedCString,GetUserDefaultLCID,
+780348f8,15,TerminatedCString,GetLocaleInfoW,
+7803490a,23,TerminatedCString,GetTimeZoneInformation,
+78034924,24,TerminatedCString,SetEnvironmentVariableA,
+7803493e,5,TerminatedCString,Beep,
+78034946,21,TerminatedCString,FileTimeToSystemTime,
+7803495e,24,TerminatedCString,FileTimeToLocalFileTime,
+78034978,18,TerminatedCString,GetDiskFreeSpaceA,
+7803498c,17,TerminatedCString,GetLogicalDrives,
+780349a0,13,TerminatedCString,SetErrorMode,
+780349b0,19,TerminatedCString,GetFileAttributesA,
+780349c6,21,TerminatedCString,GetCurrentDirectoryA,
+780349de,21,TerminatedCString,SetCurrentDirectoryA,
+780349f6,19,TerminatedCString,SetFileAttributesA,
+78034a0c,17,TerminatedCString,GetFullPathNameA,
+78034a20,14,TerminatedCString,GetDriveTypeA,
+78034a30,20,TerminatedCString,GetCurrentProcessId,
+78034a46,17,TerminatedCString,CreateDirectoryA,
+78034a5a,17,TerminatedCString,RemoveDirectoryA,
+78034a6e,12,TerminatedCString,DeleteFileA,
+78034a7c,19,TerminatedCString,GetFileAttributesW,
+78034a92,21,TerminatedCString,GetCurrentDirectoryW,
+78034aaa,21,TerminatedCString,SetCurrentDirectoryW,
+78034ac2,19,TerminatedCString,SetFileAttributesW,
+78034ad8,17,TerminatedCString,GetFullPathNameW,
+78034aec,17,TerminatedCString,CreateDirectoryW,
+78034b00,12,TerminatedCString,DeleteFileW,
+78034b0e,10,TerminatedCString,MoveFileW,
+78034b1a,17,TerminatedCString,RemoveDirectoryW,
+78034b2e,14,TerminatedCString,GetDriveTypeW,
+78034b3e,10,TerminatedCString,MoveFileA,
+78034b4a,19,TerminatedCString,GetExitCodeProcess,
+78034b60,20,TerminatedCString,WaitForSingleObject,
+78034b76,12,TerminatedCString,FreeLibrary,
+78034b84,15,TerminatedCString,CreateProcessA,
+78034b96,15,TerminatedCString,CreateProcessW,
+78034ba8,13,TerminatedCString,HeapValidate,
+78034bb8,12,TerminatedCString,HeapCompact,
+78034bc6,9,TerminatedCString,HeapWalk,
+78034bd2,9,TerminatedCString,HeapSize,
+78034bde,13,TerminatedCString,ReadConsoleA,
+78034bee,15,TerminatedCString,SetConsoleMode,
+78034c00,15,TerminatedCString,GetConsoleMode,
+78034c12,13,TerminatedCString,SetEndOfFile,
+78034c22,14,TerminatedCString,WriteConsoleA,
+78034c32,16,TerminatedCString,DuplicateHandle,
+78034c44,27,TerminatedCString,GetFileInformationByHandle,
+78034c62,14,TerminatedCString,PeekNamedPipe,
+78034c72,18,TerminatedCString,ReadConsoleInputA,
+78034c86,18,TerminatedCString,PeekConsoleInputA,
+78034c9a,30,TerminatedCString,GetNumberOfConsoleInputEvents,
+78034cba,9,TerminatedCString,LockFile,
+78034cc6,11,TerminatedCString,UnlockFile,
+78034cd4,12,TerminatedCString,CreateFileA,
+78034ce2,11,TerminatedCString,CreatePipe,
+78034cf0,9,TerminatedCString,ReadFile,
+78034cfc,12,TerminatedCString,CreateFileW,
+78034d0a,24,TerminatedCString,GetSystemTimeAsFileTime,
+78034d24,12,TerminatedCString,SetFileTime,
+78034d32,24,TerminatedCString,LocalFileTimeToFileTime,
+78034d4c,21,TerminatedCString,SystemTimeToFileTime,
+78034d64,13,TerminatedCString,GetLocalTime,
+78034d74,13,TerminatedCString,SetLocalTime,
+78034d84,14,TerminatedCString,GetSystemTime,
+78039238,16,char[16],.?AVexception@@,
+78039250,16,char[16],.?AVtype_info@@,
+78039268,16,char[16],.?AVbad_cast@@,
+78039280,20,char[20],.?AVbad_typeid@@,
+780392a0,24,char[24],.?AV__non_rtti_object@@,
+780394f8,40,string,"Assertion failed: %s, file %s, line %d
+",7800eb11
+7803a4dc,6,string," 	-]",7801ff8f
+7803a4ec,6,string," 	-]",78023f51
+7803a4fa,10,unicode,"	-]",78023f51
+7803a708,6,string,log10,78028e58
+7803c0c2,30,TerminatedUnicode,StringFileInfo,
+7803c0e6,18,TerminatedUnicode,040904B0,
+7803c0fe,24,TerminatedUnicode,CompanyName,
+7803c118,44,TerminatedUnicode,Microsoft Corporation,
+7803c14a,32,TerminatedUnicode,FileDescription,
+7803c16c,64,TerminatedUnicode,Microsoft (R) C Runtime Library,
+7803c1b2,24,TerminatedUnicode,FileVersion,
+7803c1cc,24,TerminatedUnicode,6.00.8397.0,
+7803c1ea,26,TerminatedUnicode,InternalName,
+7803c204,22,TerminatedUnicode,MSVCRT.DLL,
+7803c222,30,TerminatedUnicode,LegalCopyright,
+7803c240,80,TerminatedUnicode,Copyright (C) Microsoft Corp. 1981-1998,
+7803c296,34,TerminatedUnicode,OriginalFilename,
+7803c2b8,22,TerminatedUnicode,MSVCRT.DLL,
+7803c2d6,24,TerminatedUnicode,ProductName,
+7803c2f0,50,TerminatedUnicode,Microsoft (R) Visual C++,
+7803c32a,30,TerminatedUnicode,ProductVersion,
+7803c348,24,TerminatedUnicode,6.00.8397.0,
+7803c366,24,TerminatedUnicode,VarFileInfo,
+7803c386,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

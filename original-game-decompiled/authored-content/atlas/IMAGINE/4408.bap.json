@@ -1,0 +1,120 @@
+{
+  "file": "atlas/IMAGINE/4408.bap",
+  "size": 223,
+  "sha256": "0d047e538a73d8af47a8595bd1f01846cc1eb75d6f22102b3aaf6fde5e700892",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "bcmdefault",
+    "MAXSIZE",
+    "INDEX",
+    "TEMPLATE",
+    "ACTIVITY",
+    "LEVEL",
+    "ROUND",
+    "OVERRIDE_CODE",
+    "FORMS",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 147,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 151,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "bcmdefault"
+    },
+    {
+      "offset": 159,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 40,
+      "value": 40
+    },
+    {
+      "offset": 167,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "bcmdefault"
+    },
+    {
+      "offset": 175,
+      "op": "SET",
+      "name": "INDEX",
+      "name_id": 6,
+      "type": 1,
+      "raw": 0,
+      "value": 0
+    },
+    {
+      "offset": 183,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 7,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "ACTIVITY",
+        "LEVEL",
+        "ROUND",
+        "OVERRIDE_CODE"
+      ]
+    },
+    {
+      "offset": 207,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [],
+      "value": []
+    },
+    {
+      "offset": 215,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 219,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

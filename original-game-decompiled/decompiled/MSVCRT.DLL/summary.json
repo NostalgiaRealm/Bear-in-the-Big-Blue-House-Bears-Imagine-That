@@ -1,0 +1,23 @@
+{
+ "program": "MSVCRT.DLL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "78000000",
+ "ghidra_version": "12.1.4",
+ "functions": 1383,
+ "decompiled": 1383,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 1265,
+ "instructions": 64259,
+ "executable_bytes": 184320,
+ "executable_bytes_without_instructions": 3692,
+ "gap_padding_bytes": 3056,
+ "gap_defined_data_bytes": 381,
+ "gap_ambiguous_bytes": 27,
+ "instruction_bytes_outside_functions": 42,
+ "unreachable_after_noreturn_regions": 13,
+ "unreachable_after_noreturn_bytes": 573,
+ "error_bookmarks": 0
+}

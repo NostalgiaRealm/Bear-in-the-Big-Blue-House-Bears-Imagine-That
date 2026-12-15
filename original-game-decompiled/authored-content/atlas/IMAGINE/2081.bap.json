@@ -1,0 +1,199 @@
+{
+  "file": "atlas/IMAGINE/2081.bap",
+  "size": 347,
+  "sha256": "ebe288d79bf3c657d381607878772042d112b94a8f6ef718f85573bc39822083",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dExitRoom",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoExitBg",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "BtnExReturn",
+    "null",
+    "BtnExCredits",
+    "BtnExExit",
+    "BtnExSignIn",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 215,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 219,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dExitRoom"
+    },
+    {
+      "offset": 227,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 235,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoExitBg"
+    },
+    {
+      "offset": 243,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 267,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "value": [
+        "BtnExReturn",
+        2,
+        "null",
+        "null",
+        "BtnExCredits",
+        2,
+        "null",
+        "null",
+        "BtnExExit",
+        2,
+        "null",
+        "null",
+        "BtnExSignIn",
+        2,
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 339,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 343,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

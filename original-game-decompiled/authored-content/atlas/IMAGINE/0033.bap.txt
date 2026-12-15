@@ -1,0 +1,17 @@
+00013f  BEGIN DATADICT
+000143    NAME = dPropSpaceOjo
+00014b    MAXSIZE = 10
+000153    FINAL = AniBaSpaceFinalOjo
+00015b    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+00016f    FORMS
+            row[0] {"Anim1": "AniBaPropRocket", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropLamp", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropBackPack", "Anim2": "AniBaPropTalkies", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropAlien1", "Anim2": "null", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropLamp", "Anim2": "AniBaPropPlant", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropBuggy", "Anim2": "AniBaPropRocket", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropRobot", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropTalkies", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropHelmet", "Anim2": "AniBaPropBackPack", "Anim3": "AniBaPropRobot"}
+0001e3  END DATADICT
+0001e7  EOF

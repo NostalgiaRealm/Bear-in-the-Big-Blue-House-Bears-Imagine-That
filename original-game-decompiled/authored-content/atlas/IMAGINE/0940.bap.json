@@ -1,0 +1,109 @@
+{
+  "file": "atlas/IMAGINE/0940.bap",
+  "size": 242,
+  "sha256": "e2ca8d0004f5f7ac802d2ced11bcda878bf8c7736da73f437ab0ecb00cd1fe1b",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dSongIntros",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "FORMS",
+    "VidPpSongIntro1",
+    "VidPpSongIntro2",
+    "VidPpSongIntro3",
+    "VidPpSongIntro4",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 178,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 182,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dSongIntros"
+    },
+    {
+      "offset": 190,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 198,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ]
+      ],
+      "value": [
+        "SPRITE"
+      ]
+    },
+    {
+      "offset": 210,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "VidPpSongIntro1",
+        "VidPpSongIntro2",
+        "VidPpSongIntro3",
+        "VidPpSongIntro4"
+      ]
+    },
+    {
+      "offset": 234,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 238,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

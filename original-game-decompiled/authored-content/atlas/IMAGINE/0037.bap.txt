@@ -1,0 +1,12 @@
+000135  BEGIN DATADICT
+000139    NAME = dBaCharSpace
+000141    MAXSIZE = 10
+000149    TEMPLATE = ["SND", "DCT"]
+000159    FORMS
+            row[0] {"SND": "SndBaSpaceOjoStory", "DCT": "dPropSpaceOjo"}
+            row[1] {"SND": "SndBaSpacePipStory", "DCT": "dPropSpacePip"}
+            row[2] {"SND": "SndBaSpaceBearStory", "DCT": "dPropSpaceBear"}
+            row[3] {"SND": "SndBaSpaceTreeloStory", "DCT": "dPropSpaceTreelo"}
+            row[4] {"SND": "SndBaSpaceTutterStory", "DCT": "dPropSpaceTutter"}
+000189  END DATADICT
+00018d  EOF

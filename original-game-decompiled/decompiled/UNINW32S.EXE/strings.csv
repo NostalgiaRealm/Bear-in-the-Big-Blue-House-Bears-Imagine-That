@@ -1,0 +1,9 @@
+address,length,type,value,referenced_from_functions
+1010:06bc,22,string,WinZip Self-Extractor,
+1010:0748,88,string,WinZip Self-Extractor header corrupt.  Possible cause:  bad disk or file transfer error,
+1010:07a2,8,string,DISPLAY,
+1010:07ee,18,string,Ctl3dAutoSubclass,
+1010:0800,14,string,Ctl3dRegister,
+1010:080e,16,string,Ctl3dUnregister,
+1010:0822,6,string,Meter,
+1010:0948,18,string,not enough memory,

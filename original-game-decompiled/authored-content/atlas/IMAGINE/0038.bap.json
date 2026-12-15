@@ -1,0 +1,223 @@
+{
+  "file": "atlas/IMAGINE/0038.bap",
+  "size": 650,
+  "sha256": "72d40df757f02206006c0c9ef9fb03de6f32a7ee0f7ccb0912ea7ab321b9f63e",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaPropSpace",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "SND",
+    "FORMS",
+    "AniBaPropAlien1",
+    "SndBaPropGuy",
+    "AniBaPropAlien2",
+    "SndBaPropUnusual",
+    "AniBaPropPlant",
+    "SndBaPropPlant",
+    "AniBaPropRocket",
+    "SndBaPropSpaceShip",
+    "AniBaPropBackPack",
+    "SndBaPropBackPack",
+    "AniBaPropHelmet",
+    "SndBaPropHelmet",
+    "AniBaPropRobot",
+    "SndBaPropRobot",
+    "AniBaPropBuggy",
+    "SndBaPropBuggy",
+    "AniBaPropLamp",
+    "SndBaPropDifferent",
+    "AniBaPropTalkies",
+    "SndBaPropWalkyTalky",
+    "AniBaPropFlag",
+    "SndBaPropFlag",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 510,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 514,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaPropSpace"
+    },
+    {
+      "offset": 522,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 530,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "SND"
+      ]
+    },
+    {
+      "offset": 546,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ]
+      ],
+      "value": [
+        "AniBaPropAlien1",
+        "SndBaPropGuy",
+        "AniBaPropAlien2",
+        "SndBaPropUnusual",
+        "AniBaPropPlant",
+        "SndBaPropPlant",
+        "AniBaPropRocket",
+        "SndBaPropSpaceShip",
+        "AniBaPropBackPack",
+        "SndBaPropBackPack",
+        "AniBaPropHelmet",
+        "SndBaPropHelmet",
+        "AniBaPropRobot",
+        "SndBaPropRobot",
+        "AniBaPropBuggy",
+        "SndBaPropBuggy",
+        "AniBaPropLamp",
+        "SndBaPropDifferent",
+        "AniBaPropTalkies",
+        "SndBaPropWalkyTalky",
+        "AniBaPropFlag",
+        "SndBaPropFlag"
+      ]
+    },
+    {
+      "offset": 642,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 646,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

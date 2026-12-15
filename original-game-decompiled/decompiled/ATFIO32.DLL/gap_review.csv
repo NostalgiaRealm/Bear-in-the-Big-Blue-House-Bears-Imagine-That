@@ -1,0 +1,124 @@
+start,end_inclusive,bytes,finding,pointer_candidates
+10001e25,10001eb1,141,embedded addresses and switch data,13
+100037b8,100037bf,8,fill,0
+100037c5,100037cf,11,fill,0
+100037fe,100037ff,2,fill,0
+10004674,10004693,32,embedded addresses and switch data,8
+1000487a,10004899,32,embedded addresses and switch data,8
+10004c66,10004c85,32,embedded addresses and switch data,8
+1000518e,100051b1,36,embedded addresses and switch data,9
+100054b0,100054d3,36,embedded addresses and switch data,9
+10005911,10005934,36,embedded addresses and switch data,9
+10005d76,10005d7f,10,fill,0
+10005d85,10005d8f,11,fill,0
+10005dc8,10005dcf,8,fill,0
+10005e2e,10005e2f,2,fill,0
+10005e41,10005e4f,15,fill,0
+10005e61,10005e6f,15,fill,0
+10005e92,10005e9f,14,fill,0
+10005ec5,10005ecf,11,fill,0
+10005f08,10005f0f,8,fill,0
+10005f6e,10005f6f,2,fill,0
+10005f81,10005f8f,15,fill,0
+10005fa1,10005faf,15,fill,0
+10005fd2,10005fdf,14,fill,0
+10006005,1000600f,11,fill,0
+10006052,1000605f,14,fill,0
+100060ac,100060af,4,fill,0
+100060de,100060df,2,fill,0
+100060f9,100060ff,7,fill,0
+10006142,1000614f,14,fill,0
+1000619c,1000619f,4,fill,0
+100061ce,100061cf,2,fill,0
+100061e9,100061ef,7,fill,0
+10006404,1000640f,12,fill,0
+1000643a,1000643f,6,fill,0
+10006459,1000645f,7,fill,0
+10006674,1000667f,12,fill,0
+10006699,1000669f,7,fill,0
+100066d4,100066df,12,fill,0
+1000671e,1000671f,2,fill,0
+10006759,1000675f,7,fill,0
+1000677b,1000677f,5,fill,0
+100067b4,100067bf,12,fill,0
+100067fe,100067ff,2,fill,0
+10006839,1000683f,7,fill,0
+1000685b,1000685f,5,fill,0
+1000687d,1000687f,3,fill,0
+1000689d,1000689f,3,fill,0
+10006924,1000692f,12,fill,0
+1000695e,1000695f,2,fill,0
+10006965,1000696f,11,fill,0
+10006994,1000699f,12,fill,0
+100069ce,100069cf,2,fill,0
+100069d5,100069df,11,fill,0
+10006a01,10006a0f,15,fill,0
+10006a31,10006a3f,15,fill,0
+10006a7a,10006a7f,6,fill,0
+10006a88,10006a8f,8,fill,0
+10006aca,10006acf,6,fill,0
+100073a2,100073af,14,fill,0
+100073c7,100073cf,9,fill,0
+1000ab61,1000ab84,36,embedded addresses and switch data,9
+1000af05,1000af24,32,embedded addresses and switch data,8
+1000afc3,1000afcf,13,fill,0
+1000ba57,1000ba5f,9,fill,0
+1000ba8e,1000ba8f,2,fill,0
+1000baa7,1000baaf,9,fill,0
+1000bac4,1000bacf,12,fill,0
+1000bafe,1000baff,2,fill,0
+1000c06e,1000c06f,2,fill,0
+1000c7f7,1000c7f7,1,fill,0
+1000cb8e,1000cb8f,2,fill,0
+1000d107,1000d10f,9,fill,0
+1000d18b,1000d18f,5,fill,0
+1000d197,1000d19f,9,alignment instructions,0
+1000d32e,1000d32f,2,fill,0
+1000d335,1000d33f,11,alignment instructions,0
+1000d90f,1000d90f,1,fill,0
+1000d953,1000d953,1,fill,0
+1000dadb,1000dadf,5,fill,0
+1000db3b,1000db3b,1,fill,0
+1000db43,1000db4f,13,embedded addresses and switch data,3
+1000db9f,1000db9f,1,fill,0
+1000dbb9,1000dbdb,35,embedded addresses and switch data,8
+1000dc26,1000dc37,18,embedded addresses and switch data,4
+1000dc3f,1000dc3f,1,fill,0
+1000dc4b,1000dc4b,1,fill,0
+1000dc77,1000dc77,1,fill,0
+1000dccb,1000dcd7,13,embedded addresses and switch data,3
+1000dd1f,1000dd1f,1,fill,0
+1000dd51,1000dd73,35,embedded addresses and switch data,8
+1000ddbe,1000ddcf,18,embedded addresses and switch data,4
+1000ddd7,1000ddd7,1,fill,0
+1000ddfb,1000ddfb,1,fill,0
+1000f4fd,1000f4ff,3,fill,0
+1000fcfa,1000fcff,6,fill,0
+10010f03,10010f22,32,embedded addresses and switch data,8
+10013081,1001308f,15,fill,0
+10013220,10013227,8,VC20XC00 marker,0
+1001335b,1001335b,1,fill,0
+10013363,1001336f,13,embedded addresses and switch data,3
+100133bf,100133bf,1,fill,0
+100133d9,100133fb,35,embedded addresses and switch data,8
+10013446,10013457,18,embedded addresses and switch data,4
+1001345f,1001345f,1,fill,0
+1001346b,1001346b,1,fill,0
+10013497,10013497,1,fill,0
+100134eb,100134f7,13,embedded addresses and switch data,3
+1001353f,1001353f,1,fill,0
+10013571,10013593,35,embedded addresses and switch data,8
+100135de,100135ef,18,embedded addresses and switch data,4
+100135f7,100135f7,1,fill,0
+1001361b,1001361b,1,fill,0
+10013a3c,10013a3f,4,fill,0
+100140e1,100140ef,15,fill,0
+100146d7,100146df,9,fill,0
+10014748,1001474f,8,fill,0
+1001484e,1001484f,2,fill,0
+100160d2,10016101,48,embedded addresses and switch data,12
+1001670b,1001670f,5,fill,0
+100168f2,100168ff,14,fill,0
+1001692c,1001692f,4,fill,0
+10016a04,10016a0f,12,fill,0
+10016a38,10016fff,1480,fill,0

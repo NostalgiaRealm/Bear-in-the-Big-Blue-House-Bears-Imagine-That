@@ -1,0 +1,36 @@
+address,length,type,value,referenced_from_functions
+1010:008c,26,string,"R6000
+- stack overflow
+",1000:0cee
+1010:00a8,31,string,"R6003
+- integer divide by 0
+",
+1010:00c9,44,string,"R6009
+- not enough space for environment
+",
+1010:00f7,33,string,"R6018
+- unexpected heap error
+",
+1010:011f,16,string,run-time error ,
+1010:0131,45,string,"R6002
+- floating-point support not loaded
+",
+1018:0004,16,string,VS_VERSION_INFO,
+1018:004c,16,string,StringFileInfo,
+1018:0070,12,string,CompanyName,
+1018:007c,24,string,Microsoft Corporation,
+1018:0098,16,string,FileDescription,
+1018:00a8,40,string,WinG High-Performance Graphics Library,
+1018:00d4,12,string,FileVersion,
+1018:00e0,20,string,WinG Version 1.0,
+1018:00f8,16,string,InternalName,
+1018:0108,12,string,WinGDIB.drv,
+1018:0118,16,string,LegalCopyright,
+1018:0133,29,string, Microsoft Corp. 1993-1994,
+1018:0154,20,string,OriginalFilename,
+1018:0168,12,string,WinGDIB.drv,
+1018:0178,12,string,ProductName,
+1018:0190,16,string,ProductVersion,
+1018:01a0,20,string,WinG Version 1.0,
+1018:01b8,12,string,VarFileInfo,
+1018:01c8,12,string,Translation,

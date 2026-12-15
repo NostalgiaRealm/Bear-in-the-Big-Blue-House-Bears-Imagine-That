@@ -1,0 +1,16 @@
+000236  BEGIN DATADICT
+00023a    NAME = dKitchen
+000242    MAXSIZE = 10
+00024a    ROOM_BG = AniHoKitchenMS
+000252    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00026a    FORMS
+            row[0] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dFrontHall", "CURSOR": "AniCoNavArrowRight"}
+            row[1] {"SPRITE": "SptSbCatapult", "TYPE": 1, "TARGET": "dOtterPond", "CURSOR": "AniCoNavArrowUp"}
+            row[2] {"SPRITE": "SptHoKitchenCatpult", "TYPE": 1, "TARGET": "dKitchen2S", "CURSOR": "AniCoMagnaGlassCur"}
+            row[3] {"SPRITE": "SptHoKitchenFridge", "TYPE": 1, "TARGET": "dEC_Fridge", "CURSOR": "AniCoMagnaGlassCur"}
+            row[4] {"SPRITE": "SptHoKitchenLeftCabnet", "TYPE": 2, "TARGET": "AniHoTable", "CURSOR": "VidHoKitchenCabinetsLeft"}
+            row[5] {"SPRITE": "SptHoKitchenOverSink", "TYPE": 2, "TARGET": "AniHoCabinet", "CURSOR": "VidHoKitchenCabinetsRefrig"}
+            row[6] {"SPRITE": "SptHoKitchenUnderSink", "TYPE": 2, "TARGET": "AniHoCheese", "CURSOR": "VidHoKitchenDrawers"}
+            row[7] {"SPRITE": "SptHoKitchCounter", "TYPE": 0, "TARGET": "null", "CURSOR": "null"}
+0002f2  END DATADICT
+0002f6  EOF

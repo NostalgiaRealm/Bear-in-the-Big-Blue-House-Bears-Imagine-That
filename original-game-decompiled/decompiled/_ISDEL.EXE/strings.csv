@@ -1,0 +1,54 @@
+address,length,type,value,referenced_from_functions
+1008:0030,9,string,isdelete,
+1008:0039,13,string,_delis43.ini,
+1008:0053,13,string,_iserr31.ini,
+1008:0060,18,string,ISDEL_MSG_DELDONE,
+1008:0072,20,string,ISDEL_MSG_DELENABLE,
+1008:0086,20,string,ISDEL_MSG_DELEXISTS,
+1008:009a,21,string,InstallSHIELD Delete,
+1008:00af,16,string,c:\stopthis.now,
+1008:00c6,19,string,NOT_POSSIBLE_VALUE,
+1008:00de,19,string,NOT_POSSIBLE_VALUE,
+1008:00f1,10,string,exeostype,
+1008:0101,19,string,NOT_POSSIBLE_VALUE,
+1008:0114,20,string,NOT_POSSIBLE_VALUE,
+1008:013c,14,string,_C_FILE_INFO=,1000:0b8e
+1008:01c8,26,string,"R6000
+- stack overflow
+",1000:0c54
+1008:01e4,31,string,"R6003
+- integer divide by 0
+",
+1008:0205,44,string,"R6009
+- not enough space for environment
+",
+1008:0233,33,string,"R6018
+- unexpected heap error
+",
+1008:0256,37,string,"R6020
+- unexpected QuickWin error
+",
+1008:027d,42,string,"R6008
+- not enough space for arguments
+",
+1008:02a9,29,string,"R6021
+- no main procedure
+",
+1008:02cd,16,string,run-time error ,
+1008:02df,45,string,"R6002
+- floating-point support not loaded
+",
+1010:0002,6,string,Delete,
+1018:0004,16,string,VS_VERSION_INFO,
+1018:004c,16,string,StringFileInfo,
+1018:0070,12,string,CompanyName,
+1018:007c,36,string,InstallShield Software Corporation,
+1018:00a4,16,string,FileDescription,
+1018:00b4,24,string,InstallShield Deleter.,
+1018:00d0,12,string,FileVersion,
+1018:00ec,16,string,LegalCopyright,
+1018:0106,74,string," 1990-1997 InstallShield Software Corporation, Phone : (847) 240-9111 ",
+1018:0154,12,string,ProductName,
+1018:0174,16,string,ProductVersion,
+1018:0194,12,string,VarFileInfo,
+1018:01a4,12,string,Translation,

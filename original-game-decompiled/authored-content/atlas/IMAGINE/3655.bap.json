@@ -1,0 +1,243 @@
+{
+  "file": "atlas/IMAGINE/3655.bap",
+  "size": 427,
+  "sha256": "b9f9818b766881817b12b61cc95e11de3ad83e2503253dd79ef6d2730ecc591d",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcRobot",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcRobot",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcDeckCardsF",
+    "AniBcToiletPaperRollVer",
+    "AniBcCoffeeCanUp",
+    "AniBcToiletPaperRollHor",
+    "AniBcMilkCarton",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 259,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 263,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcRobot"
+    },
+    {
+      "offset": 271,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 279,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcRobot"
+    },
+    {
+      "offset": 287,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 2,
+      "value": 2
+    },
+    {
+      "offset": 295,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 315,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          65532
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "value": [
+        "AniBcDeckCardsF",
+        1,
+        1,
+        "AniBcDeckCardsF",
+        65535,
+        1,
+        "AniBcToiletPaperRollVer",
+        1,
+        2,
+        "AniBcToiletPaperRollVer",
+        65535,
+        2,
+        "AniBcCoffeeCanUp",
+        0,
+        6,
+        "AniBcToiletPaperRollHor",
+        65532,
+        11,
+        "AniBcToiletPaperRollHor",
+        4,
+        11,
+        "AniBcMilkCarton",
+        0,
+        12
+      ]
+    },
+    {
+      "offset": 419,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 423,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

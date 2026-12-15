@@ -1,0 +1,932 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/KABLIT32.DLL"
+  ],
+  "sha256": "d36ca66bae20e20b5a9b7143e47a512392e61f0bcd08fdeb86579e5d4da70fda",
+  "base": "10000000",
+  "entry": "10015a5f",
+  "image_bytes": 110592,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 4096,
+      "raw_size": 86016,
+      "virtual_size": 84856,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "10016000",
+      "file_offset": 90112,
+      "raw_size": 8192,
+      "virtual_size": 6518,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "10018000",
+      "file_offset": 98304,
+      "raw_size": 4096,
+      "virtual_size": 56,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "10019000",
+      "file_offset": 102400,
+      "raw_size": 4096,
+      "virtual_size": 16,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "1001a000",
+      "file_offset": 106496,
+      "raw_size": 4096,
+      "virtual_size": 358,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "10016008",
+      "dll": "MSVCRT.DLL",
+      "name": "memcpy"
+    },
+    {
+      "iat": "1001600c",
+      "dll": "MSVCRT.DLL",
+      "name": "free"
+    },
+    {
+      "iat": "10016010",
+      "dll": "MSVCRT.DLL",
+      "name": "memset"
+    },
+    {
+      "iat": "10016014",
+      "dll": "MSVCRT.DLL",
+      "name": "??3@YAXPAX@Z"
+    },
+    {
+      "iat": "10016018",
+      "dll": "MSVCRT.DLL",
+      "name": "_initterm"
+    },
+    {
+      "iat": "1001601c",
+      "dll": "MSVCRT.DLL",
+      "name": "_adjust_fdiv"
+    },
+    {
+      "iat": "10016020",
+      "dll": "MSVCRT.DLL",
+      "name": "__dllonexit"
+    },
+    {
+      "iat": "10016024",
+      "dll": "MSVCRT.DLL",
+      "name": "_onexit"
+    },
+    {
+      "iat": "10016028",
+      "dll": "MSVCRT.DLL",
+      "name": "??2@YAPAXI@Z"
+    },
+    {
+      "iat": "1001602c",
+      "dll": "MSVCRT.DLL",
+      "name": "malloc"
+    },
+    {
+      "iat": "10016000",
+      "dll": "KERNEL32.DLL",
+      "name": "DisableThreadLibraryCalls"
+    }
+  ],
+  "exports": [
+    {
+      "va": "1000f7a6",
+      "ordinal": 1,
+      "name": "?UnifiedBlit@UnifiedBlitter@@YA_NABUBlitDestination@1@JJJJABUBlitSource@1@JJJJPBUBlitTransparency@1@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "1000123b",
+      "ordinal": 2,
+      "name": "BlitRLE8Pal8ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "10001375",
+      "ordinal": 3,
+      "name": "BlitRLE8Pal8ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10001327",
+      "ordinal": 4,
+      "name": "BlitRLE8Pal8ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "100012ad",
+      "ordinal": 5,
+      "name": "BlitRLE8Pal8ToRGB555SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10001274",
+      "ordinal": 6,
+      "name": "BlitRLE8Pal8ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "10001411",
+      "ordinal": 7,
+      "name": "BlitRLE8Pal8ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100013c3",
+      "ordinal": 8,
+      "name": "BlitRLE8Pal8ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "100012ea",
+      "ordinal": 9,
+      "name": "BlitRLE8Pal8ToRGB565SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10001462",
+      "ordinal": 10,
+      "name": "BlitRLE8Pal8ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "10001532",
+      "ordinal": 11,
+      "name": "BlitRLE8Pal8ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100014d8",
+      "ordinal": 12,
+      "name": "BlitRLE8Pal8ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000149b",
+      "ordinal": 13,
+      "name": "BlitRLE8Pal8ToRGB888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "100011cf",
+      "ordinal": 14,
+      "name": "BlitRLE8Pal8ToSamePal8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001204",
+      "ordinal": 15,
+      "name": "BlitRLE8Pal8ToSamePal8SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "1000417a",
+      "ordinal": 16,
+      "name": "BlitSimplePal8ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "10004209",
+      "ordinal": 17,
+      "name": "BlitSimplePal8ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004263",
+      "ordinal": 18,
+      "name": "BlitSimplePal8ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "100041c0",
+      "ordinal": 19,
+      "name": "BlitSimplePal8ToBGR888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10003d63",
+      "ordinal": 20,
+      "name": "BlitSimplePal8ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "10003e81",
+      "ordinal": 21,
+      "name": "BlitSimplePal8ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10003f35",
+      "ordinal": 22,
+      "name": "BlitSimplePal8ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10003def",
+      "ordinal": 23,
+      "name": "BlitSimplePal8ToRGB555SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10003da9",
+      "ordinal": 24,
+      "name": "BlitSimplePal8ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "10003edb",
+      "ordinal": 25,
+      "name": "BlitSimplePal8ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10003f8f",
+      "ordinal": 26,
+      "name": "BlitSimplePal8ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10003e38",
+      "ordinal": 27,
+      "name": "BlitSimplePal8ToRGB565SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10003fe9",
+      "ordinal": 28,
+      "name": "BlitSimplePal8ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "100040c6",
+      "ordinal": 29,
+      "name": "BlitSimplePal8ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004120",
+      "ordinal": 30,
+      "name": "BlitSimplePal8ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000402f",
+      "ordinal": 31,
+      "name": "BlitSimplePal8ToRGB888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10003c8e",
+      "ordinal": 32,
+      "name": "BlitSimplePal8ToSamePal8",
+      "forwarder": ""
+    },
+    {
+      "va": "10003cd1",
+      "ordinal": 33,
+      "name": "BlitSimplePal8ToSamePal8SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10003d17",
+      "ordinal": 34,
+      "name": "BlitSimplePal8ToSamePal8WithOneBitMask",
+      "forwarder": ""
+    },
+    {
+      "va": "10004a1c",
+      "ordinal": 35,
+      "name": "BlitSimpleRGB555ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "10004ab6",
+      "ordinal": 36,
+      "name": "BlitSimpleRGB555ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004b0d",
+      "ordinal": 37,
+      "name": "BlitSimpleRGB555ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10004a6d",
+      "ordinal": 38,
+      "name": "BlitSimpleRGB555ToBGR888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "100042bd",
+      "ordinal": 39,
+      "name": "BlitSimpleRGB555ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000434c",
+      "ordinal": 40,
+      "name": "BlitSimpleRGB555ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100043a3",
+      "ordinal": 41,
+      "name": "BlitSimpleRGB555ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10004303",
+      "ordinal": 42,
+      "name": "BlitSimpleRGB555ToRGB555SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "100043fa",
+      "ordinal": 43,
+      "name": "BlitSimpleRGB555ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "10004486",
+      "ordinal": 44,
+      "name": "BlitSimpleRGB555ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100044dd",
+      "ordinal": 45,
+      "name": "BlitSimpleRGB555ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000443d",
+      "ordinal": 46,
+      "name": "BlitSimpleRGB555ToRGB565SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "100047a8",
+      "ordinal": 47,
+      "name": "BlitSimpleRGB555ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "10004834",
+      "ordinal": 48,
+      "name": "BlitSimpleRGB555ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000488b",
+      "ordinal": 49,
+      "name": "BlitSimpleRGB555ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "100047eb",
+      "ordinal": 50,
+      "name": "BlitSimpleRGB555ToRGB888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10004b64",
+      "ordinal": 51,
+      "name": "BlitSimpleRGB565ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "10004bf0",
+      "ordinal": 52,
+      "name": "BlitSimpleRGB565ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004c47",
+      "ordinal": 53,
+      "name": "BlitSimpleRGB565ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10004ba7",
+      "ordinal": 54,
+      "name": "BlitSimpleRGB565ToBGR888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "1000466e",
+      "ordinal": 55,
+      "name": "BlitSimpleRGB565ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "100046fa",
+      "ordinal": 56,
+      "name": "BlitSimpleRGB565ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004751",
+      "ordinal": 57,
+      "name": "BlitSimpleRGB565ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "100046b1",
+      "ordinal": 58,
+      "name": "BlitSimpleRGB565ToRGB555SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "10004534",
+      "ordinal": 59,
+      "name": "BlitSimpleRGB565ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "100045c0",
+      "ordinal": 60,
+      "name": "BlitSimpleRGB565ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "10004617",
+      "ordinal": 61,
+      "name": "BlitSimpleRGB565ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10004577",
+      "ordinal": 62,
+      "name": "BlitSimpleRGB565ToRGB565SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "100048e2",
+      "ordinal": 63,
+      "name": "BlitSimpleRGB565ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000496e",
+      "ordinal": 64,
+      "name": "BlitSimpleRGB565ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100049c5",
+      "ordinal": 65,
+      "name": "BlitSimpleRGB565ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10004925",
+      "ordinal": 66,
+      "name": "BlitSimpleRGB565ToRGB888SingleTransparentValue",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a704",
+      "ordinal": 67,
+      "name": "BlitUISSABGR0888ToABGR0888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a6cc",
+      "ordinal": 68,
+      "name": "BlitUISSARGB0888ToARGB0888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a694",
+      "ordinal": 69,
+      "name": "BlitUISSBGR888ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a774",
+      "ordinal": 70,
+      "name": "BlitUISSBGRA8880ToBGRA8880",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a7ac",
+      "ordinal": 71,
+      "name": "BlitUISSPal8ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a824",
+      "ordinal": 72,
+      "name": "BlitUISSPal8ToRGB555ConstantAlpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a7e8",
+      "ordinal": 73,
+      "name": "BlitUISSPal8ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a86a",
+      "ordinal": 74,
+      "name": "BlitUISSPal8ToRGB565ConstantAlpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a8aa",
+      "ordinal": 75,
+      "name": "BlitUISSPal8ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a8e6",
+      "ordinal": 76,
+      "name": "BlitUISSPal8ToRGB888ConstantAlpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a2d4",
+      "ordinal": 77,
+      "name": "BlitUISSPal8ToSamePal8",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a30c",
+      "ordinal": 78,
+      "name": "BlitUISSRGB555ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a344",
+      "ordinal": 79,
+      "name": "BlitUISSRGB555ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a392",
+      "ordinal": 80,
+      "name": "BlitUISSRGB555ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a4b4",
+      "ordinal": 81,
+      "name": "BlitUISSRGB555ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a4ec",
+      "ordinal": 82,
+      "name": "BlitUISSRGB555ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a53a",
+      "ordinal": 83,
+      "name": "BlitUISSRGB555ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a926",
+      "ordinal": 84,
+      "name": "BlitUISSRGB555ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a588",
+      "ordinal": 85,
+      "name": "BlitUISSRGB565ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a5c0",
+      "ordinal": 86,
+      "name": "BlitUISSRGB565ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a60e",
+      "ordinal": 87,
+      "name": "BlitUISSRGB565ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a3e0",
+      "ordinal": 88,
+      "name": "BlitUISSRGB565ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a418",
+      "ordinal": 89,
+      "name": "BlitUISSRGB565ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a466",
+      "ordinal": 90,
+      "name": "BlitUISSRGB565ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a95e",
+      "ordinal": 91,
+      "name": "BlitUISSRGB565ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a996",
+      "ordinal": 92,
+      "name": "BlitUISSRGB888ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a9ce",
+      "ordinal": 93,
+      "name": "BlitUISSRGB888ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a65c",
+      "ordinal": 94,
+      "name": "BlitUISSRGB888ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a73c",
+      "ordinal": 95,
+      "name": "BlitUISSRGBA8880ToRGBA8880",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fcfc",
+      "ordinal": 96,
+      "name": "BlitZISPal8ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fd48",
+      "ordinal": 97,
+      "name": "BlitZISPal8ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fda8",
+      "ordinal": 98,
+      "name": "BlitZISPal8ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000f9d8",
+      "ordinal": 99,
+      "name": "BlitZISPal8ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fa70",
+      "ordinal": 100,
+      "name": "BlitZISPal8ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fb30",
+      "ordinal": 101,
+      "name": "BlitZISPal8ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fa24",
+      "ordinal": 102,
+      "name": "BlitZISPal8ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fad0",
+      "ordinal": 103,
+      "name": "BlitZISPal8ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fb90",
+      "ordinal": 104,
+      "name": "BlitZISPal8ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fbf0",
+      "ordinal": 105,
+      "name": "BlitZISPal8ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fc3c",
+      "ordinal": 106,
+      "name": "BlitZISPal8ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fc9c",
+      "ordinal": 107,
+      "name": "BlitZISPal8ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000f98f",
+      "ordinal": 108,
+      "name": "BlitZISPal8ToSamePal8",
+      "forwarder": ""
+    },
+    {
+      "va": "10010317",
+      "ordinal": 109,
+      "name": "BlitZISRGB555ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "10010360",
+      "ordinal": 110,
+      "name": "BlitZISRGB555ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100103bd",
+      "ordinal": 111,
+      "name": "BlitZISRGB555ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fe08",
+      "ordinal": 112,
+      "name": "BlitZISRGB555ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "1000fe51",
+      "ordinal": 113,
+      "name": "BlitZISRGB555ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000feae",
+      "ordinal": 114,
+      "name": "BlitZISRGB555ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ff0b",
+      "ordinal": 115,
+      "name": "BlitZISRGB555ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ff54",
+      "ordinal": 116,
+      "name": "BlitZISRGB555ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ffb1",
+      "ordinal": 117,
+      "name": "BlitZISRGB555ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10010214",
+      "ordinal": 118,
+      "name": "BlitZISRGB555ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "1001025d",
+      "ordinal": 119,
+      "name": "BlitZISRGB555ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100102ba",
+      "ordinal": 120,
+      "name": "BlitZISRGB555ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1001051d",
+      "ordinal": 121,
+      "name": "BlitZISRGB565ToBGR888",
+      "forwarder": ""
+    },
+    {
+      "va": "10010566",
+      "ordinal": 122,
+      "name": "BlitZISRGB565ToBGR888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100105c3",
+      "ordinal": 123,
+      "name": "BlitZISRGB565ToBGR888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1001000e",
+      "ordinal": 124,
+      "name": "BlitZISRGB565ToRGB555",
+      "forwarder": ""
+    },
+    {
+      "va": "10010057",
+      "ordinal": 125,
+      "name": "BlitZISRGB565ToRGB555RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100100b4",
+      "ordinal": 126,
+      "name": "BlitZISRGB565ToRGB555RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10010111",
+      "ordinal": 127,
+      "name": "BlitZISRGB565ToRGB565",
+      "forwarder": ""
+    },
+    {
+      "va": "1001015a",
+      "ordinal": 128,
+      "name": "BlitZISRGB565ToRGB565RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100101b7",
+      "ordinal": 129,
+      "name": "BlitZISRGB565ToRGB565RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "1001041a",
+      "ordinal": 130,
+      "name": "BlitZISRGB565ToRGB888",
+      "forwarder": ""
+    },
+    {
+      "va": "10010463",
+      "ordinal": 131,
+      "name": "BlitZISRGB565ToRGB888RLE8Alpha",
+      "forwarder": ""
+    },
+    {
+      "va": "100104c0",
+      "ordinal": 132,
+      "name": "BlitZISRGB565ToRGB888RLE8AlphaPreAlphaedSource",
+      "forwarder": ""
+    },
+    {
+      "va": "10001000",
+      "ordinal": 133,
+      "name": "GetFastAlphaTableSource4",
+      "forwarder": ""
+    },
+    {
+      "va": "1000105a",
+      "ordinal": 134,
+      "name": "GetFastAlphaTableSource5",
+      "forwarder": ""
+    },
+    {
+      "va": "100010b9",
+      "ordinal": 135,
+      "name": "GetFastAlphaTableSource6",
+      "forwarder": ""
+    },
+    {
+      "va": "10001118",
+      "ordinal": 136,
+      "name": "GetFastAlphaTableSource7",
+      "forwarder": ""
+    },
+    {
+      "va": "10001178",
+      "ordinal": 137,
+      "name": "GetFastAlphaTableSource8",
+      "forwarder": ""
+    }
+  ]
+}

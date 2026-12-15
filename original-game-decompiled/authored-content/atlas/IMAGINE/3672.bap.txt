@@ -1,0 +1,16 @@
+0000fd  BEGIN DATADICT
+000101    NAME = DctBcTrain
+000109    MAXSIZE = 7
+000111    SHADOW = AniBcTrain
+000119    STARTERS = 2
+000121    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000135    FORMS
+            row[0] {"SPRITE": "AniBcSpoolEnd", "XLOC": 65531, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolEnd", "XLOC": 65534, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcCoffeeCanSide", "XLOC": 65535, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcSpoolEnd", "XLOC": 4, "YLOC": 1}
+            row[4] {"SPRITE": "AniBcLTriangleBlockDownR", "XLOC": 6, "YLOC": 3}
+            row[5] {"SPRITE": "AniBcSaltineBoxVer", "XLOC": 65530, "YLOC": 3}
+            row[6] {"SPRITE": "AniBcSpoolVer", "XLOC": 0, "YLOC": 7}
+000191  END DATADICT
+000195  EOF

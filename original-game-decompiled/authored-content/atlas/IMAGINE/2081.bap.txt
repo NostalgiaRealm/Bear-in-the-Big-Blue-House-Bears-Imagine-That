@@ -1,0 +1,12 @@
+0000d7  BEGIN DATADICT
+0000db    NAME = dExitRoom
+0000e3    MAXSIZE = 10
+0000eb    ROOM_BG = AniHoExitBg
+0000f3    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+00010b    FORMS
+            row[0] {"SPRITE": "BtnExReturn", "TYPE": 2, "TARGET": "null", "CURSOR": "null"}
+            row[1] {"SPRITE": "BtnExCredits", "TYPE": 2, "TARGET": "null", "CURSOR": "null"}
+            row[2] {"SPRITE": "BtnExExit", "TYPE": 2, "TARGET": "null", "CURSOR": "null"}
+            row[3] {"SPRITE": "BtnExSignIn", "TYPE": 2, "TARGET": "null", "CURSOR": "null"}
+000153  END DATADICT
+000157  EOF

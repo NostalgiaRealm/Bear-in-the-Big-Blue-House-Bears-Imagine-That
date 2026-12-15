@@ -1,0 +1,16 @@
+0000fb  BEGIN DATADICT
+0000ff    NAME = dBaStoryCastle
+000107    MAXSIZE = 10
+00010f    PROPDICT = dBaPropCastle
+000117    BACKDICT = dBaBgCastle
+00011f    MUSIC = SndBaMusicCastle
+000127    CHARDICT = dBaCharCastle
+00012f    TEMPLATE = ["BACKG"]
+00013b    FORMS
+            row[0] {"BACKG": "AniBaBkgCas1"}
+            row[1] {"BACKG": "null"}
+            row[2] {"BACKG": "null"}
+            row[3] {"BACKG": "null"}
+            row[4] {"BACKG": "AniBaBkgCas5"}
+000157  END DATADICT
+00015b  EOF

@@ -1,0 +1,137 @@
+{
+  "file": "atlas/IMAGINE/2109.bap",
+  "size": 283,
+  "sha256": "014211f2425af59ae68a9e4b952713c40732ad6d65babe8ae2db08ffb267b943",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dAttic2S",
+    "MAXSIZE",
+    "ROOM_BG",
+    "null",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullRightSide",
+    "dUpStairs",
+    "AniCoNavArrowRight",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 199,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 203,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dAttic2S"
+    },
+    {
+      "offset": 211,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 219,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "null"
+    },
+    {
+      "offset": 227,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 251,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "value": [
+        "SptCoFullRightSide",
+        1,
+        "dUpStairs",
+        "AniCoNavArrowRight"
+      ]
+    },
+    {
+      "offset": 275,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 279,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

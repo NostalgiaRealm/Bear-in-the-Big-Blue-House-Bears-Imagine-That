@@ -1,0 +1,9 @@
+0000cb  BEGIN DATADICT
+0000cf    NAME = dLivingRoom2S
+0000d7    MAXSIZE = 10
+0000df    ROOM_BG = null
+0000e7    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+0000ff    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dFrontHall", "CURSOR": "AniCoNavArrowLeft"}
+000117  END DATADICT
+00011b  EOF

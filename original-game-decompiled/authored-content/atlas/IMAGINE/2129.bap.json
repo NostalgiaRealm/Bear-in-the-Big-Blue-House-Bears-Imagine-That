@@ -1,0 +1,353 @@
+{
+  "file": "atlas/IMAGINE/2129.bap",
+  "size": 674,
+  "sha256": "b92e60380d336c444b431e262fe6b0ef8fe90cd8604c8bb8db2cc9f09bfaa8c5",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dFridgeStickers",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniHoBlueCoatMag",
+    "AniHoCurledToeShoeLMag",
+    "AniHoCurledToeShoeRMag",
+    "AniHoGlassesMag",
+    "AniHoHatMag",
+    "AniHoHelmetMag",
+    "AniHoHiHeelLShoeMag",
+    "AniHoHiHeelRShoeMag",
+    "AniHoPantsMag",
+    "AniHoRedCoatMag",
+    "AniHoSkirtMag",
+    "AniHoTankTopMag",
+    "AniHoTogaMag",
+    "AniHoTurbanMag",
+    "AniHoWoodShoeLMag",
+    "AniHoWoodShoeRMag",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 426,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 430,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dFridgeStickers"
+    },
+    {
+      "offset": 438,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 446,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 466,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 10,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          160
+        ],
+        [
+          1,
+          132
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          1,
+          185
+        ],
+        [
+          1,
+          362
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          402
+        ],
+        [
+          1,
+          165
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          442
+        ],
+        [
+          1,
+          122
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          247
+        ],
+        [
+          1,
+          184
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          385
+        ],
+        [
+          1,
+          80
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          282
+        ],
+        [
+          1,
+          412
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          322
+        ],
+        [
+          1,
+          135
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          395
+        ],
+        [
+          1,
+          430
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          183
+        ],
+        [
+          1,
+          267
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          1,
+          465
+        ],
+        [
+          1,
+          357
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          1,
+          426
+        ],
+        [
+          1,
+          274
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          1,
+          481
+        ],
+        [
+          1,
+          187
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          1,
+          251
+        ],
+        [
+          1,
+          90
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          1,
+          503
+        ],
+        [
+          1,
+          270
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          1,
+          169
+        ],
+        [
+          1,
+          198
+        ]
+      ],
+      "value": [
+        "AniHoBlueCoatMag",
+        160,
+        132,
+        "AniHoCurledToeShoeLMag",
+        185,
+        362,
+        "AniHoCurledToeShoeRMag",
+        402,
+        165,
+        "AniHoGlassesMag",
+        442,
+        122,
+        "AniHoHatMag",
+        247,
+        184,
+        "AniHoHelmetMag",
+        385,
+        80,
+        "AniHoHiHeelLShoeMag",
+        282,
+        412,
+        "AniHoHiHeelRShoeMag",
+        322,
+        135,
+        "AniHoPantsMag",
+        395,
+        430,
+        "AniHoRedCoatMag",
+        183,
+        267,
+        "AniHoSkirtMag",
+        465,
+        357,
+        "AniHoTankTopMag",
+        426,
+        274,
+        "AniHoTogaMag",
+        481,
+        187,
+        "AniHoTurbanMag",
+        251,
+        90,
+        "AniHoWoodShoeLMag",
+        503,
+        270,
+        "AniHoWoodShoeRMag",
+        169,
+        198
+      ]
+    },
+    {
+      "offset": 666,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 670,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

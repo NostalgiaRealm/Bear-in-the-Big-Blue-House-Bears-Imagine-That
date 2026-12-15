@@ -1,0 +1,11 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+78005504,"exit",18,false,false,2
+7800aa9e,"terminate",79,false,false,16
+7800aaed,"abort",23,false,false,7
+7800ab9e,"abort",5,false,false,0
+7800ac07,"terminate",5,false,false,0
+7800ac15,"terminate",5,false,false,0
+7800ac1a,"_CxxThrowException",58,false,true,8
+7800b871,"_exit",17,false,true,11
+7801e40e,"_longjmpex",131,false,false,3
+7802c2fa,"__fload_withFB",67,false,true,13

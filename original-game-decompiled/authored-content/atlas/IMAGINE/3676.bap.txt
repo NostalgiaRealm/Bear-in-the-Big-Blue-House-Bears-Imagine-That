@@ -1,0 +1,27 @@
+00087e  BEGIN DATADICT
+000882    NAME = dCraftIndex
+00088a    MAXSIZE = 20
+000892    TEMPLATE = ["DICT", "ANIM", "TABLE", "SHORT", "OJO", "PRINT"]
+0008b2    FORMS
+            row[0] {"DICT": "DctBcTrumpet", "ANIM": "AniBcTrumpetEnd", "TABLE": "AniHoTableTrumpet", "SHORT": "SndBcIdTrumpetBear", "OJO": "AniBcOjoTrumpet", "PRINT": "AniBcPrintTrumpet"}
+            row[1] {"DICT": "DctBcHotAirBalloon", "ANIM": "AniBcBalloonEnd", "TABLE": "AniHoTableBalloon", "SHORT": "SndBcIdHotAirBalloonBear", "OJO": "AniBcOjoChair", "PRINT": "AniBcPrintBalloon"}
+            row[2] {"DICT": "DctBcTurtle", "ANIM": "AniBcTurtleEnd", "TABLE": "AniHoTableTurtle", "SHORT": "SndBcIdTurtleBear", "OJO": "AniBcOjoTurtle", "PRINT": "AniBcPrintTurtle"}
+            row[3] {"DICT": "DctBcRocket", "ANIM": "AniBcRocketEnd", "TABLE": "AniHoTableRocket", "SHORT": "SndBcIdRocketShipBear", "OJO": "AniBcOjoRocket", "PRINT": "AniBcPrintRocket"}
+            row[4] {"DICT": "DctBcCastle", "ANIM": "AniBcCastleEnd", "TABLE": "AniHoTableCastle", "SHORT": "SndBcIdCastleBear", "OJO": "AniBcOjoCastle", "PRINT": "AniBcPrintCastle"}
+            row[5] {"DICT": "DctBcRobot", "ANIM": "AniBcRobotEnd", "TABLE": "AniHoTableRobot", "SHORT": "SndBcIdRobotBear", "OJO": "AniBcOjoRobot", "PRINT": "AniBcPrintRobot"}
+            row[6] {"DICT": "DctBcHouse", "ANIM": "AniBcHouseEnd", "TABLE": "AniHoTableHouse", "SHORT": "SndBcIdHouseBear", "OJO": "AniBcOjoRobot", "PRINT": "AniBcPrintHouse"}
+            row[7] {"DICT": "DctBcPartyCake", "ANIM": "AniBcCakeEnd", "TABLE": "AniHoTableCake", "SHORT": "SndBcIdPartyCakeBear", "OJO": "AniBcOjoCake", "PRINT": "AniBcPrintCake"}
+            row[8] {"DICT": "DctBcTrain", "ANIM": "AniBcTrainEnd", "TABLE": "AniHoTableTrain", "SHORT": "SndBcIdTrainBear", "OJO": "AniBcOjoTrain", "PRINT": "AniBcPrintTrain"}
+            row[9] {"DICT": "DctBcCementMixer", "ANIM": "AniBcCementEnd", "TABLE": "AniHoTableCementMixer", "SHORT": "SndBcIdCementMixer", "OJO": "AniBcOjoCement", "PRINT": "AniBcPrintCmntTruck"}
+            row[10] {"DICT": "DctBcFish", "ANIM": "AniBcFishEnd", "TABLE": "AniHoTableFish", "SHORT": "SndBcIdFishBear", "OJO": "AniBcOjoFish", "PRINT": "AniBcPrintFish"}
+            row[11] {"DICT": "DctBcDinosaur", "ANIM": "AniBcDinoEnd", "TABLE": "AniHoTableDino", "SHORT": "SndBcIdDinosaurBear", "OJO": "AniBcOjoBug", "PRINT": "AniBcPrintDino"}
+            row[12] {"DICT": "DctBcBug", "ANIM": "AniBcBugEnd", "TABLE": "AniHoTableBug", "SHORT": "SndBcIdBugBear", "OJO": "AniBcOjoBug", "PRINT": "AniBcPrintBug"}
+            row[13] {"DICT": "DctBcDoll", "ANIM": "AniBcDollEnd", "TABLE": "AniHoTableDoll", "SHORT": "SndBcIdDollBear", "OJO": "AniBcOjoDoll", "PRINT": "AniBcPrintDoll"}
+            row[14] {"DICT": "DctBcSub", "ANIM": "AniBcSubEnd", "TABLE": "AniHoTableSub", "SHORT": "SndBcIdSubmarineBear", "OJO": "AniBcOjoSub", "PRINT": "AniBcPrintSub"}
+            row[15] {"DICT": "DctBcPig", "ANIM": "AniBcPigEnd", "TABLE": "AniHoTablePig", "SHORT": "SndBcIdPigBear", "OJO": "AniBcOjoPig", "PRINT": "AniBcPrintPig"}
+            row[16] {"DICT": "DctBcTowTruck", "ANIM": "AniBcTowTruckEnd", "TABLE": "AniHoTableTowTruck", "SHORT": "SndBcIdTowTruckBear", "OJO": "AniBcOjoTowTruck", "PRINT": "AniBcPrintTowTruck"}
+            row[17] {"DICT": "DctBcAlien", "ANIM": "AniBcAlienEnd", "TABLE": "AniHoTableAlien", "SHORT": "SndBcIdAlienBear", "OJO": "AniBcOjoAlien", "PRINT": "AniBcPrintAlien"}
+            row[18] {"DICT": "DctBcGiraffe", "ANIM": "AniBcGiraffeEnd", "TABLE": "AniHoTableGiraffe", "SHORT": "SndBcIdGiraffeBear", "OJO": "AniBcOjoGiraffe", "PRINT": "AniBcPrintGiraffe"}
+            row[19] {"DICT": "DctBcCity", "ANIM": "AniBcCityEnd", "TABLE": "AniHoTableCity", "SHORT": "SndBcIdCityBear", "OJO": "AniBcOjoCity", "PRINT": "AniBcPrintCity"}
+000a9a  END DATADICT
+000a9e  EOF

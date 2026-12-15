@@ -1,0 +1,388 @@
+{
+  "file": "atlas/LAGRZ2/0007.bap",
+  "size": 963,
+  "sha256": "ef1796c49d26302812914cecdf8f062327c3b069f3d977c4f1b22569efeb9864",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "SiListBox",
+    "MAXSIZE",
+    "ARROW_SCROLL",
+    "PAGE_LENGTH",
+    "TEXT_RANGE",
+    "TEXT_DISTANCE",
+    "NAME_LENGTH",
+    "AUTO_CAP",
+    "TEXT_R",
+    "TEXT_G",
+    "TEXT_B",
+    "TEXT_HR",
+    "TEXT_HG",
+    "TEXT_HB",
+    "TEXT_SIZE",
+    "TEXT_HSIZE",
+    "MACTEXT_SIZE",
+    "MACTEXT_HSIZE",
+    "TEXT_BOLD",
+    "TEXT_HBOLD",
+    "SIGN_BACK",
+    "null",
+    "UP_ARROW",
+    "BtnSiUpArrow",
+    "DOWN_ARROW",
+    "BtnSiDownArrow",
+    "DELETE_BUTTON",
+    "BtnSiDeletePlayer",
+    "NEW_BUTTON",
+    "BtnSiNewPlayer",
+    "OK_BUTTON",
+    "BtnSiPlay",
+    "CHANGE_BUTTON",
+    "OK_SPOT",
+    "SptSiPlay",
+    "TEXT_SPRITE",
+    "TxtSiName",
+    "HIGHLIGHT_SPRITE",
+    "SndSiHighlight",
+    "EDIT_SPRITE",
+    "EdtSiName",
+    "DELETE_DLG",
+    "AniSiDeleteDialog",
+    "DELETE_YES",
+    "BtnSiDeleteYes",
+    "DELETE_NO",
+    "BtnSiDeleteNo",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 679,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 683,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "SiListBox"
+    },
+    {
+      "offset": 691,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 40,
+      "value": 40
+    },
+    {
+      "offset": 699,
+      "op": "SET",
+      "name": "ARROW_SCROLL",
+      "name_id": 6,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 707,
+      "op": "SET",
+      "name": "PAGE_LENGTH",
+      "name_id": 7,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 715,
+      "op": "SET",
+      "name": "TEXT_RANGE",
+      "name_id": 8,
+      "type": 1,
+      "raw": 9,
+      "value": 9
+    },
+    {
+      "offset": 723,
+      "op": "SET",
+      "name": "TEXT_DISTANCE",
+      "name_id": 9,
+      "type": 1,
+      "raw": 25,
+      "value": 25
+    },
+    {
+      "offset": 731,
+      "op": "SET",
+      "name": "NAME_LENGTH",
+      "name_id": 10,
+      "type": 1,
+      "raw": 16,
+      "value": 16
+    },
+    {
+      "offset": 739,
+      "op": "SET",
+      "name": "AUTO_CAP",
+      "name_id": 11,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 747,
+      "op": "SET",
+      "name": "TEXT_R",
+      "name_id": 12,
+      "type": 1,
+      "raw": 167,
+      "value": 167
+    },
+    {
+      "offset": 755,
+      "op": "SET",
+      "name": "TEXT_G",
+      "name_id": 13,
+      "type": 1,
+      "raw": 115,
+      "value": 115
+    },
+    {
+      "offset": 763,
+      "op": "SET",
+      "name": "TEXT_B",
+      "name_id": 14,
+      "type": 1,
+      "raw": 77,
+      "value": 77
+    },
+    {
+      "offset": 771,
+      "op": "SET",
+      "name": "TEXT_HR",
+      "name_id": 15,
+      "type": 1,
+      "raw": 110,
+      "value": 110
+    },
+    {
+      "offset": 779,
+      "op": "SET",
+      "name": "TEXT_HG",
+      "name_id": 16,
+      "type": 1,
+      "raw": 130,
+      "value": 130
+    },
+    {
+      "offset": 787,
+      "op": "SET",
+      "name": "TEXT_HB",
+      "name_id": 17,
+      "type": 1,
+      "raw": 171,
+      "value": 171
+    },
+    {
+      "offset": 795,
+      "op": "SET",
+      "name": "TEXT_SIZE",
+      "name_id": 18,
+      "type": 1,
+      "raw": 26,
+      "value": 26
+    },
+    {
+      "offset": 803,
+      "op": "SET",
+      "name": "TEXT_HSIZE",
+      "name_id": 19,
+      "type": 1,
+      "raw": 26,
+      "value": 26
+    },
+    {
+      "offset": 811,
+      "op": "SET",
+      "name": "MACTEXT_SIZE",
+      "name_id": 20,
+      "type": 1,
+      "raw": 22,
+      "value": 22
+    },
+    {
+      "offset": 819,
+      "op": "SET",
+      "name": "MACTEXT_HSIZE",
+      "name_id": 21,
+      "type": 1,
+      "raw": 22,
+      "value": 22
+    },
+    {
+      "offset": 827,
+      "op": "SET",
+      "name": "TEXT_BOLD",
+      "name_id": 22,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 835,
+      "op": "SET",
+      "name": "TEXT_HBOLD",
+      "name_id": 23,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 843,
+      "op": "SET",
+      "name": "SIGN_BACK",
+      "name_id": 24,
+      "type": 2,
+      "raw": 25,
+      "value": "null"
+    },
+    {
+      "offset": 851,
+      "op": "SET",
+      "name": "UP_ARROW",
+      "name_id": 26,
+      "type": 2,
+      "raw": 27,
+      "value": "BtnSiUpArrow"
+    },
+    {
+      "offset": 859,
+      "op": "SET",
+      "name": "DOWN_ARROW",
+      "name_id": 28,
+      "type": 2,
+      "raw": 29,
+      "value": "BtnSiDownArrow"
+    },
+    {
+      "offset": 867,
+      "op": "SET",
+      "name": "DELETE_BUTTON",
+      "name_id": 30,
+      "type": 2,
+      "raw": 31,
+      "value": "BtnSiDeletePlayer"
+    },
+    {
+      "offset": 875,
+      "op": "SET",
+      "name": "NEW_BUTTON",
+      "name_id": 32,
+      "type": 2,
+      "raw": 33,
+      "value": "BtnSiNewPlayer"
+    },
+    {
+      "offset": 883,
+      "op": "SET",
+      "name": "OK_BUTTON",
+      "name_id": 34,
+      "type": 2,
+      "raw": 35,
+      "value": "BtnSiPlay"
+    },
+    {
+      "offset": 891,
+      "op": "SET",
+      "name": "CHANGE_BUTTON",
+      "name_id": 36,
+      "type": 2,
+      "raw": 25,
+      "value": "null"
+    },
+    {
+      "offset": 899,
+      "op": "SET",
+      "name": "OK_SPOT",
+      "name_id": 37,
+      "type": 2,
+      "raw": 38,
+      "value": "SptSiPlay"
+    },
+    {
+      "offset": 907,
+      "op": "SET",
+      "name": "TEXT_SPRITE",
+      "name_id": 39,
+      "type": 2,
+      "raw": 40,
+      "value": "TxtSiName"
+    },
+    {
+      "offset": 915,
+      "op": "SET",
+      "name": "HIGHLIGHT_SPRITE",
+      "name_id": 41,
+      "type": 2,
+      "raw": 42,
+      "value": "SndSiHighlight"
+    },
+    {
+      "offset": 923,
+      "op": "SET",
+      "name": "EDIT_SPRITE",
+      "name_id": 43,
+      "type": 2,
+      "raw": 44,
+      "value": "EdtSiName"
+    },
+    {
+      "offset": 931,
+      "op": "SET",
+      "name": "DELETE_DLG",
+      "name_id": 45,
+      "type": 2,
+      "raw": 46,
+      "value": "AniSiDeleteDialog"
+    },
+    {
+      "offset": 939,
+      "op": "SET",
+      "name": "DELETE_YES",
+      "name_id": 47,
+      "type": 2,
+      "raw": 48,
+      "value": "BtnSiDeleteYes"
+    },
+    {
+      "offset": 947,
+      "op": "SET",
+      "name": "DELETE_NO",
+      "name_id": 49,
+      "type": 2,
+      "raw": 50,
+      "value": "BtnSiDeleteNo"
+    },
+    {
+      "offset": 955,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 959,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

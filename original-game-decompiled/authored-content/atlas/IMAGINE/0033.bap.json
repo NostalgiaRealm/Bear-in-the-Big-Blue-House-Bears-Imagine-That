@@ -1,0 +1,253 @@
+{
+  "file": "atlas/IMAGINE/0033.bap",
+  "size": 491,
+  "sha256": "8f724377532d8d6fc705599f065f688e1496463dd25a5d9b6cc6bbd51ae2302f",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropSpaceOjo",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaSpaceFinalOjo",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropRocket",
+    "null",
+    "AniBaPropLamp",
+    "AniBaPropBackPack",
+    "AniBaPropTalkies",
+    "AniBaPropAlien1",
+    "AniBaPropPlant",
+    "AniBaPropBuggy",
+    "AniBaPropRobot",
+    "AniBaPropHelmet",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 319,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 323,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropSpaceOjo"
+    },
+    {
+      "offset": 331,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 339,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaSpaceFinalOjo"
+    },
+    {
+      "offset": 347,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 367,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          21
+        ]
+      ],
+      "value": [
+        "AniBaPropRocket",
+        "null",
+        "null",
+        "AniBaPropLamp",
+        "null",
+        "null",
+        "AniBaPropBackPack",
+        "AniBaPropTalkies",
+        "null",
+        "AniBaPropAlien1",
+        "null",
+        "null",
+        "AniBaPropLamp",
+        "AniBaPropPlant",
+        "null",
+        "AniBaPropBuggy",
+        "AniBaPropRocket",
+        "null",
+        "AniBaPropRobot",
+        "null",
+        "null",
+        "AniBaPropTalkies",
+        "null",
+        "null",
+        "AniBaPropHelmet",
+        "AniBaPropBackPack",
+        "AniBaPropRobot"
+      ]
+    },
+    {
+      "offset": 483,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 487,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

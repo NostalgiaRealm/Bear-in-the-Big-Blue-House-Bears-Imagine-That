@@ -1,0 +1,10 @@
+0000bc  BEGIN DATADICT
+0000c0    NAME = dPtProps
+0000c8    MAXSIZE = 10
+0000d0    TEMPLATE = ["BTN", "SPRITE"]
+0000e0    FORMS
+            row[0] {"BTN": "BtnPtHaycart", "SPRITE": "AniPtHaycart"}
+            row[1] {"BTN": "BtnPtSun", "SPRITE": "AniPtSun"}
+            row[2] {"BTN": "BtnPtCloud", "SPRITE": "AniPtClouds"}
+000100  END DATADICT
+000104  EOF

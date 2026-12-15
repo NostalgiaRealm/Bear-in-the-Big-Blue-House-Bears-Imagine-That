@@ -1,0 +1,228 @@
+{
+  "file": "atlas/IMAGINE/3672.bap",
+  "size": 409,
+  "sha256": "8fea720af9d28c2db4359aaae7f397a883976790f1cda777e3c69f040663fbf2",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcTrain",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcTrain",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcSpoolEnd",
+    "AniBcCoffeeCanSide",
+    "AniBcLTriangleBlockDownR",
+    "AniBcSaltineBoxVer",
+    "AniBcSpoolVer",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 253,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 257,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcTrain"
+    },
+    {
+      "offset": 265,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 273,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcTrain"
+    },
+    {
+      "offset": 281,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 2,
+      "value": 2
+    },
+    {
+      "offset": 289,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 309,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65531
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65534
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          65530
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "value": [
+        "AniBcSpoolEnd",
+        65531,
+        1,
+        "AniBcSpoolEnd",
+        65534,
+        1,
+        "AniBcCoffeeCanSide",
+        65535,
+        3,
+        "AniBcSpoolEnd",
+        4,
+        1,
+        "AniBcLTriangleBlockDownR",
+        6,
+        3,
+        "AniBcSaltineBoxVer",
+        65530,
+        3,
+        "AniBcSpoolVer",
+        0,
+        7
+      ]
+    },
+    {
+      "offset": 401,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 405,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

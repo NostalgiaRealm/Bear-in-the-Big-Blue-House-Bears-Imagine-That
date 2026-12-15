@@ -1,0 +1,3 @@
+address,category,comment
+1050:5663,Bad Instruction,Unable to resolve constructor at 1050:5663 (flow from 1050:565f)
+1090:1b4c,Bad Instruction,Failed to disassemble at 1090:1b4c due to conflicting data at 1090:1b4c (flow from 1090:1b4a)

@@ -1,0 +1,253 @@
+{
+  "file": "atlas/IMAGINE/0017.bap",
+  "size": 521,
+  "sha256": "cd0f7c3748ce5ece38e5468890911838d04133edf3b23d60ddf3071abb8930b0",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropCarnivalOjo",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaCarnFinalOjo",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropBalloons",
+    "null",
+    "AniBaPropTopHat",
+    "AniBaPropClownShoes",
+    "AniBaPropWig",
+    "AniBaPropFlowerSquirt",
+    "AniBaPropSunGlasses",
+    "AniBaPropCottonCandy",
+    "AniBaPropBumperCarL",
+    "AniBaPropBumperCarR",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 349,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 353,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropCarnivalOjo"
+    },
+    {
+      "offset": 361,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 369,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaCarnFinalOjo"
+    },
+    {
+      "offset": 377,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 397,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaPropBalloons",
+        "null",
+        "null",
+        "AniBaPropTopHat",
+        "null",
+        "null",
+        "AniBaPropClownShoes",
+        "null",
+        "null",
+        "AniBaPropWig",
+        "AniBaPropFlowerSquirt",
+        "null",
+        "AniBaPropClownShoes",
+        "null",
+        "null",
+        "AniBaPropSunGlasses",
+        "null",
+        "null",
+        "AniBaPropCottonCandy",
+        "null",
+        "null",
+        "AniBaPropBumperCarL",
+        "AniBaPropBumperCarR",
+        "null",
+        "AniBaPropWig",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 513,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 517,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

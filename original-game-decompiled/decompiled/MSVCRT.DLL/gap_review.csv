@@ -1,0 +1,24 @@
+start,end_inclusive,bytes,finding,pointer_candidates
+78001221,78001221,1,fill,0
+780016f5,78001737,67,embedded addresses and switch data,15
+78002578,780025a7,48,embedded addresses and switch data,12
+78002d55,78002d74,32,embedded addresses and switch data,8
+78002dee,78002e1f,50,embedded addresses and switch data,12
+7800620e,78006231,36,embedded addresses and switch data,9
+78007a71,78007a94,36,embedded addresses and switch data,9
+78008495,7800850d,121,embedded addresses and switch data,18
+780086fa,78008719,32,embedded addresses and switch data,8
+7800fdd5,7800fdd5,1,fill,0
+780103fa,78010419,32,embedded addresses and switch data,8
+78010781,7801078f,15,embedded addresses and switch data,3
+780107f5,78010817,35,embedded addresses and switch data,8
+78010862,78010877,22,embedded addresses and switch data,4
+780108dc,780108e7,12,embedded addresses and switch data,3
+78010fbf,78010fcb,13,embedded addresses and switch data,3
+78011041,78011063,35,embedded addresses and switch data,8
+780110ae,780110bf,18,embedded addresses and switch data,4
+7801f8b1,7801f8b1,1,fill,0
+7801feba,7801fed9,32,embedded addresses and switch data,8
+78020181,78020181,1,fill,0
+7802417f,7802417f,1,fill,0
+7802d415,7802dfff,3051,fill,0

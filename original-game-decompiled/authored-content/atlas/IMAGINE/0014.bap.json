@@ -1,0 +1,151 @@
+{
+  "file": "atlas/IMAGINE/0014.bap",
+  "size": 409,
+  "sha256": "358f44057c3436b18d8343a775607d19724ac97677e835011ac3d3f5feaaf56d",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaCharCarnival",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SND",
+    "DCT",
+    "FORMS",
+    "SndBaCarOjoStory",
+    "dPropCarnivalOjo",
+    "SndBaCarPipStory",
+    "dPropCarnivalPip",
+    "SndBaCarBearStory",
+    "dPropCarnivalBear",
+    "SndBaCarTreeloStory",
+    "dPropCarnivalTreelo",
+    "SndBaCarTutterStory",
+    "dPropCarnivalTutter",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 317,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 321,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaCharCarnival"
+    },
+    {
+      "offset": 329,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 337,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SND",
+        "DCT"
+      ]
+    },
+    {
+      "offset": 353,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "SndBaCarOjoStory",
+        "dPropCarnivalOjo",
+        "SndBaCarPipStory",
+        "dPropCarnivalPip",
+        "SndBaCarBearStory",
+        "dPropCarnivalBear",
+        "SndBaCarTreeloStory",
+        "dPropCarnivalTreelo",
+        "SndBaCarTutterStory",
+        "dPropCarnivalTutter"
+      ]
+    },
+    {
+      "offset": 401,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 405,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

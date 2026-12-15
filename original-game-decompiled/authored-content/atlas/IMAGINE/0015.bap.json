@@ -1,0 +1,234 @@
+{
+  "file": "atlas/IMAGINE/0015.bap",
+  "size": 731,
+  "sha256": "12a5317120850ea87c5f928e8f1366970e672a9adf675aea358d07f05f0f7d2f",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaPropCarnival",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "SND",
+    "FORMS",
+    "AniBaPropBalloons",
+    "SndBaPropBalloons",
+    "AniBaPropCottonCandy",
+    "SndBaPropCottonCandy",
+    "AniBaPropTrampoline",
+    "SndBaPropTrampoline",
+    "AniBaPropWig",
+    "SndBaPropWig",
+    "AniBaPropTopHat",
+    "SndBaPropTopHat",
+    "AniBaPropClownShoes",
+    "SndBaPropShoes",
+    "AniBaPropCircusBall",
+    "SndBaPropCircusBall",
+    "AniBaPropBumperCarL",
+    "SndBaPropBumperCars",
+    "AniBaPropBumperCarR",
+    "AniBaPropFlowerSquirt",
+    "SndBaPropFlower",
+    "AniBaPropSunGlasses",
+    "SndBaPropSunGlasses",
+    "AniBaPropCone",
+    "SndBaPropIceCream",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 583,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 587,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaPropCarnival"
+    },
+    {
+      "offset": 595,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 603,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "SND"
+      ]
+    },
+    {
+      "offset": 619,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ]
+      ],
+      "value": [
+        "AniBaPropBalloons",
+        "SndBaPropBalloons",
+        "AniBaPropCottonCandy",
+        "SndBaPropCottonCandy",
+        "AniBaPropTrampoline",
+        "SndBaPropTrampoline",
+        "AniBaPropWig",
+        "SndBaPropWig",
+        "AniBaPropTopHat",
+        "SndBaPropTopHat",
+        "AniBaPropClownShoes",
+        "SndBaPropShoes",
+        "AniBaPropCircusBall",
+        "SndBaPropCircusBall",
+        "AniBaPropBumperCarL",
+        "SndBaPropBumperCars",
+        "AniBaPropBumperCarR",
+        "SndBaPropBumperCars",
+        "AniBaPropFlowerSquirt",
+        "SndBaPropFlower",
+        "AniBaPropSunGlasses",
+        "SndBaPropSunGlasses",
+        "AniBaPropCone",
+        "SndBaPropIceCream"
+      ]
+    },
+    {
+      "offset": 723,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 727,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

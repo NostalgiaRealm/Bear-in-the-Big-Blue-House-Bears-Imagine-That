@@ -1,0 +1,151 @@
+{
+  "file": "atlas/IMAGINE/0006.bap",
+  "size": 382,
+  "sha256": "da1aefe73bf80c6016faf453547a6622fad97abe10773455504317217e25964b",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaCharCastle",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SND",
+    "DCT",
+    "FORMS",
+    "SndBaMedOjoStory",
+    "dPropMedOjo",
+    "SndBaMedPipStory",
+    "dPropMedPip",
+    "SndBaMedBearStory",
+    "dPropMedBear",
+    "SndBaMedTreeloStory",
+    "dPropMedTreelo",
+    "SndBaMedTutterStory",
+    "dPropMedTutter",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 290,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 294,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaCharCastle"
+    },
+    {
+      "offset": 302,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 310,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SND",
+        "DCT"
+      ]
+    },
+    {
+      "offset": 326,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "SndBaMedOjoStory",
+        "dPropMedOjo",
+        "SndBaMedPipStory",
+        "dPropMedPip",
+        "SndBaMedBearStory",
+        "dPropMedBear",
+        "SndBaMedTreeloStory",
+        "dPropMedTreelo",
+        "SndBaMedTutterStory",
+        "dPropMedTutter"
+      ]
+    },
+    {
+      "offset": 374,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 378,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

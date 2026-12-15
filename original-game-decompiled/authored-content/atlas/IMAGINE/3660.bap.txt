@@ -1,0 +1,14 @@
+0000eb  BEGIN DATADICT
+0000ef    NAME = DctBcCementMixer
+0000f7    MAXSIZE = 7
+0000ff    SHADOW = AniBcCementMixer
+000107    STARTERS = 2
+00010f    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000123    FORMS
+            row[0] {"SPRITE": "AniBcSpoolEnd", "XLOC": 65533, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolEnd", "XLOC": 3, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcCerealBoxSide", "XLOC": 65535, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcTeaTin", "XLOC": 4, "YLOC": 3}
+            row[4] {"SPRITE": "AniBcFootBallSide", "XLOC": 65534, "YLOC": 5}
+000167  END DATADICT
+00016b  EOF

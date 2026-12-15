@@ -1,0 +1,115 @@
+{
+  "file": "atlas/IMAGINE/3677.bap",
+  "size": 238,
+  "sha256": "859316078f3981bdd12565b6f274bb0e2e9031fcf9407980c806ad7a3f8f3f35",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dCraftSettings",
+    "MAXSIZE",
+    "MOVEBACKSPEED",
+    "STARTGRIDX",
+    "STARTGRIDY",
+    "SHELFBUFFER",
+    "NUMFREEPLAY",
+    "OJOSPEED",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 162,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 166,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dCraftSettings"
+    },
+    {
+      "offset": 174,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 182,
+      "op": "SET",
+      "name": "MOVEBACKSPEED",
+      "name_id": 6,
+      "type": 1,
+      "raw": 500,
+      "value": 500
+    },
+    {
+      "offset": 190,
+      "op": "SET",
+      "name": "STARTGRIDX",
+      "name_id": 7,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 198,
+      "op": "SET",
+      "name": "STARTGRIDY",
+      "name_id": 8,
+      "type": 1,
+      "raw": 16,
+      "value": 16
+    },
+    {
+      "offset": 206,
+      "op": "SET",
+      "name": "SHELFBUFFER",
+      "name_id": 9,
+      "type": 1,
+      "raw": 14,
+      "value": 14
+    },
+    {
+      "offset": 214,
+      "op": "SET",
+      "name": "NUMFREEPLAY",
+      "name_id": 10,
+      "type": 1,
+      "raw": 14,
+      "value": 14
+    },
+    {
+      "offset": 222,
+      "op": "SET",
+      "name": "OJOSPEED",
+      "name_id": 11,
+      "type": 1,
+      "raw": 800,
+      "value": 800
+    },
+    {
+      "offset": 230,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 234,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

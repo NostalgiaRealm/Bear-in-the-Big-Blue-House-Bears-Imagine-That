@@ -1,0 +1,163 @@
+{
+  "file": "atlas/IMAGINE/0048.bap",
+  "size": 449,
+  "sha256": "487155f6d067a2cb03ef18e1b17a667ed39128a089736de2ef3ce581fc19ed34",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dStickBear",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "STICKER",
+    "FORMS",
+    "AniBaBearAction1",
+    "AniBaBearSticker1",
+    "AniBaBearAction2",
+    "AniBaBearSticker2",
+    "AniBaBearAction3",
+    "AniBaBearSticker3",
+    "AniBaBearAction4",
+    "AniBaBearSticker4",
+    "AniBaBearAction5",
+    "AniBaBearSticker5",
+    "AniBaBearAction6",
+    "AniBaBearSticker6",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 349,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 353,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dStickBear"
+    },
+    {
+      "offset": 361,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 369,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "STICKER"
+      ]
+    },
+    {
+      "offset": 385,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ]
+      ],
+      "value": [
+        "AniBaBearAction1",
+        "AniBaBearSticker1",
+        "AniBaBearAction2",
+        "AniBaBearSticker2",
+        "AniBaBearAction3",
+        "AniBaBearSticker3",
+        "AniBaBearAction4",
+        "AniBaBearSticker4",
+        "AniBaBearAction5",
+        "AniBaBearSticker5",
+        "AniBaBearAction6",
+        "AniBaBearSticker6"
+      ]
+    },
+    {
+      "offset": 441,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 445,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

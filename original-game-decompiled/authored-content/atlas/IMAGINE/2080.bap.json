@@ -1,0 +1,366 @@
+{
+  "file": "atlas/IMAGINE/2080.bap",
+  "size": 711,
+  "sha256": "add1a313019f94ba034d64d805b1ea4ebe81405aaaaaa55e9d1fb819f0c34660",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dHoClickLoop",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "LOOP",
+    "FORMS",
+    "AniHoBalloon",
+    "AniHoBook",
+    "AniHoCabinet",
+    "AniHoCar",
+    "AniHoCheese",
+    "AniHoClay",
+    "AniHoClock",
+    "AniHoCloud",
+    "AniHoFish",
+    "AniHoGlobe",
+    "AniHoHoney",
+    "AniHoHorsePainting",
+    "AniHoLake",
+    "AniHoPaint",
+    "AniHoPie",
+    "AniHoPillow",
+    "AniHoShampoo",
+    "AniHoSnow",
+    "AniHoSnowflake",
+    "AniHoStars",
+    "AniHoTable",
+    "AniHoTpaper",
+    "AniHoUHWindow",
+    "AniHoUmbrella",
+    "AniHoWhistle",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 459,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 463,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dHoClickLoop"
+    },
+    {
+      "offset": 471,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 479,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "LOOP"
+      ]
+    },
+    {
+      "offset": 495,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "value": [
+        "AniHoBalloon",
+        5,
+        "AniHoBook",
+        1,
+        "AniHoCabinet",
+        3,
+        "AniHoCar",
+        2,
+        "AniHoCheese",
+        4,
+        "AniHoClay",
+        3,
+        "AniHoClock",
+        2,
+        "AniHoCloud",
+        3,
+        "AniHoFish",
+        3,
+        "AniHoGlobe",
+        5,
+        "AniHoHoney",
+        2,
+        "AniHoHorsePainting",
+        3,
+        "AniHoLake",
+        2,
+        "AniHoPaint",
+        4,
+        "AniHoPie",
+        5,
+        "AniHoPillow",
+        1,
+        "AniHoShampoo",
+        2,
+        "AniHoSnow",
+        2,
+        "AniHoSnowflake",
+        4,
+        "AniHoStars",
+        1,
+        "AniHoTable",
+        2,
+        "AniHoTpaper",
+        3,
+        "AniHoUHWindow",
+        2,
+        "AniHoUmbrella",
+        3,
+        "AniHoWhistle",
+        1
+      ]
+    },
+    {
+      "offset": 703,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 707,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

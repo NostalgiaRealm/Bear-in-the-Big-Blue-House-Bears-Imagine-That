@@ -1,0 +1,23 @@
+{
+ "program": "SMACKW32.DLL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "10000000",
+ "ghidra_version": "12.1.4",
+ "functions": 1119,
+ "decompiled": 1119,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 358,
+ "instructions": 32923,
+ "executable_bytes": 101888,
+ "executable_bytes_without_instructions": 2006,
+ "gap_padding_bytes": 1382,
+ "gap_defined_data_bytes": 48,
+ "gap_ambiguous_bytes": 196,
+ "instruction_bytes_outside_functions": 3,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 3,
+ "error_bookmarks": 11
+}

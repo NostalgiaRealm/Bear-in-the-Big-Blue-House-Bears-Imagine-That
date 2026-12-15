@@ -1,0 +1,1023 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/SH33W32.DLL"
+  ],
+  "sha256": "d0033f9b0960f10a91d081d152e3e863d1149c763c3a3347c030436644aa9185",
+  "base": "0a930000",
+  "entry": "0a93caed",
+  "image_bytes": 135168,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "0a931000",
+      "file_offset": 1024,
+      "raw_size": 63488,
+      "virtual_size": 63026,
+      "flags": "60000020"
+    },
+    {
+      "name": ".bss",
+      "va": "0a941000",
+      "file_offset": 0,
+      "raw_size": 0,
+      "virtual_size": 5396,
+      "flags": "c0000080"
+    },
+    {
+      "name": ".sdata",
+      "va": "0a943000",
+      "file_offset": 64512,
+      "raw_size": 512,
+      "virtual_size": 268,
+      "flags": "d0000040"
+    },
+    {
+      "name": ".rdata",
+      "va": "0a944000",
+      "file_offset": 65024,
+      "raw_size": 1024,
+      "virtual_size": 605,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "0a945000",
+      "file_offset": 66048,
+      "raw_size": 25088,
+      "virtual_size": 25028,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".idata",
+      "va": "0a94c000",
+      "file_offset": 91136,
+      "raw_size": 2560,
+      "virtual_size": 2516,
+      "flags": "40000040"
+    },
+    {
+      "name": ".edata",
+      "va": "0a94d000",
+      "file_offset": 93696,
+      "raw_size": 3072,
+      "virtual_size": 2835,
+      "flags": "40000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "0a94e000",
+      "file_offset": 96768,
+      "raw_size": 1024,
+      "virtual_size": 788,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "0a94f000",
+      "file_offset": 97792,
+      "raw_size": 4608,
+      "virtual_size": 4372,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "0a94c1f4",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualLock"
+    },
+    {
+      "iat": "0a94c1f8",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "0a94c1fc",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "0a94c200",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualQuery"
+    },
+    {
+      "iat": "0a94c204",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "0a94c208",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcessHeap"
+    },
+    {
+      "iat": "0a94c20c",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "0a94c210",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "0a94c214",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadCodePtr"
+    },
+    {
+      "iat": "0a94c218",
+      "dll": "KERNEL32.DLL",
+      "name": "UnmapViewOfFile"
+    },
+    {
+      "iat": "0a94c21c",
+      "dll": "KERNEL32.DLL",
+      "name": "MapViewOfFileEx"
+    },
+    {
+      "iat": "0a94c220",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileMappingA"
+    },
+    {
+      "iat": "0a94c224",
+      "dll": "KERNEL32.DLL",
+      "name": "OpenFileMappingA"
+    },
+    {
+      "iat": "0a94c228",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemInfo"
+    },
+    {
+      "iat": "0a94c22c",
+      "dll": "KERNEL32.DLL",
+      "name": "OpenProcess"
+    },
+    {
+      "iat": "0a94c230",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "0a94c234",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualQueryEx"
+    },
+    {
+      "iat": "0a94c238",
+      "dll": "KERNEL32.DLL",
+      "name": "WaitForMultipleObjects"
+    },
+    {
+      "iat": "0a94c23c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "0a94c240",
+      "dll": "KERNEL32.DLL",
+      "name": "SetThreadPriority"
+    },
+    {
+      "iat": "0a94c244",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateRemoteThread"
+    },
+    {
+      "iat": "0a94c248",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadProcessMemory"
+    },
+    {
+      "iat": "0a94c24c",
+      "dll": "KERNEL32.DLL",
+      "name": "InterlockedIncrement"
+    },
+    {
+      "iat": "0a94c250",
+      "dll": "KERNEL32.DLL",
+      "name": "OpenMutexA"
+    },
+    {
+      "iat": "0a94c254",
+      "dll": "KERNEL32.DLL",
+      "name": "MapViewOfFile"
+    },
+    {
+      "iat": "0a94c258",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcessId"
+    },
+    {
+      "iat": "0a94c25c",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateMutexA"
+    },
+    {
+      "iat": "0a94c260",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThreadId"
+    },
+    {
+      "iat": "0a94c264",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateEventA"
+    },
+    {
+      "iat": "0a94c268",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEvent"
+    },
+    {
+      "iat": "0a94c26c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "0a94c270",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "0a94c274",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "0a94c278",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualProtect"
+    },
+    {
+      "iat": "0a94c27c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteProcessMemory"
+    },
+    {
+      "iat": "0a94c280",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "0a94c284",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "0a94c288",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryW"
+    },
+    {
+      "iat": "0a94c28c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleW"
+    },
+    {
+      "iat": "0a94c290",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryExA"
+    },
+    {
+      "iat": "0a94c294",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryExW"
+    },
+    {
+      "iat": "0a94c298",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "iat": "0a94c29c",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteCriticalSection"
+    },
+    {
+      "iat": "0a94c2a0",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "0a94c2a4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcessHeaps"
+    },
+    {
+      "iat": "0a94c2a8",
+      "dll": "KERNEL32.DLL",
+      "name": "LeaveCriticalSection"
+    },
+    {
+      "iat": "0a94c2ac",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalHandle"
+    },
+    {
+      "iat": "0a94c2b0",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapLock"
+    },
+    {
+      "iat": "0a94c2b4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapSize"
+    },
+    {
+      "iat": "0a94c2b8",
+      "dll": "KERNEL32.DLL",
+      "name": "RaiseException"
+    },
+    {
+      "iat": "0a94c2bc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "0a94c2c0",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLastError"
+    },
+    {
+      "iat": "0a94c2c4",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalFlags"
+    },
+    {
+      "iat": "0a94c2c8",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalFree"
+    },
+    {
+      "iat": "0a94c2cc",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalHandle"
+    },
+    {
+      "iat": "0a94c2d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalLock"
+    },
+    {
+      "iat": "0a94c2d4",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalReAlloc"
+    },
+    {
+      "iat": "0a94c2d8",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalUnlock"
+    },
+    {
+      "iat": "0a94c2dc",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "0a94c2e0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "0a94c2e4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "0a94c2e8",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsSetValue"
+    },
+    {
+      "iat": "0a94c2ec",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsAlloc"
+    },
+    {
+      "iat": "0a94c2f0",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsFree"
+    },
+    {
+      "iat": "0a94c2f4",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsGetValue"
+    },
+    {
+      "iat": "0a94c2f8",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "0a94c2fc",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "0a94c300",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "0a94c304",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "0a94c308",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "0a94c30c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "0a94c310",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "0a94c314",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "0a94c318",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "0a94c31c",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "0a94c320",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "0a94c324",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "0a94c328",
+      "dll": "KERNEL32.DLL",
+      "name": "SetStdHandle"
+    },
+    {
+      "iat": "0a94c32c",
+      "dll": "KERNEL32.DLL",
+      "name": "FlushFileBuffers"
+    },
+    {
+      "iat": "0a94c330",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEndOfFile"
+    },
+    {
+      "iat": "0a94c334",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "iat": "0a94c338",
+      "dll": "KERNEL32.DLL",
+      "name": "InitializeCriticalSection"
+    },
+    {
+      "iat": "0a94c33c",
+      "dll": "KERNEL32.DLL",
+      "name": "WaitForSingleObject"
+    },
+    {
+      "iat": "0a94c340",
+      "dll": "KERNEL32.DLL",
+      "name": "ReleaseMutex"
+    },
+    {
+      "iat": "0a94c344",
+      "dll": "KERNEL32.DLL",
+      "name": "EnterCriticalSection"
+    },
+    {
+      "iat": "0a94c348",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapWalk"
+    },
+    {
+      "iat": "0a94c34c",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitThread"
+    },
+    {
+      "iat": "0a94c350",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapUnlock"
+    },
+    {
+      "iat": "0a94c358",
+      "dll": "USER32.DLL",
+      "name": "IsWindow"
+    },
+    {
+      "iat": "0a94c35c",
+      "dll": "USER32.DLL",
+      "name": "MessageBeep"
+    },
+    {
+      "iat": "0a94c360",
+      "dll": "USER32.DLL",
+      "name": "MessageBoxA"
+    },
+    {
+      "iat": "0a94c1dc",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCloseKey"
+    },
+    {
+      "iat": "0a94c1e0",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegOpenKeyExA"
+    },
+    {
+      "iat": "0a94c1e4",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCreateKeyExA"
+    },
+    {
+      "iat": "0a94c1e8",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegSetValueExA"
+    },
+    {
+      "iat": "0a94c1ec",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegQueryValueExA"
+    }
+  ],
+  "exports": [
+    {
+      "va": "0a931700",
+      "ordinal": 3,
+      "name": "@_shi_deletePage@8",
+      "forwarder": ""
+    },
+    {
+      "va": "0a931c90",
+      "ordinal": 5,
+      "name": "@_shi_initPageVariable@8",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936dc0",
+      "ordinal": 7,
+      "name": "@_shi_sysAlloc@8",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936e50",
+      "ordinal": 8,
+      "name": "@_shi_sysFree@4",
+      "forwarder": ""
+    },
+    {
+      "va": "0a937040",
+      "ordinal": 9,
+      "name": "@_shi_sysSize@4",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933420",
+      "ordinal": 50,
+      "name": "MemAlloc",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9319c0",
+      "ordinal": 84,
+      "name": "MemAllocFS",
+      "forwarder": ""
+    },
+    {
+      "va": "0a931d40",
+      "ordinal": 70,
+      "name": "MemAllocPtr",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936940",
+      "ordinal": 79,
+      "name": "MemCheckPtr",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9365c0",
+      "ordinal": 90,
+      "name": "MemDefaultErrorHandler",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936570",
+      "ordinal": 96,
+      "name": "MemErrorUnwind",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934260",
+      "ordinal": 58,
+      "name": "MemFix",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9339e0",
+      "ordinal": 52,
+      "name": "MemFree",
+      "forwarder": ""
+    },
+    {
+      "va": "0a931b90",
+      "ordinal": 86,
+      "name": "MemFreeFS",
+      "forwarder": ""
+    },
+    {
+      "va": "0a932300",
+      "ordinal": 72,
+      "name": "MemFreePtr",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933b90",
+      "ordinal": 64,
+      "name": "MemHandle",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933d90",
+      "ordinal": 62,
+      "name": "MemIsMoveable",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933ec0",
+      "ordinal": 56,
+      "name": "MemLock",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933c90",
+      "ordinal": 60,
+      "name": "MemLockCount",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934c70",
+      "ordinal": 14,
+      "name": "MemPoolAttachShared",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9366a0",
+      "ordinal": 48,
+      "name": "MemPoolCheck",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935720",
+      "ordinal": 35,
+      "name": "MemPoolCount",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935fd0",
+      "ordinal": 42,
+      "name": "MemPoolFirst",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9353e0",
+      "ordinal": 15,
+      "name": "MemPoolFree",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935ed0",
+      "ordinal": 40,
+      "name": "MemPoolInfo",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934b80",
+      "ordinal": 10,
+      "name": "MemPoolInit",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934ba0",
+      "ordinal": 11,
+      "name": "MemPoolInitFS",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934c00",
+      "ordinal": 12,
+      "name": "MemPoolInitNamedShared",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934c30",
+      "ordinal": 13,
+      "name": "MemPoolInitNamedSharedEx",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934bd0",
+      "ordinal": 16,
+      "name": "MemPoolInitRegion",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9355c0",
+      "ordinal": 18,
+      "name": "MemPoolLock",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936000",
+      "ordinal": 43,
+      "name": "MemPoolNext",
+      "forwarder": ""
+    },
+    {
+      "va": "0a931130",
+      "ordinal": 28,
+      "name": "MemPoolPreAllocate",
+      "forwarder": ""
+    },
+    {
+      "va": "0a932b40",
+      "ordinal": 29,
+      "name": "MemPoolPreAllocateHandles",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935100",
+      "ordinal": 22,
+      "name": "MemPoolSetBlockSizeFS",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935330",
+      "ordinal": 25,
+      "name": "MemPoolSetCeiling",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935280",
+      "ordinal": 24,
+      "name": "MemPoolSetFloor",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934ff0",
+      "ordinal": 20,
+      "name": "MemPoolSetPageSize",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9351e0",
+      "ordinal": 23,
+      "name": "MemPoolSetSmallBlockSize",
+      "forwarder": ""
+    },
+    {
+      "va": "0a931000",
+      "ordinal": 30,
+      "name": "MemPoolShrink",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935690",
+      "ordinal": 34,
+      "name": "MemPoolSize",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935620",
+      "ordinal": 19,
+      "name": "MemPoolUnlock",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9357f0",
+      "ordinal": 46,
+      "name": "MemPoolWalk",
+      "forwarder": ""
+    },
+    {
+      "va": "0a933590",
+      "ordinal": 54,
+      "name": "MemReAlloc",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9324a0",
+      "ordinal": 74,
+      "name": "MemReAllocPtr",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936ab0",
+      "ordinal": 4,
+      "name": "MemRegisterTask",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936640",
+      "ordinal": 94,
+      "name": "MemSetErrorHandler",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9348f0",
+      "ordinal": 66,
+      "name": "MemSize",
+      "forwarder": ""
+    },
+    {
+      "va": "0a932a60",
+      "ordinal": 77,
+      "name": "MemSizePtr",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934a70",
+      "ordinal": 67,
+      "name": "MemSizeRequested",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9345b0",
+      "ordinal": 59,
+      "name": "MemUnfix",
+      "forwarder": ""
+    },
+    {
+      "va": "0a934080",
+      "ordinal": 57,
+      "name": "MemUnlock",
+      "forwarder": ""
+    },
+    {
+      "va": "0a936b10",
+      "ordinal": 6,
+      "name": "MemUnregisterTask",
+      "forwarder": ""
+    },
+    {
+      "va": "0a935680",
+      "ordinal": 2,
+      "name": "MemVersion",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93aed0",
+      "ordinal": 21,
+      "name": "_shi_MemFreeDefaultPool@0",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93aea0",
+      "ordinal": 26,
+      "name": "_shi_MemInitDefaultPool@0",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b2b0",
+      "ordinal": 32,
+      "name": "_shi_deleteStdcall@4",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9387d0",
+      "ordinal": 298,
+      "name": "_shi_enterCriticalSection",
+      "forwarder": ""
+    },
+    {
+      "va": "0a9387f0",
+      "ordinal": 299,
+      "name": "_shi_leaveCriticalSection",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b290",
+      "ordinal": 53,
+      "name": "_shi_newStdcall@4",
+      "forwarder": ""
+    },
+    {
+      "va": "0a945600",
+      "ordinal": 17,
+      "name": "shi_MemDefaultPool",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b110",
+      "ordinal": 27,
+      "name": "shi_calloc",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b2a0",
+      "ordinal": 31,
+      "name": "shi_delete",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b230",
+      "ordinal": 33,
+      "name": "shi_expand",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b170",
+      "ordinal": 36,
+      "name": "shi_free",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b310",
+      "ordinal": 37,
+      "name": "shi_heapadd",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b320",
+      "ordinal": 38,
+      "name": "shi_heapchk",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b420",
+      "ordinal": 39,
+      "name": "shi_heapmin",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b350",
+      "ordinal": 41,
+      "name": "shi_heapset",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b3f0",
+      "ordinal": 44,
+      "name": "shi_heapused",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b360",
+      "ordinal": 45,
+      "name": "shi_heapwalk",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b0d0",
+      "ordinal": 47,
+      "name": "shi_malloc",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b180",
+      "ordinal": 49,
+      "name": "shi_msize",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b250",
+      "ordinal": 51,
+      "name": "shi_new",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b150",
+      "ordinal": 55,
+      "name": "shi_realloc",
+      "forwarder": ""
+    },
+    {
+      "va": "0a93b2c0",
+      "ordinal": 61,
+      "name": "shi_set_new_handler",
+      "forwarder": ""
+    }
+  ]
+}

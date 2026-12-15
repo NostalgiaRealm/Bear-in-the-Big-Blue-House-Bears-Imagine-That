@@ -1,0 +1,307 @@
+{
+  "file": "atlas/IMAGINE/0987.bap",
+  "size": 641,
+  "sha256": "f7bc6f62f707b64dd05a3eeed088f3ab1bf4c3c18cfa889aeb29a4c70bbdc4c4",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPpTempSong1",
+    "MAXSIZE",
+    "SND",
+    "SndPpVOStory1",
+    "TEMPLATE",
+    "SPRITE",
+    "ICON",
+    "SMACK",
+    "FORMS",
+    "AniPpStanz1L1",
+    "null",
+    "AniPpStanz1L2",
+    "AniPpStanz1L3",
+    "AniPpStanz1L4",
+    "dStanza1",
+    "VidPpTempStanza1",
+    "AniPpStanz2L1",
+    "AniPpStanz2L2",
+    "AniPpStanz2L3",
+    "AniPpStanz2L4",
+    "dStanza2",
+    "VidPpTempStanza2",
+    "AniPpStanz3L1",
+    "AniPpStanz3L2",
+    "AniPpStanz3L3",
+    "AniPpStanz3L4",
+    "dStanza3",
+    "VidPpTempStanza3",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 433,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 437,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPpTempSong1"
+    },
+    {
+      "offset": 445,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 453,
+      "op": "SET",
+      "name": "SND",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "SndPpVOStory1"
+    },
+    {
+      "offset": 461,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "ICON",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 481,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ]
+      ],
+      "value": [
+        "AniPpStanz1L1",
+        "null",
+        "null",
+        "AniPpStanz1L2",
+        "null",
+        "null",
+        "AniPpStanz1L3",
+        "null",
+        "null",
+        "AniPpStanz1L4",
+        "dStanza1",
+        "VidPpTempStanza1",
+        "AniPpStanz2L1",
+        "null",
+        "null",
+        "AniPpStanz2L2",
+        "null",
+        "null",
+        "AniPpStanz2L3",
+        "null",
+        "null",
+        "AniPpStanz2L4",
+        "dStanza2",
+        "VidPpTempStanza2",
+        "AniPpStanz3L1",
+        "null",
+        "null",
+        "AniPpStanz3L2",
+        "null",
+        "null",
+        "AniPpStanz3L3",
+        "null",
+        "null",
+        "AniPpStanz3L4",
+        "dStanza3",
+        "VidPpTempStanza3"
+      ]
+    },
+    {
+      "offset": 633,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 637,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

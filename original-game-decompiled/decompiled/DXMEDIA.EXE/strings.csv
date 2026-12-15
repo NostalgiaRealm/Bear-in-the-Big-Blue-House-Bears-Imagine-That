@@ -1,0 +1,161 @@
+address,length,type,value,referenced_from_functions
+0040512c,16,string,runtime error ,
+00405140,16,string,"TLOSS error
+",
+00405150,16,string,"SING error
+",
+00405160,16,string,"DOMAIN error
+",
+00405170,40,string,"R6028
+- unable to initialize heap
+",
+00405198,56,string,"R6027
+- not enough space for lowio initialization
+",
+004051d0,56,string,"R6026
+- not enough space for stdio initialization
+",
+00405208,40,string,"R6025
+- pure virtual function call
+",
+00405230,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00405268,44,string,"R6019
+- unable to open console device
+",
+00405294,36,string,"R6018
+- unexpected heap error
+",
+004052b8,48,string,"R6017
+- unexpected multithread lock error
+",
+004052e8,44,string,"R6016
+- not enough space for thread data
+",
+00405314,36,string,"
+abnormal program termination
+",
+00405338,44,string,"R6009
+- not enough space for environment
+",00402620;0040624c
+00405364,44,string,"R6008
+- not enough space for arguments
+",
+00405390,40,string,"R6002
+- floating point not loaded
+",
+004053b8,37,string,Microsoft Visual C++ Runtime Library,00402620
+004053e4,28,string,"Runtime Error!
+
+Program: ",00402620
+00405404,24,string,<program name unknown>,00402620
+0040541c,19,string,GetLastActivePopup,004032c0
+00405430,16,string,GetActiveWindow,004032c0
+00405440,12,string,MessageBoxA,004032c0
+0040544c,11,string,user32.dll,004032c0
+004055c6,9,TerminatedCString,lstrcpyA,
+004055d2,12,TerminatedCString,CloseHandle,
+004055e0,10,TerminatedCString,WriteFile,
+004055ec,15,TerminatedCString,SizeofResource,
+004055fe,12,TerminatedCString,CreateFileA,
+0040560c,13,TerminatedCString,LoadResource,
+0040561c,14,TerminatedCString,FindResourceA,
+0040562c,17,TerminatedCString,GetTempFileNameA,
+00405640,21,TerminatedCString,GetWindowsDirectoryA,
+00405658,15,TerminatedCString,CompareStringA,
+0040566a,9,TerminatedCString,lstrlenA,
+00405676,16,TerminatedCString,GetCommandLineA,
+00405686,13,TerminatedCString,KERNEL32.dll,
+00405696,17,TerminatedCString,GetModuleHandleA,
+004056aa,16,TerminatedCString,GetStartupInfoA,
+004056bc,11,TerminatedCString,GetVersion,
+004056ca,12,TerminatedCString,ExitProcess,
+004056d8,17,TerminatedCString,TerminateProcess,
+004056ec,18,TerminatedCString,GetCurrentProcess,
+00405700,25,TerminatedCString,UnhandledExceptionFilter,
+0040571c,19,TerminatedCString,GetModuleFileNameA,
+00405732,24,TerminatedCString,FreeEnvironmentStringsA,
+0040574c,24,TerminatedCString,FreeEnvironmentStringsW,
+00405766,22,TerminatedCString,GetEnvironmentStrings,
+0040577e,23,TerminatedCString,GetEnvironmentStringsW,
+00405798,20,TerminatedCString,WideCharToMultiByte,
+004057ae,10,TerminatedCString,GetCPInfo,
+004057ba,7,TerminatedCString,GetACP,
+004057c4,9,TerminatedCString,GetOEMCP,
+004057d0,15,TerminatedCString,SetHandleCount,
+004057e2,13,TerminatedCString,GetStdHandle,
+004057f2,12,TerminatedCString,GetFileType,
+00405800,22,TerminatedCString,DeleteCriticalSection,
+00405818,19,TerminatedCString,GetCurrentThreadId,
+0040582e,12,TerminatedCString,TlsSetValue,
+0040583c,9,TerminatedCString,TlsAlloc,
+00405848,13,TerminatedCString,SetLastError,
+00405858,12,TerminatedCString,TlsGetValue,
+00405866,13,TerminatedCString,GetLastError,
+00405876,12,TerminatedCString,HeapDestroy,
+00405884,11,TerminatedCString,HeapCreate,
+00405892,12,TerminatedCString,VirtualFree,
+004058a0,10,TerminatedCString,RtlUnwind,
+004058ac,26,TerminatedCString,InitializeCriticalSection,
+004058c8,21,TerminatedCString,EnterCriticalSection,
+004058e0,21,TerminatedCString,LeaveCriticalSection,
+004058f8,9,TerminatedCString,HeapFree,
+00405904,10,TerminatedCString,HeapAlloc,
+00405910,13,TerminatedCString,VirtualAlloc,
+00405920,15,TerminatedCString,GetProcAddress,
+00405932,13,TerminatedCString,LoadLibraryA,
+00405942,17,TerminatedCString,FlushFileBuffers,
+00405956,13,TerminatedCString,SetStdHandle,
+00405966,15,TerminatedCString,SetFilePointer,
+00405978,9,TerminatedCString,lstrcatA,
+00405984,20,TerminatedCString,GetSystemDirectoryA,
+0040599a,19,TerminatedCString,GetExitCodeProcess,
+004059b0,20,TerminatedCString,WaitForSingleObject,
+004059c6,15,TerminatedCString,CreateProcessA,
+004059d8,17,TerminatedCString,DispatchMessageA,
+004059ec,17,TerminatedCString,TranslateMessage,
+00405a00,13,TerminatedCString,PeekMessageA,
+00405a0e,11,TerminatedCString,USER32.dll,
+00405a1c,12,TerminatedCString,RegCloseKey,
+00405a2a,15,TerminatedCString,RegSetValueExA,
+00405a3c,17,TerminatedCString,RegQueryInfoKeyA,
+00405a50,16,TerminatedCString,RegCreateKeyExA,
+00405a62,14,TerminatedCString,RegDeleteKeyA,
+00405a72,16,TerminatedCString,RegDeleteValueA,
+00405a84,14,TerminatedCString,RegOpenKeyExA,
+00405a92,13,TerminatedCString,ADVAPI32.dll,
+0040603c,7,string,BINARY,00401000
+00406044,8,string,/Q /R:N,00401000
+0040604c,11,string,quartz.dll,00401000
+00406058,10,string,danim.dll,00401000
+00406064,12,string,ddrawex.dll,00401000
+004089ac,54,string,Software\Microsoft\Windows\CurrentVersion\ModuleUsage,00403f40
+004089e4,7,string,.Owner,00403f40
+004089ec,54,string,Software\Microsoft\Windows\CurrentVersion\ModuleUsage,004040b5
+00408a2c,54,string,Software\Microsoft\Windows\CurrentVersion\ModuleUsage,004040b5
+00408a6c,55,string,Software\Microsoft\Windows\CurrentVersion\ModuleUsage\,004044fa
+00796592,30,TerminatedUnicode,StringFileInfo,
+007965b6,18,TerminatedUnicode,040904E4,
+007965ce,24,TerminatedUnicode,CompanyName,
+007965e8,44,TerminatedUnicode,Microsoft Corporation,
+0079661a,32,TerminatedUnicode,FileDescription,
+0079663c,38,TerminatedUnicode,DirectShow Redist.,
+0079666a,24,TerminatedUnicode,FileVersion,
+00796684,26,TerminatedUnicode,5.01.60.0408,
+007966a6,26,TerminatedUnicode,InternalName,
+007966c0,24,TerminatedUnicode,DXMedia.exe,
+007966de,30,TerminatedUnicode,LegalCopyright,
+007966fc,80,TerminatedUnicode,Copyright (C) 1992-1998 Microsoft Corp.,
+00796752,34,TerminatedUnicode,OriginalFilename,
+00796774,24,TerminatedUnicode,DXMedia.exe,
+00796792,24,TerminatedUnicode,ProductName,
+007967ac,22,TerminatedUnicode,DirectShow,
+007967ca,30,TerminatedUnicode,ProductVersion,
+007967e8,26,TerminatedUnicode,5.01.60.0408,
+0079680a,22,TerminatedUnicode,DirectShow,
+00796820,38,TerminatedUnicode,DirectShow Redist.,
+0079684e,24,TerminatedUnicode,VarFileInfo,
+0079686e,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

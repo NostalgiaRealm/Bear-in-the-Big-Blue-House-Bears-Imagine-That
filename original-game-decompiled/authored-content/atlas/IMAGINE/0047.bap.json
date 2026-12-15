@@ -1,0 +1,163 @@
+{
+  "file": "atlas/IMAGINE/0047.bap",
+  "size": 424,
+  "sha256": "0e472db13f04bf6be6a2cb7ede6dfe6df28d369b5004dc0aac2c8bc0f92f3dea",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dStickPnP",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "STICKER",
+    "FORMS",
+    "AniBaPPAction1",
+    "AniBaPPSticker1",
+    "AniBaPPAction2",
+    "AniBaPPSticker2",
+    "AniBaPPAction3",
+    "AniBaPPSticker3",
+    "AniBaPPAction4",
+    "AniBaPPSticker4",
+    "AniBaPPAction5",
+    "AniBaPPSticker5",
+    "AniBaPPAction6",
+    "AniBaPPSticker6",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 324,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 328,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dStickPnP"
+    },
+    {
+      "offset": 336,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 344,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "STICKER"
+      ]
+    },
+    {
+      "offset": 360,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ]
+      ],
+      "value": [
+        "AniBaPPAction1",
+        "AniBaPPSticker1",
+        "AniBaPPAction2",
+        "AniBaPPSticker2",
+        "AniBaPPAction3",
+        "AniBaPPSticker3",
+        "AniBaPPAction4",
+        "AniBaPPSticker4",
+        "AniBaPPAction5",
+        "AniBaPPSticker5",
+        "AniBaPPAction6",
+        "AniBaPPSticker6"
+      ]
+    },
+    {
+      "offset": 416,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 420,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

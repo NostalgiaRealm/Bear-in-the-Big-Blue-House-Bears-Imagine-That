@@ -1,0 +1,12 @@
+00011b  BEGIN DATADICT
+00011f    NAME = dStanzaS15P3
+000127    MAXSIZE = 5
+00012f    BLANKX = 385
+000137    BLANKY = 255
+00013f    TEMPLATE = ["SPRITE", "SND", "SMACK"]
+000153    FORMS
+            row[0] {"SPRITE": "AniPpIconShrimp", "SND": "SndPpIconShrimp", "SMACK": "VidPpShrimp"}
+            row[1] {"SPRITE": "AniPpIconChimp", "SND": "SndPpIconChimp", "SMACK": "VidPpChimp"}
+            row[2] {"SPRITE": "AniPpIconBlimp", "SND": "SndPpIconBlimp", "SMACK": "VidPpBlimp"}
+00017f  END DATADICT
+000183  EOF

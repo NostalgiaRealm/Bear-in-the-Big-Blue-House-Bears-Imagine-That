@@ -1,0 +1,75 @@
+{
+  "file": "atlas/IMAGINE/0042.bap",
+  "size": 145,
+  "sha256": "12dbdd7c97ca53a9b46fc4295e20074098b11e43754e4325bf18ac9d50d30d68",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dAdvSettings",
+    "MAXSIZE",
+    "MOVEOFF",
+    "HANDSPEED",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 101,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 105,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dAdvSettings"
+    },
+    {
+      "offset": 113,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 121,
+      "op": "SET",
+      "name": "MOVEOFF",
+      "name_id": 6,
+      "type": 1,
+      "raw": 800,
+      "value": 800
+    },
+    {
+      "offset": 129,
+      "op": "SET",
+      "name": "HANDSPEED",
+      "name_id": 7,
+      "type": 1,
+      "raw": 800,
+      "value": 800
+    },
+    {
+      "offset": 137,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 141,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

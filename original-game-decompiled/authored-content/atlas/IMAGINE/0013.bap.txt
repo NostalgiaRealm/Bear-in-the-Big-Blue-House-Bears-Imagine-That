@@ -1,0 +1,17 @@
+000154  BEGIN DATADICT
+000158    NAME = dPropMedTreelo
+000160    MAXSIZE = 10
+000168    FINAL = AniBaCastleFinalTreelo
+000170    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000184    FORMS
+            row[0] {"Anim1": "AniBaPropSceptor", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropCrown", "Anim2": "AniBaPropKnight", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropFruitBowl", "Anim2": "AniBaPropPie2", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropWizHat", "Anim2": "null", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropWizHat", "Anim2": "AniBaPropTreasureChest", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropGoblets", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropprincessHat", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropprincessHat", "Anim2": "AniBaPropSceptor", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropKnight", "Anim2": "null", "Anim3": "null"}
+0001f8  END DATADICT
+0001fc  EOF

@@ -1,0 +1,30 @@
+{
+  "VidBcShortIntro": {
+    "libsmacker": "107 frames 184x264 66660.000000us mask 1",
+    "ffmpeg_equals_libsmacker": true,
+    "bytes": 314522,
+    "sha256": "1baa747dfb18529711d34e34e8154a44f6cf17000c88e4998972ddff97e79264",
+    "wav0": {
+      "length": 20798,
+      "best_start_sample": 221601,
+      "rate": 48000,
+      "correlation": 0.9995298888031066,
+      "exact": false
+    },
+    "wav1": {
+      "length": 20800,
+      "best_start_sample": 221599,
+      "rate": 48000,
+      "correlation": 0.9999607233836227,
+      "exact": false
+    }
+  },
+  "VidInSong": {
+    "libsmacker": "1063 frames 640x452 66660.000000us mask 1",
+    "ffmpeg_equals_libsmacker": true,
+    "bytes": 6249764,
+    "sha256": "7d597e5233a2e07578cd66d099773fdda4532968d4d31d4ad7e86b383276a20e",
+    "flac_match": true
+  },
+  "ffmpeg": "ffmpeg version 9.0.3 Copyright (c) 2000-2026 the FFmpeg developers"
+}

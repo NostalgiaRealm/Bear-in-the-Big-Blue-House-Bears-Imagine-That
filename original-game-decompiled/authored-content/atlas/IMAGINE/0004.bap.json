@@ -1,0 +1,141 @@
+{
+  "file": "atlas/IMAGINE/0004.bap",
+  "size": 208,
+  "sha256": "694c5313b1b1ae641beaa35641dddcf1e4192980facb93ce62cf715148cc7e7d",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dRollerLocations",
+    "MAXSIZE",
+    "TEMPLATE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 116,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 120,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dRollerLocations"
+    },
+    {
+      "offset": 128,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 136,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 152,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          72
+        ],
+        [
+          1,
+          433
+        ],
+        [
+          1,
+          161
+        ],
+        [
+          1,
+          433
+        ],
+        [
+          1,
+          250
+        ],
+        [
+          1,
+          433
+        ],
+        [
+          1,
+          337
+        ],
+        [
+          1,
+          433
+        ],
+        [
+          1,
+          426
+        ],
+        [
+          1,
+          433
+        ]
+      ],
+      "value": [
+        72,
+        433,
+        161,
+        433,
+        250,
+        433,
+        337,
+        433,
+        426,
+        433
+      ]
+    },
+    {
+      "offset": 200,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 204,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

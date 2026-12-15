@@ -1,0 +1,105 @@
+address,length,type,value,referenced_from_functions
+100074a0,56,string, deflate 1.1.3 Copyright 1995-1998 Jean-loup Gailly ,
+100075a0,48,string, inflate 1.1.3 Copyright 1995-1998 Mark Adler ,
+1000829a,7,TerminatedCString,memcpy,
+100082a4,7,TerminatedCString,memset,
+100082ae,6,TerminatedCString,ftell,
+100082b6,8,TerminatedCString,fprintf,
+100082c0,8,TerminatedCString,_fdopen,
+100082ca,6,TerminatedCString,fopen,
+100082d2,7,TerminatedCString,_errno,
+100082dc,7,TerminatedCString,strcpy,
+100082e6,7,TerminatedCString,strlen,
+100082f0,7,TerminatedCString,malloc,
+100082fa,8,TerminatedCString,sprintf,
+10008304,7,TerminatedCString,fwrite,
+1000830e,6,TerminatedCString,fread,
+10008316,7,TerminatedCString,fclose,
+10008320,5,TerminatedCString,free,
+10008328,9,TerminatedCString,vsprintf,
+10008334,7,TerminatedCString,fflush,
+1000833e,6,TerminatedCString,fseek,
+10008346,7,TerminatedCString,rewind,
+10008350,6,TerminatedCString,fputc,
+10008358,7,TerminatedCString,strcat,
+10008362,7,TerminatedCString,calloc,
+1000836a,11,TerminatedCString,MSVCRT.dll,
+10008378,10,TerminatedCString,_initterm,
+10008384,13,TerminatedCString,_adjust_fdiv,
+10008394,12,TerminatedCString,__dllonexit,
+100083a2,8,TerminatedCString,_onexit,
+100083ac,26,TerminatedCString,DisableThreadLibraryCalls,
+100083c6,13,TerminatedCString,KERNEL32.dll,
+100085ac,13,TerminatedCString,KAZLib32.dll,100083ec
+100085b9,12,TerminatedCString,FastInflate,100084b0
+100085c5,12,TerminatedCString,_adler32@12,100084b4
+100085d1,14,TerminatedCString,_compress2@20,100084b8
+100085df,13,TerminatedCString,_compress@16,100084bc
+100085ec,10,TerminatedCString,_crc32@12,100084c0
+100085f6,11,TerminatedCString,_deflate@8,100084c4
+10008601,15,TerminatedCString,_deflateCopy@8,100084c8
+10008610,14,TerminatedCString,_deflateEnd@4,100084cc
+1000861e,18,TerminatedCString,_deflateInit2_@32,100084d0
+10008630,17,TerminatedCString,_deflateInit_@16,100084d4
+10008641,18,TerminatedCString,_deflateParams@12,100084d8
+10008653,16,TerminatedCString,_deflateReset@4,100084dc
+10008663,25,TerminatedCString,_deflateSetDictionary@12,100084e0
+1000867c,17,TerminatedCString,_get_crc_table@0,100084e4
+1000868d,11,TerminatedCString,_gzclose@4,100084e8
+10008698,11,TerminatedCString,_gzdopen@8,100084ec
+100086a3,9,TerminatedCString,_gzeof@4,100084f0
+100086ac,11,TerminatedCString,_gzerror@8,100084f4
+100086b7,11,TerminatedCString,_gzflush@8,100084f8
+100086c2,10,TerminatedCString,_gzgetc@4,100084fc
+100086cc,11,TerminatedCString,_gzgets@12,10008500
+100086d7,10,TerminatedCString,_gzopen@8,10008504
+100086e1,9,TerminatedCString,gzprintf,10008554
+100086ea,10,TerminatedCString,_gzputc@8,10008508
+100086f4,10,TerminatedCString,_gzputs@8,1000850c
+100086fe,11,TerminatedCString,_gzread@12,10008510
+10008709,12,TerminatedCString,_gzrewind@4,10008514
+10008715,11,TerminatedCString,_gzseek@12,10008518
+10008720,16,TerminatedCString,_gzsetparams@12,1000851c
+10008730,10,TerminatedCString,_gztell@4,10008520
+1000873a,12,TerminatedCString,_gzwrite@12,10008524
+10008746,11,TerminatedCString,_inflate@8,10008528
+10008751,14,TerminatedCString,_inflateEnd@4,1000852c
+1000875f,18,TerminatedCString,_inflateInit2_@16,10008530
+10008771,17,TerminatedCString,_inflateInit_@12,10008534
+10008782,16,TerminatedCString,_inflateReset@4,10008538
+10008792,25,TerminatedCString,_inflateSetDictionary@12,1000853c
+100087ab,15,TerminatedCString,_inflateSync@4,10008540
+100087ba,20,TerminatedCString,_inflateSyncPoint@4,10008544
+100087ce,15,TerminatedCString,_uncompress@16,10008548
+100087dd,10,TerminatedCString,_zError@4,1000854c
+100087e7,15,TerminatedCString,_zlibVersion@0,10008550
+10009010,6,string,1.1.3,1000111b;100012f7;1000266d;100044ea;10006a05;10006a7f;10009018
+10009024,21,string,%c%c%c%c%c%c%c%c%c%c,1000266d;100028f7
+1000903c,8,string,<fd:%d>,1000286b
+10009048,26,string,invalid bit length repeat,1000331a
+10009064,36,string,too many length or distance symbols,1000331a
+10009088,29,string,invalid stored block lengths,1000331a
+100090a8,19,string,invalid block type,1000331a
+100090bc,22,string,invalid distance code,10003bce;1000419d
+100090d4,28,string,invalid literal/length code,10003bce;1000419d
+100090f0,16,string,need dictionary,100045ea;1000a3e4
+10009100,21,string,incorrect data check,100045ea
+10009118,23,string,incorrect header check,100045ea
+10009130,20,string,invalid window size,100045ea
+10009144,27,string,unknown compression method,100045ea
+1000a268,36,string,incomplete dynamic bit lengths tree,10004a9b
+1000a28c,40,string,oversubscribed dynamic bit lengths tree,10004a9b
+1000a2b4,31,string,incomplete literal/length tree,10004ea9
+1000a2d4,35,string,oversubscribed literal/length tree,10004ea9
+1000a2f8,33,string,empty distance tree with lengths,10004ea9
+1000a31c,25,string,incomplete distance tree,10004ea9
+1000a338,29,string,oversubscribed distance tree,10004ea9
+1000a40c,21,string,incompatible version,1000a404
+1000a424,13,string,buffer error,100016de;1000a400
+1000a434,20,string,insufficient memory,100012f7;1000a3fc
+1000a448,11,string,data error,1000a3f8
+1000a454,13,string,stream error,100016de;10003177;1000a3f4
+1000a464,11,string,file error,1000a3f0
+1000a470,11,string,stream end,1000a3e8
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

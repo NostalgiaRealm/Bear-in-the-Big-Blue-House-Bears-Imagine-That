@@ -1,0 +1,10 @@
+0000e4  BEGIN DATADICT
+0000e8    NAME = dPtOutYellowHouse
+0000f0    MAXSIZE = 10
+0000f8    TEMPLATE = ["BTN", "SPRITE", "XLOC", "YLOC"]
+000110    FORMS
+            row[0] {"BTN": "BtnPtBirdbath", "SPRITE": "AniPtBirdBath", "XLOC": 520, "YLOC": 310}
+            row[1] {"BTN": "BtnPtFlowerpot", "SPRITE": "AniPtFlowerPot", "XLOC": 418, "YLOC": 340}
+            row[2] {"BTN": "BtnPtHaycart", "SPRITE": "AniPtHaycart", "XLOC": 142, "YLOC": 266}
+000148  END DATADICT
+00014c  EOF

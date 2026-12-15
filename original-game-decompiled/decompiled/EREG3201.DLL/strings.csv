@@ -1,0 +1,752 @@
+address,length,type,value,referenced_from_functions
+100260ec,37,string,Microsoft Visual C++ Runtime Library,1000e460;10014850
+10026114,64,string,(Press Retry to debug the application - JIT must be enabled),1000e460
+10026154,112,string,"For information on how your program can cause an assertion
+failure, see the Visual C++ documentation on asserts",1000e460
+100261c4,16,string,Expression: ,1000e460
+100261d4,8,string,Line: ,1000e460
+100261dc,8,string,File: ,1000e460
+100261e4,24,string,<program name unknown>,1000e460;10014850
+100261fc,12,string,Program: ,1000e460
+10026208,20,string,Assertion failed!,1000e460
+1002621c,6,string,IsTNT,1000e9b0
+10026224,16,string,kernel32.dll,1000e9b0
+10026236,12,unicode,null),1000f030
+10026245,6,string,null),1000f030
+100262c7,29,string,?IsProcessorFeaturePresent,
+100262e4,9,string,KERNEL32,1000fb60
+10026338,19,string,GetLastActivePopup,10014040
+1002634c,16,string,GetActiveWindow,10014040
+1002635c,12,string,MessageBoxA,10014040
+10026368,11,string,user32.dll,10014040
+10026374,16,string,runtime error ,
+10026388,16,string,"TLOSS error
+",
+10026398,16,string,"SING error
+",
+100263a8,16,string,"DOMAIN error
+",
+100263b8,40,string,"R6028
+- unable to initialize heap
+",
+100263e0,56,string,"R6027
+- not enough space for lowio initialization
+",
+10026418,56,string,"R6026
+- not enough space for stdio initialization
+",
+10026450,40,string,"R6025
+- pure virtual function call
+",
+10026478,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+100264b0,44,string,"R6019
+- unable to open console device
+",
+100264dc,36,string,"R6018
+- unexpected heap error
+",
+10026500,48,string,"R6017
+- unexpected multithread lock error
+",
+10026530,44,string,"R6016
+- not enough space for thread data
+",
+1002655c,36,string,"
+abnormal program termination
+",
+10026580,44,string,"R6009
+- not enough space for environment
+",10014850;10014a50;1002b2e4
+100265ac,44,string,"R6008
+- not enough space for arguments
+",10014a50;1002b2dc
+100265d8,40,string,"R6002
+- floating point not loaded
+",
+10026600,28,string,"Runtime Error!
+
+Program: ",10014850
+10026637,9,string,?LC_TIME,
+10026640,11,string,LC_NUMERIC,1002b618
+1002664c,12,string,LC_MONETARY,1002b60c
+10026658,9,string,LC_CTYPE,10017820;10017c70;1002b600
+10026664,11,string,LC_COLLATE,10017820;10017c70;1002b5f4
+10026670,8,string,LC_ALL,
+1002670c,8,string,floor,
+10026788,16,string,united-states,
+10026798,16,string,united-kingdom,
+100267a8,16,string,united states,
+100267b8,16,string,united kingdom,
+100267cc,8,string,turkey,
+100267e0,12,string,switzerland,
+100267ec,8,string,sweden,
+100267fc,8,string,spain,
+10026804,12,string,south-korea,
+10026810,12,string,south korea,
+10026820,12,string,singapore,
+1002682c,8,string,russia,
+10026838,12,string,pr-china,
+10026844,12,string,pr china,
+10026850,12,string,portugal,
+1002685c,8,string,poland,
+10026870,8,string,norway,
+10026878,12,string,new-zealand,
+10026884,12,string,new zealand,
+10026890,12,string,netherlands,
+1002689c,8,string,mexico,
+100268a8,8,string,korea,
+100268b0,8,string,japan,
+100268b8,6,string,italy,1001bb30;1002bd38
+100268c4,8,string,ireland,
+100268cc,8,string,iceland,
+100268d4,8,string,hungary,
+100268dc,12,string,hong-kong,
+100268e8,12,string,hong kong,
+100268f4,8,string,holland,
+10026900,8,string,greece,
+10026908,16,string,great britain,
+1002691c,8,string,germany,
+10026928,8,string,france,
+10026930,8,string,finland,
+10026938,8,string,england,1001bb30;1002bc88
+10026944,8,string,denmark,
+10026954,8,string,china,
+10026960,8,string,canada,
+1002696c,8,string,britain,
+10026980,8,string,belgium,
+10026990,8,string,austria,
+10026998,12,string,australia,
+100269a8,8,string,america,
+100269bc,8,string,turkish,
+100269c8,8,string,swiss,
+100269d0,8,string,swedish,
+100269dc,16,string,spanish-modern,
+100269ec,16,string,spanish-mexican,
+100269fc,8,string,spanish,
+10026a10,8,string,russian,
+10026a24,24,string,portuguese-brazilian,
+10026a3c,12,string,portuguese,
+10026a48,8,string,polish,
+10026a54,20,string,norwegian-nynorsk,
+10026a68,20,string,norwegian-bokmal,
+10026a7c,12,string,norwegian,
+10026a98,8,string,korean,
+10026aa8,12,string,japanese,
+10026ab8,16,string,italian-swiss,
+10026ac8,8,string,italian,
+10026ad8,16,string,irish-english,
+10026ae8,12,string,icelandic,
+10026af4,12,string,hungarian,
+10026b04,8,string,greek,
+10026b0c,16,string,german-swiss,
+10026b1c,16,string,german-austrian,
+10026b2c,8,string,german,
+10026b38,16,string,french-swiss,
+10026b48,16,string,french-canadian,
+10026b58,16,string,french-belgian,
+10026b68,7,string,french,1001bad0;1002ba50
+10026b7c,8,string,finnish,
+10026ba0,12,string,english-usa,
+10026bac,12,string,english-us,
+10026bb8,12,string,english-uk,
+10026bc4,12,string,english-nz,
+10026bd0,12,string,english-ire,
+10026bdc,12,string,english-can,
+10026be8,12,string,english-aus,
+10026bf4,20,string,english-american,
+10026c08,8,string,english,
+10026c20,14,string,dutch-belgian,1001bad0;1002b988
+10026c30,8,string,dutch,
+10026c44,8,string,danish,
+10026c64,20,string,chinese-traditional,
+10026c78,20,string,chinese-singapore,
+10026c8c,20,string,chinese-simplified,
+10026ca0,20,string,chinese-hongkong,
+10026cb4,8,string,chinese,
+10026cc4,12,string,canadian,
+10026cd0,8,string,belgian,
+10026cd8,12,string,australian,
+10026ce4,20,string,american-english,
+10026cf8,20,string,american english,
+10026d0c,12,string,american,
+10026d30,8,string,H:mm:ss,1001c420;1002c168
+10026d38,20,string,"dddd, MMMM dd, yyyy",1001c420;1002c164
+10026d4c,7,string,M/d/yy,1001c420;1002c160
+10026d5c,9,string,December,1002c154
+10026d68,9,string,November,1002c150
+10026d74,8,string,October,1002c14c
+10026d7c,10,string,September,1002c148
+10026d88,7,string,August,1002c144
+10026da0,6,string,April,1002c134
+10026da8,6,string,March,1002c130
+10026db0,9,string,February,1002c12c
+10026dbc,8,string,January,1001c330;1001c420;1002c128
+10026df4,9,string,Saturday,1002c0f4
+10026e00,7,string,Friday,1002c0f0
+10026e08,9,string,Thursday,1002c0ec
+10026e14,10,string,Wednesday,1002c0e8
+10026e20,8,string,Tuesday,1002c0e4
+10026e28,7,string,Monday,1002c0e0
+10026e30,8,string,Sunday,1001c240;1001c420;1002c0dc
+10026e58,6,string,am/pm,1001cf80
+10026e60,24,string,SunMonTueWedThuFriSat,
+10026e78,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+100273e8,13,TerminatedCString,EREG3201.dll,100272ac
+100273f5,13,TerminatedCString,_AbortProc@8,100273b8
+10027402,15,TerminatedCString,ERegCard_Abort,10027370
+10027411,22,TerminatedCString,ERegCard_CodeToString,10027374
+10027427,17,TerminatedCString,ERegCard_Decrypt,10027378
+10027438,17,TerminatedCString,ERegCard_Encrypt,1002737c
+10027449,19,TerminatedCString,ERegCard_FindModem,10027380
+1002745c,24,TerminatedCString,ERegCard_GetFileVersion,10027384
+10027474,22,TerminatedCString,ERegCard_GetLastError,10027388
+1002748a,23,TerminatedCString,ERegCard_GetSystemInfo,1002738c
+100274a1,19,TerminatedCString,ERegCard_InfoCodes,10027390
+100274b4,26,TerminatedCString,ERegCard_NumberTAPIModems,10027394
+100274ce,15,TerminatedCString,ERegCard_Print,10027398
+100274dd,24,TerminatedCString,ERegCard_ReadClientCode,1002739c
+100274f5,27,TerminatedCString,ERegCard_SoftwareDetection,100273a0
+10027510,19,TerminatedCString,ERegCard_StringSub,100273a4
+10027523,24,TerminatedCString,ERegCard_TAPIDeviceName,100273a8
+1002753b,18,TerminatedCString,ERegCard_Transmit,100273ac
+1002754d,12,TerminatedCString,MouseType32,100273b0
+10027559,17,TerminatedCString,_PrintDlgProc@16,100273bc
+1002756a,14,TerminatedCString,PrinterStatus,100273b4
+10029000,6,string,%dx%d,10001599
+1002900c,9,string,BIOSName,10001599
+10029018,12,string,BIOSVersion,10001599
+10029028,7,string,32 Bit,10001599
+10029034,8,string,Monitor,10001599
+10029040,8,string,Display,10001599
+1002904c,6,string,Mouse,10001599
+10029054,9,string,Keyboard,10001599
+10029060,7,string,Absent,10001599
+10029068,18,string,Math Co-Processor,10001599
+10029080,8,string,%ld MHz,10001599
+1002908c,6,string,80586,10001599
+10029094,6,string,80486,10001599
+1002909c,6,string,80386,10001599
+100290a4,6,string,80286,10001599
+100290bc,8,string,Unknown,10001599
+100290c8,17,string,SetupMachineType,10001599
+100290dc,19,string,Root\*PNP0C01\0000,10001599
+100290f4,12,string,MachineType,10001599
+10029108,6,string,\Temp,10001599
+10029114,19,string,Millions of Colors,10001599
+1002912c,20,string,Thousands of Colors,10001599
+10029144,10,string,%s Colors,10001599;10002405;10002665
+10029150,16,string,Black and White,10001599
+10029164,6,string,%2.1f,10001f37
+1002916c,6,string,%1.2f,10001f37
+10029180,7,string, Bytes,10001f37
+10029188,8,string,0 Bytes,10001f37
+10029194,17,string,DirectDrawCreate,10002268;10002347;1000257a
+100291a8,10,string,DDRAW.dll,10002268;10002347;1000257a
+100291b4,12,string,Millions of,10002405;10002665
+100291c4,13,string,Thousands of,10002405;10002665
+100291dc,8,string,"%d, %ld",100024e6;10002743
+1002924c,15,string,comm/datamodem,10002b3b
+10029260,12,string,EREG Client,1000323f
+10029270,15,string,lineGetDevCaps,1000323f
+10029284,10,string,lineGetID,1000323f
+10029290,13,string,lineShutdown,1000323f
+100292a0,21,string,lineGetLineDevStatus,1000323f
+100292bc,22,string,lineSetStatusMessages,1000323f
+100292d8,9,string,lineOpen,1000323f
+100292e4,10,string,lineClose,1000323f
+100292f0,24,string,lineNegotiateAPIVersion,1000323f
+1002930c,21,string,lineTranslateAddress,1000323f
+10029328,13,string,lineMakeCall,1000323f
+10029338,18,string,lineGetCallStatus,1000323f
+10029350,15,string,lineInitialize,1000323f
+10029364,11,string,TAPI32.dll,1000323f
+10029374,24,string,"Reallocating structure
+",10003505
+100293a0,11,string,DeviceDesc,100039af;100074de
+100293b0,34,string,Enum\Monitor\Default_Monitor\0001,100039af
+100293d8,11,string,DriverDesc,10003aca
+100293e8,53,string,system\currentcontrolset\services\class\display\0000,10003aca
+10029428,11,string,Resolution,10003b43
+10029438,17,string,Display\Settings,10003b43;10003bbc
+1002944c,13,string,BitsPerPixel,10003bbc
+1002945c,16,string,NetworkProvider,10003c77
+10029470,59,string,System\CurrentControlSet\Services\Class\NetClient\0000\Ndi,10003c77
+100294b8,49,string,HARDWARE\DESCRIPTION\System\MultifunctionAdapter,10003cf0;10003eb8
+100294f4,18,string,\SerialController,10003cf0
+1002950c,20,string,\ParallelController,10003cf0
+10029534,11,string,Identifier,10003eb8
+10029544,41,string,\PointerController\0\PointerPeripheral\0,10003eb8
+10029578,8,string,windows,10004025;10004dc8
+10029584,7,string,device,10004025;10004dc8
+10029590,10,string,%ld.%02ld,100040d2
+100295a0,16,string,GenuineIntel,10004630;10004857;10004b2f;10004bdf
+100295b0,16,string,------------,10004630;10004857;10004b2f;10004bdf
+100295c8,27,string,\F%[a-z A-Z0-9.-#!@$%&*()],10004faf
+100295ec,10,string,\%*[LR]%d,10004faf
+10029648,12,string,Courier New,10004faf
+100296b8,10,string,"ATE1V1Q0",10006795
+100296c8,8,string,ATX4M%d,10006a12
+1002970c,14,string,DEFAULT TTRAP,10005c64
+1002971c,15,string,ttrap() error.,10005c64
+10029730,9,string,"ATQ0E1H",10005c64
+1002973c,45,string,"Sending ATH to modem, 2 sec ttrap() follows.",10005c64
+10029778,32,string,Timeout waiting for NO CARRIER.,10005c64
+100297a8,22,string,Sending ATH to modem.,10005c64
+100297c4,26,string,We got %s from the modem.,10005c64
+100297e8,11,string,NO CARRIER,10005c64;10006a12;1000a5e4;1000b10c
+100297f8,24,string,internal ttrap() error!,100060bd
+10029814,28,string,        the string was >%s<,100060bd
+10029838,25,string,Finished search on COM%d,10006729
+10029858,24,string,Can't change baud rate!,10006a12
+10029874,8,string,CONNECT,10006a12
+10029888,12,string,NO DIALTONE,10006a12
+10029898,10,string,NO ANSWER,10006a12
+100298a4,13,string,NO DIAL TONE,10006a12
+100298b4,6,string,ERROR,10006a12
+100298d0,7,string,16-bit,10006f6c
+100298d8,6,string,8-bit,10006f6c
+100298e0,27,string,The joystick is unplugged.,10006fe5
+10029900,36,string,The joystick driver is not present.,10006fe5
+10029938,6,string,%s\%s,10007514;1000789e
+10029948,11,string,HardwareID,10007514;1000789e
+10029958,6,string,Class,10007514;1000789e
+10029960,6,string,CDROM,1000789e
+10029968,22,string,re-sending a block...,10007bd2
+10029984,14,string,we got NAKed!,10007bd2
+10029994,14,string,we got ACKed!,10007bd2
+100299a4,24,string,a ttrap error occurred!,10007bd2;1000b10c
+100299c0,14,string,we timed out!,10007bd2;1000b10c
+100299d8,23,string,waiting for ACK/NAK...,10007bd2
+100299f4,40,string,_CommWriteString() wrote %d of %d bytes,10007bd2
+10029a24,19,string,sending a block...,10007bd2
+10029a3c,30,string,"after encryption, length = %d",10007bd2
+10029a60,14,string,eating the ^Z,10007bd2
+10029a70,25,string,^Z is not at end of file,10007bd2
+10029a90,17,string,we read %d bytes,10007bd2
+10029aa4,42,string,"transmission blocksize = %d, timeout = %d",10007bd2
+10029ce4,15,string,Error Messages,100081d7;10008d72
+10029cf8,11,string,Ereg01.ini,100081d7;10008d72
+10029d60,6,string,CSPOS,10009439
+10029d68,17,string,%s%c%d%c%d%c(%s),10009439
+10029d80,6,string,NO_ID,10009439
+10029d88,19,string,Customer code = %s,10009439
+10029da0,9,string,ereg.bin,10009439
+10029db8,44,string,"Copyright 1997, HUSDAWG Communications, LLC",
+10029dfc,11,string,Login OK #,1000b10c
+10029e0c,51,string,%d login errors - Resetting baud rate to %ld baud.,1000b10c
+10029e60,28,string,ABCDEFGHIJKLMNOPQRSTUVWXYZ,
+10029e90,17,string,Unable To Detect,1000b8cd
+10029ea4,17,string,lpBuffer != NULL,1000b8cd
+10029eb8,19,string,pszVersion != NULL,1000b8cd
+10029ed0,44,string,C:\Projects\E-RegCard 2.1.0\EReg\DLLVer.cpp,1000b8cd
+10029f04,37,string,\StringFileInfo\040904E4\FileVersion,1000b8cd
+10029f6c,11,string,\\.\vwin32,1000bf9f
+1002a208,40,string,"Assertion failed: %s, file %s, line %d
+",1000e460
+1002adb8,6,string," 	-]",10011630
+1003093a,19,TerminatedCString,waveOutGetDevCapsA,
+10030950,18,TerminatedCString,waveOutGetNumDevs,
+10030964,18,TerminatedCString,joyReleaseCapture,
+10030978,15,TerminatedCString,joyGetDevCapsA,
+1003098a,14,TerminatedCString,joySetCapture,
+1003099a,10,TerminatedCString,joyGetPos,
+100309a6,14,TerminatedCString,joyGetNumDevs,
+100309b4,10,TerminatedCString,WINMM.dll,
+100309c0,9,TerminatedCString,lstrcpyA,
+100309cc,18,TerminatedCString,GetDiskFreeSpaceA,
+100309e0,9,TerminatedCString,lstrcatA,
+100309ec,21,TerminatedCString,GetWindowsDirectoryA,
+10030a04,9,TerminatedCString,lstrlenA,
+10030a10,13,TerminatedCString,GetTickCount,
+10030a20,12,TerminatedCString,FreeLibrary,
+10030a2e,15,TerminatedCString,GetProcAddress,
+10030a40,13,TerminatedCString,LoadLibraryA,
+10030a50,10,TerminatedCString,LocalFree,
+10030a5c,11,TerminatedCString,LocalAlloc,
+10030a6a,12,TerminatedCString,CloseHandle,
+10030a78,20,TerminatedCString,WaitForSingleObject,
+10030a8e,13,TerminatedCString,CreateEventA,
+10030a9e,9,TerminatedCString,SetEvent,
+10030aaa,19,TerminatedCString,OutputDebugStringA,
+10030ac0,10,TerminatedCString,LocalSize,
+10030acc,14,TerminatedCString,GetVersionExA,
+10030adc,19,TerminatedCString,GlobalMemoryStatus,
+10030af2,14,TerminatedCString,GetDriveTypeA,
+10030b02,16,TerminatedCString,DeviceIoControl,
+10030b14,12,TerminatedCString,CreateFileA,
+10030b22,14,TerminatedCString,GetSystemInfo,
+10030b32,18,TerminatedCString,GetProfileStringA,
+10030b46,7,TerminatedCString,MulDiv,
+10030b50,22,TerminatedCString,GetVolumeInformationA,
+10030b68,10,TerminatedCString,lstrcmpiA,
+10030b74,25,TerminatedCString,GetPrivateProfileStringA,
+10030b90,15,TerminatedCString,ClearCommError,
+10030ba2,19,TerminatedCString,EscapeCommFunction,
+10030bb8,12,TerminatedCString,SetCommMask,
+10030bc6,13,TerminatedCString,GetCommState,
+10030bd6,13,TerminatedCString,GetLastError,
+10030be6,10,TerminatedCString,SetupComm,
+10030bf2,17,TerminatedCString,FlushFileBuffers,
+10030c06,13,TerminatedCString,SetCommState,
+10030c16,9,TerminatedCString,ReadFile,
+10030c22,10,TerminatedCString,WriteFile,
+10030c2e,16,TerminatedCString,SetCommTimeouts,
+10030c40,16,TerminatedCString,GetCommTimeouts,
+10030c52,10,TerminatedCString,FindClose,
+10030c5e,14,TerminatedCString,FindNextFileA,
+10030c6e,15,TerminatedCString,FindFirstFileA,
+10030c80,9,TerminatedCString,lstrcmpA,
+10030c8c,11,TerminatedCString,GlobalFree,
+10030c9a,13,TerminatedCString,GlobalUnlock,
+10030caa,11,TerminatedCString,GlobalLock,
+10030cb8,12,TerminatedCString,GlobalAlloc,
+10030cc6,24,TerminatedCString,QueryPerformanceCounter,
+10030ce0,26,TerminatedCString,QueryPerformanceFrequency,
+10030cfa,13,TerminatedCString,KERNEL32.dll,
+10030d0a,10,TerminatedCString,wsprintfA,
+10030d16,10,TerminatedCString,ReleaseDC,
+10030d22,6,TerminatedCString,GetDC,
+10030d2a,10,TerminatedCString,GetWindow,
+10030d36,17,TerminatedCString,DispatchMessageA,
+10030d4a,17,TerminatedCString,TranslateMessage,
+10030d5e,13,TerminatedCString,PeekMessageA,
+10030d6e,21,TerminatedCString,EnumDisplaySettingsA,
+10030d86,17,TerminatedCString,GetSystemMetrics,
+10030d9a,14,TerminatedCString,DestroyWindow,
+10030daa,19,TerminatedCString,CreateDialogParamA,
+10030dc0,17,TerminatedCString,IsDialogMessageA,
+10030dd4,10,TerminatedCString,DrawTextA,
+10030de0,12,TerminatedCString,LoadStringA,
+10030dee,11,TerminatedCString,GetDlgItem,
+10030dfc,10,TerminatedCString,EndDialog,
+10030e08,13,TerminatedCString,EnableWindow,
+10030e18,11,TerminatedCString,MoveWindow,
+10030e26,14,TerminatedCString,GetWindowRect,
+10030e36,17,TerminatedCString,GetDesktopWindow,
+10030e4a,9,TerminatedCString,SetFocus,
+10030e56,15,TerminatedCString,SetWindowTextA,
+10030e68,11,TerminatedCString,wvsprintfA,
+10030e74,11,TerminatedCString,USER32.dll,
+10030e82,14,TerminatedCString,GetDeviceCaps,
+10030e92,9,TerminatedCString,DeleteDC,
+10030e9e,7,TerminatedCString,EndDoc,
+10030ea8,8,TerminatedCString,EndPage,
+10030eb2,10,TerminatedCString,StartPage,
+10030ebe,10,TerminatedCString,StartDocA,
+10030eca,13,TerminatedCString,SetAbortProc,
+10030eda,10,TerminatedCString,CreateDCA,
+10030ee6,13,TerminatedCString,DeleteObject,
+10030ef6,16,TerminatedCString,GetTextMetricsA,
+10030f08,13,TerminatedCString,SelectObject,
+10030f18,12,TerminatedCString,CreateFontA,
+10030f26,15,TerminatedCString,GetStockObject,
+10030f36,10,TerminatedCString,GDI32.dll,
+10030f42,10,TerminatedCString,PrintDlgA,
+10030f4c,13,TerminatedCString,comdlg32.dll,
+10030f5c,12,TerminatedCString,RegCloseKey,
+10030f6a,17,TerminatedCString,RegQueryValueExA,
+10030f7e,14,TerminatedCString,RegOpenKeyExA,
+10030f8e,12,TerminatedCString,RegEnumKeyA,
+10030f9c,14,TerminatedCString,RegEnumKeyExA,
+10030faa,13,TerminatedCString,ADVAPI32.dll,
+10030fba,15,TerminatedCString,VerQueryValueA,
+10030fcc,20,TerminatedCString,GetFileVersionInfoA,
+10030fe2,24,TerminatedCString,GetFileVersionInfoSizeA,
+10030ffa,12,TerminatedCString,VERSION.dll,
+10031008,17,TerminatedCString,CreateDirectoryA,
+1003101c,21,TerminatedCString,GetCurrentDirectoryA,
+10031034,17,TerminatedCString,GetFullPathNameA,
+10031048,9,TerminatedCString,HeapFree,
+10031054,12,TerminatedCString,HeapReAlloc,
+10031062,10,TerminatedCString,HeapAlloc,
+1003106e,12,TerminatedCString,GetFileType,
+1003107c,12,TerminatedCString,ExitProcess,
+1003108a,17,TerminatedCString,TerminateProcess,
+1003109e,18,TerminatedCString,GetCurrentProcess,
+100310b2,21,TerminatedCString,SetCurrentDirectoryA,
+100310ca,19,TerminatedCString,GetModuleFileNameA,
+100310e0,16,TerminatedCString,GetCommandLineA,
+100310f2,17,TerminatedCString,GetModuleHandleA,
+10031106,11,TerminatedCString,GetVersion,
+10031114,26,TerminatedCString,InitializeCriticalSection,
+10031130,22,TerminatedCString,DeleteCriticalSection,
+10031148,21,TerminatedCString,EnterCriticalSection,
+10031160,21,TerminatedCString,LeaveCriticalSection,
+10031178,14,TerminatedCString,FatalAppExitA,
+10031188,19,TerminatedCString,GetCurrentThreadId,
+1003119e,12,TerminatedCString,TlsSetValue,
+100311ac,9,TerminatedCString,TlsAlloc,
+100311b8,8,TerminatedCString,TlsFree,
+100311c2,13,TerminatedCString,SetLastError,
+100311d2,12,TerminatedCString,TlsGetValue,
+100311e0,17,TerminatedCString,GetCurrentThread,
+100311f4,12,TerminatedCString,HeapDestroy,
+10031202,11,TerminatedCString,HeapCreate,
+10031210,12,TerminatedCString,VirtualFree,
+1003121e,13,TerminatedCString,VirtualAlloc,
+1003122e,15,TerminatedCString,GetStringTypeA,
+10031240,20,TerminatedCString,WideCharToMultiByte,
+10031256,15,TerminatedCString,GetStringTypeW,
+10031268,20,TerminatedCString,MultiByteToWideChar,
+1003127e,13,TerminatedCString,SetStdHandle,
+1003128e,15,TerminatedCString,SetHandleCount,
+100312a0,13,TerminatedCString,GetStdHandle,
+100312b0,16,TerminatedCString,GetStartupInfoA,
+100312c2,15,TerminatedCString,SetFilePointer,
+100312d4,13,TerminatedCString,SetEndOfFile,
+100312e4,10,TerminatedCString,GetCPInfo,
+100312f0,7,TerminatedCString,GetACP,
+100312fa,9,TerminatedCString,GetOEMCP,
+10031306,22,TerminatedCString,SetConsoleCtrlHandler,
+1003131e,24,TerminatedCString,FreeEnvironmentStringsA,
+10031338,22,TerminatedCString,GetEnvironmentStrings,
+10031350,24,TerminatedCString,FreeEnvironmentStringsW,
+1003136a,23,TerminatedCString,GetEnvironmentStringsW,
+10031384,25,TerminatedCString,UnhandledExceptionFilter,
+100313a0,6,TerminatedCString,Sleep,
+100313a8,13,TerminatedCString,LCMapStringA,
+100313b8,13,TerminatedCString,LCMapStringW,
+100313c8,15,TerminatedCString,RaiseException,
+100313da,14,TerminatedCString,IsValidLocale,
+100313ea,16,TerminatedCString,IsValidCodePage,
+100313fc,19,TerminatedCString,GetUserDefaultLCID,
+10031412,15,TerminatedCString,GetLocaleInfoA,
+10031424,15,TerminatedCString,GetLocaleInfoW,
+10031436,23,TerminatedCString,GetTimeZoneInformation,
+10031450,15,TerminatedCString,CompareStringA,
+10031462,15,TerminatedCString,CompareStringW,
+10031474,24,TerminatedCString,SetEnvironmentVariableA,
+1003148e,21,TerminatedCString,FileTimeToSystemTime,
+100314a6,24,TerminatedCString,FileTimeToLocalFileTime,
+10032732,30,TerminatedUnicode,StringFileInfo,
+10032756,18,TerminatedUnicode,040904b0,
+1003276e,24,TerminatedUnicode,CompanyName,
+10032788,56,TerminatedUnicode,"Husdawg Communications, LLC",
+100327c6,32,TerminatedUnicode,FileDescription,
+100327e8,18,TerminatedUnicode,EReg3201,
+10032802,24,TerminatedUnicode,FileVersion,
+1003281c,12,TerminatedUnicode,2.0.0,
+1003282e,26,TerminatedUnicode,InternalName,
+10032848,18,TerminatedUnicode,EReg3201,
+10032862,30,TerminatedUnicode,LegalCopyright,
+10032880,34,TerminatedUnicode,Copyright © 1996,
+100328aa,32,TerminatedUnicode,LegalTrademarks,
+100328cc,70,TerminatedUnicode,"© 1996 Husdawg Communications, LLC",
+1003291a,34,TerminatedUnicode,OriginalFilename,
+1003293c,26,TerminatedUnicode,EReg3201.dll,
+1003295e,24,TerminatedUnicode,ProductName,
+10032978,18,TerminatedUnicode,ereg3201,
+10032992,30,TerminatedUnicode,ProductVersion,
+100329b0,12,TerminatedUnicode,2.0.0,
+100329c2,24,TerminatedUnicode,VarFileInfo,
+100329e2,24,TerminatedUnicode,Translation,
+10032a00,2,PascalUnicode,,
+10032a02,22,PascalUnicode,EREG01.INI,
+10032a18,30,PascalUnicode,Error Messages,
+10032a36,32,PascalUnicode,AT&FE1V1Q0X3M%d,10006a12
+10032a56,32,PascalUnicode,AT&FE1V1Q0X4M%d,10006a12
+10032a76,2,PascalUnicode,,
+10032a78,2,PascalUnicode,,
+10032a7a,2,PascalUnicode,,
+10032a7c,2,PascalUnicode,,
+10032a7e,2,PascalUnicode,,
+10032a80,2,PascalUnicode,,
+10032a82,2,PascalUnicode,,
+10032a84,2,PascalUnicode,,
+10032a86,2,PascalUnicode,,
+10032a88,2,PascalUnicode,,
+10032a8a,2,PascalUnicode,,
+10032a8c,2,PascalUnicode,,
+10032a8e,2,PascalUnicode,,
+10032a90,2,PascalUnicode,,
+10032a92,2,PascalUnicode,,
+10032a94,48,PascalUnicode,Can't initialize COM$P.,
+10032ac4,32,PascalUnicode,File Not Found.,
+10032ae4,38,PascalUnicode,Can't reset COM$P.,
+10032b0a,2,PascalUnicode,,
+10032b0c,78,PascalUnicode,Looking for modem on COM$P at $B baud.,
+10032b5a,2,PascalUnicode,,
+10032b5c,44,PascalUnicode,Switching to $B baud.,
+10032b88,38,PascalUnicode,Dialing the modem.,
+10032bae,46,PascalUnicode,Found a modem on COM$P,
+10032bdc,78,PascalUnicode,Searching CONNECT string for baudrate.,
+10032c2a,2,PascalUnicode,,
+10032c2c,26,PascalUnicode,Dial failed!,
+10032c48,2,PascalUnicode,,
+10032c4a,2,PascalUnicode,,
+10032c4c,54,PascalUnicode,LogonID = $I Password = $W,
+10032c82,62,PascalUnicode,Reading the login information.,
+10032cc0,2,PascalUnicode,,
+10032cc2,56,PascalUnicode,Sending login verification.,
+10032cfa,2,PascalUnicode,,
+10032cfc,46,PascalUnicode,Passwords don't match!,
+10032d2a,2,PascalUnicode,,
+10032d2c,24,PascalUnicode,Logging in.,
+10032d44,2,PascalUnicode,,
+10032d46,60,PascalUnicode,Can't get login verification!,
+10032d82,2,PascalUnicode,,
+10032d84,64,PascalUnicode,Waiting for login verification.,
+10032dc4,2,PascalUnicode,,
+10032dc6,64,PascalUnicode,We received login verification.,
+10032e08,2,PascalUnicode,,
+10032e0a,2,PascalUnicode,,
+10032e0c,2,PascalUnicode,,
+10032e0e,2,PascalUnicode,,
+10032e10,2,PascalUnicode,,
+10032e12,2,PascalUnicode,,
+10032e14,96,PascalUnicode,Attempting to connect for internet registration,
+10032e74,68,PascalUnicode,Cannot prepare for internet usage,
+10032eb8,2,PascalUnicode,,
+10032eba,2,PascalUnicode,,
+10032ebc,2,PascalUnicode,,
+10032ebe,2,PascalUnicode,,
+10032ec0,2,PascalUnicode,,
+10032ec2,2,PascalUnicode,,
+10032ec4,2,PascalUnicode,,
+10032ec6,2,PascalUnicode,,
+10032ec8,2,PascalUnicode,,
+10032eca,2,PascalUnicode,,
+10032ecc,2,PascalUnicode,,
+10032ece,2,PascalUnicode,,
+10032ed0,2,PascalUnicode,,
+10032ed2,2,PascalUnicode,,
+10032ed4,2,PascalUnicode,,
+10032ed6,2,PascalUnicode,,
+10032ed8,34,PascalUnicode,Receiving to $F!,
+10032efa,62,PascalUnicode,Transmitting the registration.,
+10032f38,2,PascalUnicode,,
+10032f3a,96,PascalUnicode,The ASCII protocol is unsupported at this time.,
+10032f9a,2,PascalUnicode,,
+10032f9c,98,PascalUnicode,The ZMODEM protocol is unsupported at this time.,
+10032ffe,2,PascalUnicode,,
+10033000,94,PascalUnicode,The EXT1 protocol is unsupported at this time.,
+10033060,2,PascalUnicode,,
+10033062,94,PascalUnicode,The EXT2 protocol is unsupported at this time.,
+100330c0,2,PascalUnicode,,
+100330c2,44,PascalUnicode,Unsupported protocol!,
+100330ee,2,PascalUnicode,,
+100330f0,74,PascalUnicode,Transmitting with the EREG protocol.,
+1003313a,2,PascalUnicode,,
+1003313c,48,PascalUnicode,Writing receive buffer.,
+1003316c,2,PascalUnicode,,
+1003316e,42,PascalUnicode,Waiting for a block.,
+10033198,2,PascalUnicode,,
+1003319a,50,PascalUnicode,Timeout reading a block.,
+100331cc,2,PascalUnicode,,
+100331ce,48,PascalUnicode,File reception complete,
+100331fe,72,PascalUnicode,$S bytes received ($A ACK) ($N NAK),
+10033246,42,PascalUnicode,Bad buffer received!,
+10033270,100,PascalUnicode,Partial file: $S bytes received ($A ACK) ($N NAK),
+100332d4,48,PascalUnicode,Transmission successful,
+10033304,2,PascalUnicode,,
+10033306,40,PascalUnicode,Transmission failed,
+1003332e,2,PascalUnicode,,
+10033330,2,PascalUnicode,,
+10033332,2,PascalUnicode,,
+10033334,2,PascalUnicode,,
+10033336,2,PascalUnicode,,
+10033338,2,PascalUnicode,,
+1003333a,2,PascalUnicode,,
+1003333c,2,PascalUnicode,,
+1003333e,2,PascalUnicode,,
+10033340,2,PascalUnicode,,
+10033342,2,PascalUnicode,,
+10033344,2,PascalUnicode,,
+10033348,2,PascalUnicode,,
+1003334a,2,PascalUnicode,,
+1003334c,2,PascalUnicode,,
+1003334e,2,PascalUnicode,,
+10033350,2,PascalUnicode,,
+10033352,2,PascalUnicode,,
+10033354,2,PascalUnicode,,
+10033356,2,PascalUnicode,,
+10033358,2,PascalUnicode,,
+1003335a,2,PascalUnicode,,
+1003335c,78,PascalUnicode,Transmitting registration via internet,
+100333aa,84,PascalUnicode,Unrecognized internet transport mechanism,
+100333fe,2,PascalUnicode,,
+10033400,2,PascalUnicode,,
+10033402,2,PascalUnicode,,
+10033404,2,PascalUnicode,,
+10033408,2,PascalUnicode,,
+1003340a,2,PascalUnicode,,
+1003340c,2,PascalUnicode,,
+1003340e,2,PascalUnicode,,
+10033410,2,PascalUnicode,,
+10033412,2,PascalUnicode,,
+10033414,2,PascalUnicode,,
+10033416,2,PascalUnicode,,
+10033418,2,PascalUnicode,,
+1003341a,2,PascalUnicode,,
+1003341c,2,PascalUnicode,,
+1003341e,2,PascalUnicode,,
+10033420,2,PascalUnicode,,
+10033422,60,PascalUnicode,We got NO CARRIER from modem.,
+1003345e,2,PascalUnicode,,
+10033460,44,PascalUnicode,Hanging up the phone.,
+1003348c,2,PascalUnicode,,
+1003348e,82,PascalUnicode,Dropping DTR successfully hung up phone.,
+100334e0,2,PascalUnicode,,
+100334e2,44,PascalUnicode,Sending +++ to modem.,
+1003350e,2,PascalUnicode,,
+10033510,50,PascalUnicode,We got an OK from modem.,
+10033542,2,PascalUnicode,,
+10033544,36,PascalUnicode,Phone is hung up.,
+10033568,2,PascalUnicode,,
+1003356a,60,PascalUnicode,ERROR - phone is NOT hung up!,
+100335a6,2,PascalUnicode,,
+100335a8,2,PascalUnicode,,
+100335aa,2,PascalUnicode,,
+100335ac,2,PascalUnicode,,
+100335ae,2,PascalUnicode,,
+100335b0,2,PascalUnicode,,
+100335b4,2,PascalUnicode,,
+100335b6,50,PascalUnicode,Registration successful!,
+100335e8,2,PascalUnicode,,
+100335ea,2,PascalUnicode,,
+100335ec,2,PascalUnicode,,
+100335ee,2,PascalUnicode,,
+100335f0,2,PascalUnicode,,
+100335f2,2,PascalUnicode,,
+100335f4,2,PascalUnicode,,
+100335f6,2,PascalUnicode,,
+100335f8,2,PascalUnicode,,
+100335fa,2,PascalUnicode,,
+100335fc,2,PascalUnicode,,
+100335fe,2,PascalUnicode,,
+10033600,2,PascalUnicode,,
+10033602,2,PascalUnicode,,
+10033604,2,PascalUnicode,,
+10033606,2,PascalUnicode,,
+10033608,2,PascalUnicode,,
+1003360a,2,PascalUnicode,,
+1003360c,36,PascalUnicode,Error opening $F!,
+10033630,40,PascalUnicode,Can't find a modem!,
+10033658,42,PascalUnicode,Error writing to $F!,
+10033682,46,PascalUnicode,Aborting registration.,
+100336b0,2,PascalUnicode,,
+100336b2,40,PascalUnicode,User NOT logged in!,
+100336da,2,PascalUnicode,,
+100336dc,42,PascalUnicode,Registration failed!,
+10033706,2,PascalUnicode,,
+10033708,56,PascalUnicode,Maximum file size exceeded!,
+10033740,2,PascalUnicode,,
+10033742,2,PascalUnicode,,
+10033744,28,PascalUnicode,Line is busy.,
+10033760,50,PascalUnicode,Cannot detect dial tone.,
+10033792,72,PascalUnicode,Receiving station is not answering.,
+100337da,32,PascalUnicode,Initiating TAPI,
+100337fa,32,PascalUnicode,Initiating Line,
+1003381a,26,PascalUnicode,Opening Line,
+10033834,24,PascalUnicode,Making Call,
+1003384c,48,PascalUnicode,Disconnecting from TAPI,
+1003387c,2,PascalUnicode,,
+1003387e,2,PascalUnicode,,
+10033880,2,PascalUnicode,,
+10033882,2,PascalUnicode,,
+10033884,2,PascalUnicode,,
+10033886,2,PascalUnicode,,
+10033888,2,PascalUnicode,,
+1003388a,2,PascalUnicode,,

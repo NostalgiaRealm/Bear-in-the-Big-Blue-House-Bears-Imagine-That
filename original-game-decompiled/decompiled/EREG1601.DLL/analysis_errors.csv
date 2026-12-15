@@ -1,0 +1,13 @@
+address,category,comment
+1000:0671,Bad Instruction,Could not follow disassembly flow into non-existing memory at 10a1:003f (flow from 1000:0671)
+1000:4e6c,Bad Instruction,"Failed to resolve varnode <Sreg>, index=6 (flow from 1000:4e69)"
+1000:5353,Bad Instruction,Unable to resolve constructor at 1000:5353 (flow from 1000:5350)
+1000:5480,Bad Instruction,Unable to resolve constructor at 1000:5480 (flow from 1000:547e)
+1000:5540,Bad Instruction,Unable to resolve constructor at 1000:5540 (flow from 1000:553f)
+1000:73f8,Bad Instruction,Failed to disassemble at 1000:73f8 due to conflicting instruction (flow from 1000:73f8)
+1000:77bd,Bad Instruction,Unable to resolve constructor at 1000:77bd (flow from 1000:7756)
+1000:c956,Bad Instruction,Could not follow disassembly flow into non-existing memory at 1000:c9bd (flow from 1000:c956)
+1000:c964,Bad Instruction,Could not follow disassembly flow into non-existing memory at 1000:c9cb (flow from 1000:c964)
+1000:7632,Bad Instruction,Failed to disassemble at 1000:7632 due to conflicting data at 1000:7632 (flow from 1000:762f)
+1000:8788,Bad Instruction,Failed to disassemble at 1000:8788 due to conflicting data at 1000:8788 (flow from 1000:8786)
+1000:c476,Bad Instruction,Failed to disassemble at 1000:c476 due to conflicting data at 1000:c476 (flow from 1000:c474)

@@ -1,0 +1,73 @@
+address,length,type,value,referenced_from_functions
+20004450,44,string,WinG Win32 High Performance Graphics APIs,
+20005078,6,string,GDI32,20001000
+20005080,17,string,CreateDIBSection,20001000
+20005094,17,string,GetDIBColorTable,20001000
+200050a8,17,string,SetDIBColorTable,20001000
+200050bc,9,string,KERNEL32,20001122
+200050c8,11,string,UTRegister,20001122
+200050d4,13,string,UTUnRegister,20001122
+200050e4,12,string,WinGThunk16,20001122
+200050f0,22,string,WinGInitializeThunk16,20001122
+20005108,9,string,wing.dll,20001122
+20005114,128,string,"This application uses WinG32.DLL, which has been incorrectly installed in the %s directory. Please move it to the %s directory.",20001666
+20005194,24,string,WinG Installation Error,20001666
+200060c2,30,TerminatedUnicode,StringFileInfo,
+200060e6,18,TerminatedUnicode,040904E4,
+200060fe,24,TerminatedUnicode,CompanyName,
+20006118,44,TerminatedUnicode,Microsoft Corporation,
+2000614a,32,TerminatedUnicode,FileDescription,
+2000616c,78,TerminatedUnicode,WinG High-Performance Graphics Library,
+200061c2,24,TerminatedUnicode,FileVersion,
+200061dc,34,TerminatedUnicode,WinG Version 1.0,
+20006206,26,TerminatedUnicode,InternalName,
+20006220,22,TerminatedUnicode,WinG32.DLL,
+2000623e,30,TerminatedUnicode,LegalCopyright,
+2000625c,76,TerminatedUnicode,Copyright © Microsoft Corp. 1993-1994,
+200062ae,34,TerminatedUnicode,OriginalFilename,
+200062d0,22,TerminatedUnicode,WinG32.DLL,
+200062ee,24,TerminatedUnicode,ProductName,
+20006308,10,TerminatedUnicode,WinG,
+2000631a,30,TerminatedUnicode,ProductVersion,
+20006338,34,TerminatedUnicode,WinG Version 1.0,
+20006362,24,TerminatedUnicode,VarFileInfo,
+20006382,24,TerminatedUnicode,Translation,
+2000708c,11,TerminatedCString,WING32.dll,2000700c
+20007097,11,TerminatedCString,WinGBitBlt,20007050
+200070a2,17,TerminatedCString,WinGCreateBitmap,20007054
+200070b3,13,TerminatedCString,WinGCreateDC,20007058
+200070c0,24,TerminatedCString,WinGCreateHalftoneBrush,2000705c
+200070d8,26,TerminatedCString,WinGCreateHalftonePalette,20007060
+200070f2,21,TerminatedCString,WinGGetDIBColorTable,20007064
+20007107,18,TerminatedCString,WinGGetDIBPointer,20007068
+20007119,23,TerminatedCString,WinGRecommendDIBFormat,2000706c
+20007130,21,TerminatedCString,WinGSetDIBColorTable,20007070
+20007145,15,TerminatedCString,WinGStretchBlt,20007074
+20008130,10,TerminatedCString,GDI32.dll,
+2000813c,23,TerminatedCString,CreateCompatibleBitmap,
+20008156,14,TerminatedCString,GetDeviceCaps,
+20008166,19,TerminatedCString,CreateCompatibleDC,
+2000817c,11,TerminatedCString,GetObjectA,
+2000818a,7,TerminatedCString,BitBlt,
+20008194,18,TerminatedCString,SetStretchBltMode,
+200081a8,11,TerminatedCString,StretchBlt,
+200081b6,14,TerminatedCString,CreatePalette,
+200081c6,24,TerminatedCString,GetSystemPaletteEntries,
+200081e0,19,TerminatedCString,CreatePatternBrush,
+200081f6,10,TerminatedCString,SetDIBits,
+20008202,14,TerminatedCString,SetBitmapBits,
+20008212,17,TerminatedCString,CreateSolidBrush,
+20008226,13,TerminatedCString,DeleteObject,
+20008236,19,TerminatedCString,GetModuleFileNameA,
+2000824c,17,TerminatedCString,GetModuleHandleA,
+20008260,13,TerminatedCString,GetLastError,
+20008270,13,TerminatedCString,SetLastError,
+20008280,9,TerminatedCString,lstrcmpA,
+2000828c,20,TerminatedCString,GetSystemDirectoryA,
+200082a2,15,TerminatedCString,GetProcAddress,
+200082b2,13,TerminatedCString,KERNEL32.dll,
+200082c2,6,TerminatedCString,GetDC,
+200082ca,12,TerminatedCString,MessageBoxA,
+200082d8,10,TerminatedCString,wsprintfA,
+200082e2,11,TerminatedCString,USER32.dll,
+200082f0,10,TerminatedCString,ReleaseDC,

@@ -1,0 +1,65 @@
+{
+  "file": "atlas/IMAGINE/4405.bap",
+  "size": 139,
+  "sha256": "85f1a32ee427094af5868839d87ffb283148e7a38e6dca86c8d90affaafd1114",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dGlobalGameSettings",
+    "MAXSIZE",
+    "ROLLOVER_DELAY",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 103,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 107,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dGlobalGameSettings"
+    },
+    {
+      "offset": 115,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 123,
+      "op": "SET",
+      "name": "ROLLOVER_DELAY",
+      "name_id": 6,
+      "type": 1,
+      "raw": 2000,
+      "value": 2000
+    },
+    {
+      "offset": 131,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 135,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

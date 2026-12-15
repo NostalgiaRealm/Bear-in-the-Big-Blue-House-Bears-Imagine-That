@@ -1,0 +1,16 @@
+0000fa  BEGIN DATADICT
+0000fe    NAME = dBaStorySpace
+000106    MAXSIZE = 10
+00010e    PROPDICT = dBaPropSpace
+000116    BACKDICT = dBaBgSpace
+00011e    MUSIC = SndBaMusicSpace
+000126    CHARDICT = dBaCharSpace
+00012e    TEMPLATE = ["BACKG"]
+00013a    FORMS
+            row[0] {"BACKG": "AniBaBkgSpace4"}
+            row[1] {"BACKG": "null"}
+            row[2] {"BACKG": "null"}
+            row[3] {"BACKG": "null"}
+            row[4] {"BACKG": "AniBaBkgSpace1"}
+000156  END DATADICT
+00015a  EOF

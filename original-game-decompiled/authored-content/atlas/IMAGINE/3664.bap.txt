@@ -1,0 +1,17 @@
+00010c  BEGIN DATADICT
+000110    NAME = DctBcGiraffe
+000118    MAXSIZE = 7
+000120    SHADOW = AniBcGiraffe
+000128    STARTERS = 2
+000130    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000144    FORMS
+            row[0] {"SPRITE": "AniBcSpoolVer", "XLOC": 1, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolVer", "XLOC": 65534, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcTissue", "XLOC": 0, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcPipeCleanerDinoTail", "XLOC": 65534, "YLOC": 6}
+            row[4] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 1, "YLOC": 7}
+            row[5] {"SPRITE": "AniBcSpongeHor", "XLOC": 2, "YLOC": 11}
+            row[6] {"SPRITE": "AniBcQtip", "XLOC": 1, "YLOC": 12}
+            row[7] {"SPRITE": "AniBcQtip", "XLOC": 0, "YLOC": 12}
+0001ac  END DATADICT
+0001b0  EOF

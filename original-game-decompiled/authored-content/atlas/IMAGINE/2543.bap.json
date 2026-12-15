@@ -1,0 +1,135 @@
+{
+  "file": "atlas/IMAGINE/2543.bap",
+  "size": 252,
+  "sha256": "cf0a5ac9c6b38c89cff51416ada4cb1830b523d0109a24cc9d86b32f8848b2e9",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPuppets3",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "FORMS",
+    "AniPtPippop",
+    "AniPtPrince",
+    "AniPtRapunzle",
+    "AniPtWitch",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 168,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 172,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPuppets3"
+    },
+    {
+      "offset": 180,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 188,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC"
+      ]
+    },
+    {
+      "offset": 204,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          1,
+          463
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          313
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          1,
+          216
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          518
+        ]
+      ],
+      "value": [
+        "AniPtPippop",
+        463,
+        "AniPtPrince",
+        313,
+        "AniPtRapunzle",
+        216,
+        "AniPtWitch",
+        518
+      ]
+    },
+    {
+      "offset": 244,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 248,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

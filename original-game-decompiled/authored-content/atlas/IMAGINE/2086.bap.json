@@ -1,0 +1,205 @@
+{
+  "file": "atlas/IMAGINE/2086.bap",
+  "size": 542,
+  "sha256": "1a692409cc01339f72adac8c33b72483c0733dd0c17a901ed091b8edab67171a",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dEC_ClaySprites",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "LARGE",
+    "VID",
+    "FORMS",
+    "AniHoClayBlob",
+    "AniHoClayBlobZoom",
+    "VidClay01",
+    "AniHoClayDino",
+    "AniHoClayDinoZoom",
+    "VidClay02",
+    "AniHoClayChair",
+    "AniHoClayChairZoom",
+    "VidClay03",
+    "AniHoClayDog",
+    "AniHoClayDogZoom",
+    "VidClay04",
+    "AniHoClayPlane",
+    "AniHoClayPlaneZoom",
+    "VidClay05",
+    "AniHoClayBear",
+    "AniHoClayBearZoom",
+    "VidClay06",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 414,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 418,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dEC_ClaySprites"
+    },
+    {
+      "offset": 426,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 434,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "LARGE",
+        "VID"
+      ]
+    },
+    {
+      "offset": 454,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 10,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ]
+      ],
+      "value": [
+        "AniHoClayBlob",
+        "AniHoClayBlobZoom",
+        "VidClay01",
+        "AniHoClayDino",
+        "AniHoClayDinoZoom",
+        "VidClay02",
+        "AniHoClayChair",
+        "AniHoClayChairZoom",
+        "VidClay03",
+        "AniHoClayDog",
+        "AniHoClayDogZoom",
+        "VidClay04",
+        "AniHoClayPlane",
+        "AniHoClayPlaneZoom",
+        "VidClay05",
+        "AniHoClayBear",
+        "AniHoClayBearZoom",
+        "VidClay06"
+      ]
+    },
+    {
+      "offset": 534,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 538,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

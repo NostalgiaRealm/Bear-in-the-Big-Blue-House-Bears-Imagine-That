@@ -1,0 +1,1649 @@
+{
+  "file": "disc/SUPPORT/W32/Bear2/Resource/IMAGINE2.BAP",
+  "size": 1799,
+  "sha256": "6d9b983bc41cfbea876511cebbfb434a83754aa4d4a11d83a57bbb1d3df73df1",
+  "names": [
+    "",
+    "RECTLIST",
+    "true",
+    "false",
+    "BEGIN",
+    "APP",
+    "NAME",
+    "Grizzly2_HD",
+    "SCENES",
+    "Common",
+    "SCENES_PRE",
+    "END",
+    "SCENE",
+    "TYPE",
+    "FRAME",
+    "PPORTS",
+    "SceneP",
+    "MPORTS",
+    "pMouse",
+    "AUTOPLAY",
+    "SPRITES",
+    "SndBaMusicSpace",
+    "SndBaMusicCastle",
+    "SndBaMusicCarnival",
+    "SndBaMusicBeach",
+    "SndBcMusic",
+    "SndPpMusic",
+    "SndPtMusic1",
+    "SndPtMusic2",
+    "SndPtMusic3",
+    "SndSbMusic2",
+    "SndSbMusic",
+    "SndBaModeMusic",
+    "SPRITES_PRE",
+    "SPRITE",
+    "NORMAL",
+    "HOME",
+    "VISIBLE",
+    "INTERACTIVE",
+    "DRAGGABLE",
+    "COLLIDABLE",
+    "FXS",
+    "Play",
+    "FX",
+    "STREAMING",
+    "SOUNDREPEAT",
+    "SOUND",
+    "Anim"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 535,
+      "op": "BEGIN",
+      "name": "APP",
+      "name_id": 5
+    },
+    {
+      "offset": 539,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "Grizzly2_HD"
+    },
+    {
+      "offset": 547,
+      "op": "SET",
+      "name": "SCENES",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ]
+      ],
+      "value": [
+        "Common"
+      ]
+    },
+    {
+      "offset": 559,
+      "op": "SET",
+      "name": "SCENES_PRE",
+      "name_id": 10,
+      "type": 4,
+      "raw": [],
+      "value": []
+    },
+    {
+      "offset": 567,
+      "op": "END",
+      "name": "APP",
+      "name_id": 5
+    },
+    {
+      "offset": 571,
+      "op": "BEGIN",
+      "name": "SCENE",
+      "name_id": 12
+    },
+    {
+      "offset": 575,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 9,
+      "value": "Common"
+    },
+    {
+      "offset": 583,
+      "op": "SET",
+      "name": "TYPE",
+      "name_id": 13,
+      "type": 2,
+      "raw": 14,
+      "value": "FRAME"
+    },
+    {
+      "offset": 591,
+      "op": "SET",
+      "name": "PPORTS",
+      "name_id": 15,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          16
+        ]
+      ],
+      "value": [
+        "SceneP"
+      ]
+    },
+    {
+      "offset": 603,
+      "op": "SET",
+      "name": "MPORTS",
+      "name_id": 17,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          18
+        ]
+      ],
+      "value": [
+        "pMouse"
+      ]
+    },
+    {
+      "offset": 615,
+      "op": "SET",
+      "name": "SPRITES",
+      "name_id": 20,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ]
+      ],
+      "value": [
+        "SndBaMusicSpace",
+        "SndBaMusicCastle",
+        "SndBaMusicCarnival",
+        "SndBaMusicBeach",
+        "SndBcMusic",
+        "SndPpMusic",
+        "SndPtMusic1",
+        "SndPtMusic2",
+        "SndPtMusic3",
+        "SndSbMusic2",
+        "SndSbMusic",
+        "SndBaModeMusic"
+      ]
+    },
+    {
+      "offset": 671,
+      "op": "SET",
+      "name": "SPRITES_PRE",
+      "name_id": 33,
+      "type": 4,
+      "raw": [],
+      "value": []
+    },
+    {
+      "offset": 679,
+      "op": "END",
+      "name": "SCENE",
+      "name_id": 12
+    },
+    {
+      "offset": 683,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 687,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 21,
+      "value": "SndBaMusicSpace"
+    },
+    {
+      "offset": 695,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 715,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 723,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 735,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 739,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 747,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 755,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 763,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 767,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 771,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 775,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 22,
+      "value": "SndBaMusicCastle"
+    },
+    {
+      "offset": 783,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 803,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 811,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 823,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 827,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 835,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 843,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 2,
+      "value": 2
+    },
+    {
+      "offset": 851,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 855,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 859,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 863,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 23,
+      "value": "SndBaMusicCarnival"
+    },
+    {
+      "offset": 871,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 891,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 899,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 911,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 915,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 923,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 931,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 3,
+      "value": 3
+    },
+    {
+      "offset": 939,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 943,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 947,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 951,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 24,
+      "value": "SndBaMusicBeach"
+    },
+    {
+      "offset": 959,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 979,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 987,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 999,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1003,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1011,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1019,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 4,
+      "value": 4
+    },
+    {
+      "offset": 1027,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1031,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1035,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1039,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 25,
+      "value": "SndBcMusic"
+    },
+    {
+      "offset": 1047,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1067,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1075,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 1087,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1091,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1099,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1107,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1115,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 1123,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1127,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1131,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1135,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 26,
+      "value": "SndPpMusic"
+    },
+    {
+      "offset": 1143,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1163,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1171,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 1183,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1187,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1195,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1203,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1211,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 6,
+      "value": 6
+    },
+    {
+      "offset": 1219,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1223,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1227,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1231,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 27,
+      "value": "SndPtMusic1"
+    },
+    {
+      "offset": 1239,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1259,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1267,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          47
+        ]
+      ],
+      "value": [
+        "Anim"
+      ]
+    },
+    {
+      "offset": 1279,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1283,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 47,
+      "value": "Anim"
+    },
+    {
+      "offset": 1291,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1299,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1307,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 1315,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1319,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1323,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1327,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 28,
+      "value": "SndPtMusic2"
+    },
+    {
+      "offset": 1335,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1355,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1363,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          47
+        ]
+      ],
+      "value": [
+        "Anim"
+      ]
+    },
+    {
+      "offset": 1375,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1379,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 47,
+      "value": "Anim"
+    },
+    {
+      "offset": 1387,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1395,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1403,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 8,
+      "value": 8
+    },
+    {
+      "offset": 1411,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1415,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1419,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1423,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 29,
+      "value": "SndPtMusic3"
+    },
+    {
+      "offset": 1431,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1451,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1459,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          47
+        ]
+      ],
+      "value": [
+        "Anim"
+      ]
+    },
+    {
+      "offset": 1471,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1475,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 47,
+      "value": "Anim"
+    },
+    {
+      "offset": 1483,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1491,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1499,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 9,
+      "value": 9
+    },
+    {
+      "offset": 1507,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1511,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1515,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1519,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 30,
+      "value": "SndSbMusic2"
+    },
+    {
+      "offset": 1527,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1547,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1555,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 1567,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1571,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1579,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1587,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1595,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 1603,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1607,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1611,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1615,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 31,
+      "value": "SndSbMusic"
+    },
+    {
+      "offset": 1623,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1643,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1651,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 1663,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1667,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1675,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1683,
+      "op": "SET",
+      "name": "SOUNDREPEAT",
+      "name_id": 45,
+      "type": 1,
+      "raw": 65535,
+      "value": 65535
+    },
+    {
+      "offset": 1691,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 11,
+      "value": 11
+    },
+    {
+      "offset": 1699,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1703,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1707,
+      "op": "BEGIN",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1711,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 32,
+      "value": "SndBaModeMusic"
+    },
+    {
+      "offset": 1719,
+      "op": "SET",
+      "name": "HOME",
+      "name_id": 36,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          30
+        ]
+      ],
+      "value": [
+        0,
+        0,
+        30
+      ]
+    },
+    {
+      "offset": 1739,
+      "op": "SET",
+      "name": "VISIBLE",
+      "name_id": 37,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1747,
+      "op": "SET",
+      "name": "FXS",
+      "name_id": 41,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          42
+        ]
+      ],
+      "value": [
+        "Play"
+      ]
+    },
+    {
+      "offset": 1759,
+      "op": "BEGIN",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1763,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 6,
+      "type": 2,
+      "raw": 42,
+      "value": "Play"
+    },
+    {
+      "offset": 1771,
+      "op": "SET",
+      "name": "STREAMING",
+      "name_id": 44,
+      "type": 2,
+      "raw": 2,
+      "value": "true"
+    },
+    {
+      "offset": 1779,
+      "op": "SET",
+      "name": "SOUND",
+      "name_id": 46,
+      "type": 1,
+      "raw": 12,
+      "value": 12
+    },
+    {
+      "offset": 1787,
+      "op": "END",
+      "name": "FX",
+      "name_id": 43
+    },
+    {
+      "offset": 1791,
+      "op": "END",
+      "name": "SPRITE",
+      "name_id": 34
+    },
+    {
+      "offset": 1795,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+000177  BEGIN DATADICT
+00017b    NAME = dStickTreelo
+000183    MAXSIZE = 10
+00018b    TEMPLATE = ["SPRITE", "STICKER"]
+00019b    FORMS
+            row[0] {"SPRITE": "AniBaTreeloAction1", "STICKER": "AniBaTreeloSticker1"}
+            row[1] {"SPRITE": "AniBaTreeloAction6", "STICKER": "AniBaTreeloSticker6"}
+            row[2] {"SPRITE": "AniBaTreeloAction3", "STICKER": "AniBaTreeloSticker3"}
+            row[3] {"SPRITE": "AniBaTreeloAction4", "STICKER": "AniBaTreeloSticker4"}
+            row[4] {"SPRITE": "AniBaTreeloAction5", "STICKER": "AniBaTreeloSticker5"}
+            row[5] {"SPRITE": "AniBaTreeloAction2", "STICKER": "AniBaTreeloSticker2"}
+0001d3  END DATADICT
+0001d7  EOF

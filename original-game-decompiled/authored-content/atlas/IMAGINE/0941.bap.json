@@ -1,0 +1,169 @@
+{
+  "file": "atlas/IMAGINE/0941.bap",
+  "size": 338,
+  "sha256": "5ffcf36ee3db1bab476bef3005b400727fbeb523375e37ca644bbdff0bf1fbc0",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dTEmpStanza1",
+    "MAXSIZE",
+    "BLANKX",
+    "BLANKY",
+    "TEMPLATE",
+    "SPRITE",
+    "SND",
+    "SMACK",
+    "FORMS",
+    "AniPpIcon1",
+    "SndPpIcon1",
+    "VidPpIcon1",
+    "AniPpIcon2",
+    "SndPpIcon2",
+    "AniPpIcon3",
+    "SndPpIcon3",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 230,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 234,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dTEmpStanza1"
+    },
+    {
+      "offset": 242,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 250,
+      "op": "SET",
+      "name": "BLANKX",
+      "name_id": 6,
+      "type": 1,
+      "raw": 363,
+      "value": 363
+    },
+    {
+      "offset": 258,
+      "op": "SET",
+      "name": "BLANKY",
+      "name_id": 7,
+      "type": 1,
+      "raw": 287,
+      "value": 287
+    },
+    {
+      "offset": 266,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "SND",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 286,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "value": [
+        "AniPpIcon1",
+        "SndPpIcon1",
+        "VidPpIcon1",
+        "AniPpIcon2",
+        "SndPpIcon2",
+        "VidPpIcon1",
+        "AniPpIcon3",
+        "SndPpIcon3",
+        "VidPpIcon1"
+      ]
+    },
+    {
+      "offset": 330,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 334,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

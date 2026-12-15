@@ -1,0 +1,11 @@
+000111  BEGIN DATADICT
+000115    NAME = dEC_Painting
+00011d    MAXSIZE = 10
+000125    ROOM_BG = AniHoPainting
+00012d    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+000145    FORMS
+            row[0] {"SPRITE": "SptCoFullLeftSide", "TYPE": 1, "TARGET": "dBedroom", "CURSOR": "AniCoNavArrowLeft"}
+            row[1] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dBedroom", "CURSOR": "AniCoNavArrowRight"}
+            row[2] {"SPRITE": "AniHoEaselLG", "TYPE": 1, "TARGET": "null", "CURSOR": "null"}
+00017d  END DATADICT
+000181  EOF

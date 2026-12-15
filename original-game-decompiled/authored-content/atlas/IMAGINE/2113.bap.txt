@@ -1,0 +1,15 @@
+0001c6  BEGIN DATADICT
+0001ca    NAME = dBathroom
+0001d2    MAXSIZE = 10
+0001da    ROOM_BG = AniHoBathroomMS
+0001e2    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+0001fa    FORMS
+            row[0] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dUpStairs", "CURSOR": "AniCoNavArrowRight"}
+            row[1] {"SPRITE": "SptHoBathToilet", "TYPE": 2, "TARGET": "AniHoTpaper", "CURSOR": "VidHoBathroomToilets"}
+            row[2] {"SPRITE": "SptHoBathSink", "TYPE": 2, "TARGET": "AniHoLake", "CURSOR": "VidHoBathroomSink"}
+            row[3] {"SPRITE": "SptHoBathShampoo", "TYPE": 2, "TARGET": "AniHoShampoo", "CURSOR": "VidHoBathroomShampoo"}
+            row[4] {"SPRITE": "SptPpMusicStand", "TYPE": 1, "TARGET": "dBathroom2S", "CURSOR": "AniCoMagnaGlassCur"}
+            row[5] {"SPRITE": "SptHoTub", "TYPE": 0, "TARGET": "null", "CURSOR": "null"}
+            row[6] {"SPRITE": "SptHoSink", "TYPE": 0, "TARGET": "null", "CURSOR": "null"}
+000272  END DATADICT
+000276  EOF

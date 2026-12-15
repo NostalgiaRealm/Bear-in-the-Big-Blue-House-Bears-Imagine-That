@@ -26,6 +26,14 @@ Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-
 
 The Windows downloads are unsigned. The macOS apps have ad hoc signatures and no Apple notarization. Your operating system may warn you or block startup. The browser ZIP uses a local server for the isolation headers and byte-range requests the game needs.
 
+## Decompiled game source
+
+Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Atlas player, game DLL and support modules. The decoded Atlas programs include Sundae Bar.
+
+The C listings are reconstructed pseudocode. The port translates the original machine code from CD to WebAssembly. You can read the listings without a CD.
+
+The v1.0.0 downloads include `Bears-Imagine-That-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
+
 ## Build from your own CD
 
 Follow the [source build guide](docs/source-release.md). The repository contains the browser and desktop hosts, compiler, address tables and media decoder. Supply your own matching English CD to compile the native modules and prepare the retail resources. No Windows installation is required. The game is catalogued as a 1999 PC title. This disc was mastered on 10 April 2000.

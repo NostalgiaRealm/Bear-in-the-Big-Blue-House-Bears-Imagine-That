@@ -1,0 +1,23 @@
+{
+ "program": "AUTORUN.EXE",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 614,
+ "decompiled": 614,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 399,
+ "instructions": 20376,
+ "executable_bytes": 61440,
+ "executable_bytes_without_instructions": 3198,
+ "gap_padding_bytes": 2701,
+ "gap_defined_data_bytes": 272,
+ "gap_ambiguous_bytes": 33,
+ "instruction_bytes_outside_functions": 4,
+ "unreachable_after_noreturn_regions": 2,
+ "unreachable_after_noreturn_bytes": 4,
+ "error_bookmarks": 8
+}

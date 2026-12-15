@@ -1,0 +1,3 @@
+address,category,comment
+1000:0582,Bad Instruction,Failed to disassemble at 1000:0582 due to conflicting instruction (flow from 1000:0582)
+1000:8f2e,Bad Instruction,Failed to disassemble at 1000:8f2e due to conflicting data at 1000:8f2e (flow from 1000:8f2c)

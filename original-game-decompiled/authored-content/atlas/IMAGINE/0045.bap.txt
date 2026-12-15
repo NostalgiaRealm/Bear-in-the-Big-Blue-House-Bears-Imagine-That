@@ -1,0 +1,13 @@
+000075  BEGIN DATADICT
+000079    NAME = dStickerLocations
+000081    MAXSIZE = 10
+000089    TEMPLATE = ["XLOC", "YLOC"]
+000099    FORMS
+            row[0] {"XLOC": 551, "YLOC": 126}
+            row[1] {"XLOC": 611, "YLOC": 126}
+            row[2] {"XLOC": 551, "YLOC": 219}
+            row[3] {"XLOC": 611, "YLOC": 219}
+            row[4] {"XLOC": 551, "YLOC": 311}
+            row[5] {"XLOC": 611, "YLOC": 311}
+0000d1  END DATADICT
+0000d5  EOF

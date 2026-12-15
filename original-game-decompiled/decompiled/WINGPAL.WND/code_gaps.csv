@@ -1,0 +1,15 @@
+start,end_inclusive,length,classification
+1000:0000,1000:000f,16,padding
+1000:013d,1000:013d,1,padding
+1000:0183,1000:01ff,125,partly_defined_data
+1000:02a5,1000:02a5,1,padding
+1000:0473,1000:0473,1,padding
+1000:05f1,1000:05f1,1,padding
+1000:06c3,1000:06c3,1,padding
+1000:0725,1000:0725,1,padding
+1000:0751,1000:0863,275,undefined_bytes_ambiguous
+1000:08cd,1000:08cd,1,padding
+1000:08e5,1000:08e5,1,padding
+1000:08f9,1000:08f9,1,padding
+1000:0911,1000:0911,1,padding
+1000:0941,1000:0941,1,padding

@@ -1,0 +1,23 @@
+{
+ "program": "UNINW32S.EXE",
+ "language": "x86:LE:16:Protected Mode",
+ "compiler_spec": "default",
+ "image_base": "0000:0000",
+ "ghidra_version": "12.1.4",
+ "functions": 169,
+ "decompiled": 169,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 8,
+ "instructions": 4083,
+ "executable_bytes": 14361,
+ "executable_bytes_without_instructions": 3787,
+ "gap_padding_bytes": 54,
+ "gap_defined_data_bytes": 2,
+ "gap_ambiguous_bytes": 3731,
+ "instruction_bytes_outside_functions": 0,
+ "unreachable_after_noreturn_regions": 0,
+ "unreachable_after_noreturn_bytes": 0,
+ "error_bookmarks": 0
+}

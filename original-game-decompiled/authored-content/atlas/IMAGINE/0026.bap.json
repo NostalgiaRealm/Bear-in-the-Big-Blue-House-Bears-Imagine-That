@@ -1,0 +1,254 @@
+{
+  "file": "atlas/IMAGINE/0026.bap",
+  "size": 523,
+  "sha256": "0209918b202f9c2aa173422532d8696e98833264df8817ba44683fbd2f75c20f",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropBeachTutter",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaBeachFinalAll",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropHat",
+    "null",
+    "AniBaPropSunGlasses",
+    "AniBaPropVolleyBall",
+    "AniBaPropBall",
+    "AniBaPropRug",
+    "AniBaPropCrab",
+    "AniBaPropBasket",
+    "AniBaPropSkateBoard",
+    "AniBaPropSailBoats",
+    "AniBaPropSandCastle",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 351,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 355,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropBeachTutter"
+    },
+    {
+      "offset": 363,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 371,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaBeachFinalAll"
+    },
+    {
+      "offset": 379,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 399,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaPropHat",
+        "null",
+        "null",
+        "AniBaPropSunGlasses",
+        "null",
+        "null",
+        "AniBaPropVolleyBall",
+        "AniBaPropBall",
+        "null",
+        "AniBaPropRug",
+        "AniBaPropCrab",
+        "null",
+        "AniBaPropRug",
+        "null",
+        "null",
+        "AniBaPropBasket",
+        "null",
+        "null",
+        "AniBaPropSkateBoard",
+        "AniBaPropBall",
+        "null",
+        "AniBaPropSailBoats",
+        "null",
+        "null",
+        "AniBaPropSandCastle",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 515,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 519,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

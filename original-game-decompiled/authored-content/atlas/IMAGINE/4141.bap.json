@@ -1,0 +1,193 @@
+{
+  "file": "atlas/IMAGINE/4141.bap",
+  "size": 348,
+  "sha256": "b2bcdf395e44c722f5dec4201ed8747f2e4647993021b3485a98948d2db49604",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dSbCharDict",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniSbSundaeIcon",
+    "AniSbPIPIcon",
+    "AniSbBearIcon",
+    "AniSbOJOIcon",
+    "AniSbTutterIcon",
+    "AniSbTreeloIcon",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 220,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 224,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dSbCharDict"
+    },
+    {
+      "offset": 232,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 240,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 260,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 10,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          515
+        ],
+        [
+          1,
+          235
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          1,
+          560
+        ],
+        [
+          1,
+          87
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          517
+        ],
+        [
+          1,
+          144
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          473
+        ],
+        [
+          1,
+          95
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          460
+        ],
+        [
+          1,
+          192
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          575
+        ],
+        [
+          1,
+          185
+        ]
+      ],
+      "value": [
+        "AniSbSundaeIcon",
+        515,
+        235,
+        "AniSbPIPIcon",
+        560,
+        87,
+        "AniSbBearIcon",
+        517,
+        144,
+        "AniSbOJOIcon",
+        473,
+        95,
+        "AniSbTutterIcon",
+        460,
+        192,
+        "AniSbTreeloIcon",
+        575,
+        185
+      ]
+    },
+    {
+      "offset": 340,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 344,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

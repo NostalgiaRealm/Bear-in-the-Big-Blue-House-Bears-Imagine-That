@@ -1,0 +1,141 @@
+{
+  "file": "atlas/IMAGINE/0938.bap",
+  "size": 236,
+  "sha256": "714627c2adb843db0434741ad758286387fe07698e85a3c26f0c677ce5e2db88",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dRapSettings",
+    "MAXSIZE",
+    "STAMPTOSPEED",
+    "STAMPFROMSPEED",
+    "TEMPLATE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 144,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 148,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dRapSettings"
+    },
+    {
+      "offset": 156,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 164,
+      "op": "SET",
+      "name": "STAMPTOSPEED",
+      "name_id": 6,
+      "type": 1,
+      "raw": 220,
+      "value": 220
+    },
+    {
+      "offset": 172,
+      "op": "SET",
+      "name": "STAMPFROMSPEED",
+      "name_id": 7,
+      "type": 1,
+      "raw": 440,
+      "value": 440
+    },
+    {
+      "offset": 180,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 196,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          1,
+          210
+        ],
+        [
+          1,
+          383
+        ],
+        [
+          1,
+          320
+        ],
+        [
+          1,
+          383
+        ],
+        [
+          1,
+          430
+        ],
+        [
+          1,
+          383
+        ]
+      ],
+      "value": [
+        210,
+        383,
+        320,
+        383,
+        430,
+        383
+      ]
+    },
+    {
+      "offset": 228,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 232,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

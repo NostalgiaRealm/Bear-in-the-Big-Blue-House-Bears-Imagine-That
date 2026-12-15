@@ -1,0 +1,11 @@
+name,start,end,size,read,write,execute,initialized
+Headers,0a930000,0a9303ff,1024,true,false,false,true
+.text,0a931000,0a9407ff,63488,true,false,true,true
+.bss,0a941000,0a942513,5396,true,true,false,false
+.sdata,0a943000,0a9431ff,512,true,true,false,true
+.rdata,0a944000,0a9443ff,1024,true,false,false,true
+.data,0a945000,0a94b1ff,25088,true,true,false,true
+.idata,0a94c000,0a94c9ff,2560,true,false,false,true
+.edata,0a94d000,0a94dbff,3072,true,false,false,true
+.rsrc,0a94e000,0a94e3ff,1024,true,false,false,true
+.reloc,0a94f000,0a9501ff,4608,true,false,false,true

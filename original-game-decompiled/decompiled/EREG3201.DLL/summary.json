@@ -1,0 +1,23 @@
+{
+ "program": "EREG3201.DLL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "10000000",
+ "ghidra_version": "12.1.4",
+ "functions": 929,
+ "decompiled": 929,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 717,
+ "instructions": 38040,
+ "executable_bytes": 151040,
+ "executable_bytes_without_instructions": 38412,
+ "gap_padding_bytes": 35894,
+ "gap_defined_data_bytes": 32,
+ "gap_ambiguous_bytes": 795,
+ "instruction_bytes_outside_functions": 14,
+ "unreachable_after_noreturn_regions": 3,
+ "unreachable_after_noreturn_bytes": 14,
+ "error_bookmarks": 7
+}

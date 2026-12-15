@@ -1,0 +1,29 @@
+address,length,type,value,referenced_from_functions
+1008:0010,6,string,Error,
+1008:0016,22,string,Bad MSS code pointer.,
+1008:0040,14,string,_C_FILE_INFO=,1000:04e2
+1008:00e4,26,string,"R6000
+- stack overflow
+",1000:05e8
+1008:0100,31,string,"R6003
+- integer divide by 0
+",
+1008:0121,44,string,"R6009
+- not enough space for environment
+",
+1008:014f,33,string,"R6018
+- unexpected heap error
+",
+1008:0172,37,string,"R6020
+- unexpected QuickWin error
+",
+1008:0199,42,string,"R6008
+- not enough space for arguments
+",
+1008:01c5,29,string,"R6021
+- no main procedure
+",
+1008:01e9,16,string,run-time error ,
+1008:01fb,45,string,"R6002
+- floating-point support not loaded
+",

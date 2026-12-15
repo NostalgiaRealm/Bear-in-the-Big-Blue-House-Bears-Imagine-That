@@ -1,0 +1,442 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/KAZLIB32.DLL"
+  ],
+  "sha256": "cc059498c38f8965796cc49c9f504fef46818681cf34c2ba00b21e776438a119",
+  "base": "10000000",
+  "entry": "10006c3f",
+  "image_bytes": 53248,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 4096,
+      "raw_size": 24576,
+      "virtual_size": 23884,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "10007000",
+      "file_offset": 28672,
+      "raw_size": 8192,
+      "virtual_size": 6134,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "10009000",
+      "file_offset": 36864,
+      "raw_size": 8192,
+      "virtual_size": 5276,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "1000b000",
+      "file_offset": 45056,
+      "raw_size": 4096,
+      "virtual_size": 16,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "1000c000",
+      "file_offset": 49152,
+      "raw_size": 4096,
+      "virtual_size": 640,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "10007008",
+      "dll": "MSVCRT.DLL",
+      "name": "fprintf"
+    },
+    {
+      "iat": "1000700c",
+      "dll": "MSVCRT.DLL",
+      "name": "_fdopen"
+    },
+    {
+      "iat": "10007010",
+      "dll": "MSVCRT.DLL",
+      "name": "fopen"
+    },
+    {
+      "iat": "10007014",
+      "dll": "MSVCRT.DLL",
+      "name": "ftell"
+    },
+    {
+      "iat": "10007018",
+      "dll": "MSVCRT.DLL",
+      "name": "memset"
+    },
+    {
+      "iat": "1000701c",
+      "dll": "MSVCRT.DLL",
+      "name": "_errno"
+    },
+    {
+      "iat": "10007020",
+      "dll": "MSVCRT.DLL",
+      "name": "strlen"
+    },
+    {
+      "iat": "10007024",
+      "dll": "MSVCRT.DLL",
+      "name": "malloc"
+    },
+    {
+      "iat": "10007028",
+      "dll": "MSVCRT.DLL",
+      "name": "sprintf"
+    },
+    {
+      "iat": "1000702c",
+      "dll": "MSVCRT.DLL",
+      "name": "fwrite"
+    },
+    {
+      "iat": "10007030",
+      "dll": "MSVCRT.DLL",
+      "name": "fread"
+    },
+    {
+      "iat": "10007034",
+      "dll": "MSVCRT.DLL",
+      "name": "strcpy"
+    },
+    {
+      "iat": "10007038",
+      "dll": "MSVCRT.DLL",
+      "name": "fclose"
+    },
+    {
+      "iat": "1000703c",
+      "dll": "MSVCRT.DLL",
+      "name": "vsprintf"
+    },
+    {
+      "iat": "10007040",
+      "dll": "MSVCRT.DLL",
+      "name": "fflush"
+    },
+    {
+      "iat": "10007044",
+      "dll": "MSVCRT.DLL",
+      "name": "fseek"
+    },
+    {
+      "iat": "10007048",
+      "dll": "MSVCRT.DLL",
+      "name": "rewind"
+    },
+    {
+      "iat": "1000704c",
+      "dll": "MSVCRT.DLL",
+      "name": "fputc"
+    },
+    {
+      "iat": "10007050",
+      "dll": "MSVCRT.DLL",
+      "name": "strcat"
+    },
+    {
+      "iat": "10007054",
+      "dll": "MSVCRT.DLL",
+      "name": "calloc"
+    },
+    {
+      "iat": "10007058",
+      "dll": "MSVCRT.DLL",
+      "name": "_initterm"
+    },
+    {
+      "iat": "1000705c",
+      "dll": "MSVCRT.DLL",
+      "name": "_adjust_fdiv"
+    },
+    {
+      "iat": "10007060",
+      "dll": "MSVCRT.DLL",
+      "name": "__dllonexit"
+    },
+    {
+      "iat": "10007064",
+      "dll": "MSVCRT.DLL",
+      "name": "_onexit"
+    },
+    {
+      "iat": "10007068",
+      "dll": "MSVCRT.DLL",
+      "name": "memcpy"
+    },
+    {
+      "iat": "1000706c",
+      "dll": "MSVCRT.DLL",
+      "name": "free"
+    },
+    {
+      "iat": "10007000",
+      "dll": "KERNEL32.DLL",
+      "name": "DisableThreadLibraryCalls"
+    }
+  ],
+  "exports": [
+    {
+      "va": "10006ad3",
+      "ordinal": 1,
+      "name": "FastInflate",
+      "forwarder": ""
+    },
+    {
+      "va": "10001000",
+      "ordinal": 2,
+      "name": "_adler32@12",
+      "forwarder": ""
+    },
+    {
+      "va": "1000111b",
+      "ordinal": 3,
+      "name": "_compress2@20",
+      "forwarder": ""
+    },
+    {
+      "va": "1000119c",
+      "ordinal": 4,
+      "name": "_compress@16",
+      "forwarder": ""
+    },
+    {
+      "va": "100011bc",
+      "ordinal": 5,
+      "name": "_crc32@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100016de",
+      "ordinal": 6,
+      "name": "_deflate@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001a28",
+      "ordinal": 7,
+      "name": "_deflateCopy@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001991",
+      "ordinal": 8,
+      "name": "_deflateEnd@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100012f7",
+      "ordinal": 9,
+      "name": "_deflateInit2_@32",
+      "forwarder": ""
+    },
+    {
+      "va": "100012d7",
+      "ordinal": 10,
+      "name": "_deflateInit_@16",
+      "forwarder": ""
+    },
+    {
+      "va": "1000162d",
+      "ordinal": 11,
+      "name": "_deflateParams@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100015bd",
+      "ordinal": 12,
+      "name": "_deflateReset@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100014de",
+      "ordinal": 13,
+      "name": "_deflateSetDictionary@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100011b6",
+      "ordinal": 14,
+      "name": "_get_crc_table@0",
+      "forwarder": ""
+    },
+    {
+      "va": "1000310d",
+      "ordinal": 15,
+      "name": "_gzclose@4",
+      "forwarder": ""
+    },
+    {
+      "va": "1000286b",
+      "ordinal": 16,
+      "name": "_gzdopen@8",
+      "forwarder": ""
+    },
+    {
+      "va": "100030b4",
+      "ordinal": 17,
+      "name": "_gzeof@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10003177",
+      "ordinal": 18,
+      "name": "_gzerror@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002e47",
+      "ordinal": 19,
+      "name": "_gzflush@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002cc9",
+      "ordinal": 20,
+      "name": "_gzgetc@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002cec",
+      "ordinal": 21,
+      "name": "_gzgets@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10002658",
+      "ordinal": 22,
+      "name": "_gzopen@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002e03",
+      "ordinal": 24,
+      "name": "_gzputc@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002e2c",
+      "ordinal": 25,
+      "name": "_gzputs@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002af5",
+      "ordinal": 26,
+      "name": "_gzread@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10003046",
+      "ordinal": 27,
+      "name": "_gzrewind@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002f1c",
+      "ordinal": 28,
+      "name": "_gzseek@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100028a3",
+      "ordinal": 29,
+      "name": "_gzsetparams@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100030a4",
+      "ordinal": 30,
+      "name": "_gztell@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002d35",
+      "ordinal": 31,
+      "name": "_gzwrite@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100045ea",
+      "ordinal": 32,
+      "name": "_inflate@8",
+      "forwarder": ""
+    },
+    {
+      "va": "100044aa",
+      "ordinal": 33,
+      "name": "_inflateEnd@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100044ea",
+      "ordinal": 34,
+      "name": "_inflateInit2_@16",
+      "forwarder": ""
+    },
+    {
+      "va": "100045d4",
+      "ordinal": 35,
+      "name": "_inflateInit_@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10004468",
+      "ordinal": 36,
+      "name": "_inflateReset@4",
+      "forwarder": ""
+    },
+    {
+      "va": "1000494f",
+      "ordinal": 37,
+      "name": "_inflateSetDictionary@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100049c7",
+      "ordinal": 38,
+      "name": "_inflateSync@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10004a76",
+      "ordinal": 39,
+      "name": "_inflateSyncPoint@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10006a05",
+      "ordinal": 40,
+      "name": "_uncompress@16",
+      "forwarder": ""
+    },
+    {
+      "va": "10006a85",
+      "ordinal": 41,
+      "name": "_zError@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10006a7f",
+      "ordinal": 42,
+      "name": "_zlibVersion@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10002db9",
+      "ordinal": 23,
+      "name": "gzprintf",
+      "forwarder": ""
+    }
+  ]
+}

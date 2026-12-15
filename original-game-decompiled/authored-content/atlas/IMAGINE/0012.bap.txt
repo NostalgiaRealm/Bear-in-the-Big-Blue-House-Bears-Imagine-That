@@ -1,0 +1,17 @@
+00017b  BEGIN DATADICT
+00017f    NAME = dPropMedPip
+000187    MAXSIZE = 10
+00018f    FINAL = AniBaCastleFinalPipPop
+000197    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+0001ab    FORMS
+            row[0] {"Anim1": "AniBaPropFruitBowl", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropflowerVase", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropGoblets", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropCrown", "Anim2": "AniBaPropprincessHat", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropSceptor", "Anim2": "AniBaPropBirdcage", "Anim3": "AniBaPropTreasureChest"}
+            row[5] {"Anim1": "AniBaPropSceptor", "Anim2": "AniBaPropKnight", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropFruitBowl", "Anim2": "AniBaPropPie2", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropWizHat", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropCrown", "Anim2": "null", "Anim3": "null"}
+00021f  END DATADICT
+000223  EOF

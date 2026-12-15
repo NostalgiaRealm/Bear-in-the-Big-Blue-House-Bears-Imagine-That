@@ -1,0 +1,12 @@
+0000dd  BEGIN DATADICT
+0000e1    NAME = DctBcTrumpet
+0000e9    MAXSIZE = 7
+0000f1    SHADOW = AniBcTrumpet
+0000f9    STARTERS = 1
+000101    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000115    FORMS
+            row[0] {"SPRITE": "AniBcPaperCupSideR", "XLOC": 65530, "YLOC": 3}
+            row[1] {"SPRITE": "AniBcPaperTowelRollHor", "XLOC": 0, "YLOC": 3}
+            row[2] {"SPRITE": "AniBcFunnelSideL", "XLOC": 7, "YLOC": 1}
+000141  END DATADICT
+000145  EOF

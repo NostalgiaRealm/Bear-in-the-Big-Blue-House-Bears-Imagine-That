@@ -1,0 +1,27 @@
+000363  BEGIN DATADICT
+000367    NAME = dSundaeIndex
+00036f    MAXSIZE = 10
+000377    TEMPLATE = ["CHAR", "TOP1", "TOP2", "TOP3", "SND"]
+000393    FORMS
+            row[0] {"CHAR": "AniSbPIPIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbBanaIcon", "TOP3": "AniSbClamIcon", "SND": "SbBBananaClamOjo"}
+            row[1] {"CHAR": "AniSbPIPIcon", "TOP1": "AniSbClamIcon", "TOP2": "AniSbButterIcon", "TOP3": "AniSbSprinkIcon", "SND": "SbVButteryClamOjo"}
+            row[2] {"CHAR": "AniSbPIPIcon", "TOP1": "AniSbMMIcon", "TOP2": "AniSbClamIcon", "TOP3": "AniSbWhippIcon", "SND": "SbVCreamyClamOjo"}
+            row[3] {"CHAR": "AniSbPIPIcon", "TOP1": "AniSbNutIcon", "TOP2": "AniSbClamIcon", "TOP3": "AniSbStrawIcon", "SND": "SbVClamBerryOjo"}
+            row[4] {"CHAR": "AniSbBearIcon", "TOP1": "AniSbCherryIcon", "TOP2": "AniSbMMIcon", "TOP3": "AniSbHoneyIcon", "SND": "SbVHoneyDelightOjo"}
+            row[5] {"CHAR": "AniSbBearIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbHoneyIcon", "TOP3": "AniSbStrawIcon", "SND": "SbVBerryHoneyOjo"}
+            row[6] {"CHAR": "AniSbBearIcon", "TOP1": "AniSbButterIcon", "TOP2": "AniSbNutIcon", "TOP3": "AniSbHoneyIcon", "SND": "SbVHoneyNutOjo"}
+            row[7] {"CHAR": "AniSbBearIcon", "TOP1": "AniSbHoneyIcon", "TOP2": "AniSbSprinkIcon", "TOP3": "AniSbPJIcon", "SND": "SbVPeanutButterBlitzOjo"}
+            row[8] {"CHAR": "AniSbOJOIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbStrawSIcon", "TOP3": "AniSbNutIcon", "SND": "SbVBerryNuttyOjo"}
+            row[9] {"CHAR": "AniSbOJOIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbHoneyIcon", "TOP3": "AniSbWhippIcon", "SND": "SbVHoneyBeesOjo"}
+            row[10] {"CHAR": "AniSbOJOIcon", "TOP1": "AniSbMMIcon", "TOP2": "AniSbBanaIcon", "TOP3": "AniSbHoneyIcon", "SND": "SbVSuperSweetBananaOjo"}
+            row[11] {"CHAR": "AniSbOJOIcon", "TOP1": "AniSbHoneyIcon", "TOP2": "AniSbCherryIcon", "TOP3": "AniSbNutIcon", "SND": "SbVCherryNuttyOjo"}
+            row[12] {"CHAR": "AniSbTutterIcon", "TOP1": "AniSbCheeIcon", "TOP2": "AniSbPJIcon", "TOP3": "AniSbWhippIcon", "SND": "SbVSwissBlitzOjo"}
+            row[13] {"CHAR": "AniSbTutterIcon", "TOP1": "AniSbCheeIcon", "TOP2": "AniSbChocIcon", "TOP3": "AniSbBanaIcon", "SND": "SbVChocolateCheeseOjo"}
+            row[14] {"CHAR": "AniSbTutterIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbSprinkIcon", "TOP3": "AniSbButterIcon", "SND": "SbVSprinkleSupriseOjo"}
+            row[15] {"CHAR": "AniSbTutterIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbCheeIcon", "TOP3": "AniSbCherryIcon", "SND": "SbVSweetToEatOjo"}
+            row[16] {"CHAR": "AniSbTreeloIcon", "TOP1": "AniSbLeaveIcon", "TOP2": "AniSbStrawIcon", "TOP3": "AniSbButterIcon", "SND": "SbVOakLeafOjo"}
+            row[17] {"CHAR": "AniSbTreeloIcon", "TOP1": "AniSbLeaveIcon", "TOP2": "AniSbPJIcon", "TOP3": "AniSbChocIcon", "SND": "SbVPeanutButterSurpriseOjo"}
+            row[18] {"CHAR": "AniSbTreeloIcon", "TOP1": "AniSbLeaveIcon", "TOP2": "AniSbNutIcon", "TOP3": "AniSbWhippIcon", "SND": "SbVNutLeafOjo"}
+            row[19] {"CHAR": "AniSbTreeloIcon", "TOP1": "AniSbPJIcon", "TOP2": "AniSbLeaveIcon", "TOP3": "AniSbBanaIcon", "SND": "SbVMapleLeafOjo"}
+00052b  END DATADICT
+00052f  EOF

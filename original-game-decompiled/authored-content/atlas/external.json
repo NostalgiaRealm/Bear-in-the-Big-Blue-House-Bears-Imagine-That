@@ -1,0 +1,813 @@
+{
+  "WinButtons.dct": {
+    "file": "SUPPORT/W32/Bear2/WinButtons.dct",
+    "sha256": "11004e194f28db36523763f502b5a3461ddb78c1c66a7af51604de8725549b9a",
+    "size": 7642,
+    "tokens": [
+      {
+        "offset": 71,
+        "token": "BEGIN",
+        "value": "BEGIN"
+      },
+      {
+        "offset": 77,
+        "token": "DATADICT",
+        "value": "DATADICT"
+      },
+      {
+        "offset": 89,
+        "token": "MAXSIZE",
+        "value": "MAXSIZE"
+      },
+      {
+        "offset": 97,
+        "token": "40",
+        "value": 40
+      },
+      {
+        "offset": 101,
+        "token": "NAME",
+        "value": "NAME"
+      },
+      {
+        "offset": 106,
+        "token": "WinButtonDict",
+        "value": "WinButtonDict"
+      },
+      {
+        "offset": 121,
+        "token": "INDEX",
+        "value": "INDEX"
+      },
+      {
+        "offset": 129,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 1882,
+        "token": "BOOT_SIGNIN",
+        "value": "BOOT_SIGNIN"
+      },
+      {
+        "offset": 1894,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 2019,
+        "token": "APP_NAME",
+        "value": "APP_NAME"
+      },
+      {
+        "offset": 2028,
+        "token": "(Imagine)",
+        "value": "Imagine"
+      },
+      {
+        "offset": 2136,
+        "token": "PLAY_BTN",
+        "value": "PLAY_BTN"
+      },
+      {
+        "offset": 2145,
+        "token": "BtnSiPlay",
+        "value": "BtnSiPlay"
+      },
+      {
+        "offset": 2331,
+        "token": "BACKGROUND",
+        "value": "BACKGROUND"
+      },
+      {
+        "offset": 2343,
+        "token": "LaBack",
+        "value": "LaBack"
+      },
+      {
+        "offset": 2690,
+        "token": "DIALOG_SPRITE",
+        "value": "DIALOG_SPRITE"
+      },
+      {
+        "offset": 2705,
+        "token": "AniSiErrorDialog",
+        "value": "AniSiErrorDialog"
+      },
+      {
+        "offset": 2723,
+        "token": "DIALOG_TEXT",
+        "value": "DIALOG_TEXT"
+      },
+      {
+        "offset": 2736,
+        "token": "null",
+        "value": "null"
+      },
+      {
+        "offset": 2761,
+        "token": "DIALOG_OK",
+        "value": "DIALOG_OK"
+      },
+      {
+        "offset": 2772,
+        "token": "BtnSiOk",
+        "value": "BtnSiOk"
+      },
+      {
+        "offset": 2855,
+        "token": "EXIT_BUTTON",
+        "value": "EXIT_BUTTON"
+      },
+      {
+        "offset": 2868,
+        "token": "BtnSiExit",
+        "value": "BtnSiExit"
+      },
+      {
+        "offset": 3035,
+        "token": "HIGHLIGHT_FX",
+        "value": "HIGHLIGHT_FX"
+      },
+      {
+        "offset": 3048,
+        "token": "rollover",
+        "value": "rollover"
+      },
+      {
+        "offset": 3130,
+        "token": "INTER_LINK_BTN_ROW",
+        "value": "INTER_LINK_BTN_ROW"
+      },
+      {
+        "offset": 3149,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 3181,
+        "token": "OLD_SIGNIN",
+        "value": "OLD_SIGNIN"
+      },
+      {
+        "offset": 3194,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 3199,
+        "token": "USE_HARDPATH",
+        "value": "USE_HARDPATH"
+      },
+      {
+        "offset": 3213,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 3218,
+        "token": "VISITOR_NAME",
+        "value": "VISITOR_NAME"
+      },
+      {
+        "offset": 3232,
+        "token": "()",
+        "value": ""
+      },
+      {
+        "offset": 3238,
+        "token": "DUPLICATE_ERROR_STRING",
+        "value": "DUPLICATE_ERROR_STRING"
+      },
+      {
+        "offset": 3261,
+        "token": "(You've already entered this name.\\nPlease choose another name.\\n\\nUpper and lower case letters are\\nequivalent, so be sure to change a \\nletter or number to a different one.)",
+        "value": "You've already entered this name.\\nPlease choose another name.\\n\\nUpper and lower case letters are\\nequivalent, so be sure to change a \\nletter or number to a different one."
+      },
+      {
+        "offset": 3535,
+        "token": "SHOW_BUTTONS_WITH_SIGNIN",
+        "value": "SHOW_BUTTONS_WITH_SIGNIN"
+      },
+      {
+        "offset": 3560,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 3621,
+        "token": "OK_LAUNCHES",
+        "value": "OK_LAUNCHES"
+      },
+      {
+        "offset": 3633,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 3636,
+        "token": "LOAD_BAP",
+        "value": "LOAD_BAP"
+      },
+      {
+        "offset": 3645,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 7246,
+        "token": "TEMPLATE",
+        "value": "TEMPLATE"
+      },
+      {
+        "offset": 7254,
+        "token": "[",
+        "value": "["
+      },
+      {
+        "offset": 7258,
+        "token": "PICTURE",
+        "value": "PICTURE"
+      },
+      {
+        "offset": 7267,
+        "token": "PIC_X",
+        "value": "PIC_X"
+      },
+      {
+        "offset": 7274,
+        "token": "PIC_Y",
+        "value": "PIC_Y"
+      },
+      {
+        "offset": 7281,
+        "token": "HOTSPOT",
+        "value": "HOTSPOT"
+      },
+      {
+        "offset": 7291,
+        "token": "HS_X",
+        "value": "HS_X"
+      },
+      {
+        "offset": 7297,
+        "token": "HS_Y",
+        "value": "HS_Y"
+      },
+      {
+        "offset": 7303,
+        "token": "TEXTSPRITE",
+        "value": "TEXTSPRITE"
+      },
+      {
+        "offset": 7315,
+        "token": "TEXT_X",
+        "value": "TEXT_X"
+      },
+      {
+        "offset": 7323,
+        "token": "TEXT_Y",
+        "value": "TEXT_Y"
+      },
+      {
+        "offset": 7331,
+        "token": "TEXT_LABEL",
+        "value": "TEXT_LABEL"
+      },
+      {
+        "offset": 7345,
+        "token": "START_R",
+        "value": "START_R"
+      },
+      {
+        "offset": 7353,
+        "token": "START_G",
+        "value": "START_G"
+      },
+      {
+        "offset": 7361,
+        "token": "START_B",
+        "value": "START_B"
+      },
+      {
+        "offset": 7369,
+        "token": "END_R",
+        "value": "END_R"
+      },
+      {
+        "offset": 7375,
+        "token": "END_G",
+        "value": "END_G"
+      },
+      {
+        "offset": 7381,
+        "token": "END_B",
+        "value": "END_B"
+      },
+      {
+        "offset": 7387,
+        "token": "LAUNCH_NAME",
+        "value": "LAUNCH_NAME"
+      },
+      {
+        "offset": 7404,
+        "token": "LAUNCH_INFO",
+        "value": "LAUNCH_INFO"
+      },
+      {
+        "offset": 7417,
+        "token": "COMMAND_LINE",
+        "value": "COMMAND_LINE"
+      },
+      {
+        "offset": 7430,
+        "token": "POPUP",
+        "value": "POPUP"
+      },
+      {
+        "offset": 7436,
+        "token": "QUITAPP",
+        "value": "QUITAPP"
+      },
+      {
+        "offset": 7443,
+        "token": "]",
+        "value": "]"
+      },
+      {
+        "offset": 7446,
+        "token": "FORMS",
+        "value": "FORMS"
+      },
+      {
+        "offset": 7452,
+        "token": "[",
+        "value": "["
+      },
+      {
+        "offset": 7515,
+        "token": "BtnSiPlay",
+        "value": "BtnSiPlay"
+      },
+      {
+        "offset": 7525,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7533,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7539,
+        "token": "none",
+        "value": "none"
+      },
+      {
+        "offset": 7544,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7546,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7548,
+        "token": "none",
+        "value": "none"
+      },
+      {
+        "offset": 7553,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7555,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7557,
+        "token": "()",
+        "value": ""
+      },
+      {
+        "offset": 7560,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7562,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7564,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7566,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7568,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7570,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7572,
+        "token": "(Imagine.bap)",
+        "value": "Imagine.bap"
+      },
+      {
+        "offset": 7587,
+        "token": "(Please run setup again.)",
+        "value": "Please run setup again."
+      },
+      {
+        "offset": 7613,
+        "token": "(NONE)",
+        "value": "NONE"
+      },
+      {
+        "offset": 7620,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 7622,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 7625,
+        "token": "]",
+        "value": "]"
+      },
+      {
+        "offset": 7630,
+        "token": "END",
+        "value": "END"
+      },
+      {
+        "offset": 7634,
+        "token": "DATADICT",
+        "value": "DATADICT"
+      }
+    ],
+    "attributes": {
+      "MAXSIZE": 40,
+      "NAME": "WinButtonDict",
+      "INDEX": 0,
+      "BOOT_SIGNIN": 1,
+      "APP_NAME": "Imagine",
+      "PLAY_BTN": "BtnSiPlay",
+      "BACKGROUND": "LaBack",
+      "DIALOG_SPRITE": "AniSiErrorDialog",
+      "DIALOG_TEXT": "null",
+      "DIALOG_OK": "BtnSiOk",
+      "EXIT_BUTTON": "BtnSiExit",
+      "HIGHLIGHT_FX": "rollover",
+      "INTER_LINK_BTN_ROW": 0,
+      "OLD_SIGNIN": 0,
+      "USE_HARDPATH": 0,
+      "VISITOR_NAME": "",
+      "DUPLICATE_ERROR_STRING": "You've already entered this name.\\nPlease choose another name.\\n\\nUpper and lower case letters are\\nequivalent, so be sure to change a \\nletter or number to a different one.",
+      "SHOW_BUTTONS_WITH_SIGNIN": 0,
+      "OK_LAUNCHES": 1,
+      "LOAD_BAP": 1,
+      "TEMPLATE": [
+        "PICTURE",
+        "PIC_X",
+        "PIC_Y",
+        "HOTSPOT",
+        "HS_X",
+        "HS_Y",
+        "TEXTSPRITE",
+        "TEXT_X",
+        "TEXT_Y",
+        "TEXT_LABEL",
+        "START_R",
+        "START_G",
+        "START_B",
+        "END_R",
+        "END_G",
+        "END_B",
+        "LAUNCH_NAME",
+        "LAUNCH_INFO",
+        "COMMAND_LINE",
+        "POPUP",
+        "QUITAPP"
+      ],
+      "FORMS": [
+        "BtnSiPlay",
+        0,
+        0,
+        "none",
+        0,
+        0,
+        "none",
+        0,
+        0,
+        "",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "Imagine.bap",
+        "Please run setup again.",
+        "NONE",
+        0,
+        1
+      ]
+    },
+    "records": [
+      {
+        "offset": 7515,
+        "fields": {
+          "PICTURE": "BtnSiPlay",
+          "PIC_X": 0,
+          "PIC_Y": 0,
+          "HOTSPOT": "none",
+          "HS_X": 0,
+          "HS_Y": 0,
+          "TEXTSPRITE": "none",
+          "TEXT_X": 0,
+          "TEXT_Y": 0,
+          "TEXT_LABEL": "",
+          "START_R": 0,
+          "START_G": 0,
+          "START_B": 0,
+          "END_R": 0,
+          "END_G": 0,
+          "END_B": 0,
+          "LAUNCH_NAME": "Imagine.bap",
+          "LAUNCH_INFO": "Please run setup again.",
+          "COMMAND_LINE": "NONE",
+          "POPUP": 0,
+          "QUITAPP": 1
+        }
+      }
+    ]
+  },
+  "XINTRO.DCT": {
+    "file": "SUPPORT/W32/Bear2/XINTRO.DCT",
+    "sha256": "f25fee125558f19c505ac9828817a2c0ab9436bec76598b089a79c64e50d8a00",
+    "size": 1808,
+    "tokens": [
+      {
+        "offset": 0,
+        "token": "BEGIN",
+        "value": "BEGIN"
+      },
+      {
+        "offset": 6,
+        "token": "DATADICT",
+        "value": "DATADICT"
+      },
+      {
+        "offset": 18,
+        "token": "MAXSIZE",
+        "value": "MAXSIZE"
+      },
+      {
+        "offset": 26,
+        "token": "10",
+        "value": 10
+      },
+      {
+        "offset": 30,
+        "token": "NAME",
+        "value": "NAME"
+      },
+      {
+        "offset": 35,
+        "token": "xLauncherDict",
+        "value": "xLauncherDict"
+      },
+      {
+        "offset": 50,
+        "token": "INDEX",
+        "value": "INDEX"
+      },
+      {
+        "offset": 57,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 1481,
+        "token": "TEMPLATE",
+        "value": "TEMPLATE"
+      },
+      {
+        "offset": 1490,
+        "token": "[",
+        "value": "["
+      },
+      {
+        "offset": 1492,
+        "token": "TYPE",
+        "value": "TYPE"
+      },
+      {
+        "offset": 1497,
+        "token": "NAME",
+        "value": "NAME"
+      },
+      {
+        "offset": 1502,
+        "token": "INTERRUPTABLE",
+        "value": "INTERRUPTABLE"
+      },
+      {
+        "offset": 1516,
+        "token": "TIME_DELAY",
+        "value": "TIME_DELAY"
+      },
+      {
+        "offset": 1528,
+        "token": "DELETE_ALL_AFTERWARDS",
+        "value": "DELETE_ALL_AFTERWARDS"
+      },
+      {
+        "offset": 1550,
+        "token": "CUTTOBLACK",
+        "value": "CUTTOBLACK"
+      },
+      {
+        "offset": 1561,
+        "token": "PLAY_EVERY_TIME",
+        "value": "PLAY_EVERY_TIME"
+      },
+      {
+        "offset": 1577,
+        "token": "]",
+        "value": "]"
+      },
+      {
+        "offset": 1580,
+        "token": "FORMS",
+        "value": "FORMS"
+      },
+      {
+        "offset": 1586,
+        "token": "[",
+        "value": "["
+      },
+      {
+        "offset": 1705,
+        "token": "SPRITE",
+        "value": "SPRITE"
+      },
+      {
+        "offset": 1712,
+        "token": "VidKASplash",
+        "value": "VidKASplash"
+      },
+      {
+        "offset": 1724,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1726,
+        "token": "-1",
+        "value": -1
+      },
+      {
+        "offset": 1735,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1738,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1741,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 1744,
+        "token": "SPRITE",
+        "value": "SPRITE"
+      },
+      {
+        "offset": 1751,
+        "token": "VidHensonSplash",
+        "value": "VidHensonSplash"
+      },
+      {
+        "offset": 1767,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1769,
+        "token": "-1",
+        "value": -1
+      },
+      {
+        "offset": 1778,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1781,
+        "token": "1",
+        "value": 1
+      },
+      {
+        "offset": 1784,
+        "token": "0",
+        "value": 0
+      },
+      {
+        "offset": 1789,
+        "token": "]",
+        "value": "]"
+      },
+      {
+        "offset": 1796,
+        "token": "END",
+        "value": "END"
+      },
+      {
+        "offset": 1800,
+        "token": "DATADICT",
+        "value": "DATADICT"
+      }
+    ],
+    "attributes": {
+      "MAXSIZE": 10,
+      "NAME": "xLauncherDict",
+      "INDEX": 0,
+      "TEMPLATE": [
+        "TYPE",
+        "NAME",
+        "INTERRUPTABLE",
+        "TIME_DELAY",
+        "DELETE_ALL_AFTERWARDS",
+        "CUTTOBLACK",
+        "PLAY_EVERY_TIME"
+      ],
+      "FORMS": [
+        "SPRITE",
+        "VidKASplash",
+        1,
+        -1,
+        1,
+        1,
+        0,
+        "SPRITE",
+        "VidHensonSplash",
+        1,
+        -1,
+        1,
+        1,
+        0
+      ]
+    },
+    "records": [
+      {
+        "offset": 1705,
+        "fields": {
+          "TYPE": "SPRITE",
+          "NAME": "VidKASplash",
+          "INTERRUPTABLE": 1,
+          "TIME_DELAY": -1,
+          "DELETE_ALL_AFTERWARDS": 1,
+          "CUTTOBLACK": 1,
+          "PLAY_EVERY_TIME": 0
+        }
+      },
+      {
+        "offset": 1744,
+        "fields": {
+          "TYPE": "SPRITE",
+          "NAME": "VidHensonSplash",
+          "INTERRUPTABLE": 1,
+          "TIME_DELAY": -1,
+          "DELETE_ALL_AFTERWARDS": 1,
+          "CUTTOBLACK": 1,
+          "PLAY_EVERY_TIME": 0
+        }
+      }
+    ]
+  }
+}

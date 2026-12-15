@@ -1,0 +1,23 @@
+{
+ "program": "SH33W32.DLL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "0a930000",
+ "ghidra_version": "12.1.4",
+ "functions": 445,
+ "decompiled": 445,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 446,
+ "instructions": 20764,
+ "executable_bytes": 63488,
+ "executable_bytes_without_instructions": 3172,
+ "gap_padding_bytes": 2832,
+ "gap_defined_data_bytes": 190,
+ "gap_ambiguous_bytes": 34,
+ "instruction_bytes_outside_functions": 0,
+ "unreachable_after_noreturn_regions": 0,
+ "unreachable_after_noreturn_bytes": 0,
+ "error_bookmarks": 2
+}

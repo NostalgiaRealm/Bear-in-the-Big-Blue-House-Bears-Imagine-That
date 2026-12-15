@@ -1,0 +1,290 @@
+{
+  "file": "atlas/IMAGINE/3658.bap",
+  "size": 486,
+  "sha256": "72d3054a228a0c39a2c3cedf124c5a5bf68da0104b3d47c32d7bfa7288657f8f",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcAlien",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcAlien",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcToiletPaperRollVer",
+    "AniBcBowl",
+    "AniBcPipeCleanerRight",
+    "AniBcPipeCleanerLeft",
+    "AniBcCottonBall",
+    "AniBcQtip",
+    "AniBcEyeBall",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 282,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 286,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcAlien"
+    },
+    {
+      "offset": 294,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 302,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcAlien"
+    },
+    {
+      "offset": 310,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 2,
+      "value": 2
+    },
+    {
+      "offset": 318,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 338,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          65532
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          65532
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          1,
+          108
+        ]
+      ],
+      "value": [
+        "AniBcToiletPaperRollVer",
+        1,
+        1,
+        "AniBcToiletPaperRollVer",
+        65535,
+        1,
+        "AniBcBowl",
+        0,
+        5,
+        "AniBcPipeCleanerRight",
+        65532,
+        8,
+        "AniBcPipeCleanerLeft",
+        4,
+        8,
+        "AniBcCottonBall",
+        65532,
+        7,
+        "AniBcCottonBall",
+        0,
+        7,
+        "AniBcCottonBall",
+        4,
+        7,
+        "AniBcQtip",
+        65535,
+        8,
+        "AniBcQtip",
+        1,
+        8,
+        "AniBcEyeBall",
+        100,
+        108
+      ]
+    },
+    {
+      "offset": 478,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 482,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,2596 @@
+[
+  {
+    "bap": "IMAGINE",
+    "offset": 85407,
+    "owner": "SndBaInstruct/ModeLastPage",
+    "unit": "ms",
+    "at": 830,
+    "label": "BtnBaReplay",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 75067,
+          "kind": "SPRITE",
+          "path": "BtnBaReplay",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93351,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaReplay",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 206
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041fc4",
+          "value": "BtnBaReplay",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85419,
+    "owner": "SndBaInstruct/ModeLastPage",
+    "unit": "ms",
+    "at": 5000,
+    "label": "BtnBaPlayagain",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 73327,
+          "kind": "SPRITE",
+          "path": "BtnBaPlayagain",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93287,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaPlayagain",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 204
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041fb4",
+          "value": "BtnBaPlayagain",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85431,
+    "owner": "SndBaInstruct/ModeLastPage",
+    "unit": "ms",
+    "at": 8128,
+    "label": "BtnBaPrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 82451,
+          "kind": "SPRITE",
+          "path": "BtnBaPrint",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93383,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaPrint",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 207
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041fa8",
+          "value": "BtnBaPrint",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85579,
+    "owner": "SndBaInstruct/PrintOjo",
+    "unit": "ms",
+    "at": 100,
+    "label": "BtnBaPrintPaper",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 71647,
+          "kind": "SPRITE",
+          "path": "BtnBaPrintPaper",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93191,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaPrintPaper",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 201
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042084",
+          "value": "BtnBaPrintPaper",
+          "functions": [
+            "100133d0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85591,
+    "owner": "SndBaInstruct/PrintOjo",
+    "unit": "ms",
+    "at": 3140,
+    "label": "BtnBaPrintBook",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 72483,
+          "kind": "SPRITE",
+          "path": "BtnBaPrintBook",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93223,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaPrintBook",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 202
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100420a4",
+          "value": "BtnBaPrintBook",
+          "functions": [
+            "100133d0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85603,
+    "owner": "SndBaInstruct/PrintOjo",
+    "unit": "ms",
+    "at": 8090,
+    "label": "BtnBaPrintStop",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 70963,
+          "kind": "SPRITE",
+          "path": "BtnBaPrintStop",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93255,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaPrintStop",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 203
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042094",
+          "value": "BtnBaPrintStop",
+          "functions": [
+            "100133d0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 85655,
+    "owner": "SndBaInstruct/ModeOjo",
+    "unit": "ms",
+    "at": 7050,
+    "label": "AniBaModeBook",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 93319,
+          "kind": "FX",
+          "path": "SndBaRollover/AniBaModeBook",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 205
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 94123,
+          "kind": "SPRITE",
+          "path": "AniBaModeBook",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042360",
+          "value": "AniBaModeBook",
+          "functions": [
+            "10017770",
+            "10017de0",
+            "10017f60"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 86315,
+    "owner": "SndBaInstruct/NextPage",
+    "unit": "ms",
+    "at": 128,
+    "label": "BtnBaNext",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 81759,
+          "kind": "SPRITE",
+          "path": "BtnBaNext",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93703,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaNext",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 217
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041fe8",
+          "value": "BtnBaNext",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 86431,
+    "owner": "SndBaInstruct/ScrollArrow",
+    "unit": "ms",
+    "at": 1165,
+    "label": "BtnBaArrowUp",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 80655,
+          "kind": "SPRITE",
+          "path": "BtnBaArrowUp",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042004",
+          "value": "BtnBaArrowUp",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 86443,
+    "owner": "SndBaInstruct/ScrollArrow",
+    "unit": "ms",
+    "at": 1165,
+    "label": "BtnBaArrowDown",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 79287,
+          "kind": "SPRITE",
+          "path": "BtnBaArrowDown",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041ff4",
+          "value": "BtnBaArrowDown",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 86655,
+    "owner": "SndBaInstruct/ContNext",
+    "unit": "ms",
+    "at": 4020,
+    "label": "BtnBaNext",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 81759,
+          "kind": "SPRITE",
+          "path": "BtnBaNext",
+          "scene": "ScBaAdventure",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 93703,
+          "kind": "FX",
+          "path": "SndBaRollover/BtnBaNext",
+          "scene": "ScBaAdventure",
+          "resources": {
+            "SOUND": 217
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041fe8",
+          "value": "BtnBaNext",
+          "functions": [
+            "10012f40"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 270439,
+    "owner": "VidPpClown/Anim",
+    "unit": "frame",
+    "at": 0,
+    "label": "In",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 283415,
+          "kind": "FX",
+          "path": "SndPpSfx/In",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2004
+          }
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 270451,
+    "owner": "VidPpClown/Anim",
+    "unit": "frame",
+    "at": 180,
+    "label": "Out",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 283391,
+          "kind": "FX",
+          "path": "SndPpSfx/Out",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2003
+          }
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292619,
+    "owner": "SndPpInstruct/NextPageIdle",
+    "unit": "ms",
+    "at": 0,
+    "label": "BtnPpNextPage",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 285267,
+          "kind": "SPRITE",
+          "path": "BtnPpNextPage",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293095,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpNextPage",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2063
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b44",
+          "value": "BtnPpNextPage",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292703,
+    "owner": "SndPpInstruct/LastPagePost",
+    "unit": "ms",
+    "at": 1900,
+    "label": "BtnPpExit",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 286399,
+          "kind": "SPRITE",
+          "path": "BtnPpExit",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b38",
+          "value": "BtnPpExit",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292755,
+    "owner": "SndPpInstruct/SongOver",
+    "unit": "ms",
+    "at": 4000,
+    "label": "BtnPpReplay",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 287531,
+          "kind": "SPRITE",
+          "path": "BtnPpReplay",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293071,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpReplay",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2062
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b60",
+          "value": "BtnPpReplay",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292767,
+    "owner": "SndPpInstruct/SongOver",
+    "unit": "ms",
+    "at": 8050,
+    "label": "BtnPpEditSong",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 288931,
+          "kind": "SPRITE",
+          "path": "BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293031,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2061
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b6c",
+          "value": "BtnPpEditSong",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292779,
+    "owner": "SndPpInstruct/SongOver",
+    "unit": "ms",
+    "at": 12090,
+    "label": "BtnPpArrowNext",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 288231,
+          "kind": "SPRITE",
+          "path": "BtnPpArrowNext",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293007,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpArrowNext",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2060
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b7c",
+          "value": "BtnPpArrowNext",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292831,
+    "owner": "SndPpInstruct/TitleFirst",
+    "unit": "ms",
+    "at": 2110,
+    "label": "BtnPpEditSong",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 288931,
+          "kind": "SPRITE",
+          "path": "BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293031,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2061
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b6c",
+          "value": "BtnPpEditSong",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 292883,
+    "owner": "SndPpInstruct/TitleIdle",
+    "unit": "ms",
+    "at": 70,
+    "label": "BtnPpEditSong",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 288931,
+          "kind": "SPRITE",
+          "path": "BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 293031,
+          "kind": "FX",
+          "path": "SndPpRoll/BtnPpEditSong",
+          "scene": "ScPpPipPopRap",
+          "resources": {
+            "SOUND": 2061
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043b6c",
+          "value": "BtnPpEditSong",
+          "functions": [
+            "10027f80"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 352491,
+    "owner": "SndSketchInstruct/PrintDlg",
+    "unit": "ms",
+    "at": 895,
+    "label": "BtnHoSketchPadPrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334703,
+          "kind": "FX",
+          "path": "SndHoRollover/BtnHoSketchPadPrint",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2312
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 351703,
+          "kind": "SPRITE",
+          "path": "BtnHoSketchPadPrint",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505507,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnHoSketchPadPrint",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3609
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557755,
+          "kind": "FX",
+          "path": "SndBcRollover/BtnHoSketchPadPrint",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4066
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041c98",
+          "value": "BtnHoSketchPadPrint",
+          "functions": [
+            "10011940",
+            "1001a100",
+            "10026290"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 352503,
+    "owner": "SndSketchInstruct/PrintDlg",
+    "unit": "ms",
+    "at": 7900,
+    "label": "BtnHoSketchStop",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334727,
+          "kind": "FX",
+          "path": "SndHoRollover/BtnHoSketchStop",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2313
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 350815,
+          "kind": "SPRITE",
+          "path": "BtnHoSketchStop",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505539,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnHoSketchStop",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3610
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557731,
+          "kind": "FX",
+          "path": "SndBcRollover/BtnHoSketchStop",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4065
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041cac",
+          "value": "BtnHoSketchStop",
+          "functions": [
+            "10011940",
+            "1001a100",
+            "10026290"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 352587,
+    "owner": "SndSketchInstruct/ClickPrinter",
+    "unit": "ms",
+    "at": 0,
+    "label": "AniHoSketchpadPrinter",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334775,
+          "kind": "FX",
+          "path": "SndHoRollover/AniHoSketchpadPrinter",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2315
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 353015,
+          "kind": "SPRITE",
+          "path": "AniHoSketchpadPrinter",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041cd0",
+          "value": "AniHoSketchpadPrinter",
+          "functions": [
+            "10011940",
+            "10011cd0",
+            "10012270",
+            "10012350"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 352639,
+    "owner": "SndSketchInstruct/ClickArrow",
+    "unit": "ms",
+    "at": 2050,
+    "label": "AniHoSketchpadArrow",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334799,
+          "kind": "FX",
+          "path": "SndHoRollover/AniHoSketchpadArrow",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2316
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 352763,
+          "kind": "SPRITE",
+          "path": "AniHoSketchpadArrow",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041ce8",
+          "value": "AniHoSketchpadArrow",
+          "functions": [
+            "10011940",
+            "10011cd0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365879,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 181,
+    "label": "AniImagSongBG2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366303,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG2",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 0,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 1,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365891,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 373,
+    "label": "AniInRaccoon",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 362183,
+          "kind": "SPRITE",
+          "path": "AniInRaccoon",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042aec",
+          "value": "AniInRaccoon",
+          "functions": [
+            "1001e530",
+            "1001e680",
+            "1001e7ed",
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365903,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 490,
+    "label": "AniInSunset",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 363099,
+          "kind": "SPRITE",
+          "path": "AniInSunset",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042afc",
+          "value": "AniInSunset",
+          "functions": [
+            "1001e530",
+            "1001e680",
+            "1001e7ed",
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365915,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 728,
+    "label": "AniImagSongBG3",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366383,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG3",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 2,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 0,
+          "key": "SPRITE"
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042b70",
+          "value": "AniImagSongBG3",
+          "functions": [
+            "1001e7ed"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365927,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 731,
+    "label": "AniInUndersea",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 359931,
+          "kind": "SPRITE",
+          "path": "AniInUndersea",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042adc",
+          "value": "AniInUndersea",
+          "functions": [
+            "1001e530",
+            "1001e680",
+            "1001e7ed",
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 365939,
+    "owner": "VidInSong/Anim",
+    "unit": "frame",
+    "at": 848,
+    "label": "AniImagSongBG2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366303,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG2",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 0,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 1,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366047,
+    "owner": "VidInLivingRoom/Anim",
+    "unit": "frame",
+    "at": 53,
+    "label": "AniImagSongBG3",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366383,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG3",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 2,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 0,
+          "key": "SPRITE"
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042b70",
+          "value": "AniImagSongBG3",
+          "functions": [
+            "1001e7ed"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366059,
+    "owner": "VidInLivingRoom/Anim",
+    "unit": "frame",
+    "at": 150,
+    "label": "AniImagSongBG2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366303,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG2",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 0,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 1,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366071,
+    "owner": "VidInLivingRoom/Anim",
+    "unit": "frame",
+    "at": 250,
+    "label": "AniInArtTools",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 361487,
+          "kind": "SPRITE",
+          "path": "AniInArtTools",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042b24",
+          "value": "AniInArtTools",
+          "functions": [
+            "1001e530",
+            "1001e680",
+            "1001e7ed",
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366083,
+    "owner": "VidInLivingRoom/Anim",
+    "unit": "frame",
+    "at": 1063,
+    "label": "AniHoLrMSMask",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 365655,
+          "kind": "SPRITE",
+          "path": "AniHoLrMSMask",
+          "scene": "ScHoHouse",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042b48",
+          "value": "AniHoLrMSMask",
+          "functions": [
+            "1001e680",
+            "1001e7ed",
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366095,
+    "owner": "VidInLivingRoom/Anim",
+    "unit": "frame",
+    "at": 1200,
+    "label": "AniHoLrMSMask_Remove",
+    "label_matches": {
+      "atlas": [],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042b58",
+          "value": "AniHoLrMSMask_Remove",
+          "functions": [
+            "1001e9ae"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 366203,
+    "owner": "VidInLivingRoom2/Anim",
+    "unit": "frame",
+    "at": 139,
+    "label": "AniImagSongBG2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 366303,
+          "kind": "SPRITE",
+          "path": "AniImagSongBG2",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom",
+          "id": 2124,
+          "row": 0,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInSong",
+          "id": 2125,
+          "row": 1,
+          "key": "SPRITE"
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dVidInLivingRoom2",
+          "id": 2126,
+          "row": 1,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507203,
+    "owner": "SndPtInstruct/MoveInstruct",
+    "unit": "ms",
+    "at": 4700,
+    "label": "BtnPtArrowLeft",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 424059,
+          "kind": "SPRITE",
+          "path": "BtnPtArrowLeft",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100438d8",
+          "value": "BtnPtArrowLeft",
+          "functions": [
+            "10024880"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507215,
+    "owner": "SndPtInstruct/MoveInstruct",
+    "unit": "ms",
+    "at": 4700,
+    "label": "BtnPtArrowRight",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 424759,
+          "kind": "SPRITE",
+          "path": "BtnPtArrowRight",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100438c8",
+          "value": "BtnPtArrowRight",
+          "functions": [
+            "10024880"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507227,
+    "owner": "SndPtInstruct/MoveInstruct",
+    "unit": "ms",
+    "at": 7500,
+    "label": "AniPtBtnBear",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 375611,
+          "kind": "SPRITE",
+          "path": "AniPtBtnBear",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dPuppetToStill",
+          "id": 2525,
+          "row": 16,
+          "key": "STILL"
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100436e0",
+          "value": "AniPtBtnBear",
+          "functions": [
+            "10023d84",
+            "10026480"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507279,
+    "owner": "SndPtInstruct/InstructMusic",
+    "unit": "ms",
+    "at": 3100,
+    "label": "BtnPtSfxMusic1",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 422659,
+          "kind": "SPRITE",
+          "path": "BtnPtSfxMusic1",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100437bc",
+          "value": "BtnPtSfxMusic1",
+          "functions": [
+            "10024880"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507291,
+    "owner": "SndPtInstruct/InstructMusic",
+    "unit": "ms",
+    "at": 3100,
+    "label": "BtnPtSfxMusic2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 423359,
+          "kind": "SPRITE",
+          "path": "BtnPtSfxMusic2",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100437ac",
+          "value": "BtnPtSfxMusic2",
+          "functions": [
+            "10024880"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507303,
+    "owner": "SndPtInstruct/InstructMusic",
+    "unit": "ms",
+    "at": 3100,
+    "label": "BtnPtSfxMusic3",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 421959,
+          "kind": "SPRITE",
+          "path": "BtnPtSfxMusic3",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "1004379c",
+          "value": "BtnPtSfxMusic3",
+          "functions": [
+            "10024880"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507515,
+    "owner": "SndPtInstruct/FairyIntro",
+    "unit": "ms",
+    "at": 0,
+    "label": "ClickTable",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507599,
+    "owner": "SndPtInstruct/PlayBack",
+    "unit": "ms",
+    "at": 1250,
+    "label": "BtnPtReplay",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 433151,
+          "kind": "SPRITE",
+          "path": "BtnPtReplay",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505699,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnPtReplay",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3615
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100439f8",
+          "value": "BtnPtReplay",
+          "functions": [
+            "10026d60"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507611,
+    "owner": "SndPtInstruct/PlayBack",
+    "unit": "ms",
+    "at": 6180,
+    "label": "BtnPtPlay",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 431751,
+          "kind": "SPRITE",
+          "path": "BtnPtPlay",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505763,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnPtPlay",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3617
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100439e0",
+          "value": "BtnPtPlay",
+          "functions": [
+            "10026d60"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507623,
+    "owner": "SndPtInstruct/PlayBack",
+    "unit": "ms",
+    "at": 11000,
+    "label": "BtnPtPrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 432451,
+          "kind": "SPRITE",
+          "path": "BtnPtPrint",
+          "scene": "ScPtPupTheatre",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505731,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnPtPrint",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3616
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "100439ec",
+          "value": "BtnPtPrint",
+          "functions": [
+            "10026d60"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507707,
+    "owner": "SndPtInstruct/DressIntro2",
+    "unit": "ms",
+    "at": 3260,
+    "label": "DressSet",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507759,
+    "owner": "SndPtInstruct/DressIntro1",
+    "unit": "ms",
+    "at": 2130,
+    "label": "DressSet",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507843,
+    "owner": "SndPtInstruct/ChoiceIdle3",
+    "unit": "ms",
+    "at": 2130,
+    "label": "ChoiceBtn",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507895,
+    "owner": "SndPtInstruct/ChoiceIdle2",
+    "unit": "ms",
+    "at": 4290,
+    "label": "ChoiceBtn",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 507947,
+    "owner": "SndPtInstruct/ChoiceIdle1",
+    "unit": "ms",
+    "at": 5000,
+    "label": "ChoiceBtn",
+    "label_matches": {
+      "atlas": [],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 550591,
+    "owner": "SpBcChairDemo/Anim",
+    "unit": "ms",
+    "at": 12809,
+    "label": "AniBcSilBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 549627,
+          "kind": "SPRITE",
+          "path": "AniBcSilBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042564",
+          "value": "AniBcSilBluePrint",
+          "functions": [
+            "10019160"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558051,
+    "owner": "SndBcInstruct/PrintBox",
+    "unit": "ms",
+    "at": 292,
+    "label": "BtnHoSketchPadPrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334703,
+          "kind": "FX",
+          "path": "SndHoRollover/BtnHoSketchPadPrint",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2312
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 351703,
+          "kind": "SPRITE",
+          "path": "BtnHoSketchPadPrint",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505507,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnHoSketchPadPrint",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3609
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557755,
+          "kind": "FX",
+          "path": "SndBcRollover/BtnHoSketchPadPrint",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4066
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041c98",
+          "value": "BtnHoSketchPadPrint",
+          "functions": [
+            "10011940",
+            "1001a100",
+            "10026290"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558063,
+    "owner": "SndBcInstruct/PrintBox",
+    "unit": "ms",
+    "at": 3118,
+    "label": "BtnHoSketchStop",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 334727,
+          "kind": "FX",
+          "path": "SndHoRollover/BtnHoSketchStop",
+          "scene": "ScHoHouse",
+          "resources": {
+            "SOUND": 2313
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 350815,
+          "kind": "SPRITE",
+          "path": "BtnHoSketchStop",
+          "scene": "ScHoHouse",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 505539,
+          "kind": "FX",
+          "path": "SndPtRollover/BtnHoSketchStop",
+          "scene": "ScPtPupTheatre",
+          "resources": {
+            "SOUND": 3610
+          }
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557731,
+          "kind": "FX",
+          "path": "SndBcRollover/BtnHoSketchStop",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4065
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10041cac",
+          "value": "BtnHoSketchStop",
+          "functions": [
+            "10011940",
+            "1001a100",
+            "10026290"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558243,
+    "owner": "SndBcInstruct/DoneButtonPart1",
+    "unit": "ms",
+    "at": 1030,
+    "label": "AniBcGizmo",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 555755,
+          "kind": "SPRITE",
+          "path": "AniBcGizmo",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042628",
+          "value": "AniBcGizmo",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558327,
+    "owner": "SndBcInstruct/MakeThis",
+    "unit": "ms",
+    "at": 280,
+    "label": "AniBcSilBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 549627,
+          "kind": "SPRITE",
+          "path": "AniBcSilBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042564",
+          "value": "AniBcSilBluePrint",
+          "functions": [
+            "10019160"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558379,
+    "owner": "SndBcInstruct/Instruct",
+    "unit": "ms",
+    "at": 3270,
+    "label": "AniBcSilBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 549627,
+          "kind": "SPRITE",
+          "path": "AniBcSilBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042564",
+          "value": "AniBcSilBluePrint",
+          "functions": [
+            "10019160"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558495,
+    "owner": "SndBcInstruct/BluePrint",
+    "unit": "ms",
+    "at": 60,
+    "label": "AniBcBluePrints",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 556619,
+          "kind": "SPRITE",
+          "path": "AniBcBluePrints",
+          "scene": "ScBcCraft",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557803,
+          "kind": "FX",
+          "path": "SndBcRollover/AniBcBluePrints",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4068
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042658",
+          "value": "AniBcBluePrints",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558507,
+    "owner": "SndBcInstruct/BluePrint",
+    "unit": "ms",
+    "at": 5140,
+    "label": "AniBcToy",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 553743,
+          "kind": "SPRITE",
+          "path": "AniBcToy",
+          "scene": "ScBcCraft",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557779,
+          "kind": "FX",
+          "path": "SndBcRollover/AniBcToy",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4067
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042668",
+          "value": "AniBcToy",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558591,
+    "owner": "SndBcInstruct/Wrong1",
+    "unit": "ms",
+    "at": 4160,
+    "label": "AniBcSilBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 549627,
+          "kind": "SPRITE",
+          "path": "AniBcSilBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042564",
+          "value": "AniBcSilBluePrint",
+          "functions": [
+            "10019160"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558675,
+    "owner": "SndBcInstruct/DoneBtn",
+    "unit": "ms",
+    "at": 0,
+    "label": "AniBcGizmo",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 555755,
+          "kind": "SPRITE",
+          "path": "AniBcGizmo",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042628",
+          "value": "AniBcGizmo",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558759,
+    "owner": "SndBcInstruct/PuzzleComplete",
+    "unit": "ms",
+    "at": 0,
+    "label": "AniBcGizmo",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 555755,
+          "kind": "SPRITE",
+          "path": "AniBcGizmo",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042628",
+          "value": "AniBcGizmo",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558771,
+    "owner": "SndBcInstruct/PuzzleComplete",
+    "unit": "ms",
+    "at": 4030,
+    "label": "AniBcBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 555155,
+          "kind": "SPRITE",
+          "path": "AniBcBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557827,
+          "kind": "FX",
+          "path": "SndBcRollover/AniBcBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4069
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042618",
+          "value": "AniBcBluePrint",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558783,
+    "owner": "SndBcInstruct/PuzzleComplete",
+    "unit": "ms",
+    "at": 7180,
+    "label": "AniBcSilBluePrint",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 549627,
+          "kind": "SPRITE",
+          "path": "AniBcSilBluePrint",
+          "scene": "ScBcCraft",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042564",
+          "value": "AniBcSilBluePrint",
+          "functions": [
+            "10019160"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 558795,
+    "owner": "SndBcInstruct/PuzzleComplete",
+    "unit": "ms",
+    "at": 7180,
+    "label": "AniBcPrinterIcon",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 557135,
+          "kind": "SPRITE",
+          "path": "AniBcPrinterIcon",
+          "scene": "ScBcCraft",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "offset": 557851,
+          "kind": "FX",
+          "path": "SndBcRollover/AniBcPrinterIcon",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4070
+          }
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10042578",
+          "value": "AniBcPrinterIcon",
+          "functions": [
+            "10019400"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571835,
+    "owner": "SndSbCatInstruct/BowlChoiceIdle",
+    "unit": "ms",
+    "at": 80,
+    "label": "BtnSbDishSel1",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 566867,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel1",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043df4",
+          "value": "BtnSbDishSel1",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571847,
+    "owner": "SndSbCatInstruct/BowlChoiceIdle",
+    "unit": "ms",
+    "at": 80,
+    "label": "BtnSbDishSel2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 566259,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel2",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043de4",
+          "value": "BtnSbDishSel2",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571859,
+    "owner": "SndSbCatInstruct/BowlChoiceIdle",
+    "unit": "ms",
+    "at": 80,
+    "label": "BtnSbDishSel3",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 561575,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel3",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043dd4",
+          "value": "BtnSbDishSel3",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571975,
+    "owner": "SndSbCatInstruct/BowlChoice",
+    "unit": "ms",
+    "at": 3070,
+    "label": "BtnSbDishSel1",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 566867,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel1",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043df4",
+          "value": "BtnSbDishSel1",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571987,
+    "owner": "SndSbCatInstruct/BowlChoice",
+    "unit": "ms",
+    "at": 5150,
+    "label": "BtnSbDishSel2",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 566259,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel2",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043de4",
+          "value": "BtnSbDishSel2",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 571999,
+    "owner": "SndSbCatInstruct/BowlChoice",
+    "unit": "ms",
+    "at": 7250,
+    "label": "BtnSbDishSel3",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 561575,
+          "kind": "SPRITE",
+          "path": "BtnSbDishSel3",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10043dd4",
+          "value": "BtnSbDishSel3",
+          "functions": [
+            "1002b0a0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 574135,
+    "owner": "SndSbInstruct/ClickBell",
+    "unit": "ms",
+    "at": 0,
+    "label": "AniSbBell",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 574523,
+          "kind": "SPRITE",
+          "path": "AniSbBell",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        }
+      ],
+      "native": [
+        {
+          "module": "IMAGINE.DLL",
+          "address": "10044098",
+          "value": "AniSbBell",
+          "functions": [
+            "1002c780"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 574347,
+    "owner": "SndSbInstruct/ModeSelectOld",
+    "unit": "ms",
+    "at": 2290,
+    "label": "AniSbSundaeIcon",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 584127,
+          "kind": "SPRITE",
+          "path": "AniSbSundaeIcon",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dSbCharDict",
+          "id": 4141,
+          "row": 0,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 574495,
+    "owner": "SndSbInstruct/ModeSelect",
+    "unit": "ms",
+    "at": 12150,
+    "label": "AniSbSundaeIcon",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 584127,
+          "kind": "SPRITE",
+          "path": "AniSbSundaeIcon",
+          "scene": "ScSbSundaeBar",
+          "resources": {}
+        },
+        {
+          "bap": "IMAGINE",
+          "dictionary": "dSbCharDict",
+          "id": 4141,
+          "row": 0,
+          "key": "SPRITE"
+        }
+      ],
+      "native": []
+    }
+  },
+  {
+    "bap": "IMAGINE",
+    "offset": 596403,
+    "owner": "VidSbSpoonTutter/Anim",
+    "unit": "frame",
+    "at": 144,
+    "label": "Drop",
+    "label_matches": {
+      "atlas": [
+        {
+          "bap": "IMAGINE",
+          "offset": 550259,
+          "kind": "FX",
+          "path": "SndBcSfx/Drop",
+          "scene": "ScBcCraft",
+          "resources": {
+            "SOUND": 4040
+          }
+        }
+      ],
+      "native": []
+    }
+  }
+]

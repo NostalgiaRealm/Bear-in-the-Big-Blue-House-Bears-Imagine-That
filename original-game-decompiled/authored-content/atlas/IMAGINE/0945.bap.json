@@ -1,0 +1,171 @@
+{
+  "file": "atlas/IMAGINE/0945.bap",
+  "size": 381,
+  "sha256": "0b293d8b19faa883d3279f76925b85f2de8c96ed479d94f9e23358b1f4c3edad",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dStanzaS8P3",
+    "MAXSIZE",
+    "BLANKX",
+    "BLANKY",
+    "TEMPLATE",
+    "SPRITE",
+    "SND",
+    "SMACK",
+    "FORMS",
+    "AniPpIconBear",
+    "SndPpIconBear",
+    "VidPpBear",
+    "AniPpIconChair",
+    "SndPpIconChair",
+    "VidPpChair",
+    "AniPpIconPear",
+    "SndPpIconPear",
+    "VidPpPear",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 273,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 277,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dStanzaS8P3"
+    },
+    {
+      "offset": 285,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 293,
+      "op": "SET",
+      "name": "BLANKX",
+      "name_id": 6,
+      "type": 1,
+      "raw": 450,
+      "value": 450
+    },
+    {
+      "offset": 301,
+      "op": "SET",
+      "name": "BLANKY",
+      "name_id": 7,
+      "type": 1,
+      "raw": 255,
+      "value": 255
+    },
+    {
+      "offset": 309,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "SND",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 329,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ]
+      ],
+      "value": [
+        "AniPpIconBear",
+        "SndPpIconBear",
+        "VidPpBear",
+        "AniPpIconChair",
+        "SndPpIconChair",
+        "VidPpChair",
+        "AniPpIconPear",
+        "SndPpIconPear",
+        "VidPpPear"
+      ]
+    },
+    {
+      "offset": 373,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 377,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

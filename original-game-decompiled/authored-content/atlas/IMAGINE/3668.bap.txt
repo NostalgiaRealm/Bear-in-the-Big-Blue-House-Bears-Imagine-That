@@ -1,0 +1,16 @@
+00010a  BEGIN DATADICT
+00010e    NAME = DctBcPig
+000116    MAXSIZE = 7
+00011e    SHADOW = AniBcPig
+000126    STARTERS = 2
+00012e    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000142    FORMS
+            row[0] {"SPRITE": "AniBcSpoolVer", "XLOC": 65534, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolVer", "XLOC": 2, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcFootBallSide", "XLOC": 0, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcPipeCleanerPig", "XLOC": 65532, "YLOC": 5}
+            row[4] {"SPRITE": "AniBcPaperCupSideR", "XLOC": 3, "YLOC": 5}
+            row[5] {"SPRITE": "AniBcEyeBall", "XLOC": 2, "YLOC": 7}
+            row[6] {"SPRITE": "AniBcTriangleBlockUpR", "XLOC": 1, "YLOC": 7}
+00019e  END DATADICT
+0001a2  EOF

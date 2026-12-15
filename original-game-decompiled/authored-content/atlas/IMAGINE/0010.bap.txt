@@ -1,0 +1,17 @@
+000166  BEGIN DATADICT
+00016a    NAME = dPropMedBear
+000172    MAXSIZE = 10
+00017a    FINAL = AniBaCastleFinalBear
+000182    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000196    FORMS
+            row[0] {"Anim1": "AniBaPropTreasureChest", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropKnight", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropBirdcage", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropShield1", "Anim2": "AniBaPropShield2", "Anim3": "AniBaPropSceptor"}
+            row[4] {"Anim1": "AniBaPropBirdcage", "Anim2": "AniBaPropGoblets", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropflowerVase", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropFruitBowl", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropflowerVase", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropKnight", "Anim2": "AniBaPropPie2", "Anim3": "null"}
+00020a  END DATADICT
+00020e  EOF

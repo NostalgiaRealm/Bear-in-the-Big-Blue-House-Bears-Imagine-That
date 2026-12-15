@@ -1,0 +1,166 @@
+{
+  "file": "atlas/IMAGINE/3673.bap",
+  "size": 329,
+  "sha256": "1d7beb90cbff55bdd78c08f7a98c22c9decbd3e057ccff76433a9a24ea98280a",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcTrumpet",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcTrumpet",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcPaperCupSideR",
+    "AniBcPaperTowelRollHor",
+    "AniBcFunnelSideL",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 221,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 225,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcTrumpet"
+    },
+    {
+      "offset": 233,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 241,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcTrumpet"
+    },
+    {
+      "offset": 249,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 257,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 277,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65530
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "value": [
+        "AniBcPaperCupSideR",
+        65530,
+        3,
+        "AniBcPaperTowelRollHor",
+        0,
+        3,
+        "AniBcFunnelSideL",
+        7,
+        1
+      ]
+    },
+    {
+      "offset": 321,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 325,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

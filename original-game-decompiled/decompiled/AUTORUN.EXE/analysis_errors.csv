@@ -1,0 +1,9 @@
+address,category,comment
+0040ba3c,Bad Instruction,Failed to disassemble at 0040ba3c due to conflicting data at 0040ba3c (flow from 0040ba39)
+0040baa8,Bad Instruction,Failed to disassemble at 0040baa8 due to conflicting data at 0040baa8 (flow from 0040baa6)
+0040bbd4,Bad Instruction,Failed to disassemble at 0040bbd4 due to conflicting data at 0040bbd4 (flow from 0040bbd1)
+0040bc40,Bad Instruction,Failed to disassemble at 0040bc40 due to conflicting data at 0040bc40 (flow from 0040bc3e)
+0040d18c,Bad Instruction,Failed to disassemble at 0040d18c due to conflicting data at 0040d18c (flow from 0040d189)
+0040d1f8,Bad Instruction,Failed to disassemble at 0040d1f8 due to conflicting data at 0040d1f8 (flow from 0040d1f6)
+0040d324,Bad Instruction,Failed to disassemble at 0040d324 due to conflicting data at 0040d324 (flow from 0040d321)
+0040d390,Bad Instruction,Failed to disassemble at 0040d390 due to conflicting data at 0040d390 (flow from 0040d38e)

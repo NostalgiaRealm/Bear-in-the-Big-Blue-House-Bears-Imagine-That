@@ -1,0 +1,32 @@
+0001cb  BEGIN DATADICT
+0001cf    NAME = dHoClickLoop
+0001d7    MAXSIZE = 10
+0001df    TEMPLATE = ["SPRITE", "LOOP"]
+0001ef    FORMS
+            row[0] {"SPRITE": "AniHoBalloon", "LOOP": 5}
+            row[1] {"SPRITE": "AniHoBook", "LOOP": 1}
+            row[2] {"SPRITE": "AniHoCabinet", "LOOP": 3}
+            row[3] {"SPRITE": "AniHoCar", "LOOP": 2}
+            row[4] {"SPRITE": "AniHoCheese", "LOOP": 4}
+            row[5] {"SPRITE": "AniHoClay", "LOOP": 3}
+            row[6] {"SPRITE": "AniHoClock", "LOOP": 2}
+            row[7] {"SPRITE": "AniHoCloud", "LOOP": 3}
+            row[8] {"SPRITE": "AniHoFish", "LOOP": 3}
+            row[9] {"SPRITE": "AniHoGlobe", "LOOP": 5}
+            row[10] {"SPRITE": "AniHoHoney", "LOOP": 2}
+            row[11] {"SPRITE": "AniHoHorsePainting", "LOOP": 3}
+            row[12] {"SPRITE": "AniHoLake", "LOOP": 2}
+            row[13] {"SPRITE": "AniHoPaint", "LOOP": 4}
+            row[14] {"SPRITE": "AniHoPie", "LOOP": 5}
+            row[15] {"SPRITE": "AniHoPillow", "LOOP": 1}
+            row[16] {"SPRITE": "AniHoShampoo", "LOOP": 2}
+            row[17] {"SPRITE": "AniHoSnow", "LOOP": 2}
+            row[18] {"SPRITE": "AniHoSnowflake", "LOOP": 4}
+            row[19] {"SPRITE": "AniHoStars", "LOOP": 1}
+            row[20] {"SPRITE": "AniHoTable", "LOOP": 2}
+            row[21] {"SPRITE": "AniHoTpaper", "LOOP": 3}
+            row[22] {"SPRITE": "AniHoUHWindow", "LOOP": 2}
+            row[23] {"SPRITE": "AniHoUmbrella", "LOOP": 3}
+            row[24] {"SPRITE": "AniHoWhistle", "LOOP": 1}
+0002bf  END DATADICT
+0002c3  EOF

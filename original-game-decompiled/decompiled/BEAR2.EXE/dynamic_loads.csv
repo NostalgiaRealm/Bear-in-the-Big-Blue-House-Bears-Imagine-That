@@ -1,0 +1,11 @@
+owner,site,instruction,basis,targets
+00402e60,00402e6a,CALL dword ptr [0x0040b03c],IAT,KERNEL32.DLL!LoadLibraryA
+00402e60,00402e8c,CALL dword ptr [0x0040b040],IAT,KERNEL32.DLL!GetProcAddress
+00402e60,00402ead,CALL dword ptr [0x0040b044],IAT,KERNEL32.DLL!FreeLibrary
+0040499e,00404a60,CALL dword ptr [0x0040b058],IAT,KERNEL32.DLL!GetModuleHandleA
+00405614,00405619,CALL dword ptr [0x0040b058],IAT,KERNEL32.DLL!GetModuleHandleA
+00405614,00405629,CALL dword ptr [0x0040b040],IAT,KERNEL32.DLL!GetProcAddress
+00409b07,00409b19,CALL dword ptr [0x0040b03c],IAT,KERNEL32.DLL!LoadLibraryA
+00409b07,00409b31,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+00409b07,00409b42,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+00409b07,00409b4f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress

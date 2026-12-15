@@ -1,0 +1,116 @@
+address,length,type,value,referenced_from_functions
+10004090,16,string,runtime error ,
+100040a4,16,string,"TLOSS error
+",
+100040b4,16,string,"SING error
+",
+100040c4,16,string,"DOMAIN error
+",
+100040d4,40,string,"R6028
+- unable to initialize heap
+",
+100040fc,56,string,"R6027
+- not enough space for lowio initialization
+",
+10004134,56,string,"R6026
+- not enough space for stdio initialization
+",
+1000416c,40,string,"R6025
+- pure virtual function call
+",
+10004194,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+100041cc,44,string,"R6019
+- unable to open console device
+",
+100041f8,36,string,"R6018
+- unexpected heap error
+",
+1000421c,48,string,"R6017
+- unexpected multithread lock error
+",
+1000424c,44,string,"R6016
+- not enough space for thread data
+",
+10004278,36,string,"
+abnormal program termination
+",
+1000429c,44,string,"R6009
+- not enough space for environment
+",10001998;10005054
+100042c8,44,string,"R6008
+- not enough space for arguments
+",
+100042f4,40,string,"R6002
+- floating point not loaded
+",
+1000431c,37,string,Microsoft Visual C++ Runtime Library,10001998
+10004348,26,string,"Runtime Error!
+
+Program: ",10001998
+10004368,23,string,<program name unknown>,10001998
+10004380,19,string,GetLastActivePopup,10002c65
+10004394,16,string,GetActiveWindow,10002c65
+100043a4,12,string,MessageBoxA,10002c65
+100043b0,11,string,user32.dll,10002c65
+100044a2,16,TerminatedCString,GetCommandLineA,
+100044b4,11,TerminatedCString,GetVersion,
+100044c2,12,TerminatedCString,ExitProcess,
+100044d0,17,TerminatedCString,TerminateProcess,
+100044e4,18,TerminatedCString,GetCurrentProcess,
+100044f8,12,TerminatedCString,HeapDestroy,
+10004506,11,TerminatedCString,HeapCreate,
+10004514,12,TerminatedCString,VirtualFree,
+10004522,9,TerminatedCString,HeapFree,
+1000452e,15,TerminatedCString,SetHandleCount,
+10004540,13,TerminatedCString,GetStdHandle,
+10004550,12,TerminatedCString,GetFileType,
+1000455e,16,TerminatedCString,GetStartupInfoA,
+10004570,19,TerminatedCString,GetModuleFileNameA,
+10004586,24,TerminatedCString,FreeEnvironmentStringsA,
+100045a0,24,TerminatedCString,FreeEnvironmentStringsW,
+100045ba,20,TerminatedCString,WideCharToMultiByte,
+100045d0,22,TerminatedCString,GetEnvironmentStrings,
+100045e8,23,TerminatedCString,GetEnvironmentStringsW,
+10004602,10,TerminatedCString,WriteFile,
+1000460e,10,TerminatedCString,HeapAlloc,
+1000461a,13,TerminatedCString,VirtualAlloc,
+1000462a,12,TerminatedCString,HeapReAlloc,
+10004638,10,TerminatedCString,GetCPInfo,
+10004644,7,TerminatedCString,GetACP,
+1000464e,9,TerminatedCString,GetOEMCP,
+1000465a,15,TerminatedCString,GetProcAddress,
+1000466c,13,TerminatedCString,LoadLibraryA,
+1000467c,20,TerminatedCString,MultiByteToWideChar,
+10004692,13,TerminatedCString,LCMapStringA,
+100046a2,13,TerminatedCString,LCMapStringW,
+100046b2,15,TerminatedCString,GetStringTypeA,
+100046c4,15,TerminatedCString,GetStringTypeW,
+100046d6,10,TerminatedCString,RtlUnwind,
+100046e0,13,TerminatedCString,KERNEL32.dll,
+10004718,12,TerminatedCString,ATRES32.dll,100046fc;1000470c;10004710;10004714
+10061912,30,TerminatedUnicode,StringFileInfo,
+10061936,18,TerminatedUnicode,040904b0,
+1006194e,18,TerminatedUnicode,Comments,
+10061960,46,TerminatedUnicode,Atlas Common Resources,
+10061996,24,TerminatedUnicode,CompanyName,
+100619b0,56,TerminatedUnicode,"Davidson & Associates, Inc.",
+100619ee,32,TerminatedUnicode,FileDescription,
+10061a10,46,TerminatedUnicode,Atlas Common Resources,
+10061a46,26,TerminatedUnicode,InternalName,
+10061a60,18,TerminatedUnicode,AtlasRes,
+10061a7a,30,TerminatedUnicode,LegalCopyright,
+10061a98,44,TerminatedUnicode,Copyright © 1994-1998,
+10061aca,24,TerminatedUnicode,ProductName,
+10061ae4,68,TerminatedUnicode,"Davidson & Associates, Inc. Atlas",
+10061b2e,34,TerminatedUnicode,OriginalFilename,
+10061b50,24,TerminatedUnicode,atres32.dll,
+10061b6e,24,TerminatedUnicode,FileVersion,
+10061b88,10,TerminatedUnicode,5.21,
+10061b9a,30,TerminatedUnicode,ProductVersion,
+10061bb8,8,TerminatedUnicode,5.0,
+10061bc6,24,TerminatedUnicode,VarFileInfo,
+10061be6,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

@@ -1,0 +1,16 @@
+name,start,end,size,read,write,execute,initialized
+Code1,1000:0000,1000:6982,27011,true,false,true,true
+Data2,1008:0000,1008:001e,31,true,true,false,false
+Data3,1010:0000,1010:0ee1,3810,true,true,false,true
+Rsrc0,1018:0000,1018:009f,160,true,false,false,true
+Rsrc1,1020:0000,1020:004f,80,true,false,false,true
+Rsrc2,1028:0000,1028:00cf,208,true,false,false,true
+Rsrc3,1030:0000,1030:00df,224,true,false,false,true
+Rsrc4,1038:0000,1038:00cf,208,true,false,false,true
+Rsrc5,1040:0000,1040:010f,272,true,false,false,true
+Rsrc6,1048:0000,1048:006f,112,true,false,false,true
+Rsrc7,1050:0000,1050:004f,80,true,false,false,true
+Rsrc8,1058:0000,1058:009f,160,true,false,false,true
+Rsrc9,1060:0000,1060:002f,48,true,false,false,true
+Rsrc10,1068:0000,1068:009f,160,true,false,false,true
+EXTERNAL,1070:0000,1070:00db,220,true,false,false,false

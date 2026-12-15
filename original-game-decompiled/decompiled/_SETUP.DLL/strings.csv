@@ -1,0 +1,63 @@
+address,length,type,value,referenced_from_functions
+1008:0088,26,string,"R6000
+- stack overflow
+",1000:02e4
+1008:00a4,31,string,"R6003
+- integer divide by 0
+",
+1008:00c5,44,string,"R6009
+- not enough space for environment
+",
+1008:00f3,33,string,"R6018
+- unexpected heap error
+",
+1008:011b,16,string,run-time error ,
+1008:012d,45,string,"R6002
+- floating-point support not loaded
+",
+1020:000f,6,string,Setup,
+1020:0052,83,string, Wizard which will guide you through the rest of the setup process.  Please wait. ,
+1020:00db,7,string,Cancel,
+1028:0007,26,string,Setup Initialization Error,
+1028:0022,4,string,2000,
+1030:0005,141,string,"Setup has failed to detect that SHARE is loaded.  If you continue, you may experience file sharing related problem.  Do you want to continue?",
+1030:0093,105,string,"Setup is unable to locate the script file <%s> which is needed to complete the installation. 
+
+Error 107.",
+1030:00fd,120,string,"Setup is unable to run a program needed to proceed with the installation. Restart your system and try again.
+
+Error 105.",
+1030:0176,162,string,"Setup is unable to find a hard disk location to store temporary files.
+
+Make at least %dKB free disk space available and then try running Setup again.
+
+Error 101.",
+1030:0219,147,string,"Setup is unable to decompress and copy all of the program files needed to proceed with the installation.  Contact your software vendor.
+
+Error 112.",
+1030:02ad,155,string,"Setup requires a different version of Windows.  Check to make sure that you are running Setup on the Windows platform for which it is intended.
+
+Error 102.",
+1030:0349,110,string,"Setup was started with a command line argument that contained an incomplete parameter quote '%s'. 
+
+Error 110.",
+1030:03b9,142,string,"Insufficient memory available to run Setup. Close all other applications to make more memory available and try to run Setup again.
+
+Error 111.",
+1030:0448,105,string,"Setup is unable to locate the layout file '%s' which is needed to complete the installation. 
+
+Error 112.",
+1038:000b,5,string,%d %%,
+1040:0004,16,string,VS_VERSION_INFO,
+1040:004c,16,string,StringFileInfo,
+1040:0070,12,string,CompanyName,
+1040:007c,36,string,InstallShield Software Corporation,
+1040:00a4,16,string,FileDescription,
+1040:00b4,24,string,Setup Launcher Resource,
+1040:00d0,12,string,FileVersion,
+1040:00ec,16,string,LegalCopyright,
+1040:0106,70,string, 1990-1997 InstallShield Software Corporation Phone : (847) 240-9111 ,
+1040:0150,12,string,ProductName,
+1040:0170,16,string,ProductVersion,
+1040:0190,12,string,VarFileInfo,
+1040:01a0,12,string,Translation,

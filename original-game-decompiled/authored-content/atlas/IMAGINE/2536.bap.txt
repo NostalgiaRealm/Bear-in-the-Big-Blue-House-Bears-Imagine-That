@@ -1,0 +1,10 @@
+0000ca  BEGIN DATADICT
+0000ce    NAME = dPtInDoor
+0000d6    MAXSIZE = 10
+0000de    TEMPLATE = ["BTN", "SPRITE", "XLOC", "YLOC"]
+0000f6    FORMS
+            row[0] {"BTN": "BtnPtChair", "SPRITE": "AniPtChair", "XLOC": 102, "YLOC": 304}
+            row[1] {"BTN": "BtnPtClock", "SPRITE": "AniPtClock", "XLOC": 527, "YLOC": 253}
+            row[2] {"BTN": "BtnPtTable", "SPRITE": "AniPtTable", "XLOC": 263, "YLOC": 287}
+00012e  END DATADICT
+000132  EOF

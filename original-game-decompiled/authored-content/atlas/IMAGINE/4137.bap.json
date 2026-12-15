@@ -1,0 +1,127 @@
+{
+  "file": "atlas/IMAGINE/4137.bap",
+  "size": 276,
+  "sha256": "b9545c9e12510d0d2e976c6991ec1585989c5d22ae1bca27b125ae769c949419",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dSbDishes",
+    "MAXSIZE",
+    "TEMPLATE",
+    "FRONT",
+    "BACK",
+    "FORMS",
+    "AniSbDish2",
+    "AniSbDish2Back",
+    "AniSbDish3",
+    "AniSbDish3Back",
+    "AniSbDish4",
+    "AniSbDish4Back",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 200,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 204,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dSbDishes"
+    },
+    {
+      "offset": 212,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 220,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "FRONT",
+        "BACK"
+      ]
+    },
+    {
+      "offset": 236,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "value": [
+        "AniSbDish2",
+        "AniSbDish2Back",
+        "AniSbDish3",
+        "AniSbDish3Back",
+        "AniSbDish4",
+        "AniSbDish4Back"
+      ]
+    },
+    {
+      "offset": 268,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 272,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

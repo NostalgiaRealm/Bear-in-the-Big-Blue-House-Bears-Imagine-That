@@ -16,7 +16,7 @@ python3 tools/serve.py --port 47638
 
 Open [the local player](http://127.0.0.1:47638/). Each port and hostname has its own browser storage. Stop the server with Ctrl+C. Repeat `bash tools/build.sh` after compiler or codec changes. To select a separate interpreter for Capstone, set `ANALYSIS_PYTHON` to the path of its Python executable.
 
-[Preparation](../tools/prepare-source.py) verifies the CD and assembles the setup program’s default Windows installation. The files are staged under `original-game-decompiled/` and checked against [582 file digests](../tools/source-inputs/inventory.json). The script refuses to overwrite an existing analysis or prepared copy. Use `python3 tools/prepare-source.py --verify` to recheck a prepared copy.
+[Preparation](../tools/prepare-source.py) verifies the CD and assembles the setup program’s default Windows installation. The files are staged under `original-game-decompiled/` and checked against [582 file digests](../tools/source-inputs/inventory.json). The [published listings](../original-game-decompiled/README.markdown) stay in place during setup. The script refuses to overwrite local research or a prepared copy. Use `python3 tools/prepare-source.py --verify` to recheck a prepared copy.
 
 [Atlas](../tools/recovery/atlas.py) parses the CD resources and authored scripts to recover the audio index. [The compiler](../tools/recomp/README.md) reads the nine original machine-code images. Its [function tables](../tools/source-inputs/) contain only addresses, names and body ranges. [The exporter](../tools/source-inputs/export.py) is for maintainers with the complete research workspace. The ordinary source build requires neither Ghidra nor a Windows machine.
 

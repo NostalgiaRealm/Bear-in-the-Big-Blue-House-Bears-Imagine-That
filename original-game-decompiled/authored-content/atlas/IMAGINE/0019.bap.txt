@@ -1,0 +1,17 @@
+000176  BEGIN DATADICT
+00017a    NAME = dPropCarnivalBear
+000182    MAXSIZE = 10
+00018a    FINAL = AniBaCarnFinalBear
+000192    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+0001a6    FORMS
+            row[0] {"Anim1": "AniBaPropTopHat", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropSunGlasses", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropTrampoline", "Anim2": "AniBaPropCircusBall", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropBumperCarL", "Anim2": "AniBaPropTrampoline", "Anim3": "AniBaPropBumperCarR"}
+            row[4] {"Anim1": "AniBaPropBalloons", "Anim2": "AniBaPropCone", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropCottonCandy", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropCone", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropCottonCandy", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropFlowerSquirt", "Anim2": "null", "Anim3": "null"}
+00021a  END DATADICT
+00021e  EOF

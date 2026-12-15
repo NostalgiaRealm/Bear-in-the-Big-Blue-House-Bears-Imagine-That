@@ -1,0 +1,179 @@
+{
+  "file": "atlas/LAGRZ2/0002.bap",
+  "size": 356,
+  "sha256": "a7bcd3ee150d1abc99fa8acbe23dca17fb7cab7a138a8cf5f9d4e9454abcd7c3",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "ScenesPans",
+    "MAXSIZE",
+    "StartingScene",
+    "La",
+    "INDEX",
+    "TEMPLATE",
+    "Scene",
+    "AttachKeyboard",
+    "AttachMouse",
+    "AttachTimer",
+    "AttachTimerSeconds",
+    "AttachMenu",
+    "AttachMidi",
+    "FORMS",
+    "True",
+    "False",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 240,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 244,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "ScenesPans"
+    },
+    {
+      "offset": 252,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 9,
+      "value": 9
+    },
+    {
+      "offset": 260,
+      "op": "SET",
+      "name": "StartingScene",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "La"
+    },
+    {
+      "offset": 268,
+      "op": "SET",
+      "name": "INDEX",
+      "name_id": 8,
+      "type": 1,
+      "raw": 0,
+      "value": 0
+    },
+    {
+      "offset": 276,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ]
+      ],
+      "value": [
+        "Scene",
+        "AttachKeyboard",
+        "AttachMouse",
+        "AttachTimer",
+        "AttachTimerSeconds",
+        "AttachMenu",
+        "AttachMidi"
+      ]
+    },
+    {
+      "offset": 312,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 17,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "La",
+        "True",
+        "False",
+        "False",
+        "True",
+        "False",
+        "False"
+      ]
+    },
+    {
+      "offset": 348,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 352,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "file": "atlas/IMAGINE/2540.bap",
+  "size": 527,
+  "sha256": "92d4398e57a478ff3e9e0ecb79cb8f5476d7c591eb9760c2032816bda295e92b",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPtPlayIndex",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "DCT",
+    "SND",
+    "VID",
+    "FORMS",
+    "AniPtThreePigsBanner",
+    "dStory1Dict",
+    "SelectTutter",
+    "VidPtTutterReady",
+    "AniPtRapunzelBanner",
+    "dStory3Dict",
+    "SelectPop",
+    "VidPtPipPopReady",
+    "AniPtRedRidingBanner",
+    "dStory2Dict",
+    "SelectBear",
+    "VidPtBearReady",
+    "AniPtGoldieLocksBanner",
+    "dStory4Dict",
+    "SelectTreelo",
+    "VidPtTreeloReady",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 403,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 407,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPtPlayIndex"
+    },
+    {
+      "offset": 415,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 423,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "DCT",
+        "SND",
+        "VID"
+      ]
+    },
+    {
+      "offset": 447,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ]
+      ],
+      "value": [
+        "AniPtThreePigsBanner",
+        "dStory1Dict",
+        "SelectTutter",
+        "VidPtTutterReady",
+        "AniPtRapunzelBanner",
+        "dStory3Dict",
+        "SelectPop",
+        "VidPtPipPopReady",
+        "AniPtRedRidingBanner",
+        "dStory2Dict",
+        "SelectBear",
+        "VidPtBearReady",
+        "AniPtGoldieLocksBanner",
+        "dStory4Dict",
+        "SelectTreelo",
+        "VidPtTreeloReady"
+      ]
+    },
+    {
+      "offset": 519,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 523,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

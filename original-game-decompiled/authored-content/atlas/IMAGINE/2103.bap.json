@@ -1,0 +1,251 @@
+{
+  "file": "atlas/IMAGINE/2103.bap",
+  "size": 608,
+  "sha256": "90d93459d4871eee74d415cbfc843ea20dd697d7990fb8a316a23b83c87853b3",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBedroom",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoBedroomMS",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullLeftSide",
+    "dUpStairs",
+    "AniCoNavArrowLeft",
+    "AniHoEaselSM",
+    "dEC_Painting",
+    "AniCoMagnaGlassCur",
+    "SptBaTreelo",
+    "dBedroom2S",
+    "SptHoBedHorse",
+    "AniHoHorsePainting",
+    "VidHoBedroomRockingHorse",
+    "SptHoBedClock",
+    "AniHoClock",
+    "VidHoBedroomClock",
+    "SptHoBedCar",
+    "AniHoCar",
+    "VidHoBedroomToyCar",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 444,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 448,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBedroom"
+    },
+    {
+      "offset": 456,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 464,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoBedroomMS"
+    },
+    {
+      "offset": 472,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 496,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "value": [
+        "SptCoFullLeftSide",
+        1,
+        "dUpStairs",
+        "AniCoNavArrowLeft",
+        "AniHoEaselSM",
+        1,
+        "dEC_Painting",
+        "AniCoMagnaGlassCur",
+        "SptBaTreelo",
+        1,
+        "dBedroom2S",
+        "AniCoMagnaGlassCur",
+        "SptHoBedHorse",
+        2,
+        "AniHoHorsePainting",
+        "VidHoBedroomRockingHorse",
+        "SptHoBedClock",
+        2,
+        "AniHoClock",
+        "VidHoBedroomClock",
+        "SptHoBedCar",
+        2,
+        "AniHoCar",
+        "VidHoBedroomToyCar"
+      ]
+    },
+    {
+      "offset": 600,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 604,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

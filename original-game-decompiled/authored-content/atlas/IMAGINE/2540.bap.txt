@@ -1,0 +1,11 @@
+000193  BEGIN DATADICT
+000197    NAME = dPtPlayIndex
+00019f    MAXSIZE = 10
+0001a7    TEMPLATE = ["SPRITE", "DCT", "SND", "VID"]
+0001bf    FORMS
+            row[0] {"SPRITE": "AniPtThreePigsBanner", "DCT": "dStory1Dict", "SND": "SelectTutter", "VID": "VidPtTutterReady"}
+            row[1] {"SPRITE": "AniPtRapunzelBanner", "DCT": "dStory3Dict", "SND": "SelectPop", "VID": "VidPtPipPopReady"}
+            row[2] {"SPRITE": "AniPtRedRidingBanner", "DCT": "dStory2Dict", "SND": "SelectBear", "VID": "VidPtBearReady"}
+            row[3] {"SPRITE": "AniPtGoldieLocksBanner", "DCT": "dStory4Dict", "SND": "SelectTreelo", "VID": "VidPtTreeloReady"}
+000207  END DATADICT
+00020b  EOF

@@ -1,0 +1,85 @@
+{
+  "ScenesPans": {
+    "id": 2,
+    "kind": "DATADICT",
+    "start": 240,
+    "attributes": {
+      "NAME": "ScenesPans",
+      "MAXSIZE": 9,
+      "StartingScene": "La",
+      "INDEX": 0,
+      "TEMPLATE": [
+        "Scene",
+        "AttachKeyboard",
+        "AttachMouse",
+        "AttachTimer",
+        "AttachTimerSeconds",
+        "AttachMenu",
+        "AttachMidi"
+      ],
+      "FORMS": [
+        "La",
+        "True",
+        "False",
+        "False",
+        "True",
+        "False",
+        "False"
+      ]
+    },
+    "path": "ScenesPans",
+    "records": [
+      {
+        "Scene": "La",
+        "AttachKeyboard": "True",
+        "AttachMouse": "False",
+        "AttachTimer": "False",
+        "AttachTimerSeconds": "True",
+        "AttachMenu": "False",
+        "AttachMidi": "False"
+      }
+    ]
+  },
+  "SiListBox": {
+    "id": 7,
+    "kind": "DATADICT",
+    "start": 679,
+    "attributes": {
+      "NAME": "SiListBox",
+      "MAXSIZE": 40,
+      "ARROW_SCROLL": 1,
+      "PAGE_LENGTH": 1,
+      "TEXT_RANGE": 9,
+      "TEXT_DISTANCE": 25,
+      "NAME_LENGTH": 16,
+      "AUTO_CAP": 1,
+      "TEXT_R": 167,
+      "TEXT_G": 115,
+      "TEXT_B": 77,
+      "TEXT_HR": 110,
+      "TEXT_HG": 130,
+      "TEXT_HB": 171,
+      "TEXT_SIZE": 26,
+      "TEXT_HSIZE": 26,
+      "MACTEXT_SIZE": 22,
+      "MACTEXT_HSIZE": 22,
+      "TEXT_BOLD": 1,
+      "TEXT_HBOLD": 1,
+      "SIGN_BACK": "null",
+      "UP_ARROW": "BtnSiUpArrow",
+      "DOWN_ARROW": "BtnSiDownArrow",
+      "DELETE_BUTTON": "BtnSiDeletePlayer",
+      "NEW_BUTTON": "BtnSiNewPlayer",
+      "OK_BUTTON": "BtnSiPlay",
+      "CHANGE_BUTTON": "null",
+      "OK_SPOT": "SptSiPlay",
+      "TEXT_SPRITE": "TxtSiName",
+      "HIGHLIGHT_SPRITE": "SndSiHighlight",
+      "EDIT_SPRITE": "EdtSiName",
+      "DELETE_DLG": "AniSiDeleteDialog",
+      "DELETE_YES": "BtnSiDeleteYes",
+      "DELETE_NO": "BtnSiDeleteNo"
+    },
+    "path": "SiListBox"
+  }
+}

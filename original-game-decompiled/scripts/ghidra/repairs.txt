@@ -1,0 +1,91 @@
+# IMAGINE static constructor table at 100402b4 addresses a jump thunk. Auto-analysis starts in the middle of PUSH 1004179c.
+IMAGINE.DLL clear 1000c9b0 1000ca98
+IMAGINE.DLL entry 1000c9c0
+IMAGINE.DLL entry 1000c9b0
+# x87 runtime code (including internal joins).
+MSS32.DLL code 21136b46 21136bf3
+MSS32.DLL code 21136c91 21136df7
+MSVCRT.DLL code 7802c5b2 7802c78e
+# SH33 MultiByteToWideChar startup helper. First 12 bytes including push 8 hidden by signature false positive at 0a940028.
+SH33W32.DLL clear 0a94001c 0a940049
+SH33W32.DLL entry 0a94001c
+# Trailing IAT thunks.
+KABLIT32.DLL entry 10015b6c
+KABLIT32.DLL entry 10015b72
+# Miles/RAD x87 runtime code analogous to MSS32.
+MP3DEC.ASI code 26f0af06 26f0afb3
+MP3DEC.ASI code 26f0b051 26f0b1b7
+SMACKW32.DLL code 1000fbd6 1000fc83
+SMACKW32.DLL code 1000fd21 1000fe87
+# _UNSTEXT contiguous computed dispatch routines. 47 HIGHLOW entries point inside. Capstone 5.0.6 linear decode covers exactly 2423 instructions.
+SMACKW32.DLL code 10015220 100176bf
+# Trailing IAT thunks.
+LASIGN32.DLL code 100210a0 100210b7
+KAZLIB32.DLL entry 10006d40
+KAZLIB32.DLL entry 10006d46
+# End entries of 4-way jump tables, misread by Ghidra's prologue scan as code.
+IMAGINE.EXE clear 0044db10 0044db1f
+IMAGINE.EXE clear 0044dd30 0044dd3f
+IMAGINE.EXE clear 0044dff4 0044dfff
+IMAGINE.EXE clear 0044e350 0044e35f
+IMAGINE.EXE clear 0044e6c0 0044e6cf
+# Indexed jump table byte maps following first byte at 1001efe0, 1001f72c.
+IMAGINE.DLL clear 1001efe1 1001efef
+IMAGINE.DLL clear 1001f72d 1001f73f
+# __CIpow x87 helper, double inputs at ESP+4/ESP+0xc, floating point return via ST0.
+MSS32.DLL pow 211345f2
+MSS32.DLL pow 211345e9
+SMACKW32.DLL pow 1000e192
+SMACKW32.DLL pow 1000e189
+MP3DEC.ASI pow 26f0a672
+MP3DEC.ASI pow 26f0a669
+# x87 division helpers. Rejoin TOP=0 and infinity/NaN blocks with their conditional branches, recover integer variants.
+MSS32.DLL extend 2113a55c 2113a5a7
+MSS32.DLL extend 2113a5a8 2113a5f3
+MSS32.DLL entry 2113a5f4
+MSS32.DLL entry 2113a628
+MSS32.DLL extend 2113a65c 2113a6a7
+MSS32.DLL extend 2113a6a8 2113a6f3
+MSS32.DLL entry 2113a6f4
+MSS32.DLL entry 2113a728
+MSS32.DLL entry 2113a75c
+MP3DEC.ASI extend 26f0d28c 26f0d2d7
+MP3DEC.ASI extend 26f0d2d8 26f0d323
+MP3DEC.ASI entry 26f0d324
+MP3DEC.ASI entry 26f0d358
+MP3DEC.ASI extend 26f0d38c 26f0d3d7
+MP3DEC.ASI extend 26f0d3d8 26f0d423
+MP3DEC.ASI entry 26f0d424
+MP3DEC.ASI entry 26f0d458
+MP3DEC.ASI entry 26f0d48c
+SMACKW32.DLL extend 10011d0c 10011d57
+SMACKW32.DLL extend 10011d58 10011da3
+SMACKW32.DLL entry 10011da4
+SMACKW32.DLL entry 10011dd8
+SMACKW32.DLL extend 10011e0c 10011e57
+SMACKW32.DLL extend 10011e58 10011ea3
+SMACKW32.DLL entry 10011ea4
+SMACKW32.DLL entry 10011ed8
+SMACKW32.DLL entry 10011f0c
+# Floating point helper returns at 7802c33c. Cover detached control flow blocks.
+MSVCRT.DLL fload 7802c2fa
+MSVCRT.DLL code 78028f58 78028ff8
+MSVCRT.DLL code 78029002 78029009
+MSVCRT.DLL code 78029096 7802909c
+MSVCRT.DLL code 780290bc 7802910f
+MSVCRT.DLL code 7802911d 78029156
+MSVCRT.DLL code 7802c358 7802c3c3
+MSVCRT.DLL pow 78028f20
+# Ancillary utilities. Dead exception-return path in KAHELP. WING loader push immediate misidentified as string.
+KAHELP.EXE entry 004030a7
+WING32.DLL clear 200014c0 20001515
+WING32.DLL entry 200014c0
+# Registration utility callbacks, x87 runtime fragments and tail IAT jumps.
+EREG3201.DLL entry 10003ead
+EREG3201.DLL entry 1000b730
+EREG3201.DLL code 100101b0 100103b6
+EREG3201.DLL code 10015c73 10015d49
+EREG3201.DLL code 10015d50 10015f97
+EREG3201.DLL code 10015fa0 10016daa
+EREG3201.DLL entry 1001fec8
+EREG3201.DLL entry 1001fece

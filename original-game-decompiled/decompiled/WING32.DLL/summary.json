@@ -1,0 +1,23 @@
+{
+ "program": "WING32.DLL",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "20000000",
+ "ghidra_version": "12.1.4",
+ "functions": 73,
+ "decompiled": 73,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 72,
+ "instructions": 1346,
+ "executable_bytes": 5120,
+ "executable_bytes_without_instructions": 531,
+ "gap_padding_bytes": 479,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 52,
+ "instruction_bytes_outside_functions": 0,
+ "unreachable_after_noreturn_regions": 0,
+ "unreachable_after_noreturn_bytes": 0,
+ "error_bookmarks": 0
+}

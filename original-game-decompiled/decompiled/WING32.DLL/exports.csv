@@ -1,0 +1,12 @@
+address,name
+200012a0,WinGBitBlt
+20001210,WinGCreateBitmap
+200011f0,WinGCreateDC
+20001284,WinGCreateHalftoneBrush
+200016ac,WinGCreateHalftonePalette
+20001244,WinGGetDIBColorTable
+2000122c,WinGGetDIBPointer
+200011fc,WinGRecommendDIBFormat
+20001264,WinGSetDIBColorTable
+200012d0,WinGStretchBlt
+20001000,entry

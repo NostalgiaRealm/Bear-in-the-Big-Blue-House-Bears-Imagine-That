@@ -1,0 +1,14 @@
+000198  BEGIN DATADICT
+00019c    NAME = dBaBgSpace
+0001a4    MAXSIZE = 10
+0001ac    TEMPLATE = ["SPRITE", "BG", "SPEC_MATTE", "SPEC_SPOT"]
+0001c4    FORMS
+            row[0] {"SPRITE": "AniBaBkgIconSpace2", "BG": "AniBaBkgSpace2", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[1] {"SPRITE": "AniBaBkgIconSpace3", "BG": "AniBaBkgSpace3", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[2] {"SPRITE": "AniBaBkgIconSpace6", "BG": "AniBaBkgSpace6", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[3] {"SPRITE": "AniBaBkgIconSpace7", "BG": "AniBaBkgSpace7", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[4] {"SPRITE": "AniBaBkgIconSpace5", "BG": "AniBaBkgSpace5", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[5] {"SPRITE": "AniBaBkgIconSpace1", "BG": "AniBaBkgSpace1", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[6] {"SPRITE": "AniBaBkgIconSpace4", "BG": "AniBaBkgSpace4", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+00023c  END DATADICT
+000240  EOF

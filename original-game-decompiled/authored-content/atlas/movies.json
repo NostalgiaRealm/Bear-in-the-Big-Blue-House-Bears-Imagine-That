@@ -1,0 +1,5857 @@
+{
+  "fztexx02.smk": {
+    "disc": "Smacker/FZTEXX02.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 366623,
+        "owner": "VidHensonSplash",
+        "name": "fztexx02.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "LAGRZ2",
+        "offset": 1897,
+        "owner": "VidHensonSplash",
+        "name": "fztexx02.smk",
+        "scene": "La",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "mixkamov.smk": {
+    "disc": "Smacker/MIXKAMOV.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 366519,
+        "owner": "VidKASplash",
+        "name": "Mixkamov.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "LAGRZ2",
+        "offset": 1793,
+        "owner": "VidKASplash",
+        "name": "Mixkamov.smk",
+        "scene": "La",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "new_credit_.smk": {
+    "disc": "Smacker/New_Credit_.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 296735,
+        "owner": "VidHoCredits",
+        "name": "New_Credit_.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042c68",
+            "value": "VidHoCredits",
+            "functions": [
+              "1001f224",
+              "1001f557"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppbat.smk": {
+    "disc": "Smacker/VIDPPBAT.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268111,
+        "owner": "VidPpBat",
+        "name": "VidPpBat.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbib.smk": {
+    "disc": "Smacker/VIDPPBIB.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268815,
+        "owner": "VidPpBib",
+        "name": "VidPpBib.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbow.smk": {
+    "disc": "Smacker/VIDPPBOW.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269255,
+        "owner": "VidPpBow",
+        "name": "VidPpBow.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbug.smk": {
+    "disc": "Smacker/VIDPPBUG.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269519,
+        "owner": "VidPpBug",
+        "name": "VidPpBug.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcar.smk": {
+    "disc": "Smacker/VIDPPCAR.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269607,
+        "owner": "VidPpCar",
+        "name": "VidPpCar.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcat.smk": {
+    "disc": "Smacker/VIDPPCAT.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269695,
+        "owner": "VidPpCat",
+        "name": "VidPpCat.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcub.smk": {
+    "disc": "Smacker/VIDPPCUB.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271223,
+        "owner": "VidPpCub",
+        "name": "VidPpCub.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppday.smk": {
+    "disc": "Smacker/VIDPPDAY.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271399,
+        "owner": "VidPpDay",
+        "name": "VidPpDay.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppear.smk": {
+    "disc": "Smacker/VIDPPEAR.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278087,
+        "owner": "VidPpEar",
+        "name": "VidPpEar.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppeye.smk": {
+    "disc": "Smacker/VIDPPEYE.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271751,
+        "owner": "VidPpEye",
+        "name": "VidPpEye.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfin.smk": {
+    "disc": "Smacker/VIDPPFIN.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272279,
+        "owner": "VidPpFin",
+        "name": "VidPpFin.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfly.smk": {
+    "disc": "Smacker/VIDPPFLY.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272455,
+        "owner": "VidPpFly",
+        "name": "VidPpFly.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppham.smk": {
+    "disc": "Smacker/VIDPPHAM.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272719,
+        "owner": "VidPpHam",
+        "name": "VidPpHam.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphat.smk": {
+    "disc": "Smacker/VIDPPHAT.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272807,
+        "owner": "VidPpHat",
+        "name": "VidPpHat.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphay.smk": {
+    "disc": "Smacker/VIDPPHAY.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272895,
+        "owner": "VidPpHay",
+        "name": "VidPpHay.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppink.smk": {
+    "disc": "Smacker/VIDPPINK.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273071,
+        "owner": "VidPpInk",
+        "name": "VidPpInk.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppjar.smk": {
+    "disc": "Smacker/VIDPPJAR.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273159,
+        "owner": "VidPpJar",
+        "name": "VidPpJar.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppkey.smk": {
+    "disc": "Smacker/VIDPPKEY.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273247,
+        "owner": "VidPpKey",
+        "name": "VidPpKey.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppie.smk": {
+    "disc": "Smacker/VIDPPPIE.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266615,
+        "owner": "VidPpIcon4",
+        "name": "VidPpPie.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 266703,
+        "owner": "VidPpIcon5",
+        "name": "VidPpPie.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 266791,
+        "owner": "VidPpIcon6",
+        "name": "VidPpPie.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 274919,
+        "owner": "VidPpPie",
+        "name": "VidPpPie.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppin.smk": {
+    "disc": "Smacker/VIDPPPIN.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275007,
+        "owner": "VidPpPin",
+        "name": "VidPpPin.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppot.smk": {
+    "disc": "Smacker/VIDPPPOT.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275271,
+        "owner": "VidPpPot",
+        "name": "VidPpPot.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpprib.smk": {
+    "disc": "Smacker/VIDPPRIB.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275447,
+        "owner": "VidPpRib",
+        "name": "VidPpRib.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpprug.smk": {
+    "disc": "Smacker/VIDPPRUG.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275799,
+        "owner": "VidPpRug",
+        "name": "VidPpRug.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptoe.smk": {
+    "disc": "Smacker/VIDPPTOE.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 265999,
+        "owner": "VidPpToe",
+        "name": "VidPpToe.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptub.smk": {
+    "disc": "Smacker/VIDPPTUB.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281607,
+        "owner": "VidPpTub",
+        "name": "VidPpTub.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppyam.smk": {
+    "disc": "Smacker/VIDPPYAM.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 283191,
+        "owner": "VidPpYam",
+        "name": "VidPpYam.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppzoo.smk": {
+    "disc": "Smacker/VIDPPZOO.SMK",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 283279,
+        "owner": "VidPpZoo",
+        "name": "VidPpZoo.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbachoiceloop.smk": {
+    "disc": "Smacker/VidBaChoiceLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 74343,
+        "owner": "VidBaChoiceLoop",
+        "name": "VidBaChoiceLoop.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042338",
+            "value": "VidBaChoiceLoop",
+            "functions": [
+              "10017770"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbachoicetreelo.smk": {
+    "disc": "Smacker/VidBaChoiceTreelo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 94083,
+        "owner": "VidBaChoiceTreelo",
+        "name": "VidBaChoiceTreelo.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100423a4",
+            "value": "VidBaChoiceTreelo",
+            "functions": [
+              "10017de0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexit.smk": {
+    "disc": "Smacker/VidBaExit.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331291,
+        "owner": "VidBaExit",
+        "name": "VidBaExit.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043310",
+            "value": "VidBaExit",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitfirst.smk": {
+    "disc": "Smacker/VidBaExitFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331555,
+        "owner": "VidBaExitFirst",
+        "name": "VidBaExitFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043360",
+            "value": "VidBaExitFirst",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitfirstidle.smk": {
+    "disc": "Smacker/VidBaExitFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331467,
+        "owner": "VidBaExitFirstIdle",
+        "name": "VidBaExitFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004334c",
+            "value": "VidBaExitFirstIdle",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitfirstloop.smk": {
+    "disc": "Smacker/VidBaExitFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331379,
+        "owner": "VidBaExitFirstLoop",
+        "name": "VidBaExitFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043338",
+            "value": "VidBaExitFirstLoop",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitidle.smk": {
+    "disc": "Smacker/VidBaExitIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331731,
+        "owner": "VidBaExitIdle",
+        "name": "VidBaExitIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043300",
+            "value": "VidBaExitIdle",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitloop.smk": {
+    "disc": "Smacker/VidBaExitLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331819,
+        "owner": "VidBaExitLoop",
+        "name": "VidBaExitLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100432f0",
+            "value": "VidBaExitLoop",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbaexitsketch.smk": {
+    "disc": "Smacker/VidBaExitSketch.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331203,
+        "owner": "VidBaExitSketch",
+        "name": "VidBaExitSketch.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbaflipcoverbeach.smk": {
+    "disc": "Smacker/VidBaFlipCoverBeach.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 89631,
+        "owner": "VidBaFlipCoverBeach",
+        "name": "VidBaFlipCoverBeach.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbaflipcovercarnival.smk": {
+    "disc": "Smacker/VidBaFlipCoverCarnival.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 89455,
+        "owner": "VidBaFlipCoverCarnival",
+        "name": "VidBaFlipCoverCarnival.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbaflipcovercastle.smk": {
+    "disc": "Smacker/VidBaFlipCoverCastle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 89543,
+        "owner": "VidBaFlipCoverCastle",
+        "name": "VidBaFlipCoverCastle.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbaflipcoverspace.smk": {
+    "disc": "Smacker/VidBaFlipCoverSpace.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 89367,
+        "owner": "VidBaFlipCoverSpace",
+        "name": "VidBaFlipCoverSpace.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbalongintro.smk": {
+    "disc": "Smacker/VidBaLongIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 350687,
+        "owner": "VidBaLongIntro",
+        "name": "VidBaLongIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043254",
+            "value": "VidBaLongIntro",
+            "functions": [
+              "10020f00"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbashortintro.smk": {
+    "disc": "Smacker/VidBaShortIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 350775,
+        "owner": "VidBaShortIntro",
+        "name": "VidBaShortIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043220",
+            "value": "VidBaShortIntro",
+            "functions": [
+              "10020f00"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexit.smk": {
+    "disc": "Smacker/VidBcExit.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335731,
+        "owner": "VidBcExit",
+        "name": "VidBcExit.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004346c",
+            "value": "VidBcExit",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitfirst.smk": {
+    "disc": "Smacker/VidBcExitFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335819,
+        "owner": "VidBcExitFirst",
+        "name": "VidBcExitFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100434d8",
+            "value": "VidBcExitFirst",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitfirstidlebear.smk": {
+    "disc": "Smacker/VidBcExitFirstIdleBear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335907,
+        "owner": "VidBcExitFirstIdleBear",
+        "name": "VidBcExitFirstIdleBear.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100434c0",
+            "value": "VidBcExitFirstIdleBear",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitfirstidleojo.smk": {
+    "disc": "Smacker/VidBcExitFirstIdleOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335643,
+        "owner": "VidBcExitFirstIdleOjo",
+        "name": "VidBcExitFirstIdleOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100434a8",
+            "value": "VidBcExitFirstIdleOjo",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitfirstloopojo.smk": {
+    "disc": "Smacker/VidBcExitFirstLoopOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335547,
+        "owner": "VidBcExitFirstLoopOjo",
+        "name": "VidBcExitFirstLoopOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043490",
+            "value": "VidBcExitFirstLoopOjo",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitloop.smk": {
+    "disc": "Smacker/VidBcExitLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335459,
+        "owner": "VidBcExitLoop",
+        "name": "VidBcExitLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004345c",
+            "value": "VidBcExitLoop",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcexitsketch.smk": {
+    "disc": "Smacker/VidBcExitSketch.smk",
+    "references": []
+  },
+  "vidbclongintro.smk": {
+    "disc": "Smacker/VidBcLongIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 340323,
+        "owner": "VidBcLongIntro",
+        "name": "VidBcLongIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100433e8",
+            "value": "VidBcLongIntro",
+            "functions": [
+              "100215c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcojoswork.smk": {
+    "disc": "Smacker/VidBcOjosWork.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 550471,
+        "owner": "VidBcOjosWork",
+        "name": "VidBcOjosWork.smk",
+        "scene": "ScBcCraft",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004283c",
+            "value": "VidBcOjosWork",
+            "functions": [
+              "1001b880",
+              "1001bad0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidbcshortintro.smk": {
+    "disc": "Smacker/VidBcShortIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 340411,
+        "owner": "VidBcShortIntro",
+        "name": "VidBcShortIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100433c8",
+            "value": "VidBcShortIntro",
+            "functions": [
+              "100215c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidclay01.smk": {
+    "disc": "Smacker/VidClay01.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 303091,
+        "owner": "VidClay01",
+        "name": "VidClay01.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidclay02.smk": {
+    "disc": "Smacker/VidClay02.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 303267,
+        "owner": "VidClay02",
+        "name": "VidClay02.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidclay03.smk": {
+    "disc": "Smacker/VidClay03.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 303179,
+        "owner": "VidClay03",
+        "name": "VidClay03.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidclay04.smk": {
+    "disc": "Smacker/VidClay04.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 303355,
+        "owner": "VidClay04",
+        "name": "VidClay04.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidclay05.smk": {
+    "disc": "Smacker/VidClay05.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 303003,
+        "owner": "VidClay05",
+        "name": "VidClay05.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidclay06.smk": {
+    "disc": "Smacker/VidClay06.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302915,
+        "owner": "VidClay06",
+        "name": "VidClay06.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoatticending.smk": {
+    "disc": "Smacker/VidHoAtticEnding.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 296659,
+        "owner": "VidHoAtticEnding",
+        "name": "VidHoAtticEnding.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100435fc",
+            "value": "VidHoAtticEnding",
+            "functions": [
+              "10023260",
+              "10023370"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticfirst.smk": {
+    "disc": "Smacker/VidHoAtticFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336083,
+        "owner": "VidHoAtticFirst",
+        "name": "VidHoAtticFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004344c",
+            "value": "VidHoAtticFirst",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticfirstidlebear.smk": {
+    "disc": "Smacker/VidHoAtticFirstIdleBear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336715,
+        "owner": "VidHoAtticFirstIdleBear",
+        "name": "VidHoAtticFirstIdleBear.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043478",
+            "value": "VidHoAtticFirstIdleBear",
+            "functions": [
+              "100218f0",
+              "10021c80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticfirstidleojo.smk": {
+    "disc": "Smacker/VidHoAtticFirstIdleOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336627,
+        "owner": "VidHoAtticFirstIdleOjo",
+        "name": "VidHoAtticFirstIdleOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043434",
+            "value": "VidHoAtticFirstIdleOjo",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticfirstloopojo.smk": {
+    "disc": "Smacker/VidHoAtticFirstLoopOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336531,
+        "owner": "VidHoAtticFirstLoopOjo",
+        "name": "VidHoAtticFirstLoopOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004341c",
+            "value": "VidHoAtticFirstLoopOjo",
+            "functions": [
+              "100218f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticrtn.smk": {
+    "disc": "Smacker/VidHoAtticRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336443,
+        "owner": "VidHoAtticRtn",
+        "name": "VidHoAtticRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004340c",
+            "value": "VidHoAtticRtn",
+            "functions": [
+              "100218f0",
+              "10021c80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticrtnidle.smk": {
+    "disc": "Smacker/VidHoAtticRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336355,
+        "owner": "VidHoAtticRtnIdle",
+        "name": "VidHoAtticRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100433f8",
+            "value": "VidHoAtticRtnIdle",
+            "functions": [
+              "100218f0",
+              "10021c80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticrtnloop.smk": {
+    "disc": "Smacker/VidHoAtticRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336259,
+        "owner": "VidHoAtticRtnLoop",
+        "name": "VidHoAtticRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043370",
+            "value": "VidHoAtticRtnLoop",
+            "functions": [
+              "100215c0",
+              "100218f0",
+              "10021c80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoatticsled.smk": {
+    "disc": "Smacker/VidHoAtticSled.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336171,
+        "owner": "VidHoAtticSled",
+        "name": "VidHoAtticSled.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoattictelescope.smk": {
+    "disc": "Smacker/VidHoAtticTelescope.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 336811,
+        "owner": "VidHoAtticTelescope",
+        "name": "VidHoAtticTelescope.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoattictrain.smk": {
+    "disc": "Smacker/VidHoAtticTrain.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 335995,
+        "owner": "VidHoAtticTrain",
+        "name": "VidHoAtticTrain.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobathroomfirst.smk": {
+    "disc": "Smacker/VidHoBathroomFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345959,
+        "owner": "VidHoBathroomFirst",
+        "name": "VidHoBathroomFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043110",
+            "value": "VidHoBathroomFirst",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomfirstidleojo.smk": {
+    "disc": "Smacker/VidHoBathroomFirstIdleOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346663,
+        "owner": "VidHoBathroomFirstIdleOjo",
+        "name": "VidHoBathroomFirstIdleOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100430f4",
+            "value": "VidHoBathroomFirstIdleOjo",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomfirstidlepp.smk": {
+    "disc": "Smacker/VidHoBathroomFirstIdlePp.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346575,
+        "owner": "VidHoBathroomFirstIdlePp",
+        "name": "VidHoBathroomFirstIdlePp.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043150",
+            "value": "VidHoBathroomFirstIdlePp",
+            "functions": [
+              "100207c0",
+              "10020a80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomfirstloop.smk": {
+    "disc": "Smacker/VidHoBathroomFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346487,
+        "owner": "VidHoBathroomFirstLoop",
+        "name": "VidHoBathroomFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004304c",
+            "value": "VidHoBathroomFirstLoop",
+            "functions": [
+              "10020510",
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomrtn.smk": {
+    "disc": "Smacker/VidHoBathroomRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346399,
+        "owner": "VidHoBathroomRtn",
+        "name": "VidHoBathroomRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100430e0",
+            "value": "VidHoBathroomRtn",
+            "functions": [
+              "100207c0",
+              "10020a80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomrtnidle.smk": {
+    "disc": "Smacker/VidHoBathroomRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346311,
+        "owner": "VidHoBathroomRtnIdle",
+        "name": "VidHoBathroomRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100430c8",
+            "value": "VidHoBathroomRtnIdle",
+            "functions": [
+              "100207c0",
+              "10020a80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomrtnloop.smk": {
+    "disc": "Smacker/VidHoBathroomRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346223,
+        "owner": "VidHoBathroomRtnLoop",
+        "name": "VidHoBathroomRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100430b0",
+            "value": "VidHoBathroomRtnLoop",
+            "functions": [
+              "100207c0",
+              "10020a80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobathroomshampoo.smk": {
+    "disc": "Smacker/VidHoBathroomShampoo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346135,
+        "owner": "VidHoBathroomShampoo",
+        "name": "VidHoBathroomShampoo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobathroomsink.smk": {
+    "disc": "Smacker/VidHoBathroomSink.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346047,
+        "owner": "VidHoBathroomSink",
+        "name": "VidHoBathroomSink.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobathroomtoilets.smk": {
+    "disc": "Smacker/VidHoBathroomToilets.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 346751,
+        "owner": "VidHoBathroomToilets",
+        "name": "VidHoBathroomToilets.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobedroomclock.smk": {
+    "disc": "Smacker/VidHoBedroomClock.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332547,
+        "owner": "VidHoBedroomClock",
+        "name": "VidHoBedroomClock.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobedroomfirst.smk": {
+    "disc": "Smacker/VidHoBedroomFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332371,
+        "owner": "VidHoBedroomFirst",
+        "name": "VidHoBedroomFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100432c0",
+            "value": "VidHoBedroomFirst",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomfirstidleojo.smk": {
+    "disc": "Smacker/VidHoBedroomFirstIdleOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331643,
+        "owner": "VidHoBedroomFirstIdleOjo",
+        "name": "VidHoBedroomFirstIdleOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100432a4",
+            "value": "VidHoBedroomFirstIdleOjo",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomfirstidletreelo.smk": {
+    "disc": "Smacker/VidHoBedroomFirstIdleTreelo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332283,
+        "owner": "VidHoBedroomFirstIdleTreelo",
+        "name": "VidHoBedroomFirstIdleTreelo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004331c",
+            "value": "VidHoBedroomFirstIdleTreelo",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomfirstloopojo.smk": {
+    "disc": "Smacker/VidHoBedroomFirstLoopOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332003,
+        "owner": "VidHoBedroomFirstLoopOjo",
+        "name": "VidHoBedroomFirstLoopOjo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043288",
+            "value": "VidHoBedroomFirstLoopOjo",
+            "functions": [
+              "100211f0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomfirstlooptree.smk": {
+    "disc": "Smacker/VidHoBedroomFirstLoopTree.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332187,
+        "owner": "VidHoBedroomFirstLoopTree",
+        "name": "VidHoBedroomFirstLoopTree.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100432d4",
+            "value": "VidHoBedroomFirstLoopTree",
+            "functions": [
+              "100211f0",
+              "100214c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomrockinghorse.smk": {
+    "disc": "Smacker/VidHoBedroomRockingHorse.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332459,
+        "owner": "VidHoBedroomRockingHorse",
+        "name": "VidHoBedroomRockingHorse.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhobedroomrtn.smk": {
+    "disc": "Smacker/VidHoBedroomRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332723,
+        "owner": "VidHoBedroomRtn",
+        "name": "VidHoBedroomRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043278",
+            "value": "VidHoBedroomRtn",
+            "functions": [
+              "100211f0",
+              "100214c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomrtnidle.smk": {
+    "disc": "Smacker/VidHoBedroomRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332099,
+        "owner": "VidHoBedroomRtnIdle",
+        "name": "VidHoBedroomRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004320c",
+            "value": "VidHoBedroomRtnIdle",
+            "functions": [
+              "10020f00",
+              "100211f0",
+              "100214c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomrtnloop.smk": {
+    "disc": "Smacker/VidHoBedroomRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 331907,
+        "owner": "VidHoBedroomRtnLoop",
+        "name": "VidHoBedroomRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043264",
+            "value": "VidHoBedroomRtnLoop",
+            "functions": [
+              "100211f0",
+              "100214c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhobedroomtoycar.smk": {
+    "disc": "Smacker/VidHoBedroomToyCar.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 332635,
+        "owner": "VidHoBedroomToyCar",
+        "name": "VidHoBedroomToyCar.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks01.smk": {
+    "disc": "Smacker/VidHoBlocks01.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302395,
+        "owner": "VidHoBlocks01",
+        "name": "VidHoBlocks01.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks02.smk": {
+    "disc": "Smacker/VidHoBlocks02.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302659,
+        "owner": "VidHoBlocks02",
+        "name": "VidHoBlocks02.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks03.smk": {
+    "disc": "Smacker/VidHoBlocks03.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302571,
+        "owner": "VidHoBlocks03",
+        "name": "VidHoBlocks03.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks04.smk": {
+    "disc": "Smacker/VidHoBlocks04.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302483,
+        "owner": "VidHoBlocks04",
+        "name": "VidHoBlocks04.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks05.smk": {
+    "disc": "Smacker/VidHoBlocks05.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302747,
+        "owner": "VidHoBlocks05",
+        "name": "VidHoBlocks05.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoblocks06.smk": {
+    "disc": "Smacker/VidHoBlocks06.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 302307,
+        "owner": "VidHoBlocks06",
+        "name": "VidHoBlocks06.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhofronthallpaintings.smk": {
+    "disc": "Smacker/VidHoFrontHallPaintings.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 317139,
+        "owner": "VidHoFrontHallPaintings",
+        "name": "VidHoFrontHallPaintings.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhofronthallrtn.smk": {
+    "disc": "Smacker/VidHoFrontHallRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316963,
+        "owner": "VidHoFrontHallRtn",
+        "name": "VidHoFrontHallRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d38",
+            "value": "VidHoFrontHallRtn",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallrtnidle.smk": {
+    "disc": "Smacker/VidHoFrontHallRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316787,
+        "owner": "VidHoFrontHallRtnIdle",
+        "name": "VidHoFrontHallRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d20",
+            "value": "VidHoFrontHallRtnIdle",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallrtnloop.smk": {
+    "disc": "Smacker/VidHoFrontHallRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316691,
+        "owner": "VidHoFrontHallRtnLoop",
+        "name": "VidHoFrontHallRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d08",
+            "value": "VidHoFrontHallRtnLoop",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallsculpture.smk": {
+    "disc": "Smacker/VidHoFrontHallSculpture.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 317227,
+        "owner": "VidHoFrontHallSculpture",
+        "name": "VidHoFrontHallSculpture.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhofronthallsketchfull.smk": {
+    "disc": "Smacker/VidHoFrontHallSketchFull.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316419,
+        "owner": "VidHoFrontHallSketchFull",
+        "name": "VidHoFrontHallSketchFull.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004291c",
+            "value": "VidHoFrontHallSketchFull",
+            "functions": [
+              "1001cc30"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallumbrella.smk": {
+    "disc": "Smacker/VidHoFrontHallUmbrella.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 317051,
+        "owner": "VidHoFrontHallUmbrella",
+        "name": "VidHoFrontHallUmbrella.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhofronthallwbackidle.smk": {
+    "disc": "Smacker/VidHoFrontHallWBackIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316603,
+        "owner": "VidHoFrontHallWBackIdle",
+        "name": "VidHoFrontHallWBackIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d64",
+            "value": "VidHoFrontHallWBackIdle",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallwbackloop.smk": {
+    "disc": "Smacker/VidHoFrontHallWBackLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316507,
+        "owner": "VidHoFrontHallWBackLoop",
+        "name": "VidHoFrontHallWBackLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d4c",
+            "value": "VidHoFrontHallWBackLoop",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhofronthallwelcomeback.smk": {
+    "disc": "Smacker/VidHoFrontHallWelcomeBack.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 316875,
+        "owner": "VidHoFrontHallWelcomeBack",
+        "name": "VidHoFrontHallWelcomeBack.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042d7c",
+            "value": "VidHoFrontHallWelcomeBack",
+            "functions": [
+              "1001f740"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchencabinetsleft.smk": {
+    "disc": "Smacker/VidHoKitchenCabinetsLeft.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 307199,
+        "owner": "VidHoKitchenCabinetsLeft",
+        "name": "VidHoKitchenCabinetsLeft.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhokitchencabinetsrefrig.smk": {
+    "disc": "Smacker/VidHoKitchenCabinetsRefrig.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 307111,
+        "owner": "VidHoKitchenCabinetsRefrig",
+        "name": "VidHoKitchenCabinetsRefrig.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhokitchendrawers.smk": {
+    "disc": "Smacker/VidHoKitchenDrawers.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 307023,
+        "owner": "VidHoKitchenDrawers",
+        "name": "VidHoKitchenDrawers.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhokitchenfirst.smk": {
+    "disc": "Smacker/VidHoKitchenFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306847,
+        "owner": "VidHoKitchenFirst",
+        "name": "VidHoKitchenFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042fd4",
+            "value": "VidHoKitchenFirst",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchenfirstidle.smk": {
+    "disc": "Smacker/VidHoKitchenFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306759,
+        "owner": "VidHoKitchenFirstIdle",
+        "name": "VidHoKitchenFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042fbc",
+            "value": "VidHoKitchenFirstIdle",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchenfirstloop.smk": {
+    "disc": "Smacker/VidHoKitchenFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306495,
+        "owner": "VidHoKitchenFirstLoop",
+        "name": "VidHoKitchenFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042fa4",
+            "value": "VidHoKitchenFirstLoop",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchenrtn.smk": {
+    "disc": "Smacker/VidHoKitchenRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306671,
+        "owner": "VidHoKitchenRtn",
+        "name": "VidHoKitchenRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f94",
+            "value": "VidHoKitchenRtn",
+            "functions": [
+              "10020200",
+              "10020440"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchenrtnidle.smk": {
+    "disc": "Smacker/VidHoKitchenRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306935,
+        "owner": "VidHoKitchenRtnIdle",
+        "name": "VidHoKitchenRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f80",
+            "value": "VidHoKitchenRtnIdle",
+            "functions": [
+              "10020200",
+              "10020440"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhokitchenrtnloop.smk": {
+    "disc": "Smacker/VidHoKitchenRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306583,
+        "owner": "VidHoKitchenRtnLoop",
+        "name": "VidHoKitchenRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f6c",
+            "value": "VidHoKitchenRtnLoop",
+            "functions": [
+              "10020200",
+              "10020440",
+              "10021d80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomfirst.smk": {
+    "disc": "Smacker/VidHoLivingRoomFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312983,
+        "owner": "VidHoLivingRoomFirst",
+        "name": "VidHoLivingRoomFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e64",
+            "value": "VidHoLivingRoomFirst",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomfirstloop.smk": {
+    "disc": "Smacker/VidHoLivingRoomFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312543,
+        "owner": "VidHoLivingRoomFirstLoop",
+        "name": "VidHoLivingRoomFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e48",
+            "value": "VidHoLivingRoomFirstLoop",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomglobe.smk": {
+    "disc": "Smacker/VidHoLivingRoomGlobe.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 313159,
+        "owner": "VidHoLivingRoomGlobe",
+        "name": "VidHoLivingRoomGlobe.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidholivingroompillows.smk": {
+    "disc": "Smacker/VidHoLivingRoomPillows.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 313071,
+        "owner": "VidHoLivingRoomPillows",
+        "name": "VidHoLivingRoomPillows.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidholivingroomrtn.smk": {
+    "disc": "Smacker/VidHoLivingRoomRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312719,
+        "owner": "VidHoLvingRoomRtn",
+        "name": "VidHoLivingRoomRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 313335,
+        "owner": "VidHoLivingRoomRtn",
+        "name": "VidHoLivingRoomRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e34",
+            "value": "VidHoLivingRoomRtn",
+            "functions": [
+              "1001fcd0",
+              "1001ff90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomrtnidle.smk": {
+    "disc": "Smacker/VidHoLivingRoomRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312895,
+        "owner": "VidHoLivingRoomRtnIdle",
+        "name": "VidHoLivingRoomRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e1c",
+            "value": "VidHoLivingRoomRtnIdle",
+            "functions": [
+              "1001fcd0",
+              "1001ff90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomrtnloop.smk": {
+    "disc": "Smacker/VidHoLivingRoomRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312631,
+        "owner": "VidHoLivingRoomRtnLoop",
+        "name": "VidHoLivingRoomRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e04",
+            "value": "VidHoLivingRoomRtnLoop",
+            "functions": [
+              "1001fcd0",
+              "1001ff90",
+              "10020b80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomsong.smk": {
+    "disc": "Smacker/VidHoLivingRoomSong.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 313423,
+        "owner": "VidHoLivingRoomSong",
+        "name": "VidHoLivingRoomSong.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042efc",
+            "value": "VidHoLivingRoomSong",
+            "functions": [
+              "1001ff90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidholivingroomwindow.smk": {
+    "disc": "Smacker/VidHoLivingRoomWindow.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 313247,
+        "owner": "VidHoLivingRoomWindow",
+        "name": "VidHoLivingRoomWindow.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondbeehive.smk": {
+    "disc": "Smacker/VidHoOtterPondBeeHive.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 325975,
+        "owner": "VidHoOtterPondBeeHive",
+        "name": "VidHoOtterPondBeeHive.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondberrybush.smk": {
+    "disc": "Smacker/VidHoOtterPondBerryBush.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326335,
+        "owner": "VidHoOtterPondBerryBush",
+        "name": "VidHoOtterPondBerryBush.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondbridge.smk": {
+    "disc": "Smacker/VidHoOtterPondBridge.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326247,
+        "owner": "VidHoOtterPondBridge",
+        "name": "VidHoOtterPondBridge.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondfirst.smk": {
+    "disc": "Smacker/VidHoOtterPondFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326511,
+        "owner": "VidHoOtterPondFirst",
+        "name": "VidHoOtterPondFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f58",
+            "value": "VidHoOtterPondFirst",
+            "functions": [
+              "100200d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhootterpondfirstidle.smk": {
+    "disc": "Smacker/VidHoOtterPondFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326423,
+        "owner": "VidHoOtterPondFirstIdle",
+        "name": "VidHoOtterPondFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f40",
+            "value": "VidHoOtterPondFirstIdle",
+            "functions": [
+              "100200d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhootterpondfirstloop.smk": {
+    "disc": "Smacker/VidHoOtterPondFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326159,
+        "owner": "VidHoOtterPondFirstLoop",
+        "name": "VidHoOtterPondFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042f28",
+            "value": "VidHoOtterPondFirstLoop",
+            "functions": [
+              "100200d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhootterpondpond.smk": {
+    "disc": "Smacker/VidHoOtterPondPond.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326687,
+        "owner": "VidHoOtterPondPond",
+        "name": "VidHoOtterPondPond.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoquitconfirm.smk": {
+    "disc": "Smacker/VidHoQuitConfirm.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 296911,
+        "owner": "VidHoQuitConfirm",
+        "name": "VidHoQuitConfirm.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ccc",
+            "value": "VidHoQuitConfirm",
+            "functions": [
+              "1001f224"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoquitconfirmloop.smk": {
+    "disc": "Smacker/VidHoQuitConfirmLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 297223,
+        "owner": "VidHoQuitConfirmLoop",
+        "name": "VidHoQuitConfirmLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042cb4",
+            "value": "VidHoQuitConfirmLoop",
+            "functions": [
+              "1001f224"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoquitno.smk": {
+    "disc": "Smacker/VidHoQuitNo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 296999,
+        "owner": "VidHoQuitNo",
+        "name": "VidHoQuitNo.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoquitnoloop.smk": {
+    "disc": "Smacker/VidHoQuitNoLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 297319,
+        "owner": "VidHoQuitNoLoop",
+        "name": "VidHoQuitNoLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoquityes.smk": {
+    "disc": "Smacker/VidHoQuitYes.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 296823,
+        "owner": "VidHoQuitYes",
+        "name": "VidHoQuitYes.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoquityesloop.smk": {
+    "disc": "Smacker/VidHoQuitYesLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 297407,
+        "owner": "VidHoQuitYesLoop",
+        "name": "VidHoQuitYesLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhotitle.smk": {
+    "disc": "Smacker/VidHoTitle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 369303,
+        "owner": "VidHoTitle",
+        "name": "VidHoTitle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042be8",
+            "value": "VidHoTitle",
+            "functions": [
+              "1001edd5",
+              "1001ef05"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhouphallrtn.smk": {
+    "disc": "Smacker/VidHoUpHallRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 341843,
+        "owner": "VidHoUpHallRtn",
+        "name": "VidHoUpHallRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhouphallrtnidle.smk": {
+    "disc": "Smacker/VidHoUpHallRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 342371,
+        "owner": "VidHoUpHallRtnIdle",
+        "name": "VidHoUpHallRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042dd8",
+            "value": "VidHoUpHallRtnIdle",
+            "functions": [
+              "1001fb90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoupstairshallrtn.smk": {
+    "disc": "Smacker/VidHoUpstairsHallRtn.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 341755,
+        "owner": "VidHoUpstairsHallRtn",
+        "name": "VidHoUpstairsHallRtn.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042dec",
+            "value": "VidHoUpstairsHallRtn",
+            "functions": [
+              "1001fb90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoupstairshallrtnidle.smk": {
+    "disc": "Smacker/VidHoUpstairsHallRtnIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 341931,
+        "owner": "VidHoUpstairsHallRtnIdle",
+        "name": "VidHoUpstairsHallRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoupstairshallrtnloop.smk": {
+    "disc": "Smacker/VidHoUpstairsHallRtnLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 342019,
+        "owner": "VidHoUpstairsHallRtnLoop",
+        "name": "VidHoUpstairsHallRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042dbc",
+            "value": "VidHoUpstairsHallRtnLoop",
+            "functions": [
+              "1001fb90"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidhoupstairskaleidoscope.smk": {
+    "disc": "Smacker/VidHoUpstairsKaleidoscope.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 342283,
+        "owner": "VidHoUpstairsKaleidoscope",
+        "name": "VidHoUpstairsKaleidoscope.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoupstairslamp.smk": {
+    "disc": "Smacker/VidHoUpstairsLamp.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 342107,
+        "owner": "VidHoUpstairsLamp",
+        "name": "VidHoUpstairsLamp.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhoupstairswindow.smk": {
+    "disc": "Smacker/VidHoUpstairsWindow.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 342195,
+        "owner": "VidHoUpstairsWindow",
+        "name": "VidHoUpstairsWindow.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidinfrontdoorbear.smk": {
+    "disc": "Smacker/VidInFrontDoorBear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 369391,
+        "owner": "VidInFrontDoorBear",
+        "name": "VidInFrontDoorBear.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042bc4",
+            "value": "VidInFrontDoorBear",
+            "functions": [
+              "1001edd5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidinlivingroom.smk": {
+    "disc": "Smacker/VidInLivingRoom.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 366007,
+        "owner": "VidInLivingRoom",
+        "name": "VidInLivingRoom.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042b14",
+            "value": "VidInLivingRoom",
+            "functions": [
+              "1001e530",
+              "1001e7ed",
+              "1001e9ae"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidinlivingroom2.smk": {
+    "disc": "Smacker/VidInLivingRoom2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 366163,
+        "owner": "VidInLivingRoom2",
+        "name": "VidInLivingRoom2.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042b80",
+            "value": "VidInLivingRoom2",
+            "functions": [
+              "1001e7ed"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidinsong.smk": {
+    "disc": "Smacker/VidInSong.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 365839,
+        "owner": "VidInSong",
+        "name": "VidInSong.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ad0",
+            "value": "VidInSong",
+            "functions": [
+              "1001e530",
+              "1001e7ed"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppants.smk": {
+    "disc": "Smacker/VidPpAnts.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277471,
+        "owner": "VidPpAnts",
+        "name": "VidPpAnts.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppball.smk": {
+    "disc": "Smacker/VidPpBall.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267847,
+        "owner": "VidPpBall",
+        "name": "VidPpBall.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppball2.smk": {
+    "disc": "Smacker/VidPpBall2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267935,
+        "owner": "VidPpBall2",
+        "name": "VidPpBall2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbark.smk": {
+    "disc": "Smacker/VidPpBark.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268023,
+        "owner": "VidPpBark",
+        "name": "VidPpBark.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbeak.smk": {
+    "disc": "Smacker/VidPpBeak.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268199,
+        "owner": "VidPpBeak",
+        "name": "VidPpBeak.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbear.smk": {
+    "disc": "Smacker/VidPpBear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268287,
+        "owner": "VidPpBear",
+        "name": "VidPpBear.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbees.smk": {
+    "disc": "Smacker/VidPpBees.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268375,
+        "owner": "VidPpBees",
+        "name": "VidPpBees.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbeet.smk": {
+    "disc": "Smacker/VidPpBeet.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268463,
+        "owner": "VidPpBeet",
+        "name": "VidPpBeet.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppberriesstanza1.smk": {
+    "disc": "Smacker/VidPpBerriesStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267143,
+        "owner": "VidPpTempStanza1",
+        "name": "VidPpBerriesStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 268551,
+        "owner": "VidPpBerriesStanza1",
+        "name": "VidPpBerriesStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppberriesstanza2.smk": {
+    "disc": "Smacker/VidPpBerriesStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267231,
+        "owner": "VidPpTempStanza2",
+        "name": "VidPpBerriesStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 268639,
+        "owner": "VidPpBerriesStanza2",
+        "name": "VidPpBerriesStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppberriesstanza3.smk": {
+    "disc": "Smacker/VidPpBerriesStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267319,
+        "owner": "VidPpTempStanza3",
+        "name": "VidPpBerriesStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 268727,
+        "owner": "VidPpBerriesStanza3",
+        "name": "VidPpBerriesStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbite.smk": {
+    "disc": "Smacker/VidPpBite.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266879,
+        "owner": "VidPpIcon7",
+        "name": "VidPpBite.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 267055,
+        "owner": "VidPpIcon9",
+        "name": "VidPpBite.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 268903,
+        "owner": "VidPpBite",
+        "name": "VidPpBite.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppblimp.smk": {
+    "disc": "Smacker/VidPpBlimp.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 268991,
+        "owner": "VidPpBlimp",
+        "name": "VidPpBlimp.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppblouse.smk": {
+    "disc": "Smacker/VidPpBlouse.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269079,
+        "owner": "VidPpBlouse",
+        "name": "VidPpBlouse.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppblue.smk": {
+    "disc": "Smacker/VidPpBlue.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269167,
+        "owner": "VidPpBlue",
+        "name": "VidPpBlue.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbread.smk": {
+    "disc": "Smacker/VidPpBread.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269343,
+        "owner": "VidPpBread",
+        "name": "VidPpBread.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppbristle.smk": {
+    "disc": "Smacker/VidPpBristle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269431,
+        "owner": "VidPpBristle",
+        "name": "VidPpBristle.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppchair.smk": {
+    "disc": "Smacker/VidPpChair.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269783,
+        "owner": "VidPpChair",
+        "name": "VidPpChair.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcheese.smk": {
+    "disc": "Smacker/VidPpCheese.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269871,
+        "owner": "VidPpCheese",
+        "name": "VidPpCheese.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppchimp.smk": {
+    "disc": "Smacker/VidPpChimp.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 269959,
+        "owner": "VidPpChimp",
+        "name": "VidPpChimp.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppchin.smk": {
+    "disc": "Smacker/VidPpChin.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270047,
+        "owner": "VidPpChin",
+        "name": "VidPpChin.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppclam.smk": {
+    "disc": "Smacker/VidPpClam.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270135,
+        "owner": "VidPpClam",
+        "name": "VidPpClam.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppclay.smk": {
+    "disc": "Smacker/VidPpClay.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270223,
+        "owner": "VidPpClay",
+        "name": "VidPpClay.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppclocks.smk": {
+    "disc": "Smacker/VidPpClocks.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270311,
+        "owner": "VidPpClocks",
+        "name": "VidPpClocks.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppclown.smk": {
+    "disc": "Smacker/VidPpClown.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270399,
+        "owner": "VidPpClown",
+        "name": "VidPpClown.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppclub.smk": {
+    "disc": "Smacker/VidPpClub.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270519,
+        "owner": "VidPpClub",
+        "name": "VidPpClub.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcord.smk": {
+    "disc": "Smacker/VidPpCord.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270607,
+        "owner": "VidPpCord",
+        "name": "VidPpCord.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountrydancestanza1.smk": {
+    "disc": "Smacker/VidPpCountryDanceStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277559,
+        "owner": "VidPpCountryDanceStanza1",
+        "name": "VidPpCountryDanceStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountrydancestanza2.smk": {
+    "disc": "Smacker/VidPpCountryDanceStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277647,
+        "owner": "VidPpCountryDanceStanza2",
+        "name": "VidPpCountryDanceStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountrydancestanza3.smk": {
+    "disc": "Smacker/VidPpCountryDanceStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277735,
+        "owner": "VidPpCountryDanceStanza3",
+        "name": "VidPpCountryDanceStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountryhousestanza1.smk": {
+    "disc": "Smacker/VidPpCountryHouseStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277823,
+        "owner": "VidPpCountryHouseStanza1",
+        "name": "VidPpCountryHouseStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountryhousestanza2.smk": {
+    "disc": "Smacker/VidPpCountryHouseStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277911,
+        "owner": "VidPpCountryHouseStanza2",
+        "name": "VidPpCountryHouseStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcountryhousestanza3.smk": {
+    "disc": "Smacker/VidPpCountryHouseStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277999,
+        "owner": "VidPpCountryHouseStanza3",
+        "name": "VidPpCountryHouseStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcreek.smk": {
+    "disc": "Smacker/VidPpCreek.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270695,
+        "owner": "VidPpCreek",
+        "name": "VidPpCreek.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcrew.smk": {
+    "disc": "Smacker/VidPpCrew.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270783,
+        "owner": "VidPpCrew",
+        "name": "VidPpCrew.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcrib.smk": {
+    "disc": "Smacker/VidPpCrib.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270871,
+        "owner": "VidPpCrib",
+        "name": "VidPpCrib.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcrow.smk": {
+    "disc": "Smacker/VidPpCrow.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 270959,
+        "owner": "VidPpCrow",
+        "name": "VidPpCrow.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcrown.smk": {
+    "disc": "Smacker/VidPpCrown.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271047,
+        "owner": "VidPpCrown",
+        "name": "VidPpCrown.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppcrumb.smk": {
+    "disc": "Smacker/VidPpCrumb.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271135,
+        "owner": "VidPpCrumb",
+        "name": "VidPpCrumb.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppdance.smk": {
+    "disc": "Smacker/VidPpDance.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271311,
+        "owner": "VidPpDance",
+        "name": "VidPpDance.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppdeer.smk": {
+    "disc": "Smacker/VidPpDeer.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271487,
+        "owner": "VidPpDeer",
+        "name": "VidPpDeer.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppdime.smk": {
+    "disc": "Smacker/VidPpDime.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271575,
+        "owner": "VidPpDime",
+        "name": "VidPpDime.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppdrink.smk": {
+    "disc": "Smacker/VidPpDrink.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271663,
+        "owner": "VidPpDrink",
+        "name": "VidPpDrink.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppexit.smk": {
+    "disc": "Smacker/VidPpExit.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345607,
+        "owner": "VidPpExit",
+        "name": "VidPpExit.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043144",
+            "value": "VidPpExit",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitfirst.smk": {
+    "disc": "Smacker/VidPpExitFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345783,
+        "owner": "VidPpExitFirst",
+        "name": "VidPpExitFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043194",
+            "value": "VidPpExitFirst",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitfirstidle.smk": {
+    "disc": "Smacker/VidPpExitFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345695,
+        "owner": "VidPpExitFirstIdle",
+        "name": "VidPpExitFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043180",
+            "value": "VidPpExitFirstIdle",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitfirstloop.smk": {
+    "disc": "Smacker/VidPpExitFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345871,
+        "owner": "VidPpExitFirstLoop",
+        "name": "VidPpExitFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004316c",
+            "value": "VidPpExitFirstLoop",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitidle.smk": {
+    "disc": "Smacker/VidPpExitIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345519,
+        "owner": "VidPpExitIdle",
+        "name": "VidPpExitIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043134",
+            "value": "VidPpExitIdle",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitloop.smk": {
+    "disc": "Smacker/VidPpExitLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345431,
+        "owner": "VidPpExitLoop",
+        "name": "VidPpExitLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043124",
+            "value": "VidPpExitLoop",
+            "functions": [
+              "100207c0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppexitsketch.smk": {
+    "disc": "Smacker/VidPpExitSketch.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 345343,
+        "owner": "VidPpExitSketch",
+        "name": "VidPpExitSketch.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppeyes.smk": {
+    "disc": "Smacker/VidPpEyes.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271839,
+        "owner": "VidPpEyes",
+        "name": "VidPpEyes.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppface.smk": {
+    "disc": "Smacker/VidPpFace.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 271927,
+        "owner": "VidPpFace",
+        "name": "VidPpFace.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfall.smk": {
+    "disc": "Smacker/VidPpFall.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272015,
+        "owner": "VidPpFall",
+        "name": "VidPpFall.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfeet.smk": {
+    "disc": "Smacker/VidPpFeet.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272103,
+        "owner": "VidPpFeet",
+        "name": "VidPpFeet.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfile.smk": {
+    "disc": "Smacker/VidPpFile.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272191,
+        "owner": "VidPpFile",
+        "name": "VidPpFile.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppflea.smk": {
+    "disc": "Smacker/VidPpFlea.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272367,
+        "owner": "VidPpFlea",
+        "name": "VidPpFlea.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppflies.smk": {
+    "disc": "Smacker/VidPpFlies.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278175,
+        "owner": "VidPpFlies",
+        "name": "VidPpFlies.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfloss.smk": {
+    "disc": "Smacker/VidPpFloss.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278263,
+        "owner": "VidPpFloss",
+        "name": "VidPpFloss.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppfrown.smk": {
+    "disc": "Smacker/VidPpFrown.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272543,
+        "owner": "VidPpFrown",
+        "name": "VidPpFrown.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppglue.smk": {
+    "disc": "Smacker/VidPpGlue.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272631,
+        "owner": "VidPpGlue",
+        "name": "VidPpGlue.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppgourd.smk": {
+    "disc": "Smacker/VidPpGourd.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278351,
+        "owner": "VidPpGourd",
+        "name": "VidPpGourd.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphopboastsstanza1.smk": {
+    "disc": "Smacker/VidPpHipHopBoastsStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266087,
+        "owner": "VidPpHipHopBoastsStanza1",
+        "name": "VidPpHipHopBoastsStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphopboastsstanza2.smk": {
+    "disc": "Smacker/VidPpHipHopBoastsStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266175,
+        "owner": "VidPpHipHopBoastsStanza2",
+        "name": "VidPpHipHopBoastsStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphopboastsstanza3.smk": {
+    "disc": "Smacker/VidPpHipHopBoastsStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266263,
+        "owner": "VidPpHipHopBoastsStanza3",
+        "name": "VidPpHipHopBoastsStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphophideseekstanza1.smk": {
+    "disc": "Smacker/VidPpHipHopHideSeekStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278439,
+        "owner": "VidPpHipHopHideSeekStanza1",
+        "name": "VidPpHipHopHideSeekStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphophideseekstanza2.smk": {
+    "disc": "Smacker/VidPpHipHopHideSeekStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278527,
+        "owner": "VidPpHipHopHideSeekStanza2",
+        "name": "VidPpHipHopHideSeekStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphophideseekstanza3.smk": {
+    "disc": "Smacker/VidPpHipHopHideSeekStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278615,
+        "owner": "VidPpHipHopHideSeekStanza3",
+        "name": "VidPpHipHopHideSeekStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphoprhymestanza1.smk": {
+    "disc": "Smacker/VidPpHipHopRhymeStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278703,
+        "owner": "VidPpHipHopRhymeStanza1",
+        "name": "VidPpHipHopRhymeStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphoprhymestanza2.smk": {
+    "disc": "Smacker/VidPpHipHopRhymeStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278791,
+        "owner": "VidPpHipHopRhymeStanza2",
+        "name": "VidPpHipHopRhymeStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphiphoprhymestanza3.smk": {
+    "disc": "Smacker/VidPpHipHopRhymeStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278879,
+        "owner": "VidPpHipHopRhymeStanza3",
+        "name": "VidPpHipHopRhymeStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphose.smk": {
+    "disc": "Smacker/VidPpHose.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 272983,
+        "owner": "VidPpHose",
+        "name": "VidPpHose.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphungrybluesstanza1.smk": {
+    "disc": "Smacker/VidPpHungryBluesStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 278967,
+        "owner": "VidPpHungryBluesStanza1",
+        "name": "VidPpHungryBluesStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphungrybluesstanza2.smk": {
+    "disc": "Smacker/VidPpHungryBluesStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279055,
+        "owner": "VidPpHungryBluesStanza2",
+        "name": "VidPpHungryBluesStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpphungrybluesstanza3.smk": {
+    "disc": "Smacker/VidPpHungryBluesStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279143,
+        "owner": "VidPpHungryBluesStanza3",
+        "name": "VidPpHungryBluesStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppking.smk": {
+    "disc": "Smacker/VidPpKing.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273335,
+        "owner": "VidPpKing",
+        "name": "VidPpKing.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppking2.smk": {
+    "disc": "Smacker/VidPpKing2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273423,
+        "owner": "VidPpKing2",
+        "name": "VidPpKing2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppkite.smk": {
+    "disc": "Smacker/VidPpKite.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273511,
+        "owner": "VidPpKite",
+        "name": "VidPpKite.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppkite2.smk": {
+    "disc": "Smacker/VidPpKite2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273599,
+        "owner": "VidPpKite2",
+        "name": "VidPpKite2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppknot.smk": {
+    "disc": "Smacker/VidPpKnot.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273687,
+        "owner": "VidPpKnot",
+        "name": "VidPpKnot.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplace.smk": {
+    "disc": "Smacker/VidPpLace.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273775,
+        "owner": "VidPpLace",
+        "name": "VidPpLace.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplark.smk": {
+    "disc": "Smacker/VidPpLark.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273863,
+        "owner": "VidPpLark",
+        "name": "VidPpLark.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplateatnightstanza1.smk": {
+    "disc": "Smacker/VidPpLateAtNightStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279231,
+        "owner": "VidPpLateAtNightStanza1",
+        "name": "VidPpLateAtNightStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplateatnightstanza2.smk": {
+    "disc": "Smacker/VidPpLateAtNightStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279319,
+        "owner": "VidPpLateAtNightStanza2",
+        "name": "VidPpLateAtNightStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplateatnightstanza3.smk": {
+    "disc": "Smacker/VidPpLateAtNightStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279407,
+        "owner": "VidPpLateAtNightStanza3",
+        "name": "VidPpLateAtNightStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplight.smk": {
+    "disc": "Smacker/VidPpLight.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 273951,
+        "owner": "VidPpLight",
+        "name": "VidPpLight.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplight2.smk": {
+    "disc": "Smacker/VidPpLight2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279495,
+        "owner": "VidPpLight2",
+        "name": "VidPpLight2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplime.smk": {
+    "disc": "Smacker/VidPpLime.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274039,
+        "owner": "VidPpLime",
+        "name": "VidPpLime.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplocks.smk": {
+    "disc": "Smacker/VidPpLocks.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274127,
+        "owner": "VidPpLocks",
+        "name": "VidPpLocks.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpplongintro.smk": {
+    "disc": "Smacker/VidPpLongIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 350511,
+        "owner": "VidPpLongIntro",
+        "name": "VidPpLongIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043090",
+            "value": "VidPpLongIntro",
+            "functions": [
+              "10020510"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidpplouse.smk": {
+    "disc": "Smacker/VidPpLouse.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274215,
+        "owner": "VidPpLouse",
+        "name": "VidPpLouse.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppmoss.smk": {
+    "disc": "Smacker/VidPpMoss.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274303,
+        "owner": "VidPpMoss",
+        "name": "VidPpMoss.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppmouse.smk": {
+    "disc": "Smacker/VidPpMouse.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274391,
+        "owner": "VidPpMouse",
+        "name": "VidPpMouse.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppnight.smk": {
+    "disc": "Smacker/VidPpNight.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274479,
+        "owner": "VidPpNight",
+        "name": "VidPpNight.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppnose.smk": {
+    "disc": "Smacker/VidPpNose.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274567,
+        "owner": "VidPpNose",
+        "name": "VidPpNose.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppotterpondstanza1.smk": {
+    "disc": "Smacker/VidPpOtterPondStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279583,
+        "owner": "VidPpOtterPondStanza1",
+        "name": "VidPpOtterPondStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppotterpondstanza2.smk": {
+    "disc": "Smacker/VidPpOtterPondStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279671,
+        "owner": "VidPpOtterPondStanza2",
+        "name": "VidPpOtterPondStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppotterpondstanza3.smk": {
+    "disc": "Smacker/VidPpOtterPondStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279759,
+        "owner": "VidPpOtterPondStanza3",
+        "name": "VidPpOtterPondStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppail.smk": {
+    "disc": "Smacker/VidPpPail.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266351,
+        "owner": "VidPpIcon1",
+        "name": "VidPpPail.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 266439,
+        "owner": "VidPpIcon2",
+        "name": "VidPpPail.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 266527,
+        "owner": "VidPpIcon3",
+        "name": "VidPpPail.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      },
+      {
+        "bap": "IMAGINE",
+        "offset": 274655,
+        "owner": "VidPpPail",
+        "name": "VidPpPail.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppants.smk": {
+    "disc": "Smacker/VidPpPants.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274743,
+        "owner": "VidPpPants",
+        "name": "VidPpPants.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppparkstanza1.smk": {
+    "disc": "Smacker/VidPpParkStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279847,
+        "owner": "VidPpParkStanza1",
+        "name": "VidPpParkStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppparkstanza2.smk": {
+    "disc": "Smacker/VidPpParkStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 279935,
+        "owner": "VidPpParkStanza2",
+        "name": "VidPpParkStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppparkstanza3.smk": {
+    "disc": "Smacker/VidPpParkStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280023,
+        "owner": "VidPpParkStanza3",
+        "name": "VidPpParkStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppear.smk": {
+    "disc": "Smacker/VidPpPear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 274831,
+        "owner": "VidPpPear",
+        "name": "VidPpPear.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppplum.smk": {
+    "disc": "Smacker/VidPpPlum.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275095,
+        "owner": "VidPpPlum",
+        "name": "VidPpPlum.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpppost.smk": {
+    "disc": "Smacker/VidPpPost.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275183,
+        "owner": "VidPpPost",
+        "name": "VidPpPost.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpprash.smk": {
+    "disc": "Smacker/VidPpRash.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275359,
+        "owner": "VidPpRash",
+        "name": "VidPpRash.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppring.smk": {
+    "disc": "Smacker/VidPpRing.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275535,
+        "owner": "VidPpRing",
+        "name": "VidPpRing.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppring2.smk": {
+    "disc": "Smacker/VidPpRing2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275623,
+        "owner": "VidPpRing2",
+        "name": "VidPpRing2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpproast.smk": {
+    "disc": "Smacker/VidPpRoast.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275711,
+        "owner": "VidPpRoast",
+        "name": "VidPpRoast.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsash.smk": {
+    "disc": "Smacker/VidPpSash.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275887,
+        "owner": "VidPpSash",
+        "name": "VidPpSash.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsauce.smk": {
+    "disc": "Smacker/VidPpSauce.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 275975,
+        "owner": "VidPpSauce",
+        "name": "VidPpSauce.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppshampoo.smk": {
+    "disc": "Smacker/VidPpShampoo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276063,
+        "owner": "VidPpShampoo",
+        "name": "VidPpShampoo.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppshark.smk": {
+    "disc": "Smacker/VidPpShark.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276151,
+        "owner": "VidPpShark",
+        "name": "VidPpShark.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppshawl.smk": {
+    "disc": "Smacker/VidPpShawl.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276239,
+        "owner": "VidPpShawl",
+        "name": "VidPpShawl.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppshoe.smk": {
+    "disc": "Smacker/VidPpShoe.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276327,
+        "owner": "VidPpShoe",
+        "name": "VidPpShoe.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppshortintro.smk": {
+    "disc": "Smacker/VidPpShortIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 350599,
+        "owner": "VidPpShortIntro",
+        "name": "VidPpShortIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043070",
+            "value": "VidPpShortIntro",
+            "functions": [
+              "10020510"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidppshrimp.smk": {
+    "disc": "Smacker/VidPpShrimp.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276415,
+        "owner": "VidPpShrimp",
+        "name": "VidPpShrimp.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppskis.smk": {
+    "disc": "Smacker/VidPpSkis.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276503,
+        "owner": "VidPpSkis",
+        "name": "VidPpSkis.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsled.smk": {
+    "disc": "Smacker/VidPpSled.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276591,
+        "owner": "VidPpSled",
+        "name": "VidPpSled.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppslug.smk": {
+    "disc": "Smacker/VidPpSlug.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276679,
+        "owner": "VidPpSlug",
+        "name": "VidPpSlug.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsmile.smk": {
+    "disc": "Smacker/VidPpSmile.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276767,
+        "owner": "VidPpSmile",
+        "name": "VidPpSmile.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsnail.smk": {
+    "disc": "Smacker/VidPpSnail.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276855,
+        "owner": "VidPpSnail",
+        "name": "VidPpSnail.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsocks.smk": {
+    "disc": "Smacker/VidPpSocks.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 276943,
+        "owner": "VidPpSocks",
+        "name": "VidPpSocks.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsongintro1.smk": {
+    "disc": "Smacker/VidPpSongIntro1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267495,
+        "owner": "VidPpSongIntro1",
+        "name": "VidPpSongIntro1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsongintro2.smk": {
+    "disc": "Smacker/VidPpSongIntro2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267583,
+        "owner": "VidPpSongIntro2",
+        "name": "VidPpSongIntro2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsongintro3.smk": {
+    "disc": "Smacker/VidPpSongIntro3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267407,
+        "owner": "VidPpSongIntro3",
+        "name": "VidPpSongIntro3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsongintro4.smk": {
+    "disc": "Smacker/VidPpSongIntro4.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280111,
+        "owner": "VidPpSongIntro4",
+        "name": "VidPpSongIntro4.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsplash.smk": {
+    "disc": "Smacker/VidPpSplash.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277031,
+        "owner": "VidPpSplash",
+        "name": "VidPpSplash.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppspot.smk": {
+    "disc": "Smacker/VidPpSpot.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277119,
+        "owner": "VidPpSpot",
+        "name": "VidPpSpot.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppspring.smk": {
+    "disc": "Smacker/VidPpSpring.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277207,
+        "owner": "VidPpSpring",
+        "name": "VidPpSpring.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppstar.smk": {
+    "disc": "Smacker/VidPpStar.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277295,
+        "owner": "VidPpStar",
+        "name": "VidPpStar.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppswing.smk": {
+    "disc": "Smacker/VidPpSwing.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 277383,
+        "owner": "VidPpSwing",
+        "name": "VidPpSwing.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppsword.smk": {
+    "disc": "Smacker/VidPpSword.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267759,
+        "owner": "VidPpSword",
+        "name": "VidPpSword.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptear.smk": {
+    "disc": "Smacker/VidPpTear.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280199,
+        "owner": "VidPpTear",
+        "name": "VidPpTear.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppteethbluesstanza1.smk": {
+    "disc": "Smacker/VidPpTeethBluesStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280287,
+        "owner": "VidPpTeethBluesStanza1",
+        "name": "VidPpTeethBluesStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppteethbluesstanza2.smk": {
+    "disc": "Smacker/VidPpTeethBluesStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280375,
+        "owner": "VidPpTeethBluesStanza2",
+        "name": "VidPpTeethBluesStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppteethbluesstanza3.smk": {
+    "disc": "Smacker/VidPpTeethBluesStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280463,
+        "owner": "VidPpTeethBluesStanza3",
+        "name": "VidPpTeethBluesStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppthistle.smk": {
+    "disc": "Smacker/VidPpThistle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280551,
+        "owner": "VidPpThistle",
+        "name": "VidPpThistle.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppthread.smk": {
+    "disc": "Smacker/VidPpThread.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280639,
+        "owner": "VidPpThread",
+        "name": "VidPpThread.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppthumb.smk": {
+    "disc": "Smacker/VidPpThumb.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280727,
+        "owner": "VidPpThumb",
+        "name": "VidPpThumb.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppties.smk": {
+    "disc": "Smacker/VidPpTies.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280815,
+        "owner": "VidPpTies",
+        "name": "VidPpTies.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptile.smk": {
+    "disc": "Smacker/VidPpTile.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280903,
+        "owner": "VidPpTile",
+        "name": "VidPpTile.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptime.smk": {
+    "disc": "Smacker/VidPpTime.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 280991,
+        "owner": "VidPpTime",
+        "name": "VidPpTime.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptoast.smk": {
+    "disc": "Smacker/VidPpToast.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281079,
+        "owner": "VidPpToast",
+        "name": "VidPpToast.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptoes.smk": {
+    "disc": "Smacker/VidPpToes.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281167,
+        "owner": "VidPpToes",
+        "name": "VidPpToes.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptree.smk": {
+    "disc": "Smacker/VidPpTree.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281255,
+        "owner": "VidPpTree",
+        "name": "VidPpTree.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptreeloswingsstanza1.smk": {
+    "disc": "Smacker/VidPpTreeloSwingsStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281343,
+        "owner": "VidPpTreeIoSwingsStanza1",
+        "name": "VidPpTreeloSwingsStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptreeloswingsstanza2.smk": {
+    "disc": "Smacker/VidPpTreeloSwingsStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281431,
+        "owner": "VidPpTreeIoSwingsStanza2",
+        "name": "VidPpTreeloSwingsStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptreeloswingsstanza3.smk": {
+    "disc": "Smacker/VidPpTreeloSwingsStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281519,
+        "owner": "VidPpTreeIoSwingsStanza3",
+        "name": "VidPpTreeloSwingsStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptutterbluesstanza1.smk": {
+    "disc": "Smacker/VidPpTutterBluesStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281695,
+        "owner": "VidPpTutterBluesStanza1",
+        "name": "VidPpTutterBluesStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptutterbluesstanza2.smk": {
+    "disc": "Smacker/VidPpTutterBluesStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281783,
+        "owner": "VidPpTutterBluesStanza2",
+        "name": "VidPpTutterBluesStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpptutterbluesstanza3.smk": {
+    "disc": "Smacker/VidPpTutterBluesStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281871,
+        "owner": "VidPpTutterBluesStanza3",
+        "name": "VidPpTutterBluesStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppvase.smk": {
+    "disc": "Smacker/VidPpVase.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 281959,
+        "owner": "VidPpVase",
+        "name": "VidPpVase.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwall.smk": {
+    "disc": "Smacker/VidPpWall.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282047,
+        "owner": "VidPpWall",
+        "name": "VidPpWall.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwall2.smk": {
+    "disc": "Smacker/VidPpWall2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282135,
+        "owner": "VidPpWall2",
+        "name": "VidPpWall2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwaterstanza1.smk": {
+    "disc": "Smacker/VidPpWaterStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282223,
+        "owner": "VidPpWaterStanza1",
+        "name": "VidPpWaterStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwaterstanza2.smk": {
+    "disc": "Smacker/VidPpWaterStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282311,
+        "owner": "VidPpWaterStanza2",
+        "name": "VidPpWaterStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwaterstanza3.smk": {
+    "disc": "Smacker/VidPpWaterStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282399,
+        "owner": "VidPpWaterStanza3",
+        "name": "VidPpWaterStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppweek.smk": {
+    "disc": "Smacker/VidPpWeek.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282487,
+        "owner": "VidPpWeek",
+        "name": "VidPpWeek.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwhale.smk": {
+    "disc": "Smacker/VidPpWhale.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282575,
+        "owner": "VidPpWhale",
+        "name": "VidPpWhale.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwheat.smk": {
+    "disc": "Smacker/VidPpWheat.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282663,
+        "owner": "VidPpWheat",
+        "name": "VidPpWheat.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwhistle.smk": {
+    "disc": "Smacker/VidPpWhistle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282751,
+        "owner": "VidPpWhistle",
+        "name": "VidPpWhistle.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwhothatbearstanza1.smk": {
+    "disc": "Smacker/VidPpWhoThatBearStanza1.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282839,
+        "owner": "VidPpWhoThatBearStanza1",
+        "name": "VidPpWhoThatBearStanza1.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwhothatbearstanza2.smk": {
+    "disc": "Smacker/VidPpWhoThatBearStanza2.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 282927,
+        "owner": "VidPpWhoThatBearStanza2",
+        "name": "VidPpWhoThatBearStanza2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwhothatbearstanza3.smk": {
+    "disc": "Smacker/VidPpWhoThatBearStanza3.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 283015,
+        "owner": "VidPpWhoThatBearStanza3",
+        "name": "VidPpWhoThatBearStanza3.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidppwink.smk": {
+    "disc": "Smacker/VidPpWink.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 283103,
+        "owner": "VidPpWink",
+        "name": "VidPpWink.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidptbearready.smk": {
+    "disc": "Smacker/VidPtBearReady.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384975,
+        "owner": "VidPtBearReady",
+        "name": "VidPtBearReady.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidptcurtainclosed.smk": {
+    "disc": "Smacker/VidPtCurtainClosed.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 374463,
+        "owner": "VidPtCurtainClosed",
+        "name": "VidPtCurtainClosed.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043a18",
+            "value": "VidPtCurtainClosed",
+            "functions": [
+              "10027970",
+              "100279d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptcurtainclosing.smk": {
+    "disc": "Smacker/VidPtCurtainClosing.smk",
+    "references": []
+  },
+  "vidptcurtainopen.smk": {
+    "disc": "Smacker/VidPtCurtainOpen.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 374551,
+        "owner": "VidPtCurtainOpen",
+        "name": "VidPtCurtainOpen.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043a04",
+            "value": "VidPtCurtainOpen",
+            "functions": [
+              "10027910"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptcurtainopening.smk": {
+    "disc": "Smacker/VidPtCurtainOpening.smk",
+    "references": []
+  },
+  "vidptexit.smk": {
+    "disc": "Smacker/VidPtExit.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312015,
+        "owner": "VidPtExit",
+        "name": "VidPtExit.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e9c",
+            "value": "VidPtExit",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitfirst.smk": {
+    "disc": "Smacker/VidPtExitFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312103,
+        "owner": "VidPtExitFirst",
+        "name": "VidPtExitFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ed0",
+            "value": "VidPtExitFirst",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitfirstidle.smk": {
+    "disc": "Smacker/VidPtExitFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312455,
+        "owner": "VidPtExitFirstIdle",
+        "name": "VidPtExitFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ebc",
+            "value": "VidPtExitFirstIdle",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitfirstloop.smk": {
+    "disc": "Smacker/VidPtExitFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312367,
+        "owner": "VidPtExitFirstLoop",
+        "name": "VidPtExitFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ea8",
+            "value": "VidPtExitFirstLoop",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitidle.smk": {
+    "disc": "Smacker/VidPtExitIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312191,
+        "owner": "VidPtExitIdle",
+        "name": "VidPtExitIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e8c",
+            "value": "VidPtExitIdle",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitloop.smk": {
+    "disc": "Smacker/VidPtExitLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312279,
+        "owner": "VidPtExitLoop",
+        "name": "VidPtExitLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042e7c",
+            "value": "VidPtExitLoop",
+            "functions": [
+              "1001fcd0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptexitsketch.smk": {
+    "disc": "Smacker/VidPtExitSketch.smk",
+    "references": []
+  },
+  "vidptinstructojo.smk": {
+    "disc": "Smacker/VidPtInstructOjo.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384887,
+        "owner": "VidPtInstructOjo",
+        "name": "VidPtInstructOjo.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004371c",
+            "value": "VidPtInstructOjo",
+            "functions": [
+              "10023c21"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptinstructtutter.smk": {
+    "disc": "Smacker/VidPtInstructTutter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384535,
+        "owner": "VidPtInstructTutter",
+        "name": "VidPtInstructTutter.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043730",
+            "value": "VidPtInstructTutter",
+            "functions": [
+              "10023c21",
+              "10023d84"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptlongintro.smk": {
+    "disc": "Smacker/VidPtLongIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 329103,
+        "owner": "VidPtLongIntro",
+        "name": "VidPtLongIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100431fc",
+            "value": "VidPtLongIntro",
+            "functions": [
+              "10020b80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidptpippopready.smk": {
+    "disc": "Smacker/VidPtPipPopReady.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384799,
+        "owner": "VidPtPipPopReady",
+        "name": "VidPtPipPopReady.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidptshortintro.smk": {
+    "disc": "Smacker/VidPtShortIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 329015,
+        "owner": "VidPtShortIntro",
+        "name": "VidPtShortIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100431b8",
+            "value": "VidPtShortIntro",
+            "functions": [
+              "10020b80",
+              "10020d50"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidpttreeloready.smk": {
+    "disc": "Smacker/VidPtTreeloReady.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384711,
+        "owner": "VidPtTreeloReady",
+        "name": "VidPtTreeloReady.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpttutterenter.smk": {
+    "disc": "Smacker/VidPtTutterEnter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 374367,
+        "owner": "VidPtTutterEnter",
+        "name": "VidPtTutterEnter.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidpttutterready.smk": {
+    "disc": "Smacker/VidPtTutterReady.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 384623,
+        "owner": "VidPtTutterReady",
+        "name": "VidPtTutterReady.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043744",
+            "value": "VidPtTutterReady",
+            "functions": [
+              "10023aed",
+              "10023c21"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidpttuttersilhouette.smk": {
+    "disc": "Smacker/VidPtTutterSilhouette.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 385071,
+        "owner": "VidPtTutterSilhouette",
+        "name": "VidPtTutterSilhouette.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043858",
+            "value": "VidPtTutterSilhouette",
+            "functions": [
+              "10024880"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidpttuttertalk.smk": {
+    "disc": "Smacker/VidPtTutterTalk.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 383895,
+        "owner": "VidPtTutterTalk",
+        "name": "VidPtTutterTalk.smk",
+        "scene": "ScPtPupTheatre",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043848",
+            "value": "VidPtTutterTalk",
+            "functions": [
+              "10024880"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbbowlstutter.smk": {
+    "disc": "Smacker/VidSbBowlsTutter.smk",
+    "references": []
+  },
+  "vidsbcatapulttutter.smk": {
+    "disc": "Smacker/VidSbCatapultTutter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 596471,
+        "owner": "VidSbCatapultTutter",
+        "name": "VidSbCatapultTutter.smk",
+        "scene": "ScSbSundaeBar",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043f70",
+            "value": "VidSbCatapultTutter",
+            "functions": [
+              "1002b6d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbcatapulttutterlaunch.smk": {
+    "disc": "Smacker/VidSbCatapultTutterLaunch.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 596559,
+        "owner": "VidSbCatapultTutterLaunch",
+        "name": "VidSbCatapultTutterLaunch.smk",
+        "scene": "ScSbSundaeBar",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043f54",
+            "value": "VidSbCatapultTutterLaunch",
+            "functions": [
+              "1002b6d0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbcutscenetutter.smk": {
+    "disc": "Smacker/VidSbCutSceneTutter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 596735,
+        "owner": "VidSbCutSceneTutter",
+        "name": "VidSbCutSceneTutter.smk",
+        "scene": "ScSbSundaeBar",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043f40",
+            "value": "VidSbCutSceneTutter",
+            "functions": [
+              "1002b56e"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexit.smk": {
+    "disc": "Smacker/VidSbExit.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 305967,
+        "owner": "VidSbExit",
+        "name": "VidSbExit.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043008",
+            "value": "VidSbExit",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitfirst.smk": {
+    "disc": "Smacker/VidSbExitFirst.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306319,
+        "owner": "VidSbExitFirst",
+        "name": "VidSbExitFirst.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "1004303c",
+            "value": "VidSbExitFirst",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitfirstidle.smk": {
+    "disc": "Smacker/VidSbExitFirstIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306231,
+        "owner": "VidSbExitFirstIdle",
+        "name": "VidSbExitFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043028",
+            "value": "VidSbExitFirstIdle",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitfirstloop.smk": {
+    "disc": "Smacker/VidSbExitFirstLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306143,
+        "owner": "VidSbExitFirstLoop",
+        "name": "VidSbExitFirstLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043014",
+            "value": "VidSbExitFirstLoop",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitidle.smk": {
+    "disc": "Smacker/VidSbExitIdle.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306055,
+        "owner": "VidSbExitIdle",
+        "name": "VidSbExitIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ff8",
+            "value": "VidSbExitIdle",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitloop.smk": {
+    "disc": "Smacker/VidSbExitLoop.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 306407,
+        "owner": "VidSbExitLoop",
+        "name": "VidSbExitLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042fe8",
+            "value": "VidSbExitLoop",
+            "functions": [
+              "10020200"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbexitsketch.smk": {
+    "disc": "Smacker/VidSbExitSketch.smk",
+    "references": []
+  },
+  "vidsblongintro.smk": {
+    "disc": "Smacker/VidSbLongIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 329463,
+        "owner": "VidSbLongIntro",
+        "name": "VidSbLongIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043544",
+            "value": "VidSbLongIntro",
+            "functions": [
+              "10021d80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbshortintro.smk": {
+    "disc": "Smacker/VidSbShortIntro.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 329551,
+        "owner": "VidSbShortIntro",
+        "name": "VidSbShortIntro.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "100434e8",
+            "value": "VidSbShortIntro",
+            "functions": [
+              "10021d80"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbspoontutter.smk": {
+    "disc": "Smacker/VidSbSpoonTutter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 596363,
+        "owner": "VidSbSpoonTutter",
+        "name": "VidSbSpoonTutter.smk",
+        "scene": "ScSbSundaeBar",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043e38",
+            "value": "VidSbSpoonTutter",
+            "functions": [
+              "1002b0e0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidsbsundaefinishalttutter.smk": {
+    "disc": "Smacker/VidSbSundaeFinishAltTutter.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 596647,
+        "owner": "VidSbSundaeFinishAltTutter",
+        "name": "VidSbSundaeFinishAltTutter.smk",
+        "scene": "ScSbSundaeBar",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10043e1c",
+            "value": "VidSbSundaeFinishAltTutter",
+            "functions": [
+              "1002b0e0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vidwelcomesong.smk": {
+    "disc": "Smacker/VidWelcomeSong.smk",
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 369207,
+        "owner": "VidWelcomeSong",
+        "name": "VidWelcomeSong.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ba4",
+            "value": "VidWelcomeSong",
+            "functions": [
+              "1001eb10",
+              "1001edd5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "bookstill.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 131163,
+        "owner": "VidBaStory1",
+        "name": "BookStill.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidbastory3.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 131251,
+        "owner": "VidBaStoryOpen1",
+        "name": "VidBaStory3.smk",
+        "scene": "ScBaAdventure",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "s3_shtick2.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 266967,
+        "owner": "VidPpIcon8",
+        "name": "S3_shtick2.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "stanza4.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 267671,
+        "owner": "VidPpTempStanza4",
+        "name": "Stanza4.smk",
+        "scene": "ScPpPipPopRap",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidholivingroomfirstidle.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 312807,
+        "owner": "VidHoLivingRoomFirstIdle",
+        "name": "VidHoLivingRoomFirstIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondrtnloop.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326071,
+        "owner": "VidHoOtterPondRtnLoop",
+        "name": "VidHoOtterPondRtnLoop.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "vidhootterpondrtnidle.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 326599,
+        "owner": "VidHoOtterPondRtnIdle",
+        "name": "VidHoOtterPondRtnIdle.smk",
+        "scene": "ScHoHouse",
+        "direct_native_string_matches": []
+      }
+    ]
+  },
+  "ezmebeintro.smk": {
+    "disc": null,
+    "references": [
+      {
+        "bap": "IMAGINE",
+        "offset": 508107,
+        "owner": "VidInTempIntro",
+        "name": "EzmebeIntro.smk",
+        "scene": "ScInIntro",
+        "direct_native_string_matches": [
+          {
+            "module": "IMAGINE.DLL",
+            "address": "10042ac0",
+            "value": "VidInTempIntro",
+            "functions": [
+              "1001dec0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+000073  BEGIN DATADICT
+000077    NAME = dSundaeIconLocs
+00007f    MAXSIZE = 10
+000087    TEMPLATE = ["XLOC", "YLOC"]
+000097    FORMS
+            row[0] {"XLOC": 207, "YLOC": 222}
+            row[1] {"XLOC": 112, "YLOC": 92}
+            row[2] {"XLOC": 112, "YLOC": 153}
+            row[3] {"XLOC": 112, "YLOC": 216}
+            row[4] {"XLOC": 467, "YLOC": 216}
+            row[5] {"XLOC": 526, "YLOC": 216}
+            row[6] {"XLOC": 582, "YLOC": 216}
+0000d7  END DATADICT
+0000db  EOF

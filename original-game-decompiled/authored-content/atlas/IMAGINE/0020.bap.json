@@ -1,0 +1,255 @@
+{
+  "file": "atlas/IMAGINE/0020.bap",
+  "size": 566,
+  "sha256": "69d0d553e801f01fe81fb8471710928c170aaa5abcb0e47409d0cac2551b4098",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropCarnivalPip",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaCarnFinalPipPop",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropBalloons",
+    "null",
+    "AniBaPropBumperCarL",
+    "AniBaPropBumperCarR",
+    "AniBaPropCottonCandy",
+    "AniBaPropSunGlasses",
+    "AniBaPropWig",
+    "AniBaPropClownShoes",
+    "AniBaPropFlowerSquirt",
+    "AniBaPropTrampoline",
+    "AniBaPropCircusBall",
+    "AniBaPropCone",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 394,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 398,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropCarnivalPip"
+    },
+    {
+      "offset": 406,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 414,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaCarnFinalPipPop"
+    },
+    {
+      "offset": 422,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 442,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaPropBalloons",
+        "null",
+        "null",
+        "AniBaPropBumperCarL",
+        "AniBaPropBumperCarR",
+        "null",
+        "AniBaPropCottonCandy",
+        "null",
+        "null",
+        "AniBaPropSunGlasses",
+        "AniBaPropWig",
+        "null",
+        "AniBaPropClownShoes",
+        "AniBaPropFlowerSquirt",
+        "null",
+        "AniBaPropFlowerSquirt",
+        "null",
+        "null",
+        "AniBaPropTrampoline",
+        "null",
+        "null",
+        "AniBaPropCircusBall",
+        "null",
+        "null",
+        "AniBaPropCone",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 558,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 562,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

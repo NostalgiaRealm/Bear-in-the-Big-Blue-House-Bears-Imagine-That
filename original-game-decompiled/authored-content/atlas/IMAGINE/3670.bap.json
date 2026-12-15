@@ -1,0 +1,198 @@
+{
+  "file": "atlas/IMAGINE/3670.bap",
+  "size": 371,
+  "sha256": "bd6d7c0c7024562290a032e91e36c570d6146eb3dfeef1894a9c6612a4fd63a8",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcSub",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcSub",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcFootBallSide",
+    "AniBcSpoolHor",
+    "AniBcSpongeHor",
+    "AniBcSpoolVer",
+    "AniBcPipeCleanerSub",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 239,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 243,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcSub"
+    },
+    {
+      "offset": 251,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 259,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcSub"
+    },
+    {
+      "offset": 267,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 275,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 295,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65531
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "value": [
+        "AniBcFootBallSide",
+        0,
+        1,
+        "AniBcSpoolHor",
+        65531,
+        2,
+        "AniBcSpongeHor",
+        0,
+        5,
+        "AniBcSpoolVer",
+        0,
+        6,
+        "AniBcPipeCleanerSub",
+        0,
+        8
+      ]
+    },
+    {
+      "offset": 363,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 367,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

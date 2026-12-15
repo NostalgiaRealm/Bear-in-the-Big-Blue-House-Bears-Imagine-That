@@ -1,0 +1,271 @@
+{
+  "file": "atlas/IMAGINE/0936.bap",
+  "size": 730,
+  "sha256": "d9663966a1c68bb9dc9a432c1d8730bc07d2efe815d0d8df8adc252bd8fe65d1",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dSongIndex",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "DCT",
+    "FORMS",
+    "AniPpSongTitle1",
+    "dPpSong1",
+    "AniPpSongTitle2",
+    "dPpSong2",
+    "AniPpSongTitle3",
+    "dPpSong3",
+    "AniPpSongTitle4",
+    "dPpSong4",
+    "AniPpSongTitle5",
+    "dPpSong5",
+    "AniPpSongTitle6",
+    "dPpSong6",
+    "AniPpSongTitle7",
+    "dPpSong7",
+    "AniPpSongTitle8",
+    "dPpSong8",
+    "AniPpSongTitle9",
+    "dPpSong9",
+    "AniPpSongTitle10",
+    "dPpSong10",
+    "AniPpSongTitle11",
+    "dPpSong11",
+    "AniPpSongTitle12",
+    "dPpSong12",
+    "AniPpSongTitle13",
+    "dPpSong13",
+    "AniPpSongTitle14",
+    "dPpSong14",
+    "AniPpSongTitle15",
+    "dPpSong15",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 558,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 562,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dSongIndex"
+    },
+    {
+      "offset": 570,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 578,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "DCT"
+      ]
+    },
+    {
+      "offset": 594,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          2,
+          39
+        ]
+      ],
+      "value": [
+        "AniPpSongTitle1",
+        "dPpSong1",
+        "AniPpSongTitle2",
+        "dPpSong2",
+        "AniPpSongTitle3",
+        "dPpSong3",
+        "AniPpSongTitle4",
+        "dPpSong4",
+        "AniPpSongTitle5",
+        "dPpSong5",
+        "AniPpSongTitle6",
+        "dPpSong6",
+        "AniPpSongTitle7",
+        "dPpSong7",
+        "AniPpSongTitle8",
+        "dPpSong8",
+        "AniPpSongTitle9",
+        "dPpSong9",
+        "AniPpSongTitle10",
+        "dPpSong10",
+        "AniPpSongTitle11",
+        "dPpSong11",
+        "AniPpSongTitle12",
+        "dPpSong12",
+        "AniPpSongTitle13",
+        "dPpSong13",
+        "AniPpSongTitle14",
+        "dPpSong14",
+        "AniPpSongTitle15",
+        "dPpSong15"
+      ]
+    },
+    {
+      "offset": 722,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 726,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

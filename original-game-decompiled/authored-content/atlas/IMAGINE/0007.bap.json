@@ -1,0 +1,260 @@
+{
+  "file": "atlas/IMAGINE/0007.bap",
+  "size": 589,
+  "sha256": "278f157a30cf9bf8165c50b0d1184fdb21868aed258955fb22f0ed774683d851",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaBgCastle",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "BG",
+    "SPEC_MATTE",
+    "SPEC_SPOT",
+    "FORMS",
+    "AniBaBkgIconCas2",
+    "AniBaBkgCas2",
+    "null",
+    "AniBaBkgIconCas3",
+    "AniBaBkgCas3",
+    "SptBaCasTableMask",
+    "SptBaCasTable",
+    "AniBaBkgIconCas4",
+    "AniBaBkgCas4",
+    "AniBaBkgIconCas6",
+    "AniBaBkgCas6",
+    "AniBaBkgIconCas7",
+    "AniBaBkgCas7",
+    "AniBaBkgIconCas1",
+    "AniBaBkgCas1",
+    "AniBaBkgIconCas5",
+    "AniBaBkgCas5",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 417,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 421,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaBgCastle"
+    },
+    {
+      "offset": 429,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 437,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "BG",
+        "SPEC_MATTE",
+        "SPEC_SPOT"
+      ]
+    },
+    {
+      "offset": 461,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaBkgIconCas2",
+        "AniBaBkgCas2",
+        "null",
+        "null",
+        "AniBaBkgIconCas3",
+        "AniBaBkgCas3",
+        "SptBaCasTableMask",
+        "SptBaCasTable",
+        "AniBaBkgIconCas4",
+        "AniBaBkgCas4",
+        "null",
+        "null",
+        "AniBaBkgIconCas6",
+        "AniBaBkgCas6",
+        "null",
+        "null",
+        "AniBaBkgIconCas7",
+        "AniBaBkgCas7",
+        "null",
+        "null",
+        "AniBaBkgIconCas1",
+        "AniBaBkgCas1",
+        "null",
+        "null",
+        "AniBaBkgIconCas5",
+        "AniBaBkgCas5",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 581,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 585,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

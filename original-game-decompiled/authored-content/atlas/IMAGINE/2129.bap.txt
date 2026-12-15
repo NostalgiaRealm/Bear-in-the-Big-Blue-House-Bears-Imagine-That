@@ -1,0 +1,23 @@
+0001aa  BEGIN DATADICT
+0001ae    NAME = dFridgeStickers
+0001b6    MAXSIZE = 10
+0001be    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+0001d2    FORMS
+            row[0] {"SPRITE": "AniHoBlueCoatMag", "XLOC": 160, "YLOC": 132}
+            row[1] {"SPRITE": "AniHoCurledToeShoeLMag", "XLOC": 185, "YLOC": 362}
+            row[2] {"SPRITE": "AniHoCurledToeShoeRMag", "XLOC": 402, "YLOC": 165}
+            row[3] {"SPRITE": "AniHoGlassesMag", "XLOC": 442, "YLOC": 122}
+            row[4] {"SPRITE": "AniHoHatMag", "XLOC": 247, "YLOC": 184}
+            row[5] {"SPRITE": "AniHoHelmetMag", "XLOC": 385, "YLOC": 80}
+            row[6] {"SPRITE": "AniHoHiHeelLShoeMag", "XLOC": 282, "YLOC": 412}
+            row[7] {"SPRITE": "AniHoHiHeelRShoeMag", "XLOC": 322, "YLOC": 135}
+            row[8] {"SPRITE": "AniHoPantsMag", "XLOC": 395, "YLOC": 430}
+            row[9] {"SPRITE": "AniHoRedCoatMag", "XLOC": 183, "YLOC": 267}
+            row[10] {"SPRITE": "AniHoSkirtMag", "XLOC": 465, "YLOC": 357}
+            row[11] {"SPRITE": "AniHoTankTopMag", "XLOC": 426, "YLOC": 274}
+            row[12] {"SPRITE": "AniHoTogaMag", "XLOC": 481, "YLOC": 187}
+            row[13] {"SPRITE": "AniHoTurbanMag", "XLOC": 251, "YLOC": 90}
+            row[14] {"SPRITE": "AniHoWoodShoeLMag", "XLOC": 503, "YLOC": 270}
+            row[15] {"SPRITE": "AniHoWoodShoeRMag", "XLOC": 169, "YLOC": 198}
+00029a  END DATADICT
+00029e  EOF

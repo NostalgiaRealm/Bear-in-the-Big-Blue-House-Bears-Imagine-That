@@ -1,0 +1,2080 @@
+address,length,type,value,referenced_from_functions
+2113f1fe,12,unicode,null),21134ea0
+2113f20d,6,string,null),21134ea0
+2113f214,24,string,SunMonTueWedThuFriSat,21133f57
+2113f22c,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,21133f57
+2113f26e,30,string,GAIsProcessorFeaturePresent,
+2113f298,6,string,e+000,21136423
+2113f313,17,string,!runtime error ,
+2113f324,16,string,"TLOSS error
+",
+2113f334,16,string,"SING error
+",
+2113f344,16,string,"DOMAIN error
+",
+2113f354,40,string,"R6028
+- unable to initialize heap
+",
+2113f37c,56,string,"R6027
+- not enough space for lowio initialization
+",
+2113f3b4,56,string,"R6026
+- not enough space for stdio initialization
+",
+2113f3ec,40,string,"R6025
+- pure virtual function call
+",
+2113f414,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+2113f44c,44,string,"R6019
+- unable to open console device
+",
+2113f478,36,string,"R6018
+- unexpected heap error
+",
+2113f49c,48,string,"R6017
+- unexpected multithread lock error
+",
+2113f4cc,44,string,"R6016
+- not enough space for thread data
+",
+2113f4f8,36,string,"
+abnormal program termination
+",
+2113f51c,44,string,"R6009
+- not enough space for environment
+",211386d6;2114d804
+2113f548,44,string,"R6008
+- not enough space for arguments
+",
+2113f574,40,string,"R6002
+- floating point not loaded
+",
+2113f59c,37,string,Microsoft Visual C++ Runtime Library,211386d6
+2113f5c8,26,string,"Runtime Error!
+
+Program: ",211386d6
+2113f5e8,23,string,<program name unknown>,211386d6
+2113f60b,21,string,!GetLastActivePopup,
+2113f620,16,string,GetActiveWindow,2113b6e5
+2113f630,12,string,MessageBoxA,2113b6e5
+2113f63c,11,string,user32.dll,2113b6e5
+2113f648,7,string,1#QNAN,2113c2b9
+2113f650,6,string,1#INF,2113c2b9
+2113f658,6,string,1#IND,2113c2b9
+2113f660,7,string,1#SNAN,2113c2b9
+2113f6ac,8,string,floor,
+2113f99e,13,TerminatedCString,ResumeThread,
+2113f9ae,14,TerminatedCString,SuspendThread,
+2113f9be,23,TerminatedCString,WaitForMultipleObjects,
+2113f9d8,13,TerminatedCString,ReleaseMutex,
+2113f9e8,20,TerminatedCString,WaitForSingleObject,
+2113f9fe,12,TerminatedCString,CloseHandle,
+2113fa0c,9,TerminatedCString,SetEvent,
+2113fa18,13,TerminatedCString,CreateMutexA,
+2113fa28,6,TerminatedCString,Sleep,
+2113fa30,18,TerminatedCString,SetThreadPriority,
+2113fa44,13,TerminatedCString,CreateThread,
+2113fa54,13,TerminatedCString,CreateEventA,
+2113fa64,17,TerminatedCString,GetModuleHandleA,
+2113fa78,20,TerminatedCString,GetCurrentProcessId,
+2113fa8e,20,TerminatedCString,GetSystemDirectoryA,
+2113faa4,21,TerminatedCString,GetWindowsDirectoryA,
+2113fabc,19,TerminatedCString,GetModuleFileNameA,
+2113fad2,15,TerminatedCString,GetProcAddress,
+2113fae4,24,TerminatedCString,QueryPerformanceCounter,
+2113fafe,26,TerminatedCString,QueryPerformanceFrequency,
+2113fb1a,14,TerminatedCString,GetVersionExA,
+2113fb2a,19,TerminatedCString,OutputDebugStringA,
+2113fb40,18,TerminatedCString,GetProfileStringA,
+2113fb54,16,TerminatedCString,DuplicateHandle,
+2113fb66,17,TerminatedCString,GetCurrentThread,
+2113fb7a,18,TerminatedCString,GetCurrentProcess,
+2113fb8e,11,TerminatedCString,GlobalLock,
+2113fb9c,12,TerminatedCString,GlobalAlloc,
+2113fbaa,11,TerminatedCString,GlobalFree,
+2113fbb8,13,TerminatedCString,GlobalUnlock,
+2113fbc8,13,TerminatedCString,GlobalHandle,
+2113fbd8,12,TerminatedCString,GetFileSize,
+2113fbe6,12,TerminatedCString,CreateFileA,
+2113fbf4,9,TerminatedCString,ReadFile,
+2113fc00,10,TerminatedCString,WriteFile,
+2113fc0c,12,TerminatedCString,FreeLibrary,
+2113fc1a,13,TerminatedCString,LoadLibraryA,
+2113fc2a,13,TerminatedCString,SetErrorMode,
+2113fc3a,9,TerminatedCString,lstrcatA,
+2113fc46,15,TerminatedCString,SetFilePointer,
+2113fc58,9,TerminatedCString,OpenFile,
+2113fc64,13,TerminatedCString,GetTempPathA,
+2113fc74,17,TerminatedCString,CreateDirectoryA,
+2113fc88,10,TerminatedCString,FindClose,
+2113fc94,14,TerminatedCString,FindNextFileA,
+2113fca4,15,TerminatedCString,FindFirstFileA,
+2113fcb6,23,TerminatedCString,GetTimeZoneInformation,
+2113fcd0,14,TerminatedCString,GetSystemTime,
+2113fce0,13,TerminatedCString,GetLocalTime,
+2113fcf0,9,TerminatedCString,HeapFree,
+2113fcfc,16,TerminatedCString,GetCommandLineA,
+2113fd0e,11,TerminatedCString,GetVersion,
+2113fd1c,20,TerminatedCString,WideCharToMultiByte,
+2113fd32,13,TerminatedCString,GetLastError,
+2113fd42,20,TerminatedCString,MultiByteToWideChar,
+2113fd58,13,TerminatedCString,LCMapStringA,
+2113fd68,13,TerminatedCString,LCMapStringW,
+2113fd78,10,TerminatedCString,RtlUnwind,
+2113fd84,12,TerminatedCString,HeapDestroy,
+2113fd92,11,TerminatedCString,HeapCreate,
+2113fda0,12,TerminatedCString,VirtualFree,
+2113fdae,10,TerminatedCString,HeapAlloc,
+2113fdba,13,TerminatedCString,VirtualAlloc,
+2113fdca,12,TerminatedCString,HeapReAlloc,
+2113fdd8,12,TerminatedCString,ExitProcess,
+2113fde6,17,TerminatedCString,TerminateProcess,
+2113fdfa,15,TerminatedCString,SetHandleCount,
+2113fe0c,13,TerminatedCString,GetStdHandle,
+2113fe1c,12,TerminatedCString,GetFileType,
+2113fe2a,16,TerminatedCString,GetStartupInfoA,
+2113fe3c,24,TerminatedCString,FreeEnvironmentStringsA,
+2113fe56,24,TerminatedCString,FreeEnvironmentStringsW,
+2113fe70,22,TerminatedCString,GetEnvironmentStrings,
+2113fe88,23,TerminatedCString,GetEnvironmentStringsW,
+2113fea2,13,TerminatedCString,SetStdHandle,
+2113feb2,17,TerminatedCString,FlushFileBuffers,
+2113fec6,15,TerminatedCString,GetStringTypeA,
+2113fed8,15,TerminatedCString,GetStringTypeW,
+2113feea,10,TerminatedCString,GetCPInfo,
+2113fef6,7,TerminatedCString,GetACP,
+2113ff00,9,TerminatedCString,GetOEMCP,
+2113ff0c,13,TerminatedCString,SetEndOfFile,
+2113ff1c,15,TerminatedCString,RaiseException,
+2113ff2e,15,TerminatedCString,CompareStringA,
+2113ff40,15,TerminatedCString,CompareStringW,
+2113ff52,24,TerminatedCString,SetEnvironmentVariableA,
+2113ff6a,13,TerminatedCString,KERNEL32.dll,
+2113ff7a,16,TerminatedCString,GetActiveWindow,
+2113ff8c,25,TerminatedCString,GetWindowThreadProcessId,
+2113ffa8,15,TerminatedCString,GetWindowLongA,
+2113ffba,10,TerminatedCString,GetWindow,
+2113ffc6,13,TerminatedCString,GetTopWindow,
+2113ffd6,12,TerminatedCString,MessageBoxA,
+2113ffe4,9,TerminatedCString,SetTimer,
+2113fff0,10,TerminatedCString,KillTimer,
+2113fffc,10,TerminatedCString,wsprintfA,
+21140006,11,TerminatedCString,USER32.dll,
+21140014,12,TerminatedCString,timeGetTime,
+21140022,21,TerminatedCString,waveOutPrepareHeader,
+2114003a,23,TerminatedCString,waveOutUnprepareHeader,
+21140054,19,TerminatedCString,waveOutGetDevCapsA,
+2114006a,13,TerminatedCString,waveOutGetID,
+2114007a,12,TerminatedCString,waveOutOpen,
+21140088,13,TerminatedCString,waveOutClose,
+21140098,13,TerminatedCString,waveOutReset,
+211400a8,13,TerminatedCString,waveOutWrite,
+211400b8,15,TerminatedCString,midiOutLongMsg,
+211400ca,16,TerminatedCString,midiOutShortMsg,
+211400dc,13,TerminatedCString,midiOutClose,
+211400ec,13,TerminatedCString,midiOutReset,
+211400fc,23,TerminatedCString,midiOutUnprepareHeader,
+21140116,21,TerminatedCString,midiOutPrepareHeader,
+2114012e,12,TerminatedCString,midiOutOpen,
+2114013c,15,TerminatedCString,auxGetDevCapsA,
+2114014e,14,TerminatedCString,auxGetNumDevs,
+2114015e,11,TerminatedCString,mixerClose,
+2114016c,24,TerminatedCString,mixerGetControlDetailsA,
+21140186,18,TerminatedCString,mixerGetLineInfoA,
+2114019a,10,TerminatedCString,mixerOpen,
+211401a6,22,TerminatedCString,mixerGetLineControlsA,
+211401be,16,TerminatedCString,mixerGetNumDevs,
+211401d0,16,TerminatedCString,mciSendCommandA,
+211401e2,13,TerminatedCString,auxGetVolume,
+211401f2,13,TerminatedCString,auxSetVolume,
+21140202,23,TerminatedCString,mixerSetControlDetails,
+2114021c,16,TerminatedCString,waveInAddBuffer,
+2114022e,20,TerminatedCString,waveInPrepareHeader,
+21140244,11,TerminatedCString,waveInOpen,
+21140252,12,TerminatedCString,waveInClose,
+21140260,22,TerminatedCString,waveInUnprepareHeader,
+21140278,12,TerminatedCString,waveInReset,
+21140286,12,TerminatedCString,waveInStart,
+21140292,10,TerminatedCString,WINMM.dll,
+21140fb6,10,TerminatedCString,mss32.dll,211402ac
+21140fc0,31,TerminatedCString,_AIL_3D_auto_update_position@8,21140850
+21140fdf,23,TerminatedCString,_AIL_3D_orientation@28,21140854
+21140ff6,20,TerminatedCString,_AIL_3D_position@16,21140858
+2114100a,30,TerminatedCString,_AIL_3D_provider_attribute@12,2114085c
+21141028,20,TerminatedCString,_AIL_3D_room_type@4,21140860
+2114103c,28,TerminatedCString,_AIL_3D_sample_attribute@12,21140864
+21141058,23,TerminatedCString,_AIL_3D_sample_cone@16,21140868
+2114106f,28,TerminatedCString,_AIL_3D_sample_distances@12,2114086c
+2114108b,31,TerminatedCString,_AIL_3D_sample_effects_level@4,21140870
+211410aa,24,TerminatedCString,_AIL_3D_sample_length@4,21140874
+211410c2,28,TerminatedCString,_AIL_3D_sample_loop_count@4,21140878
+211410de,29,TerminatedCString,_AIL_3D_sample_obstruction@4,2114087c
+211410fb,27,TerminatedCString,_AIL_3D_sample_occlusion@4,21140880
+21141116,24,TerminatedCString,_AIL_3D_sample_offset@4,21140884
+2114112e,31,TerminatedCString,_AIL_3D_sample_playback_rate@4,21140888
+2114114d,24,TerminatedCString,_AIL_3D_sample_status@4,2114088c
+21141165,24,TerminatedCString,_AIL_3D_sample_volume@4,21140890
+2114117d,23,TerminatedCString,_AIL_3D_speaker_type@4,21140894
+21141194,26,TerminatedCString,_AIL_3D_update_position@8,21140898
+211411ae,20,TerminatedCString,_AIL_3D_user_data@8,2114089c
+211411c2,20,TerminatedCString,_AIL_3D_velocity@16,211408a0
+211411d6,17,TerminatedCString,_AIL_DLS_close@8,211408a4
+211411e7,19,TerminatedCString,_AIL_DLS_compact@4,211408a8
+211411fa,21,TerminatedCString,_AIL_DLS_get_info@12,211408ac
+2114120f,23,TerminatedCString,_AIL_DLS_get_reverb@16,211408b0
+21141226,22,TerminatedCString,_AIL_DLS_load_file@12,211408b4
+2114123c,24,TerminatedCString,_AIL_DLS_load_memory@12,211408b8
+21141254,17,TerminatedCString,_AIL_DLS_open@28,211408bc
+21141265,23,TerminatedCString,_AIL_DLS_set_reverb@16,211408c0
+2114127c,18,TerminatedCString,_AIL_DLS_unload@8,211408c4
+2114128e,12,TerminatedCString,_AIL_HWND@0,211408c8
+2114129a,29,TerminatedCString,_AIL_MIDI_handle_reacquire@4,211408cc
+211412b7,27,TerminatedCString,_AIL_MIDI_handle_release@4,211408d0
+211412d2,20,TerminatedCString,_AIL_MIDI_to_XMI@20,211408d4
+211412e6,21,TerminatedCString,_AIL_MMX_available@0,211408d8
+211412fb,23,TerminatedCString,_AIL_WAV_file_write@20,211408dc
+21141312,16,TerminatedCString,_AIL_WAV_info@8,211408e0
+21141322,27,TerminatedCString,_AIL_XMIDI_master_volume@4,211408e4
+2114133d,30,TerminatedCString,_AIL_active_3D_sample_count@4,211408e8
+2114135b,27,TerminatedCString,_AIL_active_sample_count@4,211408ec
+21141376,29,TerminatedCString,_AIL_active_sequence_count@4,211408f0
+21141393,33,TerminatedCString,_AIL_allocate_3D_sample_handle@4,211408f4
+211413b4,29,TerminatedCString,_AIL_allocate_file_sample@12,211408f8
+211413d1,30,TerminatedCString,_AIL_allocate_sample_handle@4,211408fc
+211413ef,32,TerminatedCString,_AIL_allocate_sequence_handle@4,21140900
+2114140f,27,TerminatedCString,_AIL_auto_service_stream@8,21140904
+2114142a,18,TerminatedCString,_AIL_background@0,21140908
+2114143c,20,TerminatedCString,_AIL_branch_index@8,2114090c
+21141450,21,TerminatedCString,_AIL_channel_notes@8,21140910
+21141465,25,TerminatedCString,_AIL_close_3D_listener@4,21140914
+2114147e,23,TerminatedCString,_AIL_close_3D_object@4,21140918
+21141495,25,TerminatedCString,_AIL_close_3D_provider@4,2114091c
+211414ae,20,TerminatedCString,_AIL_close_filter@4,21140920
+211414c2,19,TerminatedCString,_AIL_close_input@4,21140924
+211414d5,20,TerminatedCString,_AIL_close_stream@4,21140928
+211414e9,23,TerminatedCString,_AIL_compress_ADPCM@12,2114092c
+21141500,21,TerminatedCString,_AIL_compress_ASI@20,21140930
+21141515,21,TerminatedCString,_AIL_compress_DLS@20,21140934
+2114152a,25,TerminatedCString,_AIL_controller_value@12,21140938
+21141543,32,TerminatedCString,_AIL_create_wave_synthesizer@16,2114093c
+21141563,17,TerminatedCString,AIL_debug_printf,211407f4
+21141574,25,TerminatedCString,_AIL_decompress_ADPCM@12,21140940
+2114158d,23,TerminatedCString,_AIL_decompress_ASI@24,21140944
+211415a4,13,TerminatedCString,_AIL_delay@4,21140948
+211415b1,32,TerminatedCString,_AIL_destroy_wave_synthesizer@4,2114094c
+211415d1,27,TerminatedCString,_AIL_digital_CPU_percent@4,21140950
+211415ec,30,TerminatedCString,_AIL_digital_configuration@16,21140954
+2114160a,32,TerminatedCString,_AIL_digital_handle_reacquire@4,21140958
+2114162a,30,TerminatedCString,_AIL_digital_handle_release@4,2114095c
+21141648,23,TerminatedCString,_AIL_digital_latency@4,21140960
+2114165f,29,TerminatedCString,_AIL_digital_master_volume@4,21140964
+2114167c,21,TerminatedCString,_AIL_end_3D_sample@4,21140968
+21141691,18,TerminatedCString,_AIL_end_sample@4,2114096c
+211416a3,20,TerminatedCString,_AIL_end_sequence@4,21140970
+211416b7,41,TerminatedCString,_AIL_enumerate_3D_provider_attributes@12,21140974
+211416e0,31,TerminatedCString,_AIL_enumerate_3D_providers@12,21140978
+211416ff,39,TerminatedCString,_AIL_enumerate_3D_sample_attributes@12,2114097c
+21141726,36,TerminatedCString,_AIL_enumerate_filter_attributes@12,21140980
+2114174a,43,TerminatedCString,_AIL_enumerate_filter_sample_attributes@12,21140984
+21141775,26,TerminatedCString,_AIL_enumerate_filters@12,21140988
+2114178f,20,TerminatedCString,_AIL_extract_DLS@28,2114098c
+211417a3,18,TerminatedCString,_AIL_file_error@0,21140990
+211417b5,17,TerminatedCString,_AIL_file_read@8,21140994
+211417c6,17,TerminatedCString,_AIL_file_size@4,21140998
+211417d7,17,TerminatedCString,_AIL_file_type@8,2114099c
+211417e8,19,TerminatedCString,_AIL_file_write@12,211409a0
+211417fb,29,TerminatedCString,_AIL_filter_DLS_attribute@12,211409a4
+21141818,28,TerminatedCString,_AIL_filter_DLS_with_XMI@24,211409a8
+21141834,25,TerminatedCString,_AIL_filter_attribute@12,211409ac
+2114184d,32,TerminatedCString,_AIL_filter_sample_attribute@12,211409b0
+2114186d,32,TerminatedCString,_AIL_filter_stream_attribute@12,211409b4
+2114188d,17,TerminatedCString,_AIL_find_DLS@24,211409b8
+2114189e,29,TerminatedCString,_AIL_get_DirectSound_info@12,211409bc
+211418bb,22,TerminatedCString,_AIL_get_preference@4,211409c0
+211418d1,31,TerminatedCString,_AIL_get_timer_highest_delay@0,211409c4
+211418f0,19,TerminatedCString,_AIL_init_sample@4,211409c8
+21141903,22,TerminatedCString,_AIL_init_sequence@12,211409cc
+21141919,18,TerminatedCString,_AIL_input_info@4,211409d0
+2114192b,18,TerminatedCString,_AIL_last_error@0,211409d4
+2114193d,17,TerminatedCString,_AIL_list_DLS@20,211409d8
+2114194e,18,TerminatedCString,_AIL_list_MIDI@20,211409dc
+21141960,27,TerminatedCString,_AIL_load_sample_buffer@16,211409e0
+2114197b,12,TerminatedCString,_AIL_lock@0,211409e4
+21141987,20,TerminatedCString,_AIL_lock_channel@4,211409e8
+2114199b,18,TerminatedCString,_AIL_lock_mutex@0,211409ec
+211419ad,29,TerminatedCString,_AIL_map_sequence_channel@12,211409f0
+211419ca,22,TerminatedCString,_AIL_mem_alloc_lock@4,211409f4
+211419e0,21,TerminatedCString,_AIL_mem_free_lock@4,211409f8
+211419f5,27,TerminatedCString,_AIL_merge_DLS_with_XMI@16,211409fc
+21141a10,20,TerminatedCString,_AIL_midiOutClose@4,21140a00
+21141a24,20,TerminatedCString,_AIL_midiOutOpen@12,21140a04
+21141a38,35,TerminatedCString,_AIL_minimum_sample_buffer_size@12,21140a08
+21141a5b,16,TerminatedCString,_AIL_ms_count@0,21140a0c
+21141a6b,24,TerminatedCString,_AIL_open_3D_listener@4,21140a10
+21141a83,22,TerminatedCString,_AIL_open_3D_object@4,21140a14
+21141a99,24,TerminatedCString,_AIL_open_3D_provider@4,21140a18
+21141ab1,19,TerminatedCString,_AIL_open_filter@8,21140a1c
+21141ac4,18,TerminatedCString,_AIL_open_input@4,21140a20
+21141ad6,20,TerminatedCString,_AIL_open_stream@12,21140a24
+21141aea,20,TerminatedCString,_AIL_pause_stream@8,21140a28
+21141afe,30,TerminatedCString,_AIL_primary_digital_driver@4,21140a2c
+21141b1c,30,TerminatedCString,_AIL_process_digital_audio@24,21140a30
+21141b3a,18,TerminatedCString,_AIL_quick_copy@4,21140a34
+21141b4c,18,TerminatedCString,_AIL_quick_halt@4,21140a38
+21141b5e,22,TerminatedCString,_AIL_quick_handles@12,21140a3c
+21141b74,18,TerminatedCString,_AIL_quick_load@4,21140a40
+21141b86,28,TerminatedCString,_AIL_quick_load_and_play@12,21140a44
+21141ba2,22,TerminatedCString,_AIL_quick_load_mem@8,21140a48
+21141bb8,23,TerminatedCString,_AIL_quick_ms_length@4,21140a4c
+21141bcf,25,TerminatedCString,_AIL_quick_ms_position@4,21140a50
+21141be8,18,TerminatedCString,_AIL_quick_play@8,21140a54
+21141bfa,29,TerminatedCString,_AIL_quick_set_ms_position@8,21140a58
+21141c17,25,TerminatedCString,_AIL_quick_set_reverb@16,21140a5c
+21141c30,23,TerminatedCString,_AIL_quick_set_speed@8,21140a60
+21141c47,25,TerminatedCString,_AIL_quick_set_volume@12,21140a64
+21141c60,22,TerminatedCString,_AIL_quick_shutdown@0,21140a68
+21141c76,22,TerminatedCString,_AIL_quick_startup@20,21140a6c
+21141c8c,20,TerminatedCString,_AIL_quick_status@4,21140a70
+21141ca0,18,TerminatedCString,_AIL_quick_type@4,21140a74
+21141cb2,20,TerminatedCString,_AIL_quick_unload@4,21140a78
+21141cc6,21,TerminatedCString,_AIL_redbook_close@4,21140a7c
+21141cdb,21,TerminatedCString,_AIL_redbook_eject@4,21140a80
+21141cf0,18,TerminatedCString,_AIL_redbook_id@4,21140a84
+21141d02,20,TerminatedCString,_AIL_redbook_open@4,21140a88
+21141d16,26,TerminatedCString,_AIL_redbook_open_drive@4,21140a8c
+21141d30,21,TerminatedCString,_AIL_redbook_pause@4,21140a90
+21141d45,21,TerminatedCString,_AIL_redbook_play@12,21140a94
+21141d5a,24,TerminatedCString,_AIL_redbook_position@4,21140a98
+21141d72,22,TerminatedCString,_AIL_redbook_resume@4,21140a9c
+21141d88,23,TerminatedCString,_AIL_redbook_retract@4,21140aa0
+21141d9f,26,TerminatedCString,_AIL_redbook_set_volume@8,21140aa4
+21141db9,22,TerminatedCString,_AIL_redbook_status@4,21140aa8
+21141dcf,20,TerminatedCString,_AIL_redbook_stop@4,21140aac
+21141de3,21,TerminatedCString,_AIL_redbook_track@4,21140ab0
+21141df8,27,TerminatedCString,_AIL_redbook_track_info@16,21140ab4
+21141e13,22,TerminatedCString,_AIL_redbook_tracks@4,21140ab8
+21141e29,22,TerminatedCString,_AIL_redbook_volume@4,21140abc
+21141e3f,32,TerminatedCString,_AIL_register_3D_EOS_callback@8,21140ac0
+21141e5f,29,TerminatedCString,_AIL_register_EOB_callback@8,21140ac4
+21141e7c,29,TerminatedCString,_AIL_register_EOF_callback@8,21140ac8
+21141e99,29,TerminatedCString,_AIL_register_EOS_callback@8,21140acc
+21141eb6,26,TerminatedCString,_AIL_register_ICA_array@8,21140ad0
+21141ed0,29,TerminatedCString,_AIL_register_SOB_callback@8,21140ad4
+21141eed,30,TerminatedCString,_AIL_register_beat_callback@8,21140ad8
+21141f0b,31,TerminatedCString,_AIL_register_event_callback@8,21140adc
+21141f2a,32,TerminatedCString,_AIL_register_prefix_callback@8,21140ae0
+21141f4a,34,TerminatedCString,_AIL_register_sequence_callback@8,21140ae4
+21141f6c,32,TerminatedCString,_AIL_register_stream_callback@8,21140ae8
+21141f8c,32,TerminatedCString,_AIL_register_timbre_callback@8,21140aec
+21141fac,22,TerminatedCString,_AIL_register_timer@4,21140af0
+21141fc2,33,TerminatedCString,_AIL_register_trigger_callback@8,21140af4
+21141fe3,32,TerminatedCString,_AIL_release_3D_sample_handle@4,21140af8
+21142003,26,TerminatedCString,_AIL_release_all_timers@0,21140afc
+2114201d,23,TerminatedCString,_AIL_release_channel@8,21140b00
+21142034,29,TerminatedCString,_AIL_release_sample_handle@4,21140b04
+21142051,31,TerminatedCString,_AIL_release_sequence_handle@4,21140b08
+21142070,28,TerminatedCString,_AIL_release_timer_handle@4,21140b0c
+2114208c,24,TerminatedCString,_AIL_resume_3D_sample@4,21140b10
+211420a4,21,TerminatedCString,_AIL_resume_sample@4,21140b14
+211420b9,23,TerminatedCString,_AIL_resume_sequence@4,21140b18
+211420d0,27,TerminatedCString,_AIL_sample_buffer_info@20,21140b1c
+211420eb,27,TerminatedCString,_AIL_sample_buffer_ready@4,21140b20
+21142106,26,TerminatedCString,_AIL_sample_granularity@4,21140b24
+21142120,25,TerminatedCString,_AIL_sample_loop_count@4,21140b28
+21142139,27,TerminatedCString,_AIL_sample_ms_position@12,21140b2c
+21142154,18,TerminatedCString,_AIL_sample_pan@4,21140b30
+21142166,28,TerminatedCString,_AIL_sample_playback_rate@4,21140b34
+21142182,23,TerminatedCString,_AIL_sample_position@4,21140b38
+21142199,22,TerminatedCString,_AIL_sample_reverb@16,21140b3c
+211421af,21,TerminatedCString,_AIL_sample_status@4,21140b40
+211421c4,24,TerminatedCString,_AIL_sample_user_data@8,21140b44
+211421dc,21,TerminatedCString,_AIL_sample_volume@4,21140b48
+211421f1,35,TerminatedCString,_AIL_send_channel_voice_message@20,21140b4c
+21142214,26,TerminatedCString,_AIL_send_sysex_message@8,21140b50
+2114222e,27,TerminatedCString,_AIL_sequence_loop_count@4,21140b54
+21142249,29,TerminatedCString,_AIL_sequence_ms_position@12,21140b58
+21142266,26,TerminatedCString,_AIL_sequence_position@12,21140b5c
+21142280,23,TerminatedCString,_AIL_sequence_status@4,21140b60
+21142297,22,TerminatedCString,_AIL_sequence_tempo@4,21140b64
+211422ad,26,TerminatedCString,_AIL_sequence_user_data@8,21140b68
+211422c7,23,TerminatedCString,_AIL_sequence_volume@4,21140b6c
+211422de,13,TerminatedCString,_AIL_serve@0,21140b70
+211422eb,22,TerminatedCString,_AIL_service_stream@8,21140b74
+21142301,27,TerminatedCString,_AIL_set_3D_orientation@28,21140b78
+2114231c,24,TerminatedCString,_AIL_set_3D_position@16,21140b7c
+21142334,35,TerminatedCString,_AIL_set_3D_provider_preference@12,21140b80
+21142357,24,TerminatedCString,_AIL_set_3D_room_type@8,21140b84
+2114236f,27,TerminatedCString,_AIL_set_3D_sample_cone@16,21140b88
+2114238a,32,TerminatedCString,_AIL_set_3D_sample_distances@12,21140b8c
+211423aa,35,TerminatedCString,_AIL_set_3D_sample_effects_level@8,21140b90
+211423cd,26,TerminatedCString,_AIL_set_3D_sample_file@8,21140b94
+211423e7,26,TerminatedCString,_AIL_set_3D_sample_info@8,21140b98
+21142401,33,TerminatedCString,_AIL_set_3D_sample_loop_block@12,21140b9c
+21142422,32,TerminatedCString,_AIL_set_3D_sample_loop_count@8,21140ba0
+21142442,33,TerminatedCString,_AIL_set_3D_sample_obstruction@8,21140ba4
+21142463,31,TerminatedCString,_AIL_set_3D_sample_occlusion@8,21140ba8
+21142482,28,TerminatedCString,_AIL_set_3D_sample_offset@8,21140bac
+2114249e,35,TerminatedCString,_AIL_set_3D_sample_playback_rate@8,21140bb0
+211424c1,33,TerminatedCString,_AIL_set_3D_sample_preference@12,21140bb4
+211424e2,28,TerminatedCString,_AIL_set_3D_sample_volume@8,21140bb8
+211424fe,27,TerminatedCString,_AIL_set_3D_speaker_type@8,21140bbc
+21142519,25,TerminatedCString,_AIL_set_3D_user_data@12,21140bc0
+21142532,24,TerminatedCString,_AIL_set_3D_velocity@20,21140bc4
+2114254a,31,TerminatedCString,_AIL_set_3D_velocity_vector@16,21140bc8
+21142569,28,TerminatedCString,_AIL_set_DirectSound_HWND@8,21140bcc
+21142585,31,TerminatedCString,_AIL_set_XMIDI_master_volume@8,21140bd0
+211425a4,37,TerminatedCString,_AIL_set_digital_driver_processor@12,21140bd4
+211425c9,33,TerminatedCString,_AIL_set_digital_master_volume@8,21140bd8
+211425ea,17,TerminatedCString,_AIL_set_error@4,21140bdc
+211425fb,34,TerminatedCString,_AIL_set_filter_DLS_preference@12,21140be0
+2114261d,30,TerminatedCString,_AIL_set_filter_preference@12,21140be4
+2114263b,37,TerminatedCString,_AIL_set_filter_sample_preference@12,21140be8
+21142660,37,TerminatedCString,_AIL_set_filter_stream_preference@12,21140bec
+21142685,23,TerminatedCString,_AIL_set_input_state@8,21140bf0
+2114269c,30,TerminatedCString,_AIL_set_named_sample_file@20,21140bf4
+211426ba,22,TerminatedCString,_AIL_set_preference@8,21140bf8
+211426d0,28,TerminatedCString,_AIL_set_redist_directory@4,21140bfc
+211426ec,27,TerminatedCString,_AIL_set_sample_address@12,21140c00
+21142707,35,TerminatedCString,_AIL_set_sample_adpcm_block_size@8,21140c04
+2114272a,24,TerminatedCString,_AIL_set_sample_file@12,21140c08
+21142742,30,TerminatedCString,_AIL_set_sample_loop_block@12,21140c0c
+21142760,29,TerminatedCString,_AIL_set_sample_loop_count@8,21140c10
+2114277d,30,TerminatedCString,_AIL_set_sample_ms_position@8,21140c14
+2114279b,22,TerminatedCString,_AIL_set_sample_pan@8,21140c18
+211427b1,32,TerminatedCString,_AIL_set_sample_playback_rate@8,21140c1c
+211427d1,27,TerminatedCString,_AIL_set_sample_position@8,21140c20
+211427ec,29,TerminatedCString,_AIL_set_sample_processor@12,21140c24
+21142809,26,TerminatedCString,_AIL_set_sample_reverb@16,21140c28
+21142823,24,TerminatedCString,_AIL_set_sample_type@12,21140c2c
+2114283b,29,TerminatedCString,_AIL_set_sample_user_data@12,21140c30
+21142858,25,TerminatedCString,_AIL_set_sample_volume@8,21140c34
+21142871,31,TerminatedCString,_AIL_set_sequence_loop_count@8,21140c38
+21142890,32,TerminatedCString,_AIL_set_sequence_ms_position@8,21140c3c
+211428b0,27,TerminatedCString,_AIL_set_sequence_tempo@12,21140c40
+211428cb,31,TerminatedCString,_AIL_set_sequence_user_data@12,21140c44
+211428ea,28,TerminatedCString,_AIL_set_sequence_volume@12,21140c48
+21142906,30,TerminatedCString,_AIL_set_stream_loop_block@12,21140c4c
+21142924,29,TerminatedCString,_AIL_set_stream_loop_count@8,21140c50
+21142941,30,TerminatedCString,_AIL_set_stream_ms_position@8,21140c54
+2114295f,22,TerminatedCString,_AIL_set_stream_pan@8,21140c58
+21142975,32,TerminatedCString,_AIL_set_stream_playback_rate@8,21140c5c
+21142995,27,TerminatedCString,_AIL_set_stream_position@8,21140c60
+211429b0,26,TerminatedCString,_AIL_set_stream_reverb@16,21140c64
+211429ca,29,TerminatedCString,_AIL_set_stream_user_data@12,21140c68
+211429e7,25,TerminatedCString,_AIL_set_stream_volume@8,21140c6c
+21142a00,25,TerminatedCString,_AIL_set_timer_divisor@8,21140c70
+21142a19,27,TerminatedCString,_AIL_set_timer_frequency@8,21140c74
+21142a34,24,TerminatedCString,_AIL_set_timer_period@8,21140c78
+21142a4c,22,TerminatedCString,_AIL_set_timer_user@8,21140c7c
+21142a62,16,TerminatedCString,_AIL_shutdown@0,21140c80
+21142a72,37,TerminatedCString,_AIL_size_processed_digital_audio@16,21140c84
+21142a97,12,TerminatedCString,AIL_sprintf,211407f8
+21142aa3,23,TerminatedCString,_AIL_start_3D_sample@4,21140c88
+21142aba,24,TerminatedCString,_AIL_start_all_timers@0,21140c8c
+21142ad2,20,TerminatedCString,_AIL_start_sample@4,21140c90
+21142ae6,22,TerminatedCString,_AIL_start_sequence@4,21140c94
+21142afc,20,TerminatedCString,_AIL_start_stream@4,21140c98
+21142b10,19,TerminatedCString,_AIL_start_timer@4,21140c9c
+21142b23,15,TerminatedCString,_AIL_startup@0,21140ca0
+21142b32,22,TerminatedCString,_AIL_stop_3D_sample@4,21140ca4
+21142b48,23,TerminatedCString,_AIL_stop_all_timers@0,21140ca8
+21142b5f,19,TerminatedCString,_AIL_stop_sample@4,21140cac
+21142b72,21,TerminatedCString,_AIL_stop_sequence@4,21140cb0
+21142b87,18,TerminatedCString,_AIL_stop_timer@4,21140cb4
+21142b99,20,TerminatedCString,_AIL_stream_info@20,21140cb8
+21142bad,25,TerminatedCString,_AIL_stream_loop_count@4,21140cbc
+21142bc6,27,TerminatedCString,_AIL_stream_ms_position@12,21140cc0
+21142be1,18,TerminatedCString,_AIL_stream_pan@4,21140cc4
+21142bf3,28,TerminatedCString,_AIL_stream_playback_rate@4,21140cc8
+21142c0f,23,TerminatedCString,_AIL_stream_position@4,21140ccc
+21142c26,22,TerminatedCString,_AIL_stream_reverb@16,21140cd0
+21142c3c,21,TerminatedCString,_AIL_stream_status@4,21140cd4
+21142c51,24,TerminatedCString,_AIL_stream_user_data@8,21140cd8
+21142c69,21,TerminatedCString,_AIL_stream_volume@4,21140cdc
+21142c7e,29,TerminatedCString,_AIL_true_sequence_channel@8,21140ce0
+21142c9b,14,TerminatedCString,_AIL_unlock@0,21140ce4
+21142ca9,20,TerminatedCString,_AIL_unlock_mutex@0,21140ce8
+21142cbd,16,TerminatedCString,_AIL_us_count@0,21140cec
+21142ccd,20,TerminatedCString,_AIL_waveOutClose@4,21140cf0
+21142ce1,20,TerminatedCString,_AIL_waveOutOpen@16,21140cf4
+21142cf5,9,TerminatedCString,DLSClose,211407fc
+21142cfe,17,TerminatedCString,DLSCompactMemory,21140800
+21142d0f,11,TerminatedCString,DLSGetInfo,21140804
+21142d1a,12,TerminatedCString,DLSLoadFile,21140808
+21142d26,15,TerminatedCString,DLSLoadMemFile,2114080c
+21142d35,16,TerminatedCString,_DLSMSSGetCPU@4,21140cf8
+21142d45,11,TerminatedCString,DLSMSSOpen,21140810
+21142d50,16,TerminatedCString,DLSSetAttribute,21140814
+21142d60,13,TerminatedCString,DLSUnloadAll,21140818
+21142d6d,14,TerminatedCString,DLSUnloadFile,2114081c
+21142d7b,12,TerminatedCString,_DllMain@12,21140cfc
+21142d87,26,TerminatedCString,RIB_alloc_provider_handle,21140820
+21142da1,24,TerminatedCString,RIB_enumerate_interface,21140824
+21142db9,28,TerminatedCString,_RIB_enumerate_providers@12,21140d00
+21142dd5,10,TerminatedCString,RIB_error,21140828
+21142ddf,23,TerminatedCString,RIB_find_file_provider,2114082c
+21142df6,22,TerminatedCString,_RIB_find_provider@12,21140d04
+21142e0c,25,TerminatedCString,RIB_free_provider_handle,21140830
+21142e25,26,TerminatedCString,RIB_free_provider_library,21140834
+21142e3f,34,TerminatedCString,_RIB_load_application_providers@4,21140d08
+21142e61,26,TerminatedCString,RIB_load_provider_library,21140838
+21142e7b,31,TerminatedCString,_RIB_provider_library_handle@0,21140d0c
+21142e9a,28,TerminatedCString,_RIB_provider_system_data@8,21140d10
+21142eb6,26,TerminatedCString,_RIB_provider_user_data@8,21140d14
+21142ed0,23,TerminatedCString,RIB_register_interface,2114083c
+21142ee7,22,TerminatedCString,RIB_request_interface,21140840
+21142efd,28,TerminatedCString,RIB_request_interface_entry,21140844
+21142f19,33,TerminatedCString,_RIB_set_provider_system_data@12,21140d18
+21142f3a,31,TerminatedCString,_RIB_set_provider_user_data@12,21140d1c
+21142f59,16,TerminatedCString,RIB_type_string,21140848
+21142f69,25,TerminatedCString,RIB_unregister_interface,2114084c
+21143030,12,string,FLT_startup,21101030;2112e170
+2114303c,20,string,MSS pipeline filter,21101030;211015f0;2110dba0;2110dda0;2110e140;2112e0e0;2112e170
+21143050,6,string,*.flt,21101030
+21143058,12,string,M3D_startup,21101030;2112cbd0
+21143064,22,string,MSS 3D audio services,21101030;211015f0;2110e750;2110e950;2110eb40;2112cb40;2112cbd0
+2114307c,6,string,*.m3d,21101030
+21143084,12,string,ASI_startup,21101030
+21143090,10,string,ASI codec,21101030;211015f0;211162d0;21122dd0;21128e40;21130490;21130da0;21132100;21132850
+2114309c,6,string,*.asi,21101030
+211430a4,6,string,*.mix,21101030
+211430ac,11,string,MIXER_copy,21101030;21116a00;21116c80;21128080
+211430b8,12,string,MIXER_merge,21101030;211163d0;21116c80;21128080
+211430c4,12,string,MIXER_flush,21101030;21116a00;21116c80;21128080
+211430d0,15,string,MIXER_shutdown,21101030;211015f0
+211430e0,14,string,MIXER_startup,21101030
+211430f0,19,string,MSS mixer services,21101030;211015f0;21113d50;211163d0;21116a00;21116c80;21128080
+21143104,13,string,ASI_shutdown,211015f0
+21143114,13,string,FLT_shutdown,211015f0;2112e170
+21143124,13,string,M3D_shutdown,211015f0;2112cbd0
+21143134,70,string,The MSS DLL is incorrectly installed in the Windows system directory.,21101cc0
+2114317c,63,string,The MSS DLL is incorrectly installed in the Windows directory.,21101cc0
+211431bc,12,string,Miles Error,21101cc0
+211431c8,16,string,               ,211020f0;21102250;21102820;21106d30;21109a10
+21143508,8,string,ddpdddd,211434b4
+21143530,6,string,ddddd,21143360;21143408
+21143540,6,string,dpppp,211432c8;21143494
+21143564,6,string,dttdd,21143260
+2114357c,6,string,ptddd,21143214
+21143598,55,string,Unable to load the 32 bit thunking DLL (KERNEL32.DLL).,21101ee0
+211435d0,15,string,Error from MSS,21101ee0;21102530
+211435e0,10,string,MSS16.DLL,21101ee0
+211435ec,11,string,WAIL16INIT,21101ee0
+211435f8,11,string,WAIL16CALL,21101ee0
+21143604,13,string,UTUnRegister,21101ee0
+21143614,9,string,KERNEL32,21101ee0;211362fc
+21143620,11,string,UTRegister,21101ee0
+21143634,29,string,[%.02d:%.02d:%.02d.%.03d] %s,211020f0
+21143654,22,string,"AIL_MMX_available()
+",211021b0
+2114366c,14,string,"Result = %d
+",21102250
+2114367c,16,string,"AIL_startup()
+",21102310
+2114368c,237,string,"-------------------------------------------------------------------------------
+Miles Sound System usage script generated by MSS V6.0b
+Start time: %s
+-------------------------------------------------------------------------------
+
+",21102310
+21143780,12,string,MSSSysDebug,21102310
+21143794,9,string,MSSDebug,21102310
+211437a8,53,string,Bad pointer passed to Miles Sound System for Win32s.,21102530
+211437e0,17,string,"AIL_shutdown()
+",21102680
+211437f4,13,string,"AIL_HWND()
+",21102790
+21143804,16,string,"Result = 0x%X
+",21102820
+21143814,26,string,"AIL_mem_alloc_lock(%li)
+",21102870
+21143830,27,string,"AIL_mem_free_lock(0x%lX)
+",21102920
+2114384c,30,string,"AIL_set_preference(%ld,%ld)
+",211029b0
+2114386c,19,string,"AIL_last_error()
+",21102ab0
+21143880,20,string,"AIL_set_error(%s)
+",21102b60
+21143894,17,string,"AIL_delay(%ld)
+",21102bf0
+211438a8,28,string,"AIL_register_timer(0x%lX)
+",21102c80
+211438c4,30,string,"AIL_set_timer_user(%ld,%lu)
+",21102d80
+211438e4,32,string,"AIL_set_timer_period(%ld,%lu)
+",21102e80
+21143904,35,string,"AIL_set_timer_frequency(%ld,%lu)
+",21102f50
+21143928,33,string,"AIL_set_timer_divisor(%ld,%lu)
+",21103020
+2114394c,23,string,"AIL_start_timer(%lu)
+",211030f0
+21143964,25,string,"AIL_start_all_timers()
+",211031c0
+21143980,22,string,"AIL_stop_timer(%lu)
+",21103280
+21143998,24,string,"AIL_stop_all_timers()
+",21103350
+211439b0,32,string,"AIL_release_timer_handle(%lu)
+",21103410
+211439d0,27,string,"AIL_release_all_timers()
+",211034e0
+211439ec,43,string,"AIL_waveOutOpen(0x%lX, 0x%lX, %d, 0x%lX)
+",211035a0
+21143a18,26,string,"AIL_waveOutClose(0x%lX)
+",211036b0
+21143a34,36,string,"AIL_digital_handle_release(0x%lX)
+",21103780
+21143a58,38,string,"AIL_digital_handle_reacquire(0x%lX)
+",21103880
+21143a80,24,string,"AIL_open_input(0x%lX)
+",21103980
+21143a98,25,string,"AIL_close_input(0x%lX)
+",21103a80
+21143ab4,24,string,"AIL_input_info(0x%lX)
+",21103b50
+21143acc,33,string,"AIL_set_input_state(0x%lX,%ld)
+",21103c50
+21143af0,33,string,"AIL_digital_CPU_percent(0x%lX)
+",21103d50
+21143b14,29,string,"AIL_digital_latency(0x%lX)
+",21103e50
+21143b34,36,string,"AIL_allocate_sample_handle(0x%lX)
+",21103f50
+21143b58,44,string,"AIL_allocate_file_sample(0x%lX,0x%lX,%ld)
+",21104050
+21143b84,35,string,"AIL_release_sample_handle(0x%lX)
+",21104160
+21143ba8,25,string,"AIL_init_sample(0x%lX)
+",21104230
+21143bc4,39,string,"AIL_set_sample_file(0x%lX,0x%lX,%ld)
+",21104300
+21143bec,52,string,"AIL_set_named_sample_file(0x%lX,%s,0x%lX,%ld,%ld)
+",21104410
+21143c20,44,string,"AIL_set_sample_processor(0x%lX,%ld,0x%lX)
+",21104530
+21143c4c,52,string,"AIL_set_digital_driver_processor(0x%lX,%ld,0x%lX)
+",21104640
+21143c80,42,string,"AIL_set_sample_address(0x%lX,0x%lX,%lu)
+",21104750
+21143cac,37,string,"AIL_set_sample_type(0x%lX,%ld,%lu)
+",21104830
+21143cd4,45,string,"AIL_set_sample_adpcm_block_size(0x%lX,%lu)
+",21104910
+21143d04,26,string,"AIL_start_sample(0x%lX)
+",211049e0
+21143d20,25,string,"AIL_stop_sample(0x%lX)
+",21104ab0
+21143d3c,27,string,"AIL_resume_sample(0x%lX)
+",21104b80
+21143d58,24,string,"AIL_end_sample(0x%lX)
+",21104c50
+21143d70,42,string,"AIL_set_sample_playback_rate(0x%lX,%ld)
+",21104d20
+21143d9c,35,string,"AIL_set_sample_volume(0x%lX,%ld)
+",21104df0
+21143dc0,32,string,"AIL_set_sample_pan(0x%lX,%ld)
+",21104ec0
+21143de0,39,string,"AIL_set_sample_loop_count(0x%lX,%ld)
+",21104f90
+21143e08,43,string,"AIL_set_sample_loop_block(0x%lX,%ld,%ld)
+",21105060
+21143e34,27,string,"AIL_sample_status(0x%lX)
+",21105140
+21143e50,34,string,"AIL_sample_playback_rate(0x%lX)
+",21105240
+21143e74,27,string,"AIL_sample_volume(0x%lX)
+",21105340
+21143e90,24,string,"AIL_sample_pan(0x%lX)
+",21105440
+21143ea8,31,string,"AIL_sample_loop_count(0x%lX)
+",21105540
+21143ec8,39,string,"AIL_set_sample_reverb(0x%X,%f,%f,%f)
+",21105640
+21143ef0,35,string,"AIL_sample_reverb(0x%X,%X,%X,%X)
+",21105740
+21143f14,41,string,"AIL_set_digital_master_volume(0x%X,%d)
+",21105820
+21143f40,34,string,"AIL_digital_master_volume(0x%X)
+",211058f0
+21143f64,48,string,"AIL_minimum_sample_buffer_size(0x%lX,%ld,%ld)
+",211059f0
+21143f94,33,string,"AIL_sample_buffer_ready(0x%lX)
+",21105b00
+21143fb8,46,string,"AIL_load_sample_buffer(0x%lX,%ld,0x%lX,%lu)
+",21105c00
+21143fe8,56,string,"AIL_sample_buffer_info(0x%lX,0x%lX,0x%lX,0x%lX,0x%lX)
+",21105ce0
+21144020,32,string,"AIL_sample_granularity(0x%lX)
+",21105e00
+21144040,37,string,"AIL_set_sample_position(0x%lX,%lu)
+",21105f00
+21144068,29,string,"AIL_sample_position(0x%lX)
+",21105fd0
+21144088,41,string,"AIL_register_SOB_callback(0x%lX,0x%lX)
+",211060d0
+211440b4,41,string,"AIL_register_EOB_callback(0x%lX,0x%lX)
+",211061d0
+211440e0,41,string,"AIL_register_EOS_callback(0x%lX,0x%lX)
+",211062d0
+2114410c,41,string,"AIL_register_EOF_callback(0x%lX,0x%lX)
+",211063d0
+21144138,42,string,"AIL_set_sample_user_data(0x%lX,%ld,%ld)
+",211064d0
+21144164,34,string,"AIL_sample_user_data(0x%lX,%lu)
+",211065b0
+21144188,33,string,"AIL_active_sample_count(0x%lX)
+",211066b0
+211441ac,52,string,"AIL_digital_configuration(0x%lX,0x%lX,0x%lX,0xlX)
+",211067b0
+211441e0,46,string,"AIL_get_DirectSound_info(0x%lX,0x%lX,0x%lX)
+",21106890
+21144210,41,string,"AIL_set_DirectSound_HWND(0x%lX, 0x%lX)
+",21106960
+2114423c,36,string,"AIL_midiOutOpen(0x%lX, 0x%lX, %d)
+",21106a50
+21144260,26,string,"AIL_midiOutClose(0x%lX)
+",21106b60
+2114427c,33,string,"AIL_MIDI_handle_release(0x%lX)
+",21106c30
+211442a0,15,string,"Result = %lu
+",21106d30
+211442b0,35,string,"AIL_MIDI_handle_reacquire(0x%lX)
+",21106d30
+211442d4,38,string,"AIL_allocate_sequence_handle(0x%lX)
+",21106e60
+211442fc,37,string,"AIL_release_sequence_handle(0x%lX)
+",21106f60
+21144324,37,string,"AIL_init_sequence(0x%lX,0x%lX,%ld)
+",21107030
+2114434c,28,string,"AIL_start_sequence(0x%lX)
+",21107140
+21144368,27,string,"AIL_stop_sequence(0x%lX)
+",21107210
+21144384,29,string,"AIL_resume_sequence(0x%lX)
+",211072e0
+211443a4,26,string,"AIL_end_sequence(0x%lX)
+",211073b0
+211443c0,40,string,"AIL_set_sequence_tempo(0x%lX,%ld,%ld)
+",21107480
+211443e8,41,string,"AIL_set_sequence_volume(0x%lX,%ld,%ld)
+",21107560
+21144414,41,string,"AIL_set_sequence_loop_count(0x%lX,%ld)
+",21107640
+21144440,29,string,"AIL_sequence_status(0x%lX)
+",21107710
+21144460,28,string,"AIL_sequence_tempo(0x%lX)
+",21107810
+2114447c,29,string,"AIL_sequence_volume(0x%lX)
+",21107910
+2114449c,33,string,"AIL_sequence_loop_count(0x%lX)
+",21107a10
+211444c0,39,string,"AIL_set_XMIDI_master_volume(0x%X,%d)
+",21107b10
+211444e8,32,string,"AIL_XMIDI_master_volume(0x%X)
+",21107be0
+21144508,35,string,"AIL_active_sequence_count(0x%lX)
+",21107ce0
+2114452c,38,string,"AIL_controller_value(0x%lX,%ld,%ld)
+",21107de0
+21144554,31,string,"AIL_channel_notes(0x%lX,%ld)
+",21107ef0
+21144574,43,string,"AIL_sequence_position(0x%lX,0x%lX,0x%lX)
+",21107ff0
+211445a0,30,string,"AIL_branch_index(0x%lX,%lu)
+",211080d0
+211445c0,44,string,"AIL_register_prefix_callback(0x%lX,0x%lX)
+",211081a0
+211445ec,45,string,"AIL_register_trigger_callback(0x%lX,0x%lX)
+",211082a0
+2114461c,46,string,"AIL_register_sequence_callback(0x%lX,0x%lX)
+",211083a0
+2114464c,42,string,"AIL_register_beat_callback(0x%lX,0x%lX)
+",211084a0
+21144678,43,string,"AIL_register_event_callback(0x%lX,0x%lX)
+",211085a0
+211446a4,44,string,"AIL_register_timbre_callback(0x%lX,0x%lX)
+",211086a0
+211446d0,44,string,"AIL_set_sequence_user_data(0x%lX,%ld,%ld)
+",211087a0
+211446fc,36,string,"AIL_sequence_user_data(0x%lX,%lu)
+",21108880
+21144720,38,string,"AIL_register_ICA_array(0x%lX,0x%lX)
+",21108980
+21144748,26,string,"AIL_lock_channel(0x%lX)
+",21108a50
+21144764,33,string,"AIL_release_channel(0x%lX,%ld)
+",21108b50
+21144788,42,string,"AIL_map_sequence_channel(0x%lX,%ld,%ld)
+",21108c20
+211447b4,39,string,"AIL_true_sequence_channel(0x%lX,%ld)
+",21108d00
+211447dc,64,string,"AIL_send_channel_voice_message(0x%lX,0x%lX,0x%lX,0x%lX,0x%lX)
+",21108e00
+2114481c,38,string,"AIL_send_sysex_message(0x%lX,0x%lX)
+",21108ef0
+21144844,53,string,"AIL_create_wave_synthesizer(0x%lX,0x%lX,0x%lX,%ld)
+",21108fc0
+2114487c,38,string,"AIL_destroy_wave_synthesizer(0x%lX)
+",211090d0
+211448a4,19,string,"AIL_file_error()
+",211091a0
+211448b8,20,string,"AIL_file_size(%s)
+",21109250
+211448cc,26,string,"AIL_file_read(%s,0x%lX)
+",21109310
+211448e8,31,string,"AIL_file_write(%s,0x%lX,%ld)
+",211093d0
+21144908,43,string,"AIL_WAV_file_write(%s,0x%lX,%ld,%ld,%ld)
+",21109490
+21144934,14,string,"AIL_serve()
+",21109560
+21144944,24,string,"AIL_redbook_open(%ld)
+",21109620
+2114495c,30,string,"AIL_redbook_open_drive(%c:)
+",211096e0
+2114497c,27,string,"AIL_redbook_close(0x%lX)
+",211097a0
+21144998,27,string,"AIL_redbook_eject(0x%lX)
+",21109830
+211449b4,29,string,"AIL_redbook_retract(0x%lX)
+",211098c0
+211449d4,28,string,"AIL_redbook_status(0x%lX)
+",21109950
+211449f0,15,string,"Result = %ld
+",21109a10
+21144a00,28,string,"AIL_redbook_tracks(0x%lX)
+",21109a10
+21144a1c,27,string,"AIL_redbook_track(0x%lX)
+",21109b00
+21144a38,51,string,"AIL_redbook_track_info(0x%lX, %ld, 0x%lX, 0x%lX)
+",21109bc0
+21144a6c,24,string,"AIL_redbook_id(0x%lX)
+",21109c60
+21144a84,30,string,"AIL_redbook_position(0x%lX)
+",21109d20
+21144aa4,36,string,"AIL_redbook_play(0x%lX, %ld, %ld)
+",21109de0
+21144ac8,26,string,"AIL_redbook_stop(0x%lX)
+",21109ea0
+21144ae4,27,string,"AIL_redbook_pause(0x%lX)
+",21109f60
+21144b00,28,string,"AIL_redbook_resume(0x%lX)
+",2110a020
+21144b1c,28,string,"AIL_redbook_volume(0x%lX)
+",2110a0e0
+21144b38,36,string,"AIL_redbook_set_volume(0x%lX,%ld)
+",2110a1a0
+21144b5c,46,string,"AIL_quick_startup(%ld, %ld, %ld, %ld, %ld )
+",2110a260
+21144b8c,23,string,"AIL_quick_shutdown()
+",2110a330
+21144ba4,44,string,"AIL_quick_handles( 0x%lX, 0x%lX , 0x%lX )
+",2110a3b0
+21144bd0,21,string,"AIL_quick_load(%s)
+",2110a450
+21144be8,32,string,"AIL_quick_load_mem(0x%lX,%lu)
+",2110a510
+21144c08,24,string,"AIL_quick_copy(0x%lX)
+",2110a5d0
+21144c20,26,string,"AIL_quick_unload(0x%lX)
+",2110a690
+21144c3c,29,string,"AIL_quick_play(0x%lX, %ld)
+",2110a720
+21144c5c,24,string,"AIL_quick_halt(0x%lX)
+",2110a7e0
+21144c74,26,string,"AIL_quick_status(0x%lX)
+",2110a870
+21144c90,40,string,"AIL_quick_load_and_play(%s, %ld, %ld)
+",2110a930
+21144cb8,34,string,"AIL_quick_set_speed(0x%lX, %ld)
+",2110a9f0
+21144cdc,40,string,"AIL_quick_set_volume(0x%lX, %ld, %ld)
+",2110aa80
+21144d04,42,string,"AIL_quick_set_reverb(0x%lX, %f, %f, %f)
+",2110ab20
+21144d30,39,string,"AIL_open_stream(0x%lX, %s, %ld, %ld)
+",2110abe0
+21144d58,26,string,"AIL_close_stream(0x%lX)
+",2110acf0
+21144d74,33,string,"AIL_service_stream(0x%lX, %ld)
+",2110adc0
+21144d98,26,string,"AIL_start_stream(0x%lX)
+",2110aec0
+21144db4,31,string,"AIL_pause_stream(0x%lX, %ld)
+",2110af90
+21144dd4,36,string,"AIL_set_stream_volume(0x%lX, %ld)
+",2110b060
+21144df8,33,string,"AIL_set_stream_pan(0x%lX, %ld)
+",2110b130
+21144e1c,27,string,"AIL_stream_volume(0x%lX)
+",2110b200
+21144e38,24,string,"AIL_stream_pan(0x%lX)
+",2110b300
+21144e50,43,string,"AIL_set_stream_playback_rate(0x%lX, %ld)
+",2110b400
+21144e7c,34,string,"AIL_stream_playback_rate(0x%lX)
+",2110b4d0
+21144ea0,31,string,"AIL_stream_loop_count(0x%lX)
+",2110b5d0
+21144ec0,43,string,"AIL_set_stream_loop_block(0x%lX,%ld,%ld)
+",2110b6d0
+21144eec,40,string,"AIL_set_stream_loop_count(0x%lX, %ld)
+",2110b7b0
+21144f14,27,string,"AIL_stream_status(0x%lX)
+",2110b880
+21144f30,38,string,"AIL_set_stream_position(0x%lX, %ld)
+",2110b980
+21144f58,29,string,"AIL_stream_position(0x%lX)
+",2110ba50
+21144f78,57,string,"AIL_set_stream_info(0x%lX, 0x%lX, 0x%lX, 0x%lX, 0x%lX)
+",2110bb50
+21144fb4,45,string,"AIL_register_stream_callback(0x%lX, 0x%lX)
+",2110bc40
+21144fe4,38,string,"AIL_auto_service_stream(0x%lX, %ld)
+",2110bd40
+2114500c,42,string,"AIL_set_stream_user_data(0x%lX,%ld,%ld)
+",2110be10
+21145038,34,string,"AIL_stream_user_data(0x%lX,%lu)
+",2110bef0
+2114505c,39,string,"AIL_set_stream_reverb(0x%X,%f,%f,%f)
+",2110bff0
+21145084,35,string,"AIL_stream_reverb(0x%X,%X,%X,%X)
+",2110c0f0
+211450a8,49,string,"AIL_DLS_open(0x%lX,0x%lX,%s,0x%lX,%lu,%lu,%lu)
+",2110c1d0
+211450dc,27,string,"AIL_DLS_close(0x%lX,%ld)
+",2110c300
+211450f8,34,string,"AIL_DLS_load_file(0x%lX,%s,%lu)
+",2110c3d0
+2114511c,39,string,"AIL_DLS_load_memory(0x%lX,0x%lX,%lu)
+",2110c4e0
+21145144,30,string,"AIL_DLS_unload(0x%lX,0x%lX)
+",2110c5f0
+21145164,25,string,"AIL_DLS_compact(0x%lX)
+",2110c6c0
+21145180,40,string,"AIL_DLS_set_reverb(0x%lX, %f, %f, %f)
+",2110c790
+211451a8,49,string,"AIL_DLS_get_reverb(0x%lX, 0x%lX, 0x%lX, 0x%lX)
+",2110c890
+211451dc,38,string,"AIL_DLS_get_info(0x%lX,0x%lX,0x%lX)
+",2110c970
+21145204,44,string,"AIL_set_sequence_ms_position(0x%lX,0x%lu)
+",2110ca50
+21145230,46,string,"AIL_sequence_ms_position(0x%lX,0x%lX,0x%lX)
+",2110cb20
+21145260,44,string,"AIL_sample_ms_position(0x%lX,0x%lX,0x%lX)
+",2110cc00
+2114528c,42,string,"AIL_set_sample_ms_position(0x%lX,0x%lu)
+",2110cce0
+211452b8,44,string,"AIL_stream_ms_position(0x%lX,0x%lX,0x%lX)
+",2110cdb0
+211452e4,42,string,"AIL_set_stream_ms_position(0x%lX,0x%lu)
+",2110ce90
+21145310,41,string,"AIL_quick_set_ms_position(0x%lX,0x%lu)
+",2110cf60
+2114533c,31,string,"AIL_quick_ms_position(0x%lX)
+",2110d030
+2114535c,29,string,"AIL_quick_ms_length(0x%lX)
+",2110d130
+2114537c,24,string,"AIL_quick_type(0x%lX)
+",2110d230
+21145394,47,string,"AIL_MIDI_to_XMI(0x%lX,%lu,0x%lX,0x%lX,0x%lX)
+",2110d330
+211453c4,40,string,"AIL_compress_ADPCM(0x%lX,0x%lX,0x%lX)
+",2110d3f0
+211453ec,42,string,"AIL_decompress_ADPCM(0x%lX,0x%lX,0x%lX)
+",2110d4a0
+21145418,28,string,"AIL_WAV_info(0x%lX,0x%lX)
+",2110d550
+21145434,27,string,"AIL_file_type(0x%lX,%lu)
+",2110d5f0
+21145450,57,string,"AIL_find_DLS_in_XMI(0x%lX,%lu,0x%lX,0x%lX,0x%lX,0x%lX)
+",2110d690
+2114548c,67,string,"AIL_DLS_extract_image(0x%lX,0x%lu,0x%lX,0x%lX,0x%lX,0x%lX,0x%lX)
+",2110d750
+211454d0,34,string,"AIL_primary_digital_driver(%lX)
+",2110d820
+211454f4,37,string,"AIL_enumerate_filters(%lX,%lX,%lX)
+",2110d910
+2114551c,27,string,"AIL_open_filter(%lX,%lX)
+",2110da00
+21145538,24,string,"AIL_close_filter(%lX)
+",2110daf0
+21145550,47,string,"AIL_enumerate_filter_attributes(%lX,%lX,%lX)
+",2110dba0
+21145580,32,string,Pipeline filter sample services,2110dca0;2110dea0;2110e240;2112e170
+211455a0,54,string,"AIL_enumerate_filter_sample_attributes(%lX,%lX,%lX)
+",2110dca0
+211455d8,28,string,PROVIDER_query_attribute,2110dda0;2110e950;2112c550;2112c700;2112cb40;2112cbd0;2112e0e0;2112e170
+211455f4,35,string,"AIL_filter_attribute(%lX,%s,%lX)
+",2110dda0
+21145618,24,string,FLTSMP_sample_attribute,2110dea0;2112e170
+21145630,42,string,"AIL_filter_sample_attribute(%lX,%s,%lX)
+",2110dea0
+2114565c,42,string,"AIL_filter_stream_attribute(%lX,%s,%lX)
+",2110dfc0
+21145688,39,string,"AIL_filter_DLS_attribute(%lX,%s,%lX)
+",2110e080
+211456b0,28,string,FLT_set_provider_preference,2110e140;2112e170
+211456cc,40,string,"AIL_set_filter_preference(%lX,%s,%lX)
+",2110e140
+211456f4,29,string,FLTSMP_set_sample_preference,2110e240;2112e170
+21145714,47,string,"AIL_set_filter_sample_preference(%lX,%s,%lX)
+",2110e240
+21145744,47,string,"AIL_set_filter_stream_preference(%lX,%s,%lX)
+",2110e350
+21145774,44,string,"AIL_set_filter_DLS_preference(%lX,%s,%lX)
+",2110e410
+211457a0,42,string,"AIL_enumerate_3D_providers(%lX,%lX,%lX)
+",2110e4d0
+211457cc,28,string,"AIL_open_3D_provider(%lX)
+",2110e5c0
+211457e8,29,string,"AIL_close_3D_provider(%lX)
+",2110e6a0
+21145808,52,string,"AIL_enumerate_3D_provider_attributes(%lX,%lX,%lX)
+",2110e750
+2114583c,23,string,MSS 3D sample services,2110e850;2110ea50;2110ec30;2112cbd0
+21145854,50,string,"AIL_enumerate_3D_sample_attributes(%lX,%lX,%lX)
+",2110e850
+21145888,40,string,"AIL_3D_provider_attribute(%lX,%s,%lX)
+",2110e950
+211458b0,38,string,"AIL_3D_sample_attribute(%lX,%s,%lX)
+",2110ea50
+211458d8,28,string,M3D_set_provider_preference,2110eb40;2112cbd0
+211458f4,45,string,"AIL_set_3D_provider_preference(%lX,%s,%lX)
+",2110eb40;2110ec30
+21145924,37,string,"AIL_allocate_3D_sample_handle(%lX)
+",2110ed20
+2114594c,36,string,"AIL_release_3D_sample_handle(%lX)
+",2110ee00
+21145970,27,string,"AIL_start_3D_sample(%lX)
+",2110eeb0
+2114598c,26,string,"AIL_stop_3D_sample(%lX)
+",2110ef60
+211459a8,28,string,"AIL_resume_3D_sample(%lX)
+",2110f010
+211459c4,25,string,"AIL_end_3D_sample(%lX)
+",2110f0c0
+211459e0,34,string,"AIL_set_3D_sample_info(%lX,%lX)
+",2110f170
+21145a04,34,string,"AIL_set_3D_sample_file(%lX,%lX)
+",2110f260
+21145a28,36,string,"AIL_set_3D_sample_volume(%lX,%ld)
+",2110f350
+21145a4c,43,string,"AIL_set_3D_sample_playback_rate(%lX,%ld)
+",2110f410
+21145a78,36,string,"AIL_set_3D_sample_offset(%lX,%lu)
+",2110f4d0
+21145a9c,40,string,"AIL_set_3D_sample_loop_count(%lX,%lu)
+",2110f590
+21145ac4,44,string,"AIL_set_3D_sample_loop_block(%lX,%ld,%ld)
+",2110f650
+21145af0,40,string,"AIL_set_3D_sample_obstruction(%lX,%f)
+",2110f710
+21145b18,38,string,"AIL_set_3D_sample_occlusion(%lX,%f)
+",2110f7d0
+21145b40,39,string,"AIL_set_3D_sample_cone(%lX,%f,%s,%u)
+",2110f890
+21145b68,42,string,"AIL_set_3D_sample_effects_level(%lX,%f)
+",2110f960
+21145b94,40,string,"AIL_register_3D_EOS_callback(%lX,%lX)
+",2110fa20
+21145bbc,33,string,"AIL_3D_sample_obstruction(%lX)
+",2110fb10
+21145be0,31,string,"AIL_3D_sample_occlusion(%lX)
+",2110fc10
+21145c00,38,string,"AIL_3D_sample_cone(%lX,%lX,%lX,%lX)
+",2110fd10
+21145c28,35,string,"AIL_3D_sample_effects_level(%lX)
+",2110fde0
+21145c4c,30,string,"AIL_3D_sample_status(0x%lX)
+",2110fee0
+21145c6c,28,string,"AIL_3D_sample_volume(%lX)
+",2110ffc0
+21145c88,35,string,"AIL_3D_sample_playback_rate(%lX)
+",211100a0
+21145cac,28,string,"AIL_3D_sample_offset(%lX)
+",21110180
+21145cc8,28,string,"AIL_3D_sample_length(%lX)
+",21110260
+21145ce4,32,string,"AIL_3D_sample_loop_count(%lX)
+",21110340
+21145d04,41,string,"AIL_set_3D_sample_distances(%lX,%f,%f)
+",21110420
+21145d30,39,string,"AIL_3D_sample_distances(%lX,%lX,%lX)
+",211104f0
+21145d58,36,string,"AIL_set_3D_user_data(%lX,%ld,%lX)
+",211105b0
+21145d7c,28,string,"AIL_3D_user_data(%lX,%ld)
+",21110670
+21145d98,34,string,"AIL_active_3D_sample_count(%lX)
+",21110760
+21145dbc,24,string,"AIL_3D_room_type(%lX)
+",21110840
+21145dd4,31,string,"AIL_set_3D_room_type(%lX,%d)
+",21110920
+21145df4,27,string,"AIL_3D_speaker_type(%lX)
+",211109e0
+21145e10,34,string,"AIL_set_3D_speaker_type(%lX,%d)
+",21110ac0
+21145e34,28,string,"AIL_open_3D_listener(%lX)
+",21110b80
+21145e50,29,string,"AIL_close_3D_listener(%lX)
+",21110c60
+21145e70,26,string,"AIL_open_3D_object(%lX)
+",21110d10
+21145e8c,27,string,"AIL_close_3D_object(%lX)
+",21110df0
+21145ea8,36,string,"AIL_set_3D_position(%lX,%f,%f,%f)
+",21110ea0
+21145ecc,39,string,"AIL_set_3D_velocity(%lX,%f,%f,%f,%f)
+",21110f80
+21145ef4,43,string,"AIL_set_3D_velocity_vector(%lX,%f,%f,%f)
+",21111070
+21145f20,48,string,"AIL_set_3D_orientation(%lX,%f,%f,%f,%f,%f,%f)
+",21111150
+21145f50,35,string,"AIL_3D_position(%lX,%lX,%lX,%lX)
+",21111260
+21145f74,35,string,"AIL_3D_velocity(%lX,%lX,%lX,%lX)
+",21111330
+21145f98,50,string,"AIL_3D_orientation(%lX,%lX,%lX,%lX,%lX,%lX,%lX)
+",21111400
+21145fcc,33,string,"AIL_3D_update_position(%lX,%f)
+",211114e0
+21145ff0,39,string,"AIL_3D_auto_update_position(%lX,%ld)
+",211115a0
+21146018,52,string,"AIL_size_processed_digital_audio(%li,%li,%li,%lX)
+",21111660
+2114604c,53,string,"AIL_process_digital_audio(%lX,%li,%li,%li,%li,%lX)
+",21111710
+21146084,15,string,Out of memory.,211117d0;211118b0;21122a20;211296a0;21133170
+21146094,21,string,Unable to open file.,21111840;211118b0;21122a20
+211460ac,21,string,Unable to read file.,211118b0
+211460c4,38,string,Unable to write to file (disk full?).,211119a0;21111a40
+211460ec,23,string,Unable to create file.,211119a0;21111a40
+211461a4,22,string,DirectSoundEnumerateA,21111bc0
+211461bc,18,string,DirectSoundCreate,21111bc0
+211461d0,11,string,DSOUND.DLL,21111bc0
+211461dc,38,string,SetFormat() failed on primary buffer.,21111d40
+21146204,46,string,CreateSoundBuffer() failed on primary buffer.,21111d40
+21146234,30,string,SetCooperativeLevel() failed.,21111d40
+21146254,43,string,DirectSoundCreate() custom handler failed.,21111d40
+21146280,28,string,DirectSoundCreate() failed.,21111d40
+2114629c,24,string,DirectSound - MSS Mixer,21112630
+211462b4,33,string,Emulated DirectSound - MSS Mixer,21112630
+211462d8,30,string,Could not get buffer position,211126c0
+211462f8,34,string,Could not create secondary buffer,211126c0
+2114631c,41,string,The DirectSound DLL could not be loaded.,211126c0
+21146348,33,string,DirectSound already initialized.,211126c0
+2114636c,30,string,Could not start output buffer,21113050
+2114638c,22,string,Out of timer handles.,21113d50;21118710;21122a20
+211463a4,34,string,Could not allocate output buffer.,21113d50
+211463c8,40,string,Could not allocate HDR_USER structures.,21113d50
+211463f0,39,string,Could not allocate WAVEHDR structures.,21113d50
+21146420,38,string,Could not allocate SAMPLE structures.,21113d50
+21146448,34,string,Could not allocate reverb buffer.,21113d50
+2114646c,34,string,Could not allocate decode buffer.,21113d50
+21146490,33,string,Could not allocate build buffer.,21113d50
+211464b4,44,string,Could not allocate memory for test WAVEHDR.,21113d50
+211464e4,6,string,Reset,21113d50
+211464ec,22,string,waveOutOpen() failed.,21113d50;21114c10
+2114650c,49,string,Could not allocate memory for driver descriptor.,21113d50;21118710
+21146540,29,string,Unsupported PCM data format.,21113d50;2112a9c0
+21146560,38,string,Non-PCM wave data type not supported.,21113d50
+21146588,23,string,Out of sample handles.,21114db0
+211465a0,11,string,WaveOut - ,211156b0
+211465ac,16,string,Not a WAV file.,21115d70
+211465c4,19,string,Unknown file type.,21115f90;21116180;21121d50;211285a0
+211465d8,31,string,Invalid or missing data block.,21115f90;21116180
+21146600,30,string,Unsupported wave file format.,21115f90;21116180
+21146620,9,string,Creative,21115f90;21116180;21129360
+2114663c,17,string,Input file types,211162d0;21122dd0;21128e40;21132850
+21146650,19,string,Requested channels,211163d0;21128e40;21130490;21132100;21132850
+21146664,23,string,Requested sample width,211163d0;21128e40;21130490;21132100;21132850
+2114667c,22,string,Requested sample rate,211163d0;21128e40;21130490;21132100;21132850
+21146694,20,string,Raw source channels,211163d0;21128e40;21130490;21132100;21132850
+211466a8,24,string,Raw source sample width,211163d0;21128e40;21130490;21132100;21132850
+211466c0,23,string,Raw source sample rate,211163d0;21128e40;21130490;21132100;21132850
+211466d8,25,string,Minimum input block size,211163d0;21128e40;21130490;21132100;21132850
+211466f4,11,string,ASI stream,211163d0;21128e40;21130440;21130490;21132100;21132850
+21146700,13,string,Percent done,211163d0;21128e40;21130490;21132100;21132850
+21146710,9,string,Position,211163d0;21128e40;21130490;21132100;21132850
+2114671c,16,string,Output channels,211163d0;21128e40;21130490;21132100;21132850
+2114672c,20,string,Output sample width,211163d0;21128e40;21130490;21132100;21132850
+21146740,19,string,Output sample rate,211163d0;21128e40;21130490;21132100;21132850
+21146754,16,string,Output bit rate,211163d0;21128e40;21130490;21132100;21132850
+21146764,15,string,Input channels,211163d0;21128e40;21130490;21132100;21132850
+21146774,19,string,Input sample width,211163d0;21128e40;21130490;21132100;21132850
+21146788,18,string,Input sample rate,211163d0;21128e40;21130490;21132100;21132850
+2114679c,15,string,Input bit rate,211163d0;21128e40;21130490;21132100;21132850
+211467ac,26,string,ASI_stream_set_preference,211163d0;21128e40;21130490;21132100;21132850
+211467c8,19,string,ASI_stream_process,211163d0;21128e40;21130490;21132100;21132850
+211467dc,17,string,ASI_stream_close,211163d0;21128e40;21130490;21132100;21132850
+211467f0,16,string,ASI_stream_seek,211163d0;21128e40;21130490;21132100;21132850
+21146800,16,string,ASI_stream_open,211163d0;21128e40;21130490;21132100;21132850
+21146810,21,string,ASI_stream_attribute,211163d0;21128e40;21130490;21132100;21132850
+21146828,30,string,Internal note queue overflow.,211172a0
+21146848,41,string,"midiOutPrepareHeader() failed, code $%X
+",21118710
+21146874,44,string,Could not allocate system exclusive buffer.,21118710
+211468a0,38,string,Could not allocate MIDIHDR structure.,21118710
+211468d0,40,string,Could not allocate SEQUENCE structures.,21118710
+211468f8,22,string,midiOutOpen() failed.,21118710
+21146918,25,string,Out of sequence handles.,21118af0
+21146934,24,string,Invalid XMIDI sequence.,21118c20
+21146964,42,string,No valid XMIDI sequences present in file.,21118c20
+21146990,42,string,Could not allocate enough SAMPLE handles.,2111ab30
+211469bc,47,string,Insufficient memory for HWAVESYNTH descriptor.,2111ab30
+21147f00,11,string,s3base.dll,21121a20
+21147f0c,13,string,vort_dls.dll,21121a20
+21147f1c,29,string,Digital support not enabled.,21121d50
+21147f3c,27,string,XMIDI support not enabled.,21121d50
+21147f64,28,string,Error getting sound format.,21122a20
+21147f80,34,string,Unable to obtain a sample handle.,21122a20
+21147fac,58,string,DLS library functions not found - probably not a DLS DLL.,21124260
+21147fe8,21,string,DLSOpen call failed.,21124260
+21148000,54,string,Trying to use the MSS DLS library with a null driver.,21124260
+21148038,24,string,DLSMSSOpen call failed.,21124260
+21148050,36,string,Unable to allocate a sample handle.,21124260
+21148074,16,string,DLSSetAttribute,21124260
+21148084,17,string,DLSCompactMemory,21124260
+21148098,11,string,DLSGetInfo,21124260
+211480a4,13,string,DLSUnloadAll,21124260
+211480b4,14,string,DLSUnloadFile,21124260
+211480c4,15,string,DLSLoadMemFile,21124260
+211480d4,12,string,DLSLoadFile,21124260
+211480e0,9,string,DLSClose,21124260
+211480ec,8,string,DLSOpen,21124260
+211480f4,11,string,DLSMSSOpen,21124260
+21148100,27,string,Error loading DLS library.,21124260
+2114811c,32,string,Unable to load DLS memory file.,211246a0
+2114813c,36,string,Could not write temporary DLS file.,211246a0
+21148160,12,string,temp.dls,211246a0
+2114816c,27,string,Unable to load DLS memory.,21124870
+21148188,32,string,Miles DLS Software Synthesizer,21124af0
+211481a8,16,string,(Memory file),21124d10;21124e00;21125470
+211481b8,28,string,CONN_DST_EG2_SUSTAINLEVEL,
+211481d4,28,string,CONN_DST_EG2_RELEASETIME ,
+211481f0,28,string,CONN_DST_EG2_RESERVED    ,
+2114820c,28,string,CONN_DST_EG2_DECAYTIME   ,
+21148228,28,string,CONN_DST_EG2_ATTACKTIME  ,
+21148244,28,string,CONN_DST_EG1_SUSTAINLEVEL,
+21148260,28,string,CONN_DST_EG1_RELEASETIME ,
+2114827c,28,string,CONN_DST_EG1_RESERVED    ,
+21148298,28,string,CONN_DST_EG1_DECAYTIME   ,
+211482b4,28,string,CONN_DST_EG1_ATTACKTIME  ,
+211482d0,28,string,CONN_DST_LFO_STARTDELAY  ,
+211482ec,28,string,CONN_DST_LFO_FREQUENCY   ,
+21148308,28,string,CONN_DST_PAN             ,
+21148324,28,string,CONN_DST_PITCH           ,
+21148340,28,string,CONN_DST_RESERVED        ,
+2114835c,28,string,CONN_DST_ATTENUATION     ,
+21148378,26,string,CONN_DST_NONE            ,21133170;2113e4a6
+21148394,28,string,CONN_DST_INVALID         ,
+211483b0,24,string,CONN_SRC_CC11         ,
+211483c8,24,string,CONN_SRC_CC10         ,
+211483e0,24,string,CONN_SRC_CC7          ,
+211483f8,24,string,CONN_SRC_CC1          ,
+21148410,24,string,CONN_SRC_PITCHWHEEL   ,
+21148428,24,string,CONN_SRC_EG2          ,
+21148440,24,string,CONN_SRC_EG1          ,
+21148458,24,string,CONN_SRC_KEYNUMBER    ,
+21148470,24,string,CONN_SRC_KEYONVELOCITY,
+21148488,24,string,CONN_SRC_LFO          ,
+211484a0,23,string,CONN_SRC_NONE         ,21133170;2113e45e
+211484b8,24,string,CONN_SRC_INVALID      ,
+211484d8,10,string,%s\%s.wav,211263b0
+211484e4,10,string,%s\%d.wav,211263b0
+211484f0,12,string, Samples,211263b0
+211484fc,25,string,Decompression cancelled.,211285a0;211288a0;21132850
+21148528,37,string,"DLSFILE: Could not open stream (%s)
+",21128e40
+21148550,19,string,Requested bit rate,21128e40;21130490;21132100;21132850
+21148564,10,string,ASI_error,21128e40;21130490;21132100;21132850
+21148570,53,string,"DLSFILE: No ASI provider available for file type %s
+",21128e40
+211485b0,17,string,Not an XMI file.,21129580;211309b0;21131530
+211485c4,43,string,Duplicate branch point controller in file.,211296a0
+211485f0,50,string,Too many timbre request controller pairs in file.,211296a0
+21148624,43,string,Too many branch point controllers in file.,211296a0
+21148650,37,string,Too many simultaneous notes in file.,211296a0
+21148678,37,string,Unpaired MIDI note-on event in file.,211296a0
+211486a0,32,string,Insufficient memory to convert.,211296a0
+211486c0,30,string,Too many tracks in MIDI file.,211296a0
+211486e0,28,string,Illegal MIDI event in file.,211296a0
+211486fc,34,string,Illegal MIDI status byte in file.,211296a0
+21148720,29,string,MIDI event too long in file.,211296a0
+21148740,31,string,File not a standard MIDI file.,211296a0
+21148760,22,string,Undefined file error.,211296a0
+21148788,28,string,Data is already compressed.,2112a9c0
+211487a4,28,string,Data is not IMA compressed.,2112afa0
+211487c0,40,string,One or more requested entries not found,2112ba50
+211487e8,32,string,One or more entries not found,2112be60
+21148810,6,string,False,2112c460
+21148820,8,string,%3.1f%%,2112c460
+21148840,28,string,M3D_3D_auto_update_position,2112cbd0
+2114885c,23,string,M3D_3D_update_position,2112cbd0
+21148874,19,string,M3D_3D_orientation,2112cbd0
+21148888,16,string,M3D_3D_velocity,2112cbd0
+21148898,16,string,M3D_3D_position,2112cbd0
+211488a8,23,string,M3D_set_3D_orientation,2112cbd0
+211488c0,27,string,M3D_set_3D_velocity_vector,2112cbd0
+211488dc,20,string,M3D_set_3D_velocity,2112cbd0
+211488f0,20,string,M3D_set_3D_position,2112cbd0
+21148904,20,string,M3D_3D_close_object,2112cbd0
+21148918,19,string,M3D_3D_open_object,2112cbd0
+2114892c,22,string,M3D_3D_close_listener,2112cbd0
+21148944,21,string,M3D_3D_open_listener,2112cbd0
+2114895c,27,string,M3D_active_3D_sample_count,2112cbd0
+21148978,24,string,M3D_3D_sample_distances,2112cbd0
+21148990,28,string,M3D_set_3D_sample_distances,2112cbd0
+211489ac,25,string,M3D_3D_sample_loop_count,2112cbd0
+211489c8,21,string,M3D_3D_sample_length,2112cbd0
+211489e0,21,string,M3D_3D_sample_offset,2112cbd0
+211489f8,28,string,M3D_3D_sample_playback_rate,2112cbd0
+21148a14,21,string,M3D_3D_sample_volume,2112cbd0
+21148a2c,21,string,M3D_3D_sample_status,2112cbd0
+21148a44,29,string,M3D_set_3D_sample_loop_block,2112cbd0
+21148a64,29,string,M3D_set_3D_sample_loop_count,2112cbd0
+21148a84,25,string,M3D_set_3D_sample_offset,2112cbd0
+21148aa0,32,string,M3D_set_3D_sample_playback_rate,2112cbd0
+21148ac0,25,string,M3D_set_3D_sample_volume,2112cbd0
+21148adc,23,string,M3D_set_3D_sample_data,2112cbd0
+21148af4,18,string,M3D_end_3D_sample,2112cbd0
+21148b08,21,string,M3D_resume_3D_sample,2112cbd0
+21148b20,19,string,M3D_stop_3D_sample,2112cbd0
+21148b34,20,string,M3D_start_3D_sample,2112cbd0
+21148b48,29,string,M3D_release_3D_sample_handle,2112cbd0
+21148b68,30,string,M3D_allocate_3D_sample_handle,2112cbd0
+21148b88,13,string,M3D_activate,2112cbd0
+21148b98,10,string,M3D_error,2112cbd0
+21148ba4,20,string,M3D_3D_speaker_type,2112cbd0
+21148bb8,24,string,M3D_set_3D_speaker_type,2112cbd0
+21148bd0,17,string,M3D_3D_room_type,2112cbd0
+21148be4,21,string,M3D_set_3D_room_type,2112cbd0
+21148bfc,32,string,M3D_set_3D_sample_effects_level,2112cbd0
+21148c1c,28,string,M3D_set_3D_sample_occlusion,2112cbd0
+21148c38,30,string,M3D_set_3D_sample_obstruction,2112cbd0
+21148c58,28,string,M3D_3D_sample_effects_level,2112cbd0
+21148c74,24,string,M3D_3D_sample_occlusion,2112cbd0
+21148c8c,26,string,M3D_3D_sample_obstruction,2112cbd0
+21148ca8,15,string,M3D_set_3D_EOS,2112cbd0
+21148cb8,23,string,M3D_set_3D_sample_cone,2112cbd0
+21148cd0,19,string,M3D_3D_sample_cone,2112cbd0
+21148ce4,29,string,M3D_3D_set_sample_preference,2112cbd0
+21148d04,30,string,M3D_3D_sample_query_attribute,2112cbd0
+21148d24,22,string,Not a valid .WAV file,2112d590
+21148d3c,21,string,Error loading filter,2112e170
+21148d54,22,string,Not a filter provider,2112e170
+21148d6c,22,string,FLTSMP_sample_process,2112e170
+21148d84,20,string,FLTSMP_close_sample,2112e170
+21148d98,19,string,FLTSMP_open_sample,2112e170
+21148dac,20,string,FLT_postmix_process,2112e170
+21148dc0,19,string,FLT_premix_process,2112e170
+21148dd4,17,string,FLT_close_driver,2112e170
+21148de8,16,string,FLT_open_driver,2112e170
+21148df8,10,string,FLT_error,2112e170
+21148e04,14,string,Out of memory,2112e170
+21148e14,12,string,           ,2112fcd0
+21148e20,24,string,All parameters reset,
+21148e38,16,string,Write Request,
+21148e48,8,string,Display,
+21148e50,12,string,System area,
+21148e5c,20,string,Timbre Memory #%u,
+21148e70,20,string,Patch Memory #%u,
+21148e84,32,string,Timbre Temporary Area (part %u),
+21148ea4,44,string,Rhythm Setup Temporary Area (for Key # %u),
+21148ed0,32,string,Patch Temporary Area (part %u),
+21148ef0,33,string,Timbre Temporary Area (part 1-8),2112e5d0;2113f0a0
+21148f14,32,string,(Unused -- timbre offset $FF),
+21148f34,32,string,(Unused -- timbre offset $FE),
+21148f54,32,string,(Unused -- timbre offset $FD),
+21148f74,32,string,(Unused -- timbre offset $FC),
+21148f94,32,string,(Unused -- timbre offset $FB),
+21148fb4,32,string,(Unused -- timbre offset $FA),
+21148fd4,32,string,(Unused -- timbre offset $F9),
+21148ff4,32,string,(Unused -- timbre offset $F8),
+21149014,32,string,(Unused -- timbre offset $F7),
+21149034,32,string,(Unused -- timbre offset $F6),
+21149054,36,string,(Partial #4) TVA ENV SUSTAIN LEVEL,
+21149078,32,string,(Partial #4) TVA ENV LEVEL 3,
+21149098,32,string,(Partial #4) TVA ENV LEVEL 2,
+211490b8,32,string,(Partial #4) TVA ENV LEVEL 1,
+211490d8,28,string,(Partial #4) TVA ENV TIME 5,
+211490f4,28,string,(Partial #4) TVA ENV TIME 4,
+21149110,28,string,(Partial #4) TVA ENV TIME 3,
+2114912c,28,string,(Partial #4) TVA ENV TIME 2,
+21149148,28,string,(Partial #4) TVA ENV TIME 1,
+21149164,36,string,(Partial #4) TVA ENV TIME V_FOLLOW,
+21149188,32,string,(Partial #4) TVA ENV TIME KEYF,
+211491a8,32,string,(Partial #4) TVA BIAS LEVEL 2,
+211491c8,32,string,(Partial #4) TVA BIAS POINT 2,
+211491e8,32,string,(Partial #4) TVA BIAS LEVEL 1,
+21149208,32,string,(Partial #4) TVA BIAS POINT 1,
+21149228,28,string,(Partial #4) TVA VELO SENS,
+21149244,24,string,(Partial #4) TVA LEVEL,
+2114925c,36,string,(Partial #4) TVF ENV SUSTAIN LEVEL,
+21149280,32,string,(Partial #4) TVF ENV LEVEL 3,
+211492a0,32,string,(Partial #4) TVF ENV LEVEL 2,
+211492c0,32,string,(Partial #4) TVF ENV LEVEL 1,
+211492e0,28,string,(Partial #4) TVF ENV TIME 5,
+211492fc,28,string,(Partial #4) TVF ENV TIME 4,
+21149318,28,string,(Partial #4) TVF ENV TIME 3,
+21149334,28,string,(Partial #4) TVF ENV TIME 2,
+21149350,28,string,(Partial #4) TVF ENV TIME 1,
+2114936c,32,string,(Partial #4) TVF ENV TIME KEYF,
+2114938c,32,string,(Partial #4) TVF ENV DEPTH KEYF,
+211493ac,32,string,(Partial #4) TVF ENV VELO SENS,
+211493cc,28,string,(Partial #4) TVF ENV DEPTH,
+211493e8,28,string,(Partial #4) TVF BIAS LEVEL,
+21149404,32,string,(Partial #4) TVF BIAS POINT/DIR,
+21149424,28,string,(Partial #4) TVF KEYFOLLOW,
+21149440,28,string,(Partial #4) TVF RESONANCE,
+2114945c,32,string,(Partial #4) TVF CUTOFF FREQ,
+2114947c,28,string,(Partial #4) P-LFO MOD SENS,
+21149498,28,string,(Partial #4) P-LFO DEPTH,
+211494b4,24,string,(Partial #4) P-LFO RATE,
+211494cc,24,string,(Partial #4) END LEVEL,
+211494e4,36,string,(Partial #4) P-ENV SUSTAIN LEVEL,
+21149508,28,string,(Partial #4) P-ENV LEVEL 2,
+21149524,28,string,(Partial #4) P-ENV LEVEL 1,
+21149540,28,string,(Partial #4) P-ENV LEVEL 0,
+2114955c,28,string,(Partial #4) P-ENV TIME 4,
+21149578,28,string,(Partial #4) P-ENV TIME 3,
+21149594,28,string,(Partial #4) P-ENV TIME 2,
+211495b0,28,string,(Partial #4) P-ENV TIME 1,
+211495cc,32,string,(Partial #4) P-ENV TIME KEYF,
+211495ec,32,string,(Partial #4) P-ENV VELO SENS,
+2114960c,28,string,(Partial #4) P-ENV DEPTH,
+21149628,32,string,(Partial #4) WG PW VELO SENS,
+21149648,28,string,(Partial #4) WG PULSE WIDTH,
+21149664,28,string,(Partial #4) WG PCM WAVE #,
+21149680,36,string,(Partial #4) WG WAVEFORM/PCM BANK,
+211496a4,32,string,(Partial #4) WG PITCH BENDER SW,
+211496c4,32,string,(Partial #4) WG PITCH KEYFOLLOW,
+211496e4,28,string,(Partial #4) WG PITCH FINE,
+21149700,32,string,(Partial #4) WG PITCH COARSE,
+21149720,36,string,(Partial #3) TVA ENV SUSTAIN LEVEL,
+21149744,32,string,(Partial #3) TVA ENV LEVEL 3,
+21149764,32,string,(Partial #3) TVA ENV LEVEL 2,
+21149784,32,string,(Partial #3) TVA ENV LEVEL 1,
+211497a4,28,string,(Partial #3) TVA ENV TIME 5,
+211497c0,28,string,(Partial #3) TVA ENV TIME 4,
+211497dc,28,string,(Partial #3) TVA ENV TIME 3,
+211497f8,28,string,(Partial #3) TVA ENV TIME 2,
+21149814,28,string,(Partial #3) TVA ENV TIME 1,
+21149830,36,string,(Partial #3) TVA ENV TIME V_FOLLOW,
+21149854,32,string,(Partial #3) TVA ENV TIME KEYF,
+21149874,32,string,(Partial #3) TVA BIAS LEVEL 2,
+21149894,32,string,(Partial #3) TVA BIAS POINT 2,
+211498b4,32,string,(Partial #3) TVA BIAS LEVEL 1,
+211498d4,32,string,(Partial #3) TVA BIAS POINT 1,
+211498f4,28,string,(Partial #3) TVA VELO SENS,
+21149910,24,string,(Partial #3) TVA LEVEL,
+21149928,36,string,(Partial #3) TVF ENV SUSTAIN LEVEL,
+2114994c,32,string,(Partial #3) TVF ENV LEVEL 3,
+2114996c,32,string,(Partial #3) TVF ENV LEVEL 2,
+2114998c,32,string,(Partial #3) TVF ENV LEVEL 1,
+211499ac,28,string,(Partial #3) TVF ENV TIME 5,
+211499c8,28,string,(Partial #3) TVF ENV TIME 4,
+211499e4,28,string,(Partial #3) TVF ENV TIME 3,
+21149a00,28,string,(Partial #3) TVF ENV TIME 2,
+21149a1c,28,string,(Partial #3) TVF ENV TIME 1,
+21149a38,32,string,(Partial #3) TVF ENV TIME KEYF,
+21149a58,32,string,(Partial #3) TVF ENV DEPTH KEYF,
+21149a78,32,string,(Partial #3) TVF ENV VELO SENS,
+21149a98,28,string,(Partial #3) TVF ENV DEPTH,
+21149ab4,28,string,(Partial #3) TVF BIAS LEVEL,
+21149ad0,32,string,(Partial #3) TVF BIAS POINT/DIR,
+21149af0,28,string,(Partial #3) TVF KEYFOLLOW,
+21149b0c,28,string,(Partial #3) TVF RESONANCE,
+21149b28,32,string,(Partial #3) TVF CUTOFF FREQ,
+21149b48,28,string,(Partial #3) P-LFO MOD SENS,
+21149b64,28,string,(Partial #3) P-LFO DEPTH,
+21149b80,24,string,(Partial #3) P-LFO RATE,
+21149b98,24,string,(Partial #3) END LEVEL,
+21149bb0,36,string,(Partial #3) P-ENV SUSTAIN LEVEL,
+21149bd4,28,string,(Partial #3) P-ENV LEVEL 2,
+21149bf0,28,string,(Partial #3) P-ENV LEVEL 1,
+21149c0c,28,string,(Partial #3) P-ENV LEVEL 0,
+21149c28,28,string,(Partial #3) P-ENV TIME 4,
+21149c44,28,string,(Partial #3) P-ENV TIME 3,
+21149c60,28,string,(Partial #3) P-ENV TIME 2,
+21149c7c,28,string,(Partial #3) P-ENV TIME 1,
+21149c98,32,string,(Partial #3) P-ENV TIME KEYF,
+21149cb8,32,string,(Partial #3) P-ENV VELO SENS,
+21149cd8,28,string,(Partial #3) P-ENV DEPTH,
+21149cf4,32,string,(Partial #3) WG PW VELO SENS,
+21149d14,28,string,(Partial #3) WG PULSE WIDTH,
+21149d30,28,string,(Partial #3) WG PCM WAVE #,
+21149d4c,36,string,(Partial #3) WG WAVEFORM/PCM BANK,
+21149d70,32,string,(Partial #3) WG PITCH BENDER SW,
+21149d90,32,string,(Partial #3) WG PITCH KEYFOLLOW,
+21149db0,28,string,(Partial #3) WG PITCH FINE,
+21149dcc,32,string,(Partial #3) WG PITCH COARSE,
+21149dec,36,string,(Partial #2) TVA ENV SUSTAIN LEVEL,
+21149e10,32,string,(Partial #2) TVA ENV LEVEL 3,
+21149e30,32,string,(Partial #2) TVA ENV LEVEL 2,
+21149e50,32,string,(Partial #2) TVA ENV LEVEL 1,
+21149e70,28,string,(Partial #2) TVA ENV TIME 5,
+21149e8c,28,string,(Partial #2) TVA ENV TIME 4,
+21149ea8,28,string,(Partial #2) TVA ENV TIME 3,
+21149ec4,28,string,(Partial #2) TVA ENV TIME 2,
+21149ee0,28,string,(Partial #2) TVA ENV TIME 1,
+21149efc,36,string,(Partial #2) TVA ENV TIME V_FOLLOW,
+21149f20,32,string,(Partial #2) TVA ENV TIME KEYF,
+21149f40,32,string,(Partial #2) TVA BIAS LEVEL 2,
+21149f60,32,string,(Partial #2) TVA BIAS POINT 2,
+21149f80,32,string,(Partial #2) TVA BIAS LEVEL 1,
+21149fa0,32,string,(Partial #2) TVA BIAS POINT 1,
+21149fc0,28,string,(Partial #2) TVA VELO SENS,
+21149fdc,24,string,(Partial #2) TVA LEVEL,
+21149ff4,36,string,(Partial #2) TVF ENV SUSTAIN LEVEL,
+2114a018,32,string,(Partial #2) TVF ENV LEVEL 3,
+2114a038,32,string,(Partial #2) TVF ENV LEVEL 2,
+2114a058,32,string,(Partial #2) TVF ENV LEVEL 1,
+2114a078,28,string,(Partial #2) TVF ENV TIME 5,
+2114a094,28,string,(Partial #2) TVF ENV TIME 4,
+2114a0b0,28,string,(Partial #2) TVF ENV TIME 3,
+2114a0cc,28,string,(Partial #2) TVF ENV TIME 2,
+2114a0e8,28,string,(Partial #2) TVF ENV TIME 1,
+2114a104,32,string,(Partial #2) TVF ENV TIME KEYF,
+2114a124,32,string,(Partial #2) TVF ENV DEPTH KEYF,
+2114a144,32,string,(Partial #2) TVF ENV VELO SENS,
+2114a164,28,string,(Partial #2) TVF ENV DEPTH,
+2114a180,28,string,(Partial #2) TVF BIAS LEVEL,
+2114a19c,32,string,(Partial #2) TVF BIAS POINT/DIR,
+2114a1bc,28,string,(Partial #2) TVF KEYFOLLOW,
+2114a1d8,28,string,(Partial #2) TVF RESONANCE,
+2114a1f4,32,string,(Partial #2) TVF CUTOFF FREQ,
+2114a214,28,string,(Partial #2) P-LFO MOD SENS,
+2114a230,28,string,(Partial #2) P-LFO DEPTH,
+2114a24c,24,string,(Partial #2) P-LFO RATE,
+2114a264,24,string,(Partial #2) END LEVEL,
+2114a27c,36,string,(Partial #2) P-ENV SUSTAIN LEVEL,
+2114a2a0,28,string,(Partial #2) P-ENV LEVEL 2,
+2114a2bc,28,string,(Partial #2) P-ENV LEVEL 1,
+2114a2d8,28,string,(Partial #2) P-ENV LEVEL 0,
+2114a2f4,28,string,(Partial #2) P-ENV TIME 4,
+2114a310,28,string,(Partial #2) P-ENV TIME 3,
+2114a32c,28,string,(Partial #2) P-ENV TIME 2,
+2114a348,28,string,(Partial #2) P-ENV TIME 1,
+2114a364,32,string,(Partial #2) P-ENV TIME KEYF,
+2114a384,32,string,(Partial #2) P-ENV VELO SENS,
+2114a3a4,28,string,(Partial #2) P-ENV DEPTH,
+2114a3c0,32,string,(Partial #2) WG PW VELO SENS,
+2114a3e0,28,string,(Partial #2) WG PULSE WIDTH,
+2114a3fc,28,string,(Partial #2) WG PCM WAVE #,
+2114a418,36,string,(Partial #2) WG WAVEFORM/PCM BANK,
+2114a43c,32,string,(Partial #2) WG PITCH BENDER SW,
+2114a45c,32,string,(Partial #2) WG PITCH KEYFOLLOW,
+2114a47c,28,string,(Partial #2) WG PITCH FINE,
+2114a498,32,string,(Partial #2) WG PITCH COARSE,
+2114a4b8,36,string,(Partial #1) TVA ENV SUSTAIN LEVEL,
+2114a4dc,32,string,(Partial #1) TVA ENV LEVEL 3,
+2114a4fc,32,string,(Partial #1) TVA ENV LEVEL 2,
+2114a51c,32,string,(Partial #1) TVA ENV LEVEL 1,
+2114a53c,28,string,(Partial #1) TVA ENV TIME 5,
+2114a558,28,string,(Partial #1) TVA ENV TIME 4,
+2114a574,28,string,(Partial #1) TVA ENV TIME 3,
+2114a590,28,string,(Partial #1) TVA ENV TIME 2,
+2114a5ac,28,string,(Partial #1) TVA ENV TIME 1,
+2114a5c8,36,string,(Partial #1) TVA ENV TIME V_FOLLOW,
+2114a5ec,32,string,(Partial #1) TVA ENV TIME KEYF,
+2114a60c,32,string,(Partial #1) TVA BIAS LEVEL 2,
+2114a62c,32,string,(Partial #1) TVA BIAS POINT 2,
+2114a64c,32,string,(Partial #1) TVA BIAS LEVEL 1,
+2114a66c,32,string,(Partial #1) TVA BIAS POINT 1,
+2114a68c,28,string,(Partial #1) TVA VELO SENS,
+2114a6a8,24,string,(Partial #1) TVA LEVEL,
+2114a6c0,36,string,(Partial #1) TVF ENV SUSTAIN LEVEL,
+2114a6e4,32,string,(Partial #1) TVF ENV LEVEL 3,
+2114a704,32,string,(Partial #1) TVF ENV LEVEL 2,
+2114a724,32,string,(Partial #1) TVF ENV LEVEL 1,
+2114a744,28,string,(Partial #1) TVF ENV TIME 5,
+2114a760,28,string,(Partial #1) TVF ENV TIME 4,
+2114a77c,28,string,(Partial #1) TVF ENV TIME 3,
+2114a798,28,string,(Partial #1) TVF ENV TIME 2,
+2114a7b4,28,string,(Partial #1) TVF ENV TIME 1,
+2114a7d0,32,string,(Partial #1) TVF ENV TIME KEYF,
+2114a7f0,32,string,(Partial #1) TVF ENV DEPTH KEYF,
+2114a810,32,string,(Partial #1) TVF ENV VELO SENS,
+2114a830,28,string,(Partial #1) TVF ENV DEPTH,
+2114a84c,28,string,(Partial #1) TVF BIAS LEVEL,
+2114a868,32,string,(Partial #1) TVF BIAS POINT/DIR,
+2114a888,28,string,(Partial #1) TVF KEYFOLLOW,
+2114a8a4,28,string,(Partial #1) TVF RESONANCE,
+2114a8c0,32,string,(Partial #1) TVF CUTOFF FREQ,
+2114a8e0,28,string,(Partial #1) P-LFO MOD SENS,
+2114a8fc,28,string,(Partial #1) P-LFO DEPTH,
+2114a918,24,string,(Partial #1) P-LFO RATE,
+2114a930,24,string,(Partial #1) END LEVEL,
+2114a948,36,string,(Partial #1) P-ENV SUSTAIN LEVEL,
+2114a96c,28,string,(Partial #1) P-ENV LEVEL 2,
+2114a988,28,string,(Partial #1) P-ENV LEVEL 1,
+2114a9a4,28,string,(Partial #1) P-ENV LEVEL 0,
+2114a9c0,28,string,(Partial #1) P-ENV TIME 4,
+2114a9dc,28,string,(Partial #1) P-ENV TIME 3,
+2114a9f8,28,string,(Partial #1) P-ENV TIME 2,
+2114aa14,28,string,(Partial #1) P-ENV TIME 1,
+2114aa30,32,string,(Partial #1) P-ENV TIME KEYF,
+2114aa50,32,string,(Partial #1) P-ENV VELO SENS,
+2114aa70,28,string,(Partial #1) P-ENV DEPTH,
+2114aa8c,32,string,(Partial #1) WG PW VELO SENS,
+2114aaac,28,string,(Partial #1) WG PULSE WIDTH,
+2114aac8,28,string,(Partial #1) WG PCM WAVE #,
+2114aae4,36,string,(Partial #1) WG WAVEFORM/PCM BANK,
+2114ab08,32,string,(Partial #1) WG PITCH BENDER SW,
+2114ab28,32,string,(Partial #1) WG PITCH KEYFOLLOW,
+2114ab48,28,string,(Partial #1) WG PITCH FINE,
+2114ab64,32,string,(Partial #1) WG PITCH COARSE,
+2114ab84,12,string,ENV MODE,
+2114ab90,16,string,PARTIAL MUTE,
+2114aba0,32,string,Structure of Partial # 3 & 4,
+2114abc0,32,string,Structure of Partial # 1 & 2,
+2114abe0,16,string,TIMBRE NAME 10,
+2114abf0,16,string,TIMBRE NAME 9,
+2114ac00,16,string,TIMBRE NAME 8,
+2114ac10,16,string,TIMBRE NAME 7,
+2114ac20,16,string,TIMBRE NAME 6,
+2114ac30,16,string,TIMBRE NAME 5,
+2114ac40,16,string,TIMBRE NAME 4,
+2114ac50,16,string,TIMBRE NAME 3,
+2114ac60,16,string,TIMBRE NAME 2,
+2114ac70,14,string,TIMBRE NAME 1,2112e5d0;2113ea9c
+2114ac80,24,string,Patch Write (part 8),
+2114ac98,24,string,Patch Write (part 7),
+2114acb0,24,string,Patch Write (part 6),
+2114acc8,24,string,Patch Write (part 5),
+2114ace0,24,string,Patch Write (part 4),
+2114acf8,24,string,Patch Write (part 3),
+2114ad10,24,string,Patch Write (part 2),
+2114ad28,24,string,Patch Write (part 1),
+2114ad40,24,string,(Internal) (Offset $0F),
+2114ad58,24,string,Timbre Write (part 8),
+2114ad70,24,string,(Internal) (Offset $0D),
+2114ad88,24,string,Timbre Write (part 7),
+2114ada0,24,string,(Internal) (Offset $0B),
+2114adb8,24,string,Timbre Write (part 6),
+2114add0,24,string,(Internal) (Offset $09),
+2114ade8,24,string,Timbre Write (part 5),
+2114ae00,24,string,(Internal) (Offset $07),
+2114ae18,24,string,Timbre Write (part 4),
+2114ae30,24,string,(Internal) (Offset $05),
+2114ae48,24,string,Timbre Write (part 3),
+2114ae60,24,string,(Internal) (Offset $03),
+2114ae78,24,string,Timbre Write (part 2),
+2114ae90,24,string,(Internal) (Offset $01),
+2114aea8,24,string,Timbre Write (part 1),
+2114aec0,36,string,MT-32 LCD Display (character 20),
+2114aee4,36,string,MT-32 LCD Display (character 19),
+2114af08,36,string,MT-32 LCD Display (character 18),
+2114af2c,36,string,MT-32 LCD Display (character 17),
+2114af50,36,string,MT-32 LCD Display (character 16),
+2114af74,36,string,MT-32 LCD Display (character 15),
+2114af98,36,string,MT-32 LCD Display (character 14),
+2114afbc,36,string,MT-32 LCD Display (character 13),
+2114afe0,36,string,MT-32 LCD Display (character 12),
+2114b004,36,string,MT-32 LCD Display (character 11),
+2114b028,36,string,MT-32 LCD Display (character 10),
+2114b04c,32,string,MT-32 LCD Display (character 9),
+2114b06c,32,string,MT-32 LCD Display (character 8),
+2114b08c,32,string,MT-32 LCD Display (character 7),
+2114b0ac,32,string,MT-32 LCD Display (character 6),
+2114b0cc,32,string,MT-32 LCD Display (character 5),
+2114b0ec,32,string,MT-32 LCD Display (character 4),
+2114b10c,32,string,MT-32 LCD Display (character 3),
+2114b12c,32,string,MT-32 LCD Display (character 2),
+2114b14c,32,string,MT-32 LCD Display (character 1),
+2114b16c,16,string,MASTER VOLUME,
+2114b17c,24,string,MIDI CHANNEL (Part R),
+2114b194,24,string,MIDI CHANNEL (Part 8),
+2114b1ac,24,string,MIDI CHANNEL (Part 7),
+2114b1c4,24,string,MIDI CHANNEL (Part 6),
+2114b1dc,24,string,MIDI CHANNEL (Part 5),
+2114b1f4,24,string,MIDI CHANNEL (Part 4),
+2114b20c,24,string,MIDI CHANNEL (Part 3),
+2114b224,24,string,MIDI CHANNEL (Part 2),
+2114b23c,24,string,MIDI CHANNEL (Part 1),
+2114b254,28,string,PARTIAL RESERVE (Part R),
+2114b270,28,string,PARTIAL RESERVE (Part 8),
+2114b28c,28,string,PARTIAL RESERVE (Part 7),
+2114b2a8,28,string,PARTIAL RESERVE (Part 6),
+2114b2c4,28,string,PARTIAL RESERVE (Part 5),
+2114b2e0,28,string,PARTIAL RESERVE (Part 4),
+2114b2fc,28,string,PARTIAL RESERVE (Part 3),
+2114b318,28,string,PARTIAL RESERVE (Part 2),
+2114b334,28,string,PARTIAL RESERVE (Part 1),
+2114b350,16,string,REVERB LEVEL,
+2114b360,12,string,REVERB TIME,
+2114b36c,12,string,REVERB MODE,
+2114b378,12,string,MASTER TUNE,
+2114b384,8,string,TIMBRE,
+2114b38c,24,string,dummy (offset $00 $07),
+2114b3a4,48,string,dummy (ignored if received) (offset $00 $0F),
+2114b3d4,48,string,dummy (ignored if received) (offset $00 $0E),
+2114b404,48,string,dummy (ignored if received) (offset $00 $0D),
+2114b434,48,string,dummy (ignored if received) (offset $00 $0C),
+2114b464,48,string,dummy (ignored if received) (offset $00 $0B),
+2114b494,48,string,dummy (ignored if received) (offset $00 $0A),
+2114b4c4,8,string,PANPOT,
+2114b4cc,16,string,OUTPUT LEVEL,
+2114b4dc,48,string,dummy (ignored if received) (offset $00 $07),
+2114b50c,16,string,REVERB SWITCH,
+2114b51c,12,string,ASSIGN MODE,
+2114b528,16,string,BENDER RANGE,
+2114b538,12,string,FINE TUNE,
+2114b544,12,string,KEY SHIFT,
+2114b550,16,string,TIMBRE NUMBER,
+2114b560,16,string,TIMBRE GROUP,
+2114b570,81,string,"____________________________________________________________________________
+
+",2112e4c0;21133170
+2114b5c4,83,string,"MIDI Listing - Version 6.0b        Copyright (C) 1991-2000, RAD Game Tools, Inc.
+",2112e4c0
+2114b618,26,string,Not a standard MIDI file!,2112e4c0
+2114b644,6,string,   %s,2112e5d0
+2114b650,83,string,"_______________________________________________________ ________ _____________
+
+",2112e5d0
+2114b6a4,75,string,"Parameter                                               Hex      Decimal
+",2112e5d0
+2114b6f0,69,string,"              Roland MT-32 / LAPC-1 Programmer's Reference Guide
+
+",2112e5d0
+2114b738,35,string," %.2X %.2X %.2X (%.3u %.3u %.3u)
+",2112e850
+2114b75c,39,string,Undefined or illegal status byte $%.2X,2112e8d0
+2114b784,27,string,undefined event code $%.2X,2112e8d0
+2114b7a0,48,string,%lu bytes of sequencer-specific meta-event data,2112e8d0
+2114b7d0,31,string,MSS track index %u (obsolete) ,2112e8d0
+2114b7f0,36,string,MSS callback trigger %u (obsolete) ,2112e8d0
+2114b818,45,string,MSS reset beat / measure counter (obsolete) ,2112e8d0
+2114b848,20,string,key signature %u %u,2112e8d0
+2114b85c,41,string,"time signature %u/%u, c = %.3u, b = %.3u",2112e8d0
+2114b888,38,string,SMPTE offset %.3u:%.3u:%.3u %.3u:%.3u,2112e8d0
+2114b8b0,36,string,tempo in uS/MIDI quarter-note = %lu,2112e8d0
+2114b8d4,13,string,end of track,2112e8d0
+2114b8e4,25,string,MIDI channel prefix %.3u,2112e8d0
+2114b900,12,string,"cue point """,2112e8d0
+2114b90c,9,string,"marker """,2112e8d0
+2114b918,8,string,"lyric """,2112e8d0
+2114b920,18,string,"instrument name """,2112e8d0
+2114b934,22,string,"sequence/track name """,2112e8d0
+2114b94c,19,string,"copyright notice """,2112e8d0
+2114b964,7,string,"text """,2112e8d0
+2114b96c,20,string,sequence number %lu,2112e8d0
+2114b980,13,string,meta-event: ,2112e8d0
+2114b990,13,string,tune request,2112e8d0
+2114b9a0,19,string,song select = %.3u,2112e8d0
+2114b9b4,29,string,song position pointer = %.5u,2112e8d0
+2114b9d4,37,string,MTC quarter-frame message type $%.2X,2112e8d0
+2114b9fc,37,string,"system exclusive message, type $F7
+",2112e8d0
+2114ba24,11,string,"
+        ",2112e8d0
+2114ba30,6,string,%.2X ,2112e8d0
+2114ba38,9,string,        ,2112e8d0
+2114ba44,39,string,"
+           (Hex dump not displayed.)",2112e8d0
+2114ba6c,37,string,"system exclusive message, type $F0
+",2112e8d0
+2114ba94,24,string,pitch wheel set to %.5u,2112e8d0
+2114baac,30,string,channel pressure %.3u applied,2112e8d0
+2114bacc,23,string,program change to %.3u,2112e8d0
+2114bae4,41,string,"undefined controller #%.3u, value = %.3u",2112e8d0
+2114bb10,40,string,MIDI file syntax error: data value %.3u,2112e8d0
+2114bb38,13,string,poly mode on,2112e8d0
+2114bb48,28,string,"mono mode on, %.3u channels",2112e8d0
+2114bb64,13,string,omni mode on,2112e8d0
+2114bb74,14,string,omni mode off,2112e8d0
+2114bb84,14,string,all notes off,2112e8d0
+2114bb94,17,string,local control %s,2112e8d0
+2114bba8,22,string,reset all controllers,2112e8d0
+2114bbc0,35,string,MSS sequence index controller %.3u,2112e8d0
+2114bbe4,37,string,MSS callback trigger controller %.3u,2112e8d0
+2114bc0c,42,string,MSS clear beat / measure count controller,2112e8d0
+2114bc38,43,string,MSS loop controller: NEXT/BREAK value %.3u,2112e8d0
+2114bc64,42,string,MSS loop controller: FOR loop = 1 to %.3u,2112e8d0
+2114bc90,44,string,"MSS indirect controller prefix, array[%.3u]",2112e8d0
+2114bcbc,33,string,"MSS patch bank select, bank %.3u",2112e8d0
+2114bce0,27,string,MSS timbre protection %.3u,2112e8d0
+2114bcfc,26,string,MSS voice protection %.3u,2112e8d0
+2114bd18,33,string,MSS channel lock protection %.3u,2112e8d0
+2114bd3c,30,string,MSS channel lock/release %.3u,2112e8d0
+2114bd5c,39,string,registered parameter MSB %.3u selected,2112e8d0
+2114bd84,39,string,registered parameter LSB %.3u selected,2112e8d0
+2114bdac,43,string,non-registered parameter MSB %.3u selected,2112e8d0
+2114bdd8,43,string,non-registered parameter LSB %.3u selected,2112e8d0
+2114be04,15,string,data decrement,2112e8d0
+2114be14,15,string,data increment,2112e8d0
+2114be24,20,string,phaser depth = %.3u,2112e8d0
+2114be38,30,string,celeste (detune) depth = %.3u,2112e8d0
+2114be58,20,string,chorus depth = %.3u,2112e8d0
+2114be6c,21,string,tremolo depth = %.3u,2112e8d0
+2114be84,30,string,external effects depth = %.3u,2112e8d0
+2114bea4,37,string,general purpose controller #8 = %.3u,2112e8d0
+2114becc,37,string,general purpose controller #7 = %.3u,2112e8d0
+2114bef4,37,string,general purpose controller #6 = %.3u,2112e8d0
+2114bf1c,37,string,general purpose controller #5 = %.3u,2112e8d0
+2114bf44,12,string,hold 2 = %s,2112e8d0
+2114bf50,16,string,soft pedal = %s,2112e8d0
+2114bf60,13,string,sostenuto %s,2112e8d0
+2114bf70,16,string,portamento = %s,2112e8d0
+2114bf80,28,string,damper pedal (sustain) = %s,2112e8d0
+2114bf9c,28,string,MSS MT-32 reverb level %.3u,2112e8d0
+2114bfb8,27,string,MSS MT-32 reverb time %.3u,2112e8d0
+2114bfd4,27,string,MSS MT-32 reverb mode %.3u,2112e8d0
+2114bff0,34,string,MSS MT-32 patch bender range %.3u,2112e8d0
+2114c014,35,string,MSS MT-32 patch reverb switch %.3u,2112e8d0
+2114c038,29,string,MSS rhythm setup timbre %.3u,2112e8d0
+2114c058,41,string,MSS final sysex data byte (queue 2) %.3u,2112e8d0
+2114c084,35,string,MSS sysex data byte (queue 2) %.3u,2112e8d0
+2114c0a8,43,string,MSS sysex start address LSB (queue 2) %.3u,2112e8d0
+2114c0d4,43,string,MSS sysex start address KSB (queue 2) %.3u,2112e8d0
+2114c100,43,string,MSS sysex start address MSB (queue 2) %.3u,2112e8d0
+2114c12c,41,string,MSS final sysex data byte (queue 1) %.3u,2112e8d0
+2114c158,35,string,MSS sysex data byte (queue 1) %.3u,2112e8d0
+2114c17c,43,string,MSS sysex start address LSB (queue 1) %.3u,2112e8d0
+2114c1a8,43,string,MSS sysex start address KSB (queue 1) %.3u,2112e8d0
+2114c1d4,43,string,MSS sysex start address MSB (queue 1) %.3u,2112e8d0
+2114c200,41,string,MSS final sysex data byte (queue 0) %.3u,2112e8d0
+2114c22c,35,string,MSS sysex data byte (queue 0) %.3u,2112e8d0
+2114c250,43,string,MSS sysex start address LSB (queue 0) %.3u,2112e8d0
+2114c27c,43,string,MSS sysex start address KSB (queue 0) %.3u,2112e8d0
+2114c2a8,43,string,MSS sysex start address MSB (queue 0) %.3u,2112e8d0
+2114c2d4,40,string,general purpose controller #4 %s = %.3u,2112e8d0
+2114c2fc,40,string,general purpose controller #3 %s = %.3u,2112e8d0
+2114c324,40,string,general purpose controller #2 %s = %.3u,2112e8d0
+2114c34c,40,string,general purpose controller #1 %s = %.3u,2112e8d0
+2114c374,32,string,expression controller %s = %.3u,2112e8d0
+2114c394,25,string,pan controller %s = %.3u,2112e8d0
+2114c3b0,29,string,balance controller %s = %.3u,2112e8d0
+2114c3d0,22,string,main volume %s = %.3u,2112e8d0
+2114c3e8,21,string,data entry %s = %.3u,2112e8d0
+2114c400,26,string,portamento time %s = %.3u,2112e8d0
+2114c41c,26,string,foot controller %s = %.3u,2112e8d0
+2114c438,28,string,breath controller %s = %.3u,2112e8d0
+2114c454,32,string,modulation controller %s = %.3u,2112e8d0
+2114c474,50,string,polyphonic key pressure %.3u applied to note %.3u,2112e8d0
+2114c4a8,35,string,"note %.3u on, attack velocity %.3u",2112e8d0
+2114c4cc,14,string,note %.3u off,2112e8d0
+2114c4dc,37,string,"note %.3u off, release velocity %.3u",2112e8d0
+2114c504,9,string,Ch %.2u ,2112e8d0
+2114c510,18,string,    DTime %.4lu: ,2112e8d0
+2114c524,58,string,"    MIDI division: %u delta-time ticks per quarter-note
+",2112e8d0
+2114c560,63,string,"    SMPTE division: %u frames per second, %u ticks per frame
+",2112e8d0
+2114c5a0,22,string,"    # of tracks: %u
+",2112e8d0
+2114c5b8,27,string,"    MIDI file format: %u
+",2112e8d0
+2114c5d4,39,string,"Offset $%.4X: Chunk %s, length $%.4X
+",2112e8d0
+2114c5fc,40,string,%sUnrecognized manufacturer/device code,2112fcd0
+2114c624,32,string,(Unknown or invalid command ID),2112fcd0
+2114c644,17,string,(Rejection: RJC),2112fcd0
+2114c658,28,string,(Communications error: ERR),2112fcd0
+2114c674,19,string,(End of data: EOD),2112fcd0
+2114c688,19,string,(Acknowledge: ACK),2112fcd0
+2114c69c,51,string,"
+%s(Undocumented address -- cannot parse message)",2112fcd0
+2114c6d0,38,string,"
+WARNING: Missing $F7 EOX terminator",2112fcd0
+2114c6f8,21,string,"
+%sChecksum = $%.2X",2112fcd0
+2114c710,6,string, '%c',2112fcd0
+2114c718,6,string, = %u,2112fcd0
+2114c720,10,string,"
+%s   %s",2112fcd0
+2114c72c,34,string,"
+%sAddress $%.2X $%.2X $%.2X: %s",2112fcd0
+2114c750,28,string,"
+%s   All parameters reset",2112fcd0
+2114c770,16,string,(Data set: DAT),2112fcd0
+2114c780,20,string,(Request data: RQD),2112fcd0
+2114c794,25,string,(Want to send data: WSD),2112fcd0
+2114c7b0,18,string,(Data set 1: DT1),2112fcd0
+2114c7c4,22,string,(Request data 1: RQ1),2112fcd0
+2114c7dc,19,string,%sCommand = $%.2X ,2112fcd0
+2114c7f0,19,string,"%sModel ID = $16
+",2112fcd0
+2114c804,20,string,"%sDevice ID = $10
+",2112fcd0
+2114c818,26,string,"%sManufacturer ID = $41
+",2112fcd0
+2114c834,30,string,%sUnrecognized message format,2112fcd0
+2114c854,23,string,Compression cancelled.,21130490;21130da0;21132100
+2114c86c,16,string,Not a DLS file.,211309b0;21130da0;21131530;21133170
+2114c880,21,string,No PTBL chunk found.,21130da0
+2114c898,18,string,Output file types,21130da0;21132100
+2114c8ac,21,string,Filtering cancelled.,21131530
+2114c8c4,42,string,No codec found for requested output type.,21132100
+2114c8f0,41,string,No codec found for requested input type.,21132850
+2114ca08,35,string,RPN2 to Pitch                     ,2114ca00
+2114ca2c,35,string,RPN1 to Pitch                     ,2114c9f8
+2114ca50,35,string,MIDI Controller 11 to Attenuation ,2114c9f0
+2114ca74,35,string,MIDI Controller 10 to Pan         ,2114c9e8
+2114ca98,35,string,MIDI Controller 7 to Attenuation  ,2114c9e0
+2114cabc,35,string,Key Number to Pitch               ,2114c9d8
+2114cae0,35,string,Pitch Wheel to Pitch              ,2114c9d0
+2114cb04,35,string,Key On Velocity to Attenuation    ,2114c9c8
+2114cb28,35,string,Pitch EG to Pitch                 ,2114c9c0
+2114cb4c,35,string,Vol EG to Attenuation             ,2114c9b8
+2114cb70,35,string,Default Pan                       ,2114c9b0
+2114cb94,35,string,Pitch EG Key to Decay Time        ,2114c9a8
+2114cbb8,35,string,Pitch EG Velocity to Attack Time  ,2114c9a0
+2114cbdc,35,string,Pitch EG Release Time             ,2114c998
+2114cc00,35,string,Pitch EG Sustain Level            ,2114c990
+2114cc24,35,string,Pitch EG Decay Time               ,2114c988
+2114cc48,35,string,Pitch EG Attack Time              ,2114c980
+2114cc6c,35,string,Vol EG Key to Decay Time          ,2114c978
+2114cc90,35,string,Vol EG Velocity to Attack Time    ,2114c970
+2114ccb4,35,string,Vol EG Release Time               ,2114c968
+2114ccd8,35,string,Vol EG Sustain Level              ,2114c960
+2114ccfc,35,string,Vol EG Decay Time                 ,2114c958
+2114cd20,35,string,Vol EG Attack Time                ,2114c950
+2114cd44,35,string,LFO Modw to Pitch                 ,2114c948
+2114cd68,35,string,LFO Modw to Attenuation           ,2114c940
+2114cd8c,35,string,LFO Pitch Scale                   ,2114c938
+2114cdb0,35,string,LFO Attenuation Scale             ,21133170;2114c930
+2114cdd4,35,string,LFO Start Delay                   ,2114c928
+2114cdf8,35,string,LFO Frequency                     ,2114c920
+2114ce1c,8,string,%.1f dB,21132f00
+2114ce24,14,string,Absolute zero,21132f00;21132fd0
+2114ce34,7,string,"(%X)
+",21132f60
+2114ce40,8,string,%.1f ms,21132fd0
+2114ce48,7,string,%.1f%%,21133040
+2114ce50,8,string,%.1f Hz,21133090
+2114ce58,11,string,%.1f cents,211330f0
+2114ce64,9,string,Implicit,21133140
+2114ce70,18,string,"
+(End of list)
+",21133170
+2114ce84,53,string,"    *** ILLEGAL SCALAR *** S=%Xh C=%Xh D=%Xh T=%Xh
+",21133170
+2114cebc,31,string,"    CID ??: %s %s %s %s = %X
+",21133170
+2114cedc,18,string,TRN_UNKNOWN (%Xh),21133170
+2114cef0,7,string,    %s,21133170
+2114cef8,12,string,TRN_CONCAVE,21133170
+2114cf04,12,string,TRN_NONE   ,21133170
+2114cf10,36,string,"              Pool table index %d
+",21133170
+2114cf34,37,string,"              Channel placement %d
+",21133170
+2114cf5c,31,string,"              Phase group %d
+",21133170
+2114cf7c,15,string,(Phase master),21133170
+2114cf8c,31,string,"
+    WAVELINK: Option(s): %X ",21133170
+2114cfac,37,string,"              Length %d (%d bytes)
+",21133170
+2114cfd4,37,string,"              Start %d (Offset %d)
+",21133170
+2114cffc,31,string,"
+       WLOOP: Type %d (%s)
+",21133170
+2114d01c,16,string,*** ILLEGAL ***,21133170
+2114d02c,8,string,Forward,21133170
+2114d034,47,string,"              *** ILLEGAL LOOP COUNT: %d ***
+",21133170
+2114d064,44,string,"
+        WAVE: %d bytes, %d Hz %d-bit %s
+",21133170
+2114d098,17,string,stereo (ILLEGAL),21133170
+2114d0ac,18,string, (No compression),21133170
+2114d0c0,17,string, (No truncation),21133170
+2114d0d4,28,string,              Option(s): %X,21133170
+2114d0f0,27,string,              Attenuation ,21133170
+2114d10c,35,string,"              Fine tune %d cents
+",21133170
+2114d130,32,string,"
+       WSMPL: Unity note %d
+",21133170
+2114d150,22,string, (Not self-exclusive),21133170
+2114d168,51,string,"
+  Key region %d - %d, key group %d, option(s) %X",21133170
+2114d19c,17,string,", %d region(s)
+",21133170
+2114d1b0,19,string,Melodic instrument,21133170
+2114d1c4,9,string,Drum kit,21133170
+2114d1d0,30,string,"
+Bank %d (%d:%d), patch %d: ",21133170
+2114d1f0,82,string,"_______________________________________________________________________________
+",21133170
+2114d244,48,string,"Contents of DLS 1.0 file %s (%d instruments):
+",21133170
+2114d274,82,string,"DLS Listing - Version 6.0b        Copyright (C) 1991-2000, RAD Game Tools, Inc.
+",21133170
+2114d2c8,23,string,Error %d parsing file.,21133170
+2114d2e0,9,string,Untitled,21133170
+2114d2ec,39,string,"waveInAddBuffer() failed, code = 0x%X
+",211338b0;21133cd0
+2114d314,37,string,Insufficient memory for input buffer,21133990
+2114d33c,43,string,"waveInPrepareHeader() failed, code = 0x%X
+",21133990
+2114d368,34,string,"waveInOpen() failed, code = 0x%X
+",21133990
+2114d38c,21,string,Out of timer handles,21133990
+2114d3ac,55,string,Could not allocate memory for input driver descriptor.,21133990
+2114d3e4,35,string,"waveInStart() failed, code = 0x%X
+",21133cd0
+211554c2,30,TerminatedUnicode,StringFileInfo,
+211554e6,18,TerminatedUnicode,040904E4,
+211554fe,24,TerminatedUnicode,CompanyName,
+21155518,42,TerminatedUnicode,"RAD Game Tools, Inc.",
+2115554a,32,TerminatedUnicode,FileDescription,
+2115556c,38,TerminatedUnicode,Miles Sound System,
+2115559a,24,TerminatedUnicode,FileVersion,
+211555b4,10,TerminatedUnicode,6.0b,
+211555c6,30,TerminatedUnicode,LegalCopyright,
+211555e4,92,TerminatedUnicode,"Copyright (C) 1991-2000, RAD Game Tools, Inc.",
+21155646,32,TerminatedUnicode,LegalTrademarks,
+21155668,116,TerminatedUnicode,"Miles Sound System is a trademark of RAD Game Tools, Inc.",
+211556e2,24,TerminatedUnicode,ProductName,
+211556fc,38,TerminatedUnicode,Miles Sound System,
+2115572a,30,TerminatedUnicode,ProductVersion,
+21155748,10,TerminatedUnicode,6.0b,
+2115575a,18,TerminatedUnicode,Comments,
+2115576c,54,TerminatedUnicode,Thank you for using Miles!,
+211557a8,2,PascalUnicode,,
+211557aa,10,PascalUnicode,6.0b,
+211557b4,2,PascalUnicode,,
+211557b6,2,PascalUnicode,,
+211557b8,2,PascalUnicode,,
+211557ba,2,PascalUnicode,,
+211557bc,2,PascalUnicode,,
+211557be,2,PascalUnicode,,
+211557c0,2,PascalUnicode,,
+211557c2,2,PascalUnicode,,
+211557c4,2,PascalUnicode,,
+211557c6,2,PascalUnicode,,
+211557c8,2,PascalUnicode,,
+211557ca,2,PascalUnicode,,
+211557cc,2,PascalUnicode,,
+211557ce,2,PascalUnicode,,
+211557d0,2,PascalUnicode,,
+211557d2,2,PascalUnicode,,
+211557d4,2,PascalUnicode,,
+211557d6,2,PascalUnicode,,
+211557d8,2,PascalUnicode,,
+211557da,2,PascalUnicode,,
+211557dc,2,PascalUnicode,,
+211557de,2,PascalUnicode,,
+211557e0,2,PascalUnicode,,
+211557e2,2,PascalUnicode,,
+211557e4,10,PascalUnicode,6.0b,
+211557ee,92,PascalUnicode,"Copyright (C) 1991-2000, RAD Game Tools, Inc.",
+2115584a,2,PascalUnicode,,
+2115584c,2,PascalUnicode,,
+2115584e,2,PascalUnicode,,
+21155850,2,PascalUnicode,,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

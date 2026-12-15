@@ -1,0 +1,14 @@
+0001bc  BEGIN DATADICT
+0001c0    NAME = dBaBgBeach
+0001c8    MAXSIZE = 10
+0001d0    TEMPLATE = ["SPRITE", "BG", "SPEC_MATTE", "SPEC_SPOT"]
+0001e8    FORMS
+            row[0] {"SPRITE": "AniBaBkgIconBeach2", "BG": "AniBaBkgBeach2", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[1] {"SPRITE": "AniBaBkgIconBeach3", "BG": "AniBaBkgBeach3", "SPEC_MATTE": "SptBaBeachNetMask", "SPEC_SPOT": "SptBaBeachNet"}
+            row[2] {"SPRITE": "AniBaBkgIconBeach6", "BG": "AniBaBkgBeach6", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[3] {"SPRITE": "AniBaBkgIconBeach1", "BG": "AniBaBkgBeach1", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[4] {"SPRITE": "AniBaBkgIconBeach5", "BG": "AniBaBkgBeach5", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[5] {"SPRITE": "AniBaBkgIconBeach4", "BG": "AniBaBkgBeach4", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[6] {"SPRITE": "AniBaBkgIconBeach7", "BG": "AniBaBkgBeach7", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+000260  END DATADICT
+000264  EOF

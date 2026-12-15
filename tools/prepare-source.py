@@ -78,6 +78,29 @@ def inventory(base):
     return dict(files=files)
 
 
+# Only the published text recovery may already exist in a clean checkout.
+PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs'}
+
+
+def check_destination(target):
+    if target.is_symlink() or (target.exists() and not target.is_dir()):
+        raise SystemExit(f'Expected a directory at {target}.')
+    if target.exists() and any(entry.name not in PUBLISHED for entry in target.iterdir()):
+        raise SystemExit(f'Refusing to overwrite local or prepared files in {target}. Use a fresh checkout.')
+
+
+def install_inputs(stage, target):
+    check_destination(target)
+    if not target.exists():
+        stage.rename(target)
+        return
+    entries = list(stage.iterdir())
+    if any(entry.name in PUBLISHED for entry in entries):
+        raise SystemExit('Build inputs conflict with the published decompilation.')
+    for entry in entries:
+        entry.rename(target / entry.name)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
@@ -91,8 +114,7 @@ def main():
         if inventory(DEST) != json.loads((DEST / 'files.json').read_text()):
             raise SystemExit('The prepared file inventory has changed.')
     else:
-        if DEST.exists() or DEST.is_symlink():
-            raise SystemExit(f'Refusing to overwrite {DEST.name}. Use --verify or start in a fresh checkout.')
+        check_destination(DEST)
         SCRATCH.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=SCRATCH) as tmp:
             stage = Path(tmp) / 'inputs'
@@ -100,7 +122,7 @@ def main():
             extract(args.iso or args.disc_dir, stage / 'disc')
             install(stage)
             (stage / 'files.json').write_text(json.dumps(inventory(stage), indent=2) + '\n')
-            stage.rename(DEST)
+            install_inputs(stage, DEST)
     print(f'Verified {len(EXPECTED)} CD and installation files.')
 
 

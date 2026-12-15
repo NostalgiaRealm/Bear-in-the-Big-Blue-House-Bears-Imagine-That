@@ -1,0 +1,346 @@
+{
+  "vidkasplash": [
+    {
+      "bap": "LAGRZ2",
+      "scene": "La",
+      "sprite": "VidKASplash",
+      "offset": 1737,
+      "sounds": []
+    },
+    {
+      "bap": "IMAGINE",
+      "scene": "ScHoHouse",
+      "sprite": "VidKASplash",
+      "offset": 366463,
+      "sounds": []
+    }
+  ],
+  "vidhensonsplash": [
+    {
+      "bap": "LAGRZ2",
+      "scene": "La",
+      "sprite": "VidHensonSplash",
+      "offset": 1841,
+      "sounds": []
+    },
+    {
+      "bap": "IMAGINE",
+      "scene": "ScHoHouse",
+      "sprite": "VidHensonSplash",
+      "offset": 366567,
+      "sounds": []
+    }
+  ],
+  "sndbamusicspace": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBaAdventure",
+      "sprite": "SndBaMusicSpace",
+      "offset": 69711,
+      "sounds": [
+        {
+          "id": 50,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBaMusicSpace",
+      "offset": 683,
+      "sounds": [
+        {
+          "id": 1,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndbamusiccastle": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBaAdventure",
+      "sprite": "SndBaMusicCastle",
+      "offset": 69799,
+      "sounds": [
+        {
+          "id": 51,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBaMusicCastle",
+      "offset": 771,
+      "sounds": [
+        {
+          "id": 2,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndbamusiccarnival": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBaAdventure",
+      "sprite": "SndBaMusicCarnival",
+      "offset": 69887,
+      "sounds": [
+        {
+          "id": 52,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBaMusicCarnival",
+      "offset": 859,
+      "sounds": [
+        {
+          "id": 3,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndbamusicbeach": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBaAdventure",
+      "sprite": "SndBaMusicBeach",
+      "offset": 69975,
+      "sounds": [
+        {
+          "id": 53,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBaMusicBeach",
+      "offset": 947,
+      "sounds": [
+        {
+          "id": 4,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndbamodemusic": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBaAdventure",
+      "sprite": "SndBaModeMusic",
+      "offset": 70063,
+      "sounds": [
+        {
+          "id": 54,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBaModeMusic",
+      "offset": 1707,
+      "sounds": [
+        {
+          "id": 12,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndppmusic": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScPpPipPopRap",
+      "sprite": "SndPpMusic",
+      "offset": 283539,
+      "sounds": [
+        {
+          "id": 2009,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndPpMusic",
+      "offset": 1131,
+      "sounds": [
+        {
+          "id": 6,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndptmusic3": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScPtPupTheatre",
+      "sprite": "SndPtMusic3",
+      "offset": 433995,
+      "sounds": [
+        {
+          "id": 2737,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndPtMusic3",
+      "offset": 1419,
+      "sounds": [
+        {
+          "id": 9,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndptmusic2": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScPtPupTheatre",
+      "sprite": "SndPtMusic2",
+      "offset": 434083,
+      "sounds": [
+        {
+          "id": 2738,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndPtMusic2",
+      "offset": 1323,
+      "sounds": [
+        {
+          "id": 8,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndptmusic1": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScPtPupTheatre",
+      "sprite": "SndPtMusic1",
+      "offset": 434171,
+      "sounds": [
+        {
+          "id": 2739,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndPtMusic1",
+      "offset": 1227,
+      "sounds": [
+        {
+          "id": 7,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndbcmusic": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScBcCraft",
+      "sprite": "SndBcMusic",
+      "offset": 553655,
+      "sounds": [
+        {
+          "id": 4048,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndBcMusic",
+      "offset": 1035,
+      "sounds": [
+        {
+          "id": 5,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndsbmusic2": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScSbSundaeBar",
+      "sprite": "SndSbMusic2",
+      "offset": 567475,
+      "sounds": [
+        {
+          "id": 4165,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndSbMusic2",
+      "offset": 1515,
+      "sounds": [
+        {
+          "id": 10,
+          "format": 1
+        }
+      ]
+    }
+  ],
+  "sndsbmusic": [
+    {
+      "bap": "IMAGINE",
+      "scene": "ScSbSundaeBar",
+      "sprite": "SndSbMusic",
+      "offset": 568327,
+      "sounds": [
+        {
+          "id": 4177,
+          "format": 85
+        }
+      ]
+    },
+    {
+      "bap": "IMAGINE2",
+      "scene": "Common",
+      "sprite": "SndSbMusic",
+      "offset": 1611,
+      "sounds": [
+        {
+          "id": 11,
+          "format": 1
+        }
+      ]
+    }
+  ]
+}

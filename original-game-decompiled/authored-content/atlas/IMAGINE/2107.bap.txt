@@ -1,0 +1,14 @@
+0001b3  BEGIN DATADICT
+0001b7    NAME = dAttic
+0001bf    MAXSIZE = 10
+0001c7    ROOM_BG = AniHoAtticMS
+0001cf    TEMPLATE = ["SPRITE", "TYPE", "TARGET", "CURSOR"]
+0001e7    FORMS
+            row[0] {"SPRITE": "SptCoFullRightSide", "TYPE": 1, "TARGET": "dUpStairs", "CURSOR": "AniCoNavArrowRight"}
+            row[1] {"SPRITE": "SptBcBear", "TYPE": 1, "TARGET": "dAttic2S", "CURSOR": "AniCoMagnaGlassCur"}
+            row[2] {"SPRITE": "SptHoAtticBlocks", "TYPE": 1, "TARGET": "dEC_Blocks", "CURSOR": "AniCoMagnaGlassCur"}
+            row[3] {"SPRITE": "SptHoAtticSled", "TYPE": 3, "TARGET": "AniHoSnow", "CURSOR": "SndHoAtticSled"}
+            row[4] {"SPRITE": "SptHoAtticTelescope", "TYPE": 3, "TARGET": "AniHoStars", "CURSOR": "SndHoAtticTelescope"}
+            row[5] {"SPRITE": "SptHoAtticTrain", "TYPE": 3, "TARGET": "AniHoWhistle", "CURSOR": "SndHoAtticTrain"}
+00024f  END DATADICT
+000253  EOF

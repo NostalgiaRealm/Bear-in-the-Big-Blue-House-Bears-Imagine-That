@@ -1,0 +1,133 @@
+owner,site,instruction,basis,targets
+26f01000,26f01062,CALL dword ptr [EBX + 0x4],runtime,
+26f010b0,26f010e0,CALL dword ptr [ESI + 0x4],runtime,
+26f010b0,26f0112a,CALL dword ptr [ESI + 0x4],runtime,
+26f010b0,26f015e1,CALL dword ptr [ESI + 0x4],runtime,
+26f016e0,26f016f4,JMP dword ptr [ECX*0x4 + 0x26f01728],indexed candidates,26f01703 26f016fb 26f0170b 26f01713 26f0171b 26f01723
+26f019e0,26f01a82,CALL dword ptr [EBX + 0xaa28],runtime,
+26f01b40,26f01bbf,JMP dword ptr [EAX*0x4 + 0x26f01d88],indexed candidates,26f01bc6 26f01bd6 26f01bfc 26f01c47 26f01c57 26f01c87 26f01cad 26f01cb8 26f01cc8 26f01d0e 26f01d03 26f01cd5 26f01cec 26f01d56 26f01d63 26f01d70
+26f05430,26f05497,CALL dword ptr [ESI + 0x4],runtime,
+26f0a86d,26f0a874,CALL dword ptr [0x26f11004],IAT,KERNEL32.DLL!GetVersion
+26f0a86d,26f0a8bd,CALL dword ptr [0x26f1105c],IAT,KERNEL32.DLL!GetCommandLineA
+26f0a925,26f0a957,CALL EAX,runtime,
+26f0a925,26f0a9b3,CALL EAX,runtime,
+26f0a9c2,26f0a9ec,CALL dword ptr [0x26f1a94c],initial pointer,26f0b63e
+26f0aa45,26f0aa4a,CALL dword ptr [0x26f1100c],IAT,KERNEL32.DLL!GetModuleHandleA
+26f0aa45,26f0aa5a,CALL dword ptr [0x26f11008],IAT,KERNEL32.DLL!GetProcAddress
+26f0aa45,26f0aa66,CALL EAX,runtime,
+26f0b0c0,26f0b125,JMP dword ptr [EBX],runtime,
+26f0b127,26f0b1b1,JMP dword ptr [EBX],runtime,
+26f0b611,26f0b61a,CALL EAX,runtime,
+26f0b65e,26f0b66e,CALL dword ptr [0x26f11018],IAT,KERNEL32.DLL!GetCurrentProcess
+26f0b65e,26f0b675,CALL dword ptr [0x26f11014],IAT,KERNEL32.DLL!TerminateProcess
+26f0b65e,26f0b6b0,CALL EAX,runtime,
+26f0b65e,26f0b6ef,CALL dword ptr [0x26f11010],IAT,KERNEL32.DLL!ExitProcess
+26f0b6f7,26f0b708,CALL EAX,runtime,
+26f0b711,26f0b722,CALL dword ptr [0x26f11020],IAT,KERNEL32.DLL!HeapCreate
+26f0b711,26f0b740,CALL dword ptr [0x26f1101c],IAT,KERNEL32.DLL!HeapDestroy
+26f0b74d,26f0b77b,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+26f0b74d,26f0b786,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+26f0b74d,26f0b793,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+26f0b74d,26f0b7b1,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+26f0b74d,26f0b7b9,CALL dword ptr [0x26f1101c],IAT,KERNEL32.DLL!HeapDestroy
+26f0b7c2,26f0b81b,CALL dword ptr [0x26f11038],IAT,KERNEL32.DLL!GetStartupInfoA
+26f0b7c2,26f0b8c1,CALL dword ptr [0x26f11034],IAT,KERNEL32.DLL!GetFileType
+26f0b7c2,26f0b91a,CALL dword ptr [0x26f11030],IAT,KERNEL32.DLL!GetStdHandle
+26f0b7c2,26f0b928,CALL dword ptr [0x26f11034],IAT,KERNEL32.DLL!GetFileType
+26f0b7c2,26f0b95f,CALL dword ptr [0x26f1102c],IAT,KERNEL32.DLL!SetHandleCount
+26f0ba49,26f0ba6c,CALL dword ptr [0x26f1103c],IAT,KERNEL32.DLL!GetModuleFileNameA
+26f0bc96,26f0bcb1,CALL EBP,local register candidate,KERNEL32.DLL!GetEnvironmentStringsW
+26f0bc96,26f0bcc5,CALL dword ptr [0x26f1104c],IAT,KERNEL32.DLL!GetEnvironmentStrings
+26f0bc96,26f0bcf1,CALL EBP,runtime,
+26f0bc96,26f0bd29,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+26f0bc96,26f0bd4b,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+26f0bc96,26f0bd64,CALL dword ptr [0x26f11044],IAT,KERNEL32.DLL!FreeEnvironmentStringsW
+26f0bc96,26f0bd77,CALL dword ptr [0x26f1104c],IAT,KERNEL32.DLL!GetEnvironmentStrings
+26f0bc96,26f0bdb5,CALL dword ptr [0x26f11040],IAT,KERNEL32.DLL!FreeEnvironmentStringsA
+26f0bdc8,26f0bdf3,CALL EAX,runtime,
+26f0be01,26f0be6e,CALL dword ptr [0x26f1103c],IAT,KERNEL32.DLL!GetModuleFileNameA
+26f0be01,26f0bf44,CALL dword ptr [0x26f11030],IAT,KERNEL32.DLL!GetStdHandle
+26f0be01,26f0bf4b,CALL dword ptr [0x26f11054],IAT,KERNEL32.DLL!WriteFile
+26f0c8e0,26f0c915,JMP dword ptr [EDX*0x4 + 0x26f0ca28],indexed candidates,26f0ca38 26f0ca40 26f0ca4c 26f0ca60
+26f0c8e0,26f0c92d,JMP dword ptr [EAX*0x4 + 0x26f0c940],runtime,
+26f0c8e0,26f0c934,JMP dword ptr [ECX*0x4 + 0x26f0ca38],runtime,
+26f0c8e0,26f0c93c,JMP dword ptr [ECX*0x4 + 0x26f0c9bc],indexed candidates,26f0ca1f 26f0ca0c 26f0ca04 26f0c9fc 26f0c9f4 26f0c9ec 26f0c9e4 26f0c9dc
+26f0c8e0,26f0c972,JMP dword ptr [EDX*0x4 + 0x26f0ca28],indexed candidates,26f0ca38 26f0ca40 26f0ca4c 26f0ca60
+26f0c979,26f0c998,JMP dword ptr [EDX*0x4 + 0x26f0ca28],indexed candidates,26f0ca38 26f0ca40 26f0ca4c 26f0ca60
+26f0c9a0,26f0c9b2,JMP dword ptr [EDX*0x4 + 0x26f0ca28],indexed candidates,26f0ca38 26f0ca40 26f0ca4c 26f0ca60
+26f0c9a0,26f0ca1f,JMP dword ptr [EDX*0x4 + 0x26f0ca28],indexed candidates,26f0ca38 26f0ca40 26f0ca4c 26f0ca60
+26f0c8e0,26f0ca97,JMP dword ptr [EDX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0ca9e,26f0caa2,JMP dword ptr [ECX*0x4 + 0x26f0cb70],indexed candidates,26f0cbb7
+26f0caa9,26f0cabd,JMP dword ptr [EAX*0x4 + 0x26f0cac8],runtime,
+26f0caa9,26f0cac4,JMP dword ptr [ECX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0caa9,26f0caee,JMP dword ptr [EDX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0caf5,26f0cb18,JMP dword ptr [EDX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0cb20,26f0cb4a,JMP dword ptr [EDX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0cb20,26f0cbb7,JMP dword ptr [EDX*0x4 + 0x26f0cbc0],indexed candidates,26f0cbd0 26f0cbd8 26f0cbe8 26f0cbfc
+26f0cdc7,26f0cdcd,JMP dword ptr [EAX*0x4 + 0x26f1ad5e],indexed candidates,26f0cdd4 26f0cdda 26f0cddf 26f0cde5 26f0cdea 26f0cdf0 26f0cdf6 26f0cdfc 26f0ce02 26f0ce1e 26f0ce23 26f0ce39 26f0ce3e 26f0ce5a 26f0ce6a 26f0ce7e 26f0ce8e 26f0ceae 26f0ceb3 26f0cecd 26f0ced2 26f0cef2 26f0cf06 26f0cf1e 26f0cf32 26f0cf52 26f0cf57 26f0cf71 26f0cf76 26f0cf96 26f0cfaa 26f0cfc2 26f0cfd6 26f0cff6 26f0cffb 26f0d015 26f0d01a 26f0d03a 26f0d04e 26f0d066 26f0d07a 26f0d09a 26f0d09f 26f0d0b9 26f0d0be 26f0d0de 26f0d0f2 26f0d10a 26f0d11e 26f0d13e 26f0d143 26f0d15d 26f0d162 26f0d182 26f0d196 26f0d1ae 26f0d1c2 26f0d1e2 26f0d1e7 26f0d201 26f0d206 26f0d226 26f0d23a 26f0d252
+26f0dcf3,26f0dd00,CALL dword ptr [0x26f11058],IAT,KERNEL32.DLL!HeapAlloc
+26f0dd5c,26f0dfb3,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+26f0dd5c,26f0e00e,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+26f0dd5c,26f0e020,CALL dword ptr [0x26f11028],IAT,KERNEL32.DLL!HeapFree
+26f0e390,26f0e3b8,CALL dword ptr [0x26f11060],IAT,KERNEL32.DLL!HeapReAlloc
+26f0e390,26f0e3ec,CALL dword ptr [0x26f11058],IAT,KERNEL32.DLL!HeapAlloc
+26f0e390,26f0e406,CALL dword ptr [0x26f11000],IAT,KERNEL32.DLL!VirtualAlloc
+26f0e390,26f0e41d,CALL dword ptr [0x26f11028],IAT,KERNEL32.DLL!HeapFree
+26f0e441,26f0e492,CALL dword ptr [0x26f11000],IAT,KERNEL32.DLL!VirtualAlloc
+26f0e57a,26f0e5a8,CALL dword ptr [0x26f11058],IAT,KERNEL32.DLL!HeapAlloc
+26f0e5b0,26f0e5d7,CALL dword ptr [0x26f11028],IAT,KERNEL32.DLL!HeapFree
+26f0e5df,26f0e627,CALL dword ptr [0x26f11064],IAT,KERNEL32.DLL!GetCPInfo
+26f0e778,26f0e792,JMP dword ptr [0x26f1106c],IAT,KERNEL32.DLL!GetOEMCP
+26f0e778,26f0e7a7,JMP dword ptr [0x26f11068],IAT,KERNEL32.DLL!GetACP
+26f0e81e,26f0e832,CALL dword ptr [0x26f11064],IAT,KERNEL32.DLL!GetCPInfo
+26f0e9c0,26f0e9f5,JMP dword ptr [EDX*0x4 + 0x26f0eb08],indexed candidates,26f0eb18 26f0eb20 26f0eb2c 26f0eb40
+26f0e9c0,26f0ea0d,JMP dword ptr [EAX*0x4 + 0x26f0ea20],runtime,
+26f0e9c0,26f0ea14,JMP dword ptr [ECX*0x4 + 0x26f0eb18],runtime,
+26f0e9c0,26f0ea1c,JMP dword ptr [ECX*0x4 + 0x26f0ea9c],indexed candidates,26f0eaff 26f0eaec 26f0eae4 26f0eadc 26f0ead4 26f0eacc 26f0eac4 26f0eabc
+26f0e9c0,26f0ea52,JMP dword ptr [EDX*0x4 + 0x26f0eb08],indexed candidates,26f0eb18 26f0eb20 26f0eb2c 26f0eb40
+26f0ea59,26f0ea78,JMP dword ptr [EDX*0x4 + 0x26f0eb08],indexed candidates,26f0eb18 26f0eb20 26f0eb2c 26f0eb40
+26f0ea80,26f0ea92,JMP dword ptr [EDX*0x4 + 0x26f0eb08],indexed candidates,26f0eb18 26f0eb20 26f0eb2c 26f0eb40
+26f0ea80,26f0eaff,JMP dword ptr [EDX*0x4 + 0x26f0eb08],indexed candidates,26f0eb18 26f0eb20 26f0eb2c 26f0eb40
+26f0e9c0,26f0eb77,JMP dword ptr [EDX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0eb7e,26f0eb82,JMP dword ptr [ECX*0x4 + 0x26f0ec50],indexed candidates,26f0ec97
+26f0eb89,26f0eb9d,JMP dword ptr [EAX*0x4 + 0x26f0eba8],runtime,
+26f0eb89,26f0eba4,JMP dword ptr [ECX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0eb89,26f0ebce,JMP dword ptr [EDX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0ebd5,26f0ebf8,JMP dword ptr [EDX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0ec00,26f0ec2a,JMP dword ptr [EDX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0ec00,26f0ec97,JMP dword ptr [EDX*0x4 + 0x26f0eca0],indexed candidates,26f0ecb0 26f0ecb8 26f0ecc8 26f0ecdc
+26f0ecf5,26f0ed07,CALL dword ptr [0x26f11070],IAT,KERNEL32.DLL!LoadLibraryA
+26f0ecf5,26f0ed1f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+26f0ecf5,26f0ed30,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+26f0ecf5,26f0ed3d,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+26f0ecf5,26f0ed4d,CALL EAX,runtime,
+26f0ecf5,26f0ed5f,CALL EAX,runtime,
+26f0ecf5,26f0ed70,CALL dword ptr [0x26f22354],runtime,
+26f0ee7e,26f0eebd,CALL dword ptr [0x26f1107c],IAT,KERNEL32.DLL!GetStringTypeW
+26f0ee7e,26f0eed7,CALL dword ptr [0x26f11078],IAT,KERNEL32.DLL!GetStringTypeA
+26f0ee7e,26f0ef0b,CALL dword ptr [0x26f11078],IAT,KERNEL32.DLL!GetStringTypeA
+26f0ee7e,26f0ef43,CALL dword ptr [0x26f11074],IAT,KERNEL32.DLL!MultiByteToWideChar
+26f0ef7b,26f0ef99,CALL dword ptr [0x26f11074],IAT,KERNEL32.DLL!MultiByteToWideChar
+26f0ef7b,26f0efab,CALL dword ptr [0x26f1107c],IAT,KERNEL32.DLL!GetStringTypeW
+26f0efc7,26f0f009,CALL dword ptr [0x26f11084],IAT,KERNEL32.DLL!LCMapStringW
+26f0efc7,26f0f025,CALL dword ptr [0x26f11080],IAT,KERNEL32.DLL!LCMapStringA
+26f0efc7,26f0f06e,CALL dword ptr [0x26f11080],IAT,KERNEL32.DLL!LCMapStringA
+26f0efc7,26f0f0a6,CALL dword ptr [0x26f11074],IAT,KERNEL32.DLL!MultiByteToWideChar
+26f0f0db,26f0f0fe,CALL dword ptr [0x26f11074],IAT,KERNEL32.DLL!MultiByteToWideChar
+26f0f0db,26f0f114,CALL dword ptr [0x26f11084],IAT,KERNEL32.DLL!LCMapStringW
+26f0f0db,26f0f147,CALL dword ptr [0x26f11084],IAT,KERNEL32.DLL!LCMapStringW
+26f0f18f,26f0f1af,CALL dword ptr [0x26f11084],IAT,KERNEL32.DLL!LCMapStringW
+26f0f18f,26f0f1d4,CALL dword ptr [0x26f11048],IAT,KERNEL32.DLL!WideCharToMultiByte
+26f0f3b7,26f0f41a,JMP dword ptr [EAX*0x4 + 0x26f0f858],indexed candidates,26f0f421 26f0f470 26f0f4c7 26f0f4f1 26f0f54c 26f0f5c3 26f0f5f9 26f0f643 26f0f622 26f0f6a7 26f0f691 26f0f65d
+26f0fb1b,26f0fd30,CALL dword ptr [0x26f11088],IAT,KERNEL32.DLL!RaiseException
+26f100a4,26f100b1,CALL EAX,runtime,
+26f10102,26f10156,CALL dword ptr [EBX + ESI*0x4 + 0x8],runtime,
+26f101b8,26f101ff,CALL dword ptr [EDI + ECX*0x4 + 0x4],runtime,
+26f101b8,26f1023b,CALL dword ptr [EDI + ECX*0x4 + 0x8],runtime,
+26f1055c,26f1055c,JMP dword ptr [0x26f1108c],IAT,KERNEL32.DLL!RtlUnwind
+26f10562,26f10562,JMP dword ptr [0x26f110a8],IAT,MSS32.DLL!_AIL_mem_free_lock@4
+26f10568,26f10568,JMP dword ptr [0x26f11094],IAT,MSS32.DLL!_AIL_mem_alloc_lock@4
+26f1056e,26f1056e,JMP dword ptr [0x26f11098],IAT,MSS32.DLL!RIB_unregister_interface
+26f10574,26f10574,JMP dword ptr [0x26f1109c],IAT,MSS32.DLL!RIB_register_interface
+26f1057a,26f1057a,JMP dword ptr [0x26f110a0],IAT,MSS32.DLL!_RIB_provider_library_handle@0
+26f10580,26f10580,JMP dword ptr [0x26f110a4],IAT,MSS32.DLL!_AIL_MMX_available@0

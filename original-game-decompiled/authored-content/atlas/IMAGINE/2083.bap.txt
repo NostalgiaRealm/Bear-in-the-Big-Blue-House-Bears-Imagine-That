@@ -1,0 +1,13 @@
+0000cd  BEGIN DATADICT
+0000d1    NAME = dEC_BlocksSprites
+0000d9    MAXSIZE = 10
+0000e1    TEMPLATE = ["VID"]
+0000ed    FORMS
+            row[0] {"VID": "VidHoBlocks01"}
+            row[1] {"VID": "VidHoBlocks02"}
+            row[2] {"VID": "VidHoBlocks03"}
+            row[3] {"VID": "VidHoBlocks04"}
+            row[4] {"VID": "VidHoBlocks05"}
+            row[5] {"VID": "VidHoBlocks06"}
+00010d  END DATADICT
+000111  EOF

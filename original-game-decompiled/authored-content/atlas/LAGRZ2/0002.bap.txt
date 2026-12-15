@@ -1,0 +1,10 @@
+0000f0  BEGIN DATADICT
+0000f4    NAME = ScenesPans
+0000fc    MAXSIZE = 9
+000104    StartingScene = La
+00010c    INDEX = 0
+000114    TEMPLATE = ["Scene", "AttachKeyboard", "AttachMouse", "AttachTimer", "AttachTimerSeconds", "AttachMenu", "AttachMidi"]
+000138    FORMS
+            row[0] {"Scene": "La", "AttachKeyboard": "True", "AttachMouse": "False", "AttachTimer": "False", "AttachTimerSeconds": "True", "AttachMenu": "False", "AttachMidi": "False"}
+00015c  END DATADICT
+000160  EOF

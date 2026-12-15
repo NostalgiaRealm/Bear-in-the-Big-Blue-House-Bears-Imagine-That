@@ -1,0 +1,19 @@
+00011b  BEGIN DATADICT
+00011f    NAME = DctBcCity
+000127    MAXSIZE = 7
+00012f    SHADOW = AniBcCity
+000137    STARTERS = 1
+00013f    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000153    FORMS
+            row[0] {"SPRITE": "AniBcSaltineBoxVer", "XLOC": 2, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcTissue", "XLOC": 6, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcTissue", "XLOC": 65534, "YLOC": 1}
+            row[3] {"SPRITE": "AniBcPaperTowelRollVer", "XLOC": 65531, "YLOC": 1}
+            row[4] {"SPRITE": "AniBcFunnelDownUp", "XLOC": 6, "YLOC": 5}
+            row[5] {"SPRITE": "AniBcMilkCarton", "XLOC": 65534, "YLOC": 5}
+            row[6] {"SPRITE": "AniBcSpongeEnd", "XLOC": 2, "YLOC": 9}
+            row[7] {"SPRITE": "AniBcSpongeEnd", "XLOC": 0, "YLOC": 9}
+            row[8] {"SPRITE": "AniBcSpongeEnd", "XLOC": 4, "YLOC": 9}
+            row[9] {"SPRITE": "AniBcPaperPlate", "XLOC": 65531, "YLOC": 9}
+0001d3  END DATADICT
+0001d7  EOF

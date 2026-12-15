@@ -1,0 +1,169 @@
+{
+  "file": "atlas/IMAGINE/2533.bap",
+  "size": 335,
+  "sha256": "d18a8bd267448b495396c02de7f179977ce72cee7095a4c6c123928c2ad4213b",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPtOutBrickHouse",
+    "MAXSIZE",
+    "TEMPLATE",
+    "BTN",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "BtnPtBirdbath",
+    "AniPtBirdBath",
+    "BtnPtFlowerpot",
+    "AniPtFlowerPot",
+    "BtnPtHaycart",
+    "AniPtHaycart",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 227,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 231,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPtOutBrickHouse"
+    },
+    {
+      "offset": 239,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 247,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "BTN",
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 271,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          1,
+          300
+        ],
+        [
+          1,
+          307
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          210
+        ],
+        [
+          1,
+          343
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          490
+        ],
+        [
+          1,
+          268
+        ]
+      ],
+      "value": [
+        "BtnPtBirdbath",
+        "AniPtBirdBath",
+        300,
+        307,
+        "BtnPtFlowerpot",
+        "AniPtFlowerPot",
+        210,
+        343,
+        "BtnPtHaycart",
+        "AniPtHaycart",
+        490,
+        268
+      ]
+    },
+    {
+      "offset": 327,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 331,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

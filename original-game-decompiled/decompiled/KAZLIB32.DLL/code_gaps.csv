@@ -1,0 +1,7 @@
+start,end_inclusive,length,classification
+10003b09,10003b30,40,defined_data
+10004164,1000418b,40,defined_data
+10004917,1000494e,56,defined_data
+10006b36,10006b3f,10,padding
+10006b6f,10006b6f,1,padding
+10006d4c,10006fff,692,padding

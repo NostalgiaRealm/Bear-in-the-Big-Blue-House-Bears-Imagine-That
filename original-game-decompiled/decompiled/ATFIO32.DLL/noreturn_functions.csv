@@ -1,0 +1,6 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+1000f54c,"terminate",61,false,false,11
+1000f635,"_exit",17,false,true,0
+1000f646,"__exit",17,false,true,4
+10013635,"_abort",23,false,false,1
+1001677c,"_ExitProcess@4",6,false,false,0

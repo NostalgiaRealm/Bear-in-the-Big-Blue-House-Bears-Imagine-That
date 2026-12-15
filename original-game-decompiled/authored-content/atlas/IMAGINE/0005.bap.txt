@@ -1,0 +1,20 @@
+000250  BEGIN DATADICT
+000254    NAME = dBaPropCastle
+00025c    MAXSIZE = 10
+000264    TEMPLATE = ["SPRITE", "SND"]
+000274    FORMS
+            row[0] {"SPRITE": "AniBaPropKnight", "SND": "SndBaPropArmor"}
+            row[1] {"SPRITE": "AniBaPropflowerVase", "SND": "SndBaPropFlowers"}
+            row[2] {"SPRITE": "AniBaPropSceptor", "SND": "SndBaPropSceptor"}
+            row[3] {"SPRITE": "AniBaPropPie2", "SND": "SndBaPropPie"}
+            row[4] {"SPRITE": "AniBaPropBirdcage", "SND": "SndBaPropBirdCage"}
+            row[5] {"SPRITE": "AniBaPropWizHat", "SND": "SndBaPropWizardHat"}
+            row[6] {"SPRITE": "AniBaPropCrown", "SND": "SndBaPropCrown"}
+            row[7] {"SPRITE": "AniBaPropFruitBowl", "SND": "SndBaPropFruitBasket"}
+            row[8] {"SPRITE": "AniBaPropGoblets", "SND": "SndBaPropGoblets"}
+            row[9] {"SPRITE": "AniBaPropprincessHat", "SND": "SndBaPropHat"}
+            row[10] {"SPRITE": "AniBaPropTreasureChest", "SND": "SndBaPropJewels"}
+            row[11] {"SPRITE": "AniBaPropShield1", "SND": "SndBaPropShields"}
+            row[12] {"SPRITE": "AniBaPropShield2", "SND": "SndBaPropShields"}
+0002e4  END DATADICT
+0002e8  EOF

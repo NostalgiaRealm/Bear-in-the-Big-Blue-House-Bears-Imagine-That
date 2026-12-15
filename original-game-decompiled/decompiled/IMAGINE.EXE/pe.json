@@ -1,0 +1,1669 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/IMAGINE.EXE"
+  ],
+  "sha256": "e477ca73f4f0ae9f80741f2977b9d6d5e924db243b3984251db36abb21a118c2",
+  "base": "00400000",
+  "entry": "0045f6aa",
+  "image_bytes": 544768,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "00401000",
+      "file_offset": 4096,
+      "raw_size": 389120,
+      "virtual_size": 387240,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "00460000",
+      "file_offset": 393216,
+      "raw_size": 28672,
+      "virtual_size": 27732,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "00467000",
+      "file_offset": 421888,
+      "raw_size": 20480,
+      "virtual_size": 40060,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".atshare",
+      "va": "00471000",
+      "file_offset": 442368,
+      "raw_size": 4096,
+      "virtual_size": 4,
+      "flags": "d0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "00472000",
+      "file_offset": 446464,
+      "raw_size": 77824,
+      "virtual_size": 74416,
+      "flags": "40000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "00460318",
+      "dll": "SH33W32.DLL",
+      "name": "#70"
+    },
+    {
+      "iat": "0046031c",
+      "dll": "SH33W32.DLL",
+      "name": "#34"
+    },
+    {
+      "iat": "00460320",
+      "dll": "SH33W32.DLL",
+      "name": "#48"
+    },
+    {
+      "iat": "00460324",
+      "dll": "SH33W32.DLL",
+      "name": "#77"
+    },
+    {
+      "iat": "00460328",
+      "dll": "SH33W32.DLL",
+      "name": "#298"
+    },
+    {
+      "iat": "0046032c",
+      "dll": "SH33W32.DLL",
+      "name": "#72"
+    },
+    {
+      "iat": "00460330",
+      "dll": "SH33W32.DLL",
+      "name": "#299"
+    },
+    {
+      "iat": "00460334",
+      "dll": "SH33W32.DLL",
+      "name": "#22"
+    },
+    {
+      "iat": "00460338",
+      "dll": "SH33W32.DLL",
+      "name": "#20"
+    },
+    {
+      "iat": "0046033c",
+      "dll": "SH33W32.DLL",
+      "name": "#10"
+    },
+    {
+      "iat": "00460340",
+      "dll": "SH33W32.DLL",
+      "name": "#74"
+    },
+    {
+      "iat": "00460344",
+      "dll": "SH33W32.DLL",
+      "name": "#46"
+    },
+    {
+      "iat": "00460348",
+      "dll": "SH33W32.DLL",
+      "name": "#79"
+    },
+    {
+      "iat": "0046034c",
+      "dll": "SH33W32.DLL",
+      "name": "#30"
+    },
+    {
+      "iat": "00460534",
+      "dll": "OLE32.DLL",
+      "name": "CoUninitialize"
+    },
+    {
+      "iat": "00460538",
+      "dll": "OLE32.DLL",
+      "name": "CoInitialize"
+    },
+    {
+      "iat": "0046053c",
+      "dll": "OLE32.DLL",
+      "name": "CoCreateInstance"
+    },
+    {
+      "iat": "0046011c",
+      "dll": "KAZLIB32.DLL",
+      "name": "_uncompress@16"
+    },
+    {
+      "iat": "00460114",
+      "dll": "KABLIT32.DLL",
+      "name": "?UnifiedBlit@UnifiedBlitter@@YA_NABUBlitDestination@1@JJJJABUBlitSource@1@JJJJPBUBlitTransparency@1@@Z"
+    },
+    {
+      "iat": "00460024",
+      "dll": "ATMSG32.DLL",
+      "name": "_PSPut@8"
+    },
+    {
+      "iat": "00460028",
+      "dll": "ATMSG32.DLL",
+      "name": "_PSGet@4"
+    },
+    {
+      "iat": "0046002c",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortDetachLock@8"
+    },
+    {
+      "iat": "00460030",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortClose@0"
+    },
+    {
+      "iat": "00460034",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortInitialize@0"
+    },
+    {
+      "iat": "00460038",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortTimeSlice@0"
+    },
+    {
+      "iat": "0046003c",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameGetUnique@0"
+    },
+    {
+      "iat": "00460040",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameGetString@4"
+    },
+    {
+      "iat": "00460044",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameGet@4"
+    },
+    {
+      "iat": "00460048",
+      "dll": "ATMSG32.DLL",
+      "name": "_DaNameForce@8"
+    },
+    {
+      "iat": "0046004c",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortAttachLock@8"
+    },
+    {
+      "iat": "00460050",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortAttach@8"
+    },
+    {
+      "iat": "00460054",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortSend@8"
+    },
+    {
+      "iat": "00460058",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortPost@12"
+    },
+    {
+      "iat": "0046005c",
+      "dll": "ATMSG32.DLL",
+      "name": "_AtPortDetach@8"
+    },
+    {
+      "iat": "00460124",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeResource"
+    },
+    {
+      "iat": "00460128",
+      "dll": "KERNEL32.DLL",
+      "name": "FindResourceA"
+    },
+    {
+      "iat": "0046012c",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadStringPtrA"
+    },
+    {
+      "iat": "00460130",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "00460134",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "00460138",
+      "dll": "KERNEL32.DLL",
+      "name": "GetPrivateProfileIntA"
+    },
+    {
+      "iat": "0046013c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetPrivateProfileStringA"
+    },
+    {
+      "iat": "00460140",
+      "dll": "KERNEL32.DLL",
+      "name": "WritePrivateProfileStringA"
+    },
+    {
+      "iat": "00460144",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrlenA"
+    },
+    {
+      "iat": "00460148",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "iat": "0046014c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "00460150",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "00460154",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileSize"
+    },
+    {
+      "iat": "00460158",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEndOfFile"
+    },
+    {
+      "iat": "0046015c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDirectoryA"
+    },
+    {
+      "iat": "00460160",
+      "dll": "KERNEL32.DLL",
+      "name": "DeviceIoControl"
+    },
+    {
+      "iat": "00460164",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "00460168",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersionExA"
+    },
+    {
+      "iat": "0046016c",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalHandle"
+    },
+    {
+      "iat": "00460170",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalFree"
+    },
+    {
+      "iat": "00460174",
+      "dll": "KERNEL32.DLL",
+      "name": "LockResource"
+    },
+    {
+      "iat": "00460178",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadResource"
+    },
+    {
+      "iat": "0046017c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetTimeFormatA"
+    },
+    {
+      "iat": "00460180",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDateFormatA"
+    },
+    {
+      "iat": "00460184",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrencyFormatA"
+    },
+    {
+      "iat": "00460188",
+      "dll": "KERNEL32.DLL",
+      "name": "GetNumberFormatA"
+    },
+    {
+      "iat": "0046018c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetTempPathA"
+    },
+    {
+      "iat": "00460190",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDriveTypeA"
+    },
+    {
+      "iat": "00460194",
+      "dll": "KERNEL32.DLL",
+      "name": "SearchPathA"
+    },
+    {
+      "iat": "00460198",
+      "dll": "KERNEL32.DLL",
+      "name": "SetErrorMode"
+    },
+    {
+      "iat": "0046019c",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "004601a0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileAttributesA"
+    },
+    {
+      "iat": "004601a4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLogicalDriveStringsA"
+    },
+    {
+      "iat": "004601a8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVolumeInformationA"
+    },
+    {
+      "iat": "004601ac",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcmpiA"
+    },
+    {
+      "iat": "004601b0",
+      "dll": "KERNEL32.DLL",
+      "name": "WinExec"
+    },
+    {
+      "iat": "004601b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetShortPathNameA"
+    },
+    {
+      "iat": "004601b8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "004601bc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcessId"
+    },
+    {
+      "iat": "004601c0",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "iat": "004601c4",
+      "dll": "KERNEL32.DLL",
+      "name": "FormatMessageA"
+    },
+    {
+      "iat": "004601c8",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcpyA"
+    },
+    {
+      "iat": "004601cc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "004601d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "004601d4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "004601d8",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalLock"
+    },
+    {
+      "iat": "004601dc",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalUnlock"
+    },
+    {
+      "iat": "004601e0",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalAlloc"
+    },
+    {
+      "iat": "004601e4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentDirectoryA"
+    },
+    {
+      "iat": "004601e8",
+      "dll": "KERNEL32.DLL",
+      "name": "Sleep"
+    },
+    {
+      "iat": "00460360",
+      "dll": "USER32.DLL",
+      "name": "IntersectRect"
+    },
+    {
+      "iat": "00460364",
+      "dll": "USER32.DLL",
+      "name": "ScreenToClient"
+    },
+    {
+      "iat": "00460368",
+      "dll": "USER32.DLL",
+      "name": "GetDlgItem"
+    },
+    {
+      "iat": "0046036c",
+      "dll": "USER32.DLL",
+      "name": "EndDialog"
+    },
+    {
+      "iat": "00460370",
+      "dll": "USER32.DLL",
+      "name": "wsprintfA"
+    },
+    {
+      "iat": "00460374",
+      "dll": "USER32.DLL",
+      "name": "SendMessageA"
+    },
+    {
+      "iat": "00460378",
+      "dll": "USER32.DLL",
+      "name": "SetActiveWindow"
+    },
+    {
+      "iat": "0046037c",
+      "dll": "USER32.DLL",
+      "name": "MessageBeep"
+    },
+    {
+      "iat": "00460380",
+      "dll": "USER32.DLL",
+      "name": "GetParent"
+    },
+    {
+      "iat": "00460384",
+      "dll": "USER32.DLL",
+      "name": "MoveWindow"
+    },
+    {
+      "iat": "00460388",
+      "dll": "USER32.DLL",
+      "name": "SystemParametersInfoA"
+    },
+    {
+      "iat": "0046038c",
+      "dll": "USER32.DLL",
+      "name": "IsIconic"
+    },
+    {
+      "iat": "00460390",
+      "dll": "USER32.DLL",
+      "name": "GetWindowRect"
+    },
+    {
+      "iat": "00460394",
+      "dll": "USER32.DLL",
+      "name": "GetSystemMetrics"
+    },
+    {
+      "iat": "00460398",
+      "dll": "USER32.DLL",
+      "name": "GetCursorPos"
+    },
+    {
+      "iat": "0046039c",
+      "dll": "USER32.DLL",
+      "name": "WindowFromPoint"
+    },
+    {
+      "iat": "004603a0",
+      "dll": "USER32.DLL",
+      "name": "BringWindowToTop"
+    },
+    {
+      "iat": "004603a4",
+      "dll": "USER32.DLL",
+      "name": "BeginPaint"
+    },
+    {
+      "iat": "004603a8",
+      "dll": "USER32.DLL",
+      "name": "CreateDialogParamA"
+    },
+    {
+      "iat": "004603ac",
+      "dll": "USER32.DLL",
+      "name": "PostMessageA"
+    },
+    {
+      "iat": "004603b0",
+      "dll": "USER32.DLL",
+      "name": "LoadCursorA"
+    },
+    {
+      "iat": "004603b4",
+      "dll": "USER32.DLL",
+      "name": "SetCursor"
+    },
+    {
+      "iat": "004603b8",
+      "dll": "USER32.DLL",
+      "name": "KillTimer"
+    },
+    {
+      "iat": "004603bc",
+      "dll": "USER32.DLL",
+      "name": "GetSysColor"
+    },
+    {
+      "iat": "004603c0",
+      "dll": "USER32.DLL",
+      "name": "EnableWindow"
+    },
+    {
+      "iat": "004603c4",
+      "dll": "USER32.DLL",
+      "name": "FindWindowA"
+    },
+    {
+      "iat": "004603c8",
+      "dll": "USER32.DLL",
+      "name": "ShowWindow"
+    },
+    {
+      "iat": "004603cc",
+      "dll": "USER32.DLL",
+      "name": "SetForegroundWindow"
+    },
+    {
+      "iat": "004603d0",
+      "dll": "USER32.DLL",
+      "name": "GetLastActivePopup"
+    },
+    {
+      "iat": "004603d4",
+      "dll": "USER32.DLL",
+      "name": "DestroyWindow"
+    },
+    {
+      "iat": "004603d8",
+      "dll": "USER32.DLL",
+      "name": "IsWindow"
+    },
+    {
+      "iat": "004603dc",
+      "dll": "USER32.DLL",
+      "name": "MessageBoxA"
+    },
+    {
+      "iat": "004603e0",
+      "dll": "USER32.DLL",
+      "name": "LoadStringA"
+    },
+    {
+      "iat": "004603e4",
+      "dll": "USER32.DLL",
+      "name": "ReleaseDC"
+    },
+    {
+      "iat": "004603e8",
+      "dll": "USER32.DLL",
+      "name": "GetDC"
+    },
+    {
+      "iat": "004603ec",
+      "dll": "USER32.DLL",
+      "name": "FrameRect"
+    },
+    {
+      "iat": "004603f0",
+      "dll": "USER32.DLL",
+      "name": "SetWindowTextA"
+    },
+    {
+      "iat": "004603f4",
+      "dll": "USER32.DLL",
+      "name": "GetMessagePos"
+    },
+    {
+      "iat": "004603f8",
+      "dll": "USER32.DLL",
+      "name": "GetMessageTime"
+    },
+    {
+      "iat": "004603fc",
+      "dll": "USER32.DLL",
+      "name": "IsRectEmpty"
+    },
+    {
+      "iat": "00460400",
+      "dll": "USER32.DLL",
+      "name": "ModifyMenuA"
+    },
+    {
+      "iat": "00460404",
+      "dll": "USER32.DLL",
+      "name": "GetMenuStringA"
+    },
+    {
+      "iat": "00460408",
+      "dll": "USER32.DLL",
+      "name": "EnableMenuItem"
+    },
+    {
+      "iat": "0046040c",
+      "dll": "USER32.DLL",
+      "name": "CreatePopupMenu"
+    },
+    {
+      "iat": "00460410",
+      "dll": "USER32.DLL",
+      "name": "CreateMenu"
+    },
+    {
+      "iat": "00460414",
+      "dll": "USER32.DLL",
+      "name": "DrawMenuBar"
+    },
+    {
+      "iat": "00460418",
+      "dll": "USER32.DLL",
+      "name": "LoadCursorFromFileA"
+    },
+    {
+      "iat": "0046041c",
+      "dll": "USER32.DLL",
+      "name": "ScrollWindow"
+    },
+    {
+      "iat": "00460420",
+      "dll": "USER32.DLL",
+      "name": "GetKeyboardState"
+    },
+    {
+      "iat": "00460424",
+      "dll": "USER32.DLL",
+      "name": "ToAscii"
+    },
+    {
+      "iat": "00460428",
+      "dll": "USER32.DLL",
+      "name": "GetDesktopWindow"
+    },
+    {
+      "iat": "0046042c",
+      "dll": "USER32.DLL",
+      "name": "WinHelpA"
+    },
+    {
+      "iat": "00460430",
+      "dll": "USER32.DLL",
+      "name": "SetTimer"
+    },
+    {
+      "iat": "00460434",
+      "dll": "USER32.DLL",
+      "name": "GetClientRect"
+    },
+    {
+      "iat": "00460438",
+      "dll": "USER32.DLL",
+      "name": "SetCursorPos"
+    },
+    {
+      "iat": "0046043c",
+      "dll": "USER32.DLL",
+      "name": "ClipCursor"
+    },
+    {
+      "iat": "00460440",
+      "dll": "USER32.DLL",
+      "name": "DestroyMenu"
+    },
+    {
+      "iat": "00460444",
+      "dll": "USER32.DLL",
+      "name": "ClientToScreen"
+    },
+    {
+      "iat": "00460448",
+      "dll": "USER32.DLL",
+      "name": "InvalidateRect"
+    },
+    {
+      "iat": "0046044c",
+      "dll": "USER32.DLL",
+      "name": "EndPaint"
+    },
+    {
+      "iat": "00460450",
+      "dll": "USER32.DLL",
+      "name": "GetUpdateRect"
+    },
+    {
+      "iat": "00460454",
+      "dll": "USER32.DLL",
+      "name": "ValidateRect"
+    },
+    {
+      "iat": "00460458",
+      "dll": "USER32.DLL",
+      "name": "PostQuitMessage"
+    },
+    {
+      "iat": "0046045c",
+      "dll": "USER32.DLL",
+      "name": "LoadMenuA"
+    },
+    {
+      "iat": "00460460",
+      "dll": "USER32.DLL",
+      "name": "SetMenu"
+    },
+    {
+      "iat": "00460464",
+      "dll": "USER32.DLL",
+      "name": "GetMenu"
+    },
+    {
+      "iat": "00460468",
+      "dll": "USER32.DLL",
+      "name": "AppendMenuA"
+    },
+    {
+      "iat": "0046046c",
+      "dll": "USER32.DLL",
+      "name": "GetMenuItemCount"
+    },
+    {
+      "iat": "00460470",
+      "dll": "USER32.DLL",
+      "name": "CheckMenuItem"
+    },
+    {
+      "iat": "00460474",
+      "dll": "USER32.DLL",
+      "name": "GetMenuItemID"
+    },
+    {
+      "iat": "00460478",
+      "dll": "USER32.DLL",
+      "name": "GetCapture"
+    },
+    {
+      "iat": "0046047c",
+      "dll": "USER32.DLL",
+      "name": "OffsetRect"
+    },
+    {
+      "iat": "00460480",
+      "dll": "USER32.DLL",
+      "name": "DrawTextA"
+    },
+    {
+      "iat": "00460484",
+      "dll": "USER32.DLL",
+      "name": "FillRect"
+    },
+    {
+      "iat": "00460488",
+      "dll": "USER32.DLL",
+      "name": "InvertRect"
+    },
+    {
+      "iat": "0046048c",
+      "dll": "USER32.DLL",
+      "name": "TranslateMessage"
+    },
+    {
+      "iat": "00460490",
+      "dll": "USER32.DLL",
+      "name": "GetMessageA"
+    },
+    {
+      "iat": "00460494",
+      "dll": "USER32.DLL",
+      "name": "PeekMessageA"
+    },
+    {
+      "iat": "00460498",
+      "dll": "USER32.DLL",
+      "name": "GetWindowTextLengthA"
+    },
+    {
+      "iat": "0046049c",
+      "dll": "USER32.DLL",
+      "name": "DispatchMessageA"
+    },
+    {
+      "iat": "004604a0",
+      "dll": "USER32.DLL",
+      "name": "IsDialogMessageA"
+    },
+    {
+      "iat": "004604a4",
+      "dll": "USER32.DLL",
+      "name": "GetPropA"
+    },
+    {
+      "iat": "004604a8",
+      "dll": "USER32.DLL",
+      "name": "UnregisterClassA"
+    },
+    {
+      "iat": "004604ac",
+      "dll": "USER32.DLL",
+      "name": "GetWindowTextA"
+    },
+    {
+      "iat": "004604b0",
+      "dll": "USER32.DLL",
+      "name": "SetFocus"
+    },
+    {
+      "iat": "004604b4",
+      "dll": "USER32.DLL",
+      "name": "GetWindowLongA"
+    },
+    {
+      "iat": "004604b8",
+      "dll": "USER32.DLL",
+      "name": "GetClassInfoA"
+    },
+    {
+      "iat": "004604bc",
+      "dll": "USER32.DLL",
+      "name": "SetWindowLongA"
+    },
+    {
+      "iat": "004604c0",
+      "dll": "USER32.DLL",
+      "name": "CreateWindowExA"
+    },
+    {
+      "iat": "004604c4",
+      "dll": "USER32.DLL",
+      "name": "LoadIconA"
+    },
+    {
+      "iat": "004604c8",
+      "dll": "USER32.DLL",
+      "name": "RegisterClassA"
+    },
+    {
+      "iat": "004604cc",
+      "dll": "USER32.DLL",
+      "name": "CallWindowProcA"
+    },
+    {
+      "iat": "004604d0",
+      "dll": "USER32.DLL",
+      "name": "DefWindowProcA"
+    },
+    {
+      "iat": "004604d4",
+      "dll": "USER32.DLL",
+      "name": "SetClipboardData"
+    },
+    {
+      "iat": "004604d8",
+      "dll": "USER32.DLL",
+      "name": "OpenClipboard"
+    },
+    {
+      "iat": "004604dc",
+      "dll": "USER32.DLL",
+      "name": "EmptyClipboard"
+    },
+    {
+      "iat": "004604e0",
+      "dll": "USER32.DLL",
+      "name": "GetClipboardData"
+    },
+    {
+      "iat": "004604e4",
+      "dll": "USER32.DLL",
+      "name": "CloseClipboard"
+    },
+    {
+      "iat": "004604e8",
+      "dll": "USER32.DLL",
+      "name": "IsClipboardFormatAvailable"
+    },
+    {
+      "iat": "004604ec",
+      "dll": "USER32.DLL",
+      "name": "ChangeDisplaySettingsA"
+    },
+    {
+      "iat": "004604f0",
+      "dll": "USER32.DLL",
+      "name": "SetWindowPos"
+    },
+    {
+      "iat": "004604f4",
+      "dll": "USER32.DLL",
+      "name": "DialogBoxParamA"
+    },
+    {
+      "iat": "004604f8",
+      "dll": "USER32.DLL",
+      "name": "ReleaseCapture"
+    },
+    {
+      "iat": "004604fc",
+      "dll": "USER32.DLL",
+      "name": "DrawIcon"
+    },
+    {
+      "iat": "00460064",
+      "dll": "GDI32.DLL",
+      "name": "EndDoc"
+    },
+    {
+      "iat": "00460068",
+      "dll": "GDI32.DLL",
+      "name": "DeleteDC"
+    },
+    {
+      "iat": "0046006c",
+      "dll": "GDI32.DLL",
+      "name": "GetObjectType"
+    },
+    {
+      "iat": "00460070",
+      "dll": "GDI32.DLL",
+      "name": "SetAbortProc"
+    },
+    {
+      "iat": "00460074",
+      "dll": "GDI32.DLL",
+      "name": "CreateDCA"
+    },
+    {
+      "iat": "00460078",
+      "dll": "GDI32.DLL",
+      "name": "SetViewportOrgEx"
+    },
+    {
+      "iat": "0046007c",
+      "dll": "GDI32.DLL",
+      "name": "CreateDIBSection"
+    },
+    {
+      "iat": "00460080",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleDC"
+    },
+    {
+      "iat": "00460084",
+      "dll": "GDI32.DLL",
+      "name": "SetStretchBltMode"
+    },
+    {
+      "iat": "00460088",
+      "dll": "GDI32.DLL",
+      "name": "StartPage"
+    },
+    {
+      "iat": "0046008c",
+      "dll": "GDI32.DLL",
+      "name": "StartDocA"
+    },
+    {
+      "iat": "00460090",
+      "dll": "GDI32.DLL",
+      "name": "GetDeviceCaps"
+    },
+    {
+      "iat": "00460094",
+      "dll": "GDI32.DLL",
+      "name": "GetDCOrgEx"
+    },
+    {
+      "iat": "00460098",
+      "dll": "GDI32.DLL",
+      "name": "GetClipBox"
+    },
+    {
+      "iat": "0046009c",
+      "dll": "GDI32.DLL",
+      "name": "DeleteObject"
+    },
+    {
+      "iat": "004600a0",
+      "dll": "GDI32.DLL",
+      "name": "ExtTextOutA"
+    },
+    {
+      "iat": "004600a4",
+      "dll": "GDI32.DLL",
+      "name": "SetTextColor"
+    },
+    {
+      "iat": "004600a8",
+      "dll": "GDI32.DLL",
+      "name": "SetBkColor"
+    },
+    {
+      "iat": "004600ac",
+      "dll": "GDI32.DLL",
+      "name": "GetTextExtentPointA"
+    },
+    {
+      "iat": "004600b0",
+      "dll": "GDI32.DLL",
+      "name": "CreateSolidBrush"
+    },
+    {
+      "iat": "004600b4",
+      "dll": "GDI32.DLL",
+      "name": "SetBkMode"
+    },
+    {
+      "iat": "004600b8",
+      "dll": "GDI32.DLL",
+      "name": "GetTextExtentPoint32W"
+    },
+    {
+      "iat": "004600bc",
+      "dll": "GDI32.DLL",
+      "name": "GetTextMetricsA"
+    },
+    {
+      "iat": "004600c0",
+      "dll": "GDI32.DLL",
+      "name": "SelectObject"
+    },
+    {
+      "iat": "004600c4",
+      "dll": "GDI32.DLL",
+      "name": "GetObjectA"
+    },
+    {
+      "iat": "004600c8",
+      "dll": "GDI32.DLL",
+      "name": "SetMapMode"
+    },
+    {
+      "iat": "004600cc",
+      "dll": "GDI32.DLL",
+      "name": "ScaleViewportExtEx"
+    },
+    {
+      "iat": "004600d0",
+      "dll": "GDI32.DLL",
+      "name": "StretchDIBits"
+    },
+    {
+      "iat": "004600d4",
+      "dll": "GDI32.DLL",
+      "name": "Polygon"
+    },
+    {
+      "iat": "004600d8",
+      "dll": "GDI32.DLL",
+      "name": "CreateFontIndirectA"
+    },
+    {
+      "iat": "004600dc",
+      "dll": "GDI32.DLL",
+      "name": "BitBlt"
+    },
+    {
+      "iat": "004600e0",
+      "dll": "GDI32.DLL",
+      "name": "CreatePen"
+    },
+    {
+      "iat": "004600e4",
+      "dll": "GDI32.DLL",
+      "name": "TextOutA"
+    },
+    {
+      "iat": "004600e8",
+      "dll": "GDI32.DLL",
+      "name": "Polyline"
+    },
+    {
+      "iat": "004600ec",
+      "dll": "GDI32.DLL",
+      "name": "GetSystemPaletteEntries"
+    },
+    {
+      "iat": "004600f0",
+      "dll": "GDI32.DLL",
+      "name": "EndPage"
+    },
+    {
+      "iat": "004600f4",
+      "dll": "GDI32.DLL",
+      "name": "GetStockObject"
+    },
+    {
+      "iat": "004600f8",
+      "dll": "GDI32.DLL",
+      "name": "SetDIBColorTable"
+    },
+    {
+      "iat": "004600fc",
+      "dll": "GDI32.DLL",
+      "name": "CreatePalette"
+    },
+    {
+      "iat": "00460100",
+      "dll": "GDI32.DLL",
+      "name": "AnimatePalette"
+    },
+    {
+      "iat": "00460104",
+      "dll": "GDI32.DLL",
+      "name": "GetPaletteEntries"
+    },
+    {
+      "iat": "00460108",
+      "dll": "GDI32.DLL",
+      "name": "RealizePalette"
+    },
+    {
+      "iat": "0046010c",
+      "dll": "GDI32.DLL",
+      "name": "SelectPalette"
+    },
+    {
+      "iat": "00460524",
+      "dll": "COMDLG32.DLL",
+      "name": "PrintDlgA"
+    },
+    {
+      "iat": "00460528",
+      "dll": "COMDLG32.DLL",
+      "name": "GetOpenFileNameA"
+    },
+    {
+      "iat": "0046052c",
+      "dll": "COMDLG32.DLL",
+      "name": "GetSaveFileNameA"
+    },
+    {
+      "iat": "00460000",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegQueryValueA"
+    },
+    {
+      "iat": "00460004",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegEnumKeyA"
+    },
+    {
+      "iat": "00460008",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegEnumValueA"
+    },
+    {
+      "iat": "0046000c",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegOpenKeyA"
+    },
+    {
+      "iat": "00460010",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCloseKey"
+    },
+    {
+      "iat": "00460014",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegSetValueExA"
+    },
+    {
+      "iat": "00460018",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegQueryValueExA"
+    },
+    {
+      "iat": "0046001c",
+      "dll": "ADVAPI32.DLL",
+      "name": "RegCreateKeyA"
+    },
+    {
+      "iat": "00460514",
+      "dll": "WINMM.DLL",
+      "name": "mciSendCommandA"
+    },
+    {
+      "iat": "00460518",
+      "dll": "WINMM.DLL",
+      "name": "mciGetErrorStringA"
+    },
+    {
+      "iat": "0046051c",
+      "dll": "WINMM.DLL",
+      "name": "timeGetTime"
+    },
+    {
+      "iat": "00460504",
+      "dll": "VERSION.DLL",
+      "name": "GetFileVersionInfoSizeA"
+    },
+    {
+      "iat": "00460508",
+      "dll": "VERSION.DLL",
+      "name": "GetFileVersionInfoA"
+    },
+    {
+      "iat": "0046050c",
+      "dll": "VERSION.DLL",
+      "name": "VerQueryValueA"
+    },
+    {
+      "iat": "00460354",
+      "dll": "SHELL32.DLL",
+      "name": "FindExecutableA"
+    },
+    {
+      "iat": "00460358",
+      "dll": "SHELL32.DLL",
+      "name": "ShellExecuteA"
+    },
+    {
+      "iat": "004601f0",
+      "dll": "MSVCRT.DLL",
+      "name": "_controlfp"
+    },
+    {
+      "iat": "004601f4",
+      "dll": "MSVCRT.DLL",
+      "name": "_except_handler3"
+    },
+    {
+      "iat": "004601f8",
+      "dll": "MSVCRT.DLL",
+      "name": "_filelength"
+    },
+    {
+      "iat": "004601fc",
+      "dll": "MSVCRT.DLL",
+      "name": "fwrite"
+    },
+    {
+      "iat": "00460200",
+      "dll": "MSVCRT.DLL",
+      "name": "fgets"
+    },
+    {
+      "iat": "00460204",
+      "dll": "MSVCRT.DLL",
+      "name": "ftell"
+    },
+    {
+      "iat": "00460208",
+      "dll": "MSVCRT.DLL",
+      "name": "fopen"
+    },
+    {
+      "iat": "0046020c",
+      "dll": "MSVCRT.DLL",
+      "name": "fclose"
+    },
+    {
+      "iat": "00460210",
+      "dll": "MSVCRT.DLL",
+      "name": "fread"
+    },
+    {
+      "iat": "00460214",
+      "dll": "MSVCRT.DLL",
+      "name": "_strnicmp"
+    },
+    {
+      "iat": "00460218",
+      "dll": "MSVCRT.DLL",
+      "name": "?_query_new_handler@@YAP6AHI@ZXZ"
+    },
+    {
+      "iat": "0046021c",
+      "dll": "MSVCRT.DLL",
+      "name": "strncmp"
+    },
+    {
+      "iat": "00460220",
+      "dll": "MSVCRT.DLL",
+      "name": "?_query_new_mode@@YAHXZ"
+    },
+    {
+      "iat": "00460224",
+      "dll": "MSVCRT.DLL",
+      "name": "_iob"
+    },
+    {
+      "iat": "00460228",
+      "dll": "MSVCRT.DLL",
+      "name": "fprintf"
+    },
+    {
+      "iat": "0046022c",
+      "dll": "MSVCRT.DLL",
+      "name": "isprint"
+    },
+    {
+      "iat": "00460230",
+      "dll": "MSVCRT.DLL",
+      "name": "mbstowcs"
+    },
+    {
+      "iat": "00460234",
+      "dll": "MSVCRT.DLL",
+      "name": "wcscmp"
+    },
+    {
+      "iat": "00460238",
+      "dll": "MSVCRT.DLL",
+      "name": "strpbrk"
+    },
+    {
+      "iat": "0046023c",
+      "dll": "MSVCRT.DLL",
+      "name": "_getdrive"
+    },
+    {
+      "iat": "00460240",
+      "dll": "MSVCRT.DLL",
+      "name": "toupper"
+    },
+    {
+      "iat": "00460244",
+      "dll": "MSVCRT.DLL",
+      "name": "_strupr"
+    },
+    {
+      "iat": "00460248",
+      "dll": "MSVCRT.DLL",
+      "name": "_chdir"
+    },
+    {
+      "iat": "0046024c",
+      "dll": "MSVCRT.DLL",
+      "name": "_chdrive"
+    },
+    {
+      "iat": "00460250",
+      "dll": "MSVCRT.DLL",
+      "name": "_wcsnicmp"
+    },
+    {
+      "iat": "00460254",
+      "dll": "MSVCRT.DLL",
+      "name": "wcscpy"
+    },
+    {
+      "iat": "00460258",
+      "dll": "MSVCRT.DLL",
+      "name": "sscanf"
+    },
+    {
+      "iat": "0046025c",
+      "dll": "MSVCRT.DLL",
+      "name": "strstr"
+    },
+    {
+      "iat": "00460260",
+      "dll": "MSVCRT.DLL",
+      "name": "strtok"
+    },
+    {
+      "iat": "00460264",
+      "dll": "MSVCRT.DLL",
+      "name": "wcslen"
+    },
+    {
+      "iat": "00460268",
+      "dll": "MSVCRT.DLL",
+      "name": "isalpha"
+    },
+    {
+      "iat": "0046026c",
+      "dll": "MSVCRT.DLL",
+      "name": "modf"
+    },
+    {
+      "iat": "00460270",
+      "dll": "MSVCRT.DLL",
+      "name": "fseek"
+    },
+    {
+      "iat": "00460274",
+      "dll": "MSVCRT.DLL",
+      "name": "wcstombs"
+    },
+    {
+      "iat": "00460278",
+      "dll": "MSVCRT.DLL",
+      "name": "_itoa"
+    },
+    {
+      "iat": "0046027c",
+      "dll": "MSVCRT.DLL",
+      "name": "_ftol"
+    },
+    {
+      "iat": "00460280",
+      "dll": "MSVCRT.DLL",
+      "name": "memmove"
+    },
+    {
+      "iat": "00460284",
+      "dll": "MSVCRT.DLL",
+      "name": "atoi"
+    },
+    {
+      "iat": "00460288",
+      "dll": "MSVCRT.DLL",
+      "name": "atol"
+    },
+    {
+      "iat": "0046028c",
+      "dll": "MSVCRT.DLL",
+      "name": "_purecall"
+    },
+    {
+      "iat": "00460290",
+      "dll": "MSVCRT.DLL",
+      "name": "localtime"
+    },
+    {
+      "iat": "00460294",
+      "dll": "MSVCRT.DLL",
+      "name": "time"
+    },
+    {
+      "iat": "00460298",
+      "dll": "MSVCRT.DLL",
+      "name": "_ltoa"
+    },
+    {
+      "iat": "0046029c",
+      "dll": "MSVCRT.DLL",
+      "name": "strrchr"
+    },
+    {
+      "iat": "004602a0",
+      "dll": "MSVCRT.DLL",
+      "name": "__p___argv"
+    },
+    {
+      "iat": "004602a4",
+      "dll": "MSVCRT.DLL",
+      "name": "__p___argc"
+    },
+    {
+      "iat": "004602a8",
+      "dll": "MSVCRT.DLL",
+      "name": "isspace"
+    },
+    {
+      "iat": "004602ac",
+      "dll": "MSVCRT.DLL",
+      "name": "_stat"
+    },
+    {
+      "iat": "004602b0",
+      "dll": "MSVCRT.DLL",
+      "name": "tolower"
+    },
+    {
+      "iat": "004602b4",
+      "dll": "MSVCRT.DLL",
+      "name": "_getcwd"
+    },
+    {
+      "iat": "004602b8",
+      "dll": "MSVCRT.DLL",
+      "name": "strchr"
+    },
+    {
+      "iat": "004602bc",
+      "dll": "MSVCRT.DLL",
+      "name": "sprintf"
+    },
+    {
+      "iat": "004602c0",
+      "dll": "MSVCRT.DLL",
+      "name": "strncpy"
+    },
+    {
+      "iat": "004602c4",
+      "dll": "MSVCRT.DLL",
+      "name": "_chsize"
+    },
+    {
+      "iat": "004602c8",
+      "dll": "MSVCRT.DLL",
+      "name": "_get_osfhandle"
+    },
+    {
+      "iat": "004602cc",
+      "dll": "MSVCRT.DLL",
+      "name": "setvbuf"
+    },
+    {
+      "iat": "004602d0",
+      "dll": "MSVCRT.DLL",
+      "name": "qsort"
+    },
+    {
+      "iat": "004602d4",
+      "dll": "MSVCRT.DLL",
+      "name": "isdigit"
+    },
+    {
+      "iat": "004602d8",
+      "dll": "MSVCRT.DLL",
+      "name": "isalnum"
+    },
+    {
+      "iat": "004602dc",
+      "dll": "MSVCRT.DLL",
+      "name": "_stricmp"
+    },
+    {
+      "iat": "004602e0",
+      "dll": "MSVCRT.DLL",
+      "name": "__dllonexit"
+    },
+    {
+      "iat": "004602e4",
+      "dll": "MSVCRT.DLL",
+      "name": "_onexit"
+    },
+    {
+      "iat": "004602e8",
+      "dll": "MSVCRT.DLL",
+      "name": "_exit"
+    },
+    {
+      "iat": "004602ec",
+      "dll": "MSVCRT.DLL",
+      "name": "_XcptFilter"
+    },
+    {
+      "iat": "004602f0",
+      "dll": "MSVCRT.DLL",
+      "name": "exit"
+    },
+    {
+      "iat": "004602f4",
+      "dll": "MSVCRT.DLL",
+      "name": "_acmdln"
+    },
+    {
+      "iat": "004602f8",
+      "dll": "MSVCRT.DLL",
+      "name": "__getmainargs"
+    },
+    {
+      "iat": "004602fc",
+      "dll": "MSVCRT.DLL",
+      "name": "_initterm"
+    },
+    {
+      "iat": "00460300",
+      "dll": "MSVCRT.DLL",
+      "name": "__setusermatherr"
+    },
+    {
+      "iat": "00460304",
+      "dll": "MSVCRT.DLL",
+      "name": "_adjust_fdiv"
+    },
+    {
+      "iat": "00460308",
+      "dll": "MSVCRT.DLL",
+      "name": "__p__commode"
+    },
+    {
+      "iat": "0046030c",
+      "dll": "MSVCRT.DLL",
+      "name": "__p__fmode"
+    },
+    {
+      "iat": "00460310",
+      "dll": "MSVCRT.DLL",
+      "name": "__set_app_type"
+    }
+  ],
+  "exports": []
+}

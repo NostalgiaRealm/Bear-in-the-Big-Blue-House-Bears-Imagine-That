@@ -1,0 +1,258 @@
+{
+  "file": "atlas/IMAGINE/3667.bap",
+  "size": 434,
+  "sha256": "8bc1dba4c4c1e98d2a2c954e1dae3c08b62a2835797ef899d6c36b572a0f83e5",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcPartyCake",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcPartyCake",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcSaltineBoxHor",
+    "AniBcToiletPaperRollVer",
+    "AniBcCerealBoxSide",
+    "AniBcTeaTin",
+    "AniBcQtip",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 254,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 258,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcPartyCake"
+    },
+    {
+      "offset": 266,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 274,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcPartyCake"
+    },
+    {
+      "offset": 282,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 290,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 310,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          65534
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          65535
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "value": [
+        "AniBcSaltineBoxHor",
+        0,
+        1,
+        "AniBcToiletPaperRollVer",
+        65534,
+        5,
+        "AniBcToiletPaperRollVer",
+        0,
+        5,
+        "AniBcToiletPaperRollVer",
+        2,
+        5,
+        "AniBcCerealBoxSide",
+        0,
+        8,
+        "AniBcTeaTin",
+        0,
+        10,
+        "AniBcQtip",
+        65535,
+        14,
+        "AniBcQtip",
+        0,
+        14,
+        "AniBcQtip",
+        1,
+        14
+      ]
+    },
+    {
+      "offset": 426,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 430,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

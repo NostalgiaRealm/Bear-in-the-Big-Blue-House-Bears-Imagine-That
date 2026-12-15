@@ -1,0 +1,12 @@
+0000d9  BEGIN DATADICT
+0000dd    NAME = DctBcHotAirBalloon
+0000e5    MAXSIZE = 7
+0000ed    SHADOW = AniBcBallon
+0000f5    STARTERS = 1
+0000fd    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000111    FORMS
+            row[0] {"SPRITE": "AniBcSpoolVer", "XLOC": 0, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcPipeCleanerBal1", "XLOC": 0, "YLOC": 3}
+            row[2] {"SPRITE": "AniBcBeachBall", "XLOC": 0, "YLOC": 5}
+00013d  END DATADICT
+000141  EOF

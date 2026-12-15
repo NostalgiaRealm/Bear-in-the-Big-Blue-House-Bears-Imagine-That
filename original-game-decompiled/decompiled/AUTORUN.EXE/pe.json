@@ -1,0 +1,566 @@
+{
+  "paths": [
+    "disc/AUTORUN.EXE"
+  ],
+  "sha256": "f5799f3efa7a69bbe4929fb96739fbd3ae2f6af9489916656164906c6b485244",
+  "base": "00400000",
+  "entry": "00408231",
+  "image_bytes": 94208,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "00401000",
+      "file_offset": 4096,
+      "raw_size": 61440,
+      "virtual_size": 60668,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "00410000",
+      "file_offset": 65536,
+      "raw_size": 8192,
+      "virtual_size": 5998,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "00412000",
+      "file_offset": 73728,
+      "raw_size": 8192,
+      "virtual_size": 13820,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "00416000",
+      "file_offset": 81920,
+      "raw_size": 4096,
+      "virtual_size": 1960,
+      "flags": "40000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "00410034",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "00410038",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVolumeInformationA"
+    },
+    {
+      "iat": "0041003c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetWindowsDirectoryA"
+    },
+    {
+      "iat": "00410040",
+      "dll": "KERNEL32.DLL",
+      "name": "WinExec"
+    },
+    {
+      "iat": "00410044",
+      "dll": "KERNEL32.DLL",
+      "name": "Sleep"
+    },
+    {
+      "iat": "00410048",
+      "dll": "KERNEL32.DLL",
+      "name": "GetPrivateProfileStringA"
+    },
+    {
+      "iat": "0041004c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "00410050",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "00410054",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "iat": "00410058",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileAttributesA"
+    },
+    {
+      "iat": "0041005c",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "00410060",
+      "dll": "KERNEL32.DLL",
+      "name": "FlushFileBuffers"
+    },
+    {
+      "iat": "00410064",
+      "dll": "KERNEL32.DLL",
+      "name": "SetStdHandle"
+    },
+    {
+      "iat": "00410068",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "0041006c",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringW"
+    },
+    {
+      "iat": "00410070",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringA"
+    },
+    {
+      "iat": "00410074",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "00410078",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "0041007c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeW"
+    },
+    {
+      "iat": "00410080",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeA"
+    },
+    {
+      "iat": "00410084",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "00410088",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadCodePtr"
+    },
+    {
+      "iat": "0041008c",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadReadPtr"
+    },
+    {
+      "iat": "00410090",
+      "dll": "KERNEL32.DLL",
+      "name": "SetUnhandledExceptionFilter"
+    },
+    {
+      "iat": "00410094",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadWritePtr"
+    },
+    {
+      "iat": "00410098",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "0041009c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "004100a0",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "004100a4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "004100a8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "004100ac",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "004100b0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "004100b4",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "004100b8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "004100bc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "004100c0",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "004100c4",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "004100c8",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "004100cc",
+      "dll": "KERNEL32.DLL",
+      "name": "UnhandledExceptionFilter"
+    },
+    {
+      "iat": "004100d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "004100d4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDirectoryA"
+    },
+    {
+      "iat": "004100d8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "004100dc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapSize"
+    },
+    {
+      "iat": "004100e0",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEndOfFile"
+    },
+    {
+      "iat": "004100e4",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "004100e8",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "004100ec",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "004100f0",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "004100f4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "004100f8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "004100fc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "00410100",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "00410104",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "00410108",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "0041010c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "00410110",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "00410120",
+      "dll": "USER32.DLL",
+      "name": "SetForegroundWindow"
+    },
+    {
+      "iat": "00410124",
+      "dll": "USER32.DLL",
+      "name": "ShowWindow"
+    },
+    {
+      "iat": "00410128",
+      "dll": "USER32.DLL",
+      "name": "SetWindowPos"
+    },
+    {
+      "iat": "0041012c",
+      "dll": "USER32.DLL",
+      "name": "CreateWindowExA"
+    },
+    {
+      "iat": "00410130",
+      "dll": "USER32.DLL",
+      "name": "GetSystemMetrics"
+    },
+    {
+      "iat": "00410134",
+      "dll": "USER32.DLL",
+      "name": "wsprintfA"
+    },
+    {
+      "iat": "00410138",
+      "dll": "USER32.DLL",
+      "name": "GetCursorPos"
+    },
+    {
+      "iat": "0041013c",
+      "dll": "USER32.DLL",
+      "name": "EndPaint"
+    },
+    {
+      "iat": "00410140",
+      "dll": "USER32.DLL",
+      "name": "GetWindowLongA"
+    },
+    {
+      "iat": "00410144",
+      "dll": "USER32.DLL",
+      "name": "BeginPaint"
+    },
+    {
+      "iat": "00410148",
+      "dll": "USER32.DLL",
+      "name": "SetTimer"
+    },
+    {
+      "iat": "0041014c",
+      "dll": "USER32.DLL",
+      "name": "GetAsyncKeyState"
+    },
+    {
+      "iat": "00410150",
+      "dll": "USER32.DLL",
+      "name": "RegisterClassExA"
+    },
+    {
+      "iat": "00410154",
+      "dll": "USER32.DLL",
+      "name": "LoadCursorA"
+    },
+    {
+      "iat": "00410158",
+      "dll": "USER32.DLL",
+      "name": "AdjustWindowRect"
+    },
+    {
+      "iat": "0041015c",
+      "dll": "USER32.DLL",
+      "name": "IntersectRect"
+    },
+    {
+      "iat": "00410160",
+      "dll": "USER32.DLL",
+      "name": "MessageBoxA"
+    },
+    {
+      "iat": "00410164",
+      "dll": "USER32.DLL",
+      "name": "DefWindowProcA"
+    },
+    {
+      "iat": "00410168",
+      "dll": "USER32.DLL",
+      "name": "LoadIconA"
+    },
+    {
+      "iat": "0041016c",
+      "dll": "USER32.DLL",
+      "name": "GetMessageA"
+    },
+    {
+      "iat": "00410170",
+      "dll": "USER32.DLL",
+      "name": "DispatchMessageA"
+    },
+    {
+      "iat": "00410174",
+      "dll": "USER32.DLL",
+      "name": "TranslateMessage"
+    },
+    {
+      "iat": "00410178",
+      "dll": "USER32.DLL",
+      "name": "GetTopWindow"
+    },
+    {
+      "iat": "0041017c",
+      "dll": "USER32.DLL",
+      "name": "GetWindow"
+    },
+    {
+      "iat": "00410180",
+      "dll": "USER32.DLL",
+      "name": "GetWindowTextA"
+    },
+    {
+      "iat": "00410184",
+      "dll": "USER32.DLL",
+      "name": "GetClassNameA"
+    },
+    {
+      "iat": "00410188",
+      "dll": "USER32.DLL",
+      "name": "GetClientRect"
+    },
+    {
+      "iat": "0041018c",
+      "dll": "USER32.DLL",
+      "name": "SetWindowLongA"
+    },
+    {
+      "iat": "00410190",
+      "dll": "USER32.DLL",
+      "name": "SendMessageA"
+    },
+    {
+      "iat": "00410194",
+      "dll": "USER32.DLL",
+      "name": "PostQuitMessage"
+    },
+    {
+      "iat": "00410198",
+      "dll": "USER32.DLL",
+      "name": "GetDC"
+    },
+    {
+      "iat": "0041019c",
+      "dll": "USER32.DLL",
+      "name": "ReleaseDC"
+    },
+    {
+      "iat": "004101a0",
+      "dll": "USER32.DLL",
+      "name": "InvalidateRect"
+    },
+    {
+      "iat": "004101a4",
+      "dll": "USER32.DLL",
+      "name": "KillTimer"
+    },
+    {
+      "iat": "00410000",
+      "dll": "GDI32.DLL",
+      "name": "CreatePalette"
+    },
+    {
+      "iat": "00410004",
+      "dll": "GDI32.DLL",
+      "name": "DeleteDC"
+    },
+    {
+      "iat": "00410008",
+      "dll": "GDI32.DLL",
+      "name": "SetDIBitsToDevice"
+    },
+    {
+      "iat": "0041000c",
+      "dll": "GDI32.DLL",
+      "name": "RealizePalette"
+    },
+    {
+      "iat": "00410010",
+      "dll": "GDI32.DLL",
+      "name": "SelectPalette"
+    },
+    {
+      "iat": "00410014",
+      "dll": "GDI32.DLL",
+      "name": "BitBlt"
+    },
+    {
+      "iat": "00410018",
+      "dll": "GDI32.DLL",
+      "name": "GetStockObject"
+    },
+    {
+      "iat": "0041001c",
+      "dll": "GDI32.DLL",
+      "name": "GetSystemPaletteEntries"
+    },
+    {
+      "iat": "00410020",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleDC"
+    },
+    {
+      "iat": "00410024",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleBitmap"
+    },
+    {
+      "iat": "00410028",
+      "dll": "GDI32.DLL",
+      "name": "DeleteObject"
+    },
+    {
+      "iat": "0041002c",
+      "dll": "GDI32.DLL",
+      "name": "SelectObject"
+    },
+    {
+      "iat": "00410118",
+      "dll": "SHELL32.DLL",
+      "name": "ShellExecuteExA"
+    },
+    {
+      "iat": "004101ac",
+      "dll": "WINMM.DLL",
+      "name": "PlaySoundA"
+    }
+  ],
+  "exports": []
+}

@@ -1,0 +1,12 @@
+000090  BEGIN DATADICT
+000094    NAME = dRapSettings
+00009c    MAXSIZE = 5
+0000a4    STAMPTOSPEED = 220
+0000ac    STAMPFROMSPEED = 440
+0000b4    TEMPLATE = ["XLOC", "YLOC"]
+0000c4    FORMS
+            row[0] {"XLOC": 210, "YLOC": 383}
+            row[1] {"XLOC": 320, "YLOC": 383}
+            row[2] {"XLOC": 430, "YLOC": 383}
+0000e4  END DATADICT
+0000e8  EOF

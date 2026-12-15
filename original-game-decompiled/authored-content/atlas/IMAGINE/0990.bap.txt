@@ -1,0 +1,21 @@
+0001f2  BEGIN DATADICT
+0001f6    NAME = dPpSong7
+0001fe    MAXSIZE = 5
+000206    SND = SndPpVOStory11
+00020e    TEMPLATE = ["SPRITE", "ICON", "SMACK"]
+000222    FORMS
+            row[0] {"SPRITE": "AniPpSong7P1L1", "ICON": "null", "SMACK": "null"}
+            row[1] {"SPRITE": "AniPpSong7P1L2", "ICON": "null", "SMACK": "null"}
+            row[2] {"SPRITE": "AniPpSong7P1L3", "ICON": "null", "SMACK": "null"}
+            row[3] {"SPRITE": "AniPpSong7P1L4", "ICON": "null", "SMACK": "null"}
+            row[4] {"SPRITE": "AniPpSong7P1L5", "ICON": "dStanzaS7P1", "SMACK": "VidPpHipHopHideSeekStanza1"}
+            row[5] {"SPRITE": "AniPpSong7P2L1", "ICON": "null", "SMACK": "null"}
+            row[6] {"SPRITE": "AniPpSong7P2L2", "ICON": "null", "SMACK": "null"}
+            row[7] {"SPRITE": "AniPpSong7P2L3", "ICON": "null", "SMACK": "null"}
+            row[8] {"SPRITE": "AniPpSong7P2L4", "ICON": "dStanzaS7P2", "SMACK": "VidPpHipHopHideSeekStanza2"}
+            row[9] {"SPRITE": "AniPpSong7P3L1", "ICON": "null", "SMACK": "null"}
+            row[10] {"SPRITE": "AniPpSong7P3L2", "ICON": "null", "SMACK": "null"}
+            row[11] {"SPRITE": "AniPpSong7P3L3", "ICON": "null", "SMACK": "null"}
+            row[12] {"SPRITE": "AniPpSong7P3L4", "ICON": "dStanzaS7P3", "SMACK": "VidPpHipHopHideSeekStanza3"}
+0002c6  END DATADICT
+0002ca  EOF

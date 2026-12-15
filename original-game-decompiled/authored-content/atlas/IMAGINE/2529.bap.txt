@@ -1,0 +1,15 @@
+000183  BEGIN DATADICT
+000187    NAME = dPropToBG
+00018f    MAXSIZE = 10
+000197    TEMPLATE = ["BG", "DICT"]
+0001a7    FORMS
+            row[0] {"BG": "AniPtInDoor", "DICT": "dPtInDoor"}
+            row[1] {"BG": "AniPtInFirePlace", "DICT": "dPtInFirePlace"}
+            row[2] {"BG": "AniPtInWindow", "DICT": "dPtInWindow"}
+            row[3] {"BG": "AniPtOutBrickHouse", "DICT": "dPtOutBrickHouse"}
+            row[4] {"BG": "AniPtOutRoad", "DICT": "dPtOutRoad"}
+            row[5] {"BG": "AniPtOutStrawHouse", "DICT": "dPtOutStrawHouse"}
+            row[6] {"BG": "AniPtOutWoodHouse", "DICT": "dPtOutWoodHouse"}
+            row[7] {"BG": "AniPtOutYellowHouse", "DICT": "dPtOutYellowHouse"}
+0001ef  END DATADICT
+0001f3  EOF

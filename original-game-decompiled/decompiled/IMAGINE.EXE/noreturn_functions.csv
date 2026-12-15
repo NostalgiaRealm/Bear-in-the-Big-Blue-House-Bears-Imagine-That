@@ -1,0 +1,7 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+0045f66a,"__break",1,false,false,0
+0045f66b,"__break",1,false,false,0
+0045f66c,"__break",1,false,false,0
+0045f66d,"__break",1,false,false,0
+0045f66e,"__break",1,false,false,0
+0045f66f,"__break",1,false,false,0

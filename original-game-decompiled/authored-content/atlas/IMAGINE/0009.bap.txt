@@ -1,0 +1,17 @@
+00013f  BEGIN DATADICT
+000143    NAME = dPropMedOjo
+00014b    MAXSIZE = 10
+000153    FINAL = AniBaCastleFinalOjo
+00015b    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+00016f    FORMS
+            row[0] {"Anim1": "AniBaPropprincessHat", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropGoblets", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropFruitBowl", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropCrown", "Anim2": "AniBaPropWizHat", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropPie2", "Anim2": "AniBaPropGoblets", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropWizHat", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropTreasureChest", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropflowerVase", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropFruitBowl", "Anim2": "AniBaPropCrown", "Anim3": "null"}
+0001e3  END DATADICT
+0001e7  EOF

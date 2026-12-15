@@ -1,0 +1,254 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/ATMSG32.DLL"
+  ],
+  "sha256": "5dfaa5e0c29233f82cd38cba1d56ffbc9a27c1c2ba9e943b63385a4483d6234d",
+  "base": "10000000",
+  "entry": "10003965",
+  "image_bytes": 294912,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 4096,
+      "raw_size": 12288,
+      "virtual_size": 10780,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "10004000",
+      "file_offset": 16384,
+      "raw_size": 4096,
+      "virtual_size": 1067,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "10005000",
+      "file_offset": 20480,
+      "raw_size": 4096,
+      "virtual_size": 263012,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "10046000",
+      "file_offset": 24576,
+      "raw_size": 4096,
+      "virtual_size": 2248,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "10047000",
+      "file_offset": 28672,
+      "raw_size": 4096,
+      "virtual_size": 1604,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "1000402c",
+      "dll": "WINMM.DLL",
+      "name": "timeGetTime"
+    },
+    {
+      "iat": "10004000",
+      "dll": "MSVCRT.DLL",
+      "name": "free"
+    },
+    {
+      "iat": "10004004",
+      "dll": "MSVCRT.DLL",
+      "name": "strncmp"
+    },
+    {
+      "iat": "10004008",
+      "dll": "MSVCRT.DLL",
+      "name": "??3@YAXPAX@Z"
+    },
+    {
+      "iat": "1000400c",
+      "dll": "MSVCRT.DLL",
+      "name": "??2@YAPAXI@Z"
+    },
+    {
+      "iat": "10004010",
+      "dll": "MSVCRT.DLL",
+      "name": "sprintf"
+    },
+    {
+      "iat": "10004014",
+      "dll": "MSVCRT.DLL",
+      "name": "malloc"
+    },
+    {
+      "iat": "10004018",
+      "dll": "MSVCRT.DLL",
+      "name": "_adjust_fdiv"
+    },
+    {
+      "iat": "1000401c",
+      "dll": "MSVCRT.DLL",
+      "name": "__dllonexit"
+    },
+    {
+      "iat": "10004020",
+      "dll": "MSVCRT.DLL",
+      "name": "_onexit"
+    },
+    {
+      "iat": "10004024",
+      "dll": "MSVCRT.DLL",
+      "name": "_initterm"
+    }
+  ],
+  "exports": [
+    {
+      "va": "10001680",
+      "ordinal": 1,
+      "name": "_AtPortAttach@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001810",
+      "ordinal": 2,
+      "name": "_AtPortAttachLock@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001a50",
+      "ordinal": 3,
+      "name": "_AtPortClose@0",
+      "forwarder": ""
+    },
+    {
+      "va": "100022e0",
+      "ordinal": 4,
+      "name": "_AtPortDebug@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10001860",
+      "ordinal": 5,
+      "name": "_AtPortDetach@8",
+      "forwarder": ""
+    },
+    {
+      "va": "100019f0",
+      "ordinal": 6,
+      "name": "_AtPortDetachLock@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001ae0",
+      "ordinal": 7,
+      "name": "_AtPortFull@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10001b00",
+      "ordinal": 8,
+      "name": "_AtPortInitialize@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10001d00",
+      "ordinal": 9,
+      "name": "_AtPortPost@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10001dc0",
+      "ordinal": 10,
+      "name": "_AtPortSend@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10001e80",
+      "ordinal": 11,
+      "name": "_AtPortTimeSlice@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10002110",
+      "ordinal": 12,
+      "name": "_AtPortTimeSliver@0",
+      "forwarder": ""
+    },
+    {
+      "va": "100022f0",
+      "ordinal": 13,
+      "name": "_AtTimeStamp@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002ae0",
+      "ordinal": 14,
+      "name": "_DaNameClear@0",
+      "forwarder": ""
+    },
+    {
+      "va": "100029f0",
+      "ordinal": 15,
+      "name": "_DaNameDump@0",
+      "forwarder": ""
+    },
+    {
+      "va": "100029f0",
+      "ordinal": 16,
+      "name": "_DaNameDumpStats@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10002310",
+      "ordinal": 17,
+      "name": "_DaNameForce@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002480",
+      "ordinal": 18,
+      "name": "_DaNameGet@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002980",
+      "ordinal": 19,
+      "name": "_DaNameGetString@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002640",
+      "ordinal": 20,
+      "name": "_DaNameGetUnique@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10002630",
+      "ordinal": 21,
+      "name": "_DaNamePut@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002a00",
+      "ordinal": 22,
+      "name": "_PSClear@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10002a40",
+      "ordinal": 23,
+      "name": "_PSGet@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002a70",
+      "ordinal": 24,
+      "name": "_PSPut@8",
+      "forwarder": ""
+    }
+  ]
+}

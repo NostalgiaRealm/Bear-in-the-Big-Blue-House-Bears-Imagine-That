@@ -1,0 +1,733 @@
+owner,site,instruction,basis,targets
+10001070,1000109c,CALL dword ptr [0x1001a128],IAT,USER32.DLL!SendMessageA
+10001170,1000119b,CALL dword ptr [0x1001a15c],IAT,USER32.DLL!SetFocus
+10001170,100011bf,CALL dword ptr [0x1001a160],IAT,USER32.DLL!CallWindowProcA
+100011d0,100011fc,CALL dword ptr [0x1001a128],IAT,USER32.DLL!SendMessageA
+100011d0,1000122c,CALL dword ptr [0x1001a160],IAT,USER32.DLL!CallWindowProcA
+100011d0,100012b2,CALL dword ptr [0x1001a160],IAT,USER32.DLL!CallWindowProcA
+100012f0,10001344,CALL dword ptr [0x1001a0d0],IAT,KERNEL32.DLL!GetVersion
+100012f0,1000135f,CALL EBX,local register candidate,USER32.DLL!GetDC
+100012f0,1000136c,CALL EDI,local register candidate,GDI32.DLL!GetDeviceCaps
+100012f0,10001373,CALL EDI,local register candidate,GDI32.DLL!GetDeviceCaps
+100012f0,100013b0,CALL EDI,local register candidate,GDI32.DLL!GetDeviceCaps
+100012f0,1000142e,CALL dword ptr [0x1001a02c],IAT,GDI32.DLL!CreatePalette
+100012f0,1000143c,CALL ESI,local register candidate,GDI32.DLL!SelectPalette
+100012f0,10001441,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+100012f0,1000144b,CALL ESI,local register candidate,GDI32.DLL!SelectPalette
+100012f0,1000144e,CALL dword ptr [0x1001a038],IAT,GDI32.DLL!DeleteObject
+100012f0,10001457,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+100012f0,1000145f,CALL EBX,runtime,
+100012f0,10001464,CALL dword ptr [0x1001a03c],IAT,GDI32.DLL!GetSystemPaletteUse
+100012f0,1000148a,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+100012f0,1000151b,JMP dword ptr [EAX*0x4 + 0x10001ce0],indexed candidates,10001567 1000154d 1000154d 10001592 10001522 100016f4 100016d5 1000174b 1000169d 100018a3
+100012f0,10001696,JMP dword ptr [EAX*0x4 + 0x10001cf4],indexed candidates,100016f4 100016d5 1000174b 1000169d 100018a3
+100012f0,100017c6,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+100012f0,100017e0,CALL dword ptr [0x1001a040],IAT,GDI32.DLL!GetSystemPaletteEntries
+100012f0,100017e9,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+100012f0,10001841,CALL dword ptr [0x1001a13c],IAT,USER32.DLL!GetWindowLongA
+100012f0,10001864,CALL dword ptr [0x1001a140],IAT,USER32.DLL!CreateWindowExA
+100012f0,10001913,CALL dword ptr [0x1001e19c],runtime,
+100012f0,1000194b,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+100012f0,10001954,CALL dword ptr [0x1001a044],IAT,GDI32.DLL!CreateCompatibleDC
+100012f0,10001963,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+100012f0,1000196b,CALL dword ptr [0x1001e1a8],runtime,
+100012f0,100019b3,CALL dword ptr [0x1001e5fc],runtime,
+100012f0,100019c2,CALL dword ptr [0x1001e1a0],runtime,
+100012f0,100019e7,CALL dword ptr [0x1001a048],IAT,GDI32.DLL!SelectObject
+100012f0,10001a17,CALL EAX,runtime,
+100012f0,10001a60,CALL dword ptr [ECX + 0x50],runtime,
+100012f0,10001a81,CALL dword ptr [EDX + 0x2c],runtime,
+100012f0,10001ad1,CALL dword ptr [EDX + 0x18],runtime,
+100012f0,10001b4e,CALL dword ptr [ECX + 0x64],runtime,
+100012f0,10001b62,CALL dword ptr [ECX + 0x80],runtime,
+100012f0,10001b6b,CALL dword ptr [0x1001a144],IAT,USER32.DLL!GetClassLongA
+100012f0,10001b7b,CALL dword ptr [0x1001a148],IAT,USER32.DLL!LoadCursorA
+100012f0,10001baf,CALL dword ptr [EDX + 0x8],runtime,
+100012f0,10001bbe,CALL dword ptr [ECX + 0x8],runtime,
+100012f0,10001bd4,CALL dword ptr [0x1001a024],IAT,GDI32.DLL!DeleteDC
+100012f0,10001c2a,CALL EDI,local register candidate,USER32.DLL!SetWindowLongA
+100012f0,10001c40,CALL EDI,local register candidate,USER32.DLL!SetWindowLongA
+100012f0,10001c90,CALL dword ptr [0x1001a150],IAT,USER32.DLL!ShowWindow
+100012f0,10001ca0,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+100012f0,10001ca5,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+100012f0,10001cb5,CALL dword ptr [0x1001a158],IAT,USER32.DLL!SetWindowPos
+10001d10,10001d23,CALL dword ptr [0x1001a0d0],IAT,KERNEL32.DLL!GetVersion
+10001d10,10001d3c,CALL dword ptr [0x1001a0d8],IAT,KERNEL32.DLL!GetModuleHandleA
+10001d10,10001d50,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d10,10001d5d,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001d7d,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001d70,10001d94,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10001d70,10001da0,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001d70,10001db8,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001dca,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001ddd,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001df0,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001e02,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001d70,10001e15,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10001e30,10001e3d,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001e30,10001e46,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10001e30,10001e52,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001e30,10001e66,CALL dword ptr [0x1001a0d4],IAT,KERNEL32.DLL!GetProcAddress
+10001e80,10001e91,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001e80,10001e9f,CALL dword ptr [0x1001a0e4],IAT,KERNEL32.DLL!LoadModule
+10001e80,10001ea8,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10001e80,10001ebe,CALL dword ptr [0x1001a130],IAT,USER32.DLL!GetClassInfoA
+10001f20,10002060,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10001f20,10002092,CALL EBX,local register candidate,GDI32.DLL!SelectPalette
+10001f20,10002098,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+10001f20,100020bd,CALL EBX,local register candidate,GDI32.DLL!SelectPalette
+10001f20,100020ca,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10001f20,100020df,CALL EBX,local register candidate,GDI32.DLL!SelectPalette
+10001f20,100020e5,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+10001f20,10002186,CALL dword ptr [0x1001a124],IAT,USER32.DLL!ClientToScreen
+10001f20,10002193,CALL dword ptr [0x1001a1b4],IAT,USER32.DLL!IsWindowVisible
+10001f20,100021a1,CALL dword ptr [0x1001a118],IAT,USER32.DLL!GetForegroundWindow
+10001f20,100021b7,CALL dword ptr [0x1001a11c],IAT,USER32.DLL!IsChild
+10001f20,100021e2,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10001f20,1000224e,CALL dword ptr [0x1001a014],IAT,GDI32.DLL!BitBlt
+10001f20,1000226b,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+10001f20,10002272,CALL EDI,local register candidate,USER32.DLL!GetSystemMetrics
+10001f20,10002284,CALL dword ptr [0x1001a120],IAT,USER32.DLL!SystemParametersInfoA
+10001f20,10002299,CALL dword ptr [0x1001a164],IAT,USER32.DLL!GetWindowRect
+10001f20,100022be,CALL dword ptr [0x1001a12c],IAT,USER32.DLL!GetParent
+10001f20,10002329,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10001f20,10002343,CALL dword ptr [0x1001a018],IAT,GDI32.DLL!PatBlt
+10001f20,100023cd,CALL dword ptr [0x1001a124],IAT,USER32.DLL!ClientToScreen
+10001f20,10002695,CALL dword ptr [ECX + 0x64],runtime,
+10001f20,100026a8,CALL dword ptr [ECX + 0x6c],runtime,
+10001f20,100026c5,CALL dword ptr [EDX + 0x64],runtime,
+10001f20,1000274e,CALL dword ptr [0x1001e1b8],runtime,
+10001f20,100027ff,CALL dword ptr [0x1001a01c],IAT,GDI32.DLL!StretchBlt
+10001f20,100028a0,CALL dword ptr [0x1001e1b4],runtime,
+10001f20,100028d2,CALL dword ptr [0x1001a020],IAT,GDI32.DLL!SetStretchBltMode
+10001f20,10002998,CALL dword ptr [0x1001a000],IAT,GDI32.DLL!StretchDIBits
+10001f20,10002a35,CALL dword ptr [ECX + 0x80],runtime,
+10001f20,10002a55,CALL dword ptr [0x1001a030],IAT,GDI32.DLL!SelectPalette
+10001f20,10002a6a,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+10002a80,10002aeb,CALL dword ptr [0x1001a02c],IAT,GDI32.DLL!CreatePalette
+10002a80,10002b19,CALL EAX,runtime,
+10002a80,10002b35,CALL dword ptr [0x1001e5f0],runtime,
+10002bf0,10002c17,CALL dword ptr [0x1001a114],IAT,USER32.DLL!GetFocus
+10002c40,10002e02,CALL dword ptr [0x1001a038],IAT,GDI32.DLL!DeleteObject
+10002c40,10002e1d,CALL dword ptr [0x1001a02c],IAT,GDI32.DLL!CreatePalette
+10002c40,10002e4b,CALL EAX,runtime,
+10002c40,10002e60,CALL dword ptr [0x1001e5f0],runtime,
+10002f10,10002f31,JMP dword ptr [EAX*0x4 + 0x10003048],indexed candidates,10002f49 10002f52 10002f5b 10002f38 10002f99
+10002f10,10002f78,CALL dword ptr [0x1001a150],IAT,USER32.DLL!ShowWindow
+10002f10,10002f8e,CALL dword ptr [0x1001a128],IAT,USER32.DLL!SendMessageA
+10002f10,10002fb1,CALL dword ptr [0x1001a048],IAT,GDI32.DLL!SelectObject
+10002f10,10002fbe,CALL EBX,runtime,
+10002f10,10002fcb,CALL dword ptr [0x1001a024],IAT,GDI32.DLL!DeleteDC
+10002f10,10002fde,CALL dword ptr [EDX + 0x8],runtime,
+10002f10,10002ff8,CALL dword ptr [ECX + 0x8],runtime,
+10002f10,1000303a,CALL EBX,runtime,
+10003060,10003095,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10003060,100030ad,CALL EBX,local register candidate,GDI32.DLL!SelectPalette
+10003060,100030b2,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+10003060,100030d5,CALL dword ptr [0x1001a1b0],IAT,USER32.DLL!InvalidateRect
+10003060,100030df,CALL EBX,local register candidate,GDI32.DLL!SelectPalette
+10003060,100030e9,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+10003100,10003125,CALL dword ptr [0x1001a1ac],IAT,USER32.DLL!IsWindow
+10003100,1000314d,CALL dword ptr [0x1001a124],IAT,USER32.DLL!ClientToScreen
+10003100,1000317c,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10003100,100031a0,CALL dword ptr [0x1001a040],IAT,GDI32.DLL!GetSystemPaletteEntries
+10003100,100031d7,CALL dword ptr [0x1001a02c],IAT,GDI32.DLL!CreatePalette
+10003100,100031eb,CALL EBP,local register candidate,GDI32.DLL!SelectPalette
+10003100,100031f2,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+10003100,100031f9,CALL dword ptr [0x1001a044],IAT,GDI32.DLL!CreateCompatibleDC
+10003100,10003209,CALL EBP,local register candidate,GDI32.DLL!SelectPalette
+10003100,10003210,CALL dword ptr [0x1001a034],IAT,GDI32.DLL!RealizePalette
+10003100,10003221,CALL dword ptr [0x1001a00c],IAT,GDI32.DLL!CreateCompatibleBitmap
+10003100,1000322d,CALL dword ptr [0x1001a048],IAT,GDI32.DLL!SelectObject
+10003100,1000325e,CALL dword ptr [0x1001a014],IAT,GDI32.DLL!BitBlt
+10003100,1000329a,CALL dword ptr [0x1001a010],IAT,GDI32.DLL!GetDIBits
+10003100,100032a8,CALL EBP,local register candidate,GDI32.DLL!SelectPalette
+10003100,100032b2,CALL EBP,local register candidate,GDI32.DLL!SelectPalette
+10003100,100032bf,CALL EBP,local register candidate,GDI32.DLL!DeleteObject
+10003100,100032c7,CALL dword ptr [0x1001a048],IAT,GDI32.DLL!SelectObject
+10003100,100032ce,CALL dword ptr [0x1001a024],IAT,GDI32.DLL!DeleteDC
+10003100,100032d9,CALL EBP,local register candidate,GDI32.DLL!DeleteObject
+10003100,100032e4,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+10003320,10003462,CALL dword ptr [0x1001a038],IAT,GDI32.DLL!DeleteObject
+100034f0,10003522,CALL dword ptr [0x1001a0d8],IAT,KERNEL32.DLL!GetModuleHandleA
+100034f0,10003529,CALL dword ptr [0x1001a0d4],IAT,KERNEL32.DLL!GetProcAddress
+100034f0,10003564,CALL EAX,runtime,
+100034f0,100035e5,CALL EAX,runtime,
+10003600,1000361f,CALL dword ptr [ECX + 0x54],runtime,
+10003690,100036be,CALL dword ptr [0x1001a1a0],IAT,USER32.DLL!DefWindowProcA
+10003690,100036e0,CALL dword ptr [0x1001a1a4],IAT,USER32.DLL!BeginPaint
+10003690,100036ec,CALL dword ptr [0x1001a1a8],IAT,USER32.DLL!EndPaint
+10003710,1000371b,CALL dword ptr [0x1001a154],IAT,USER32.DLL!GetSystemMetrics
+10003710,10003767,CALL dword ptr [EAX + 0x64],runtime,
+10003710,10003774,CALL dword ptr [EDX + 0x6c],runtime,
+10003710,1000378b,CALL dword ptr [EAX + 0x64],runtime,
+10003710,100037a5,CALL dword ptr [EDX + 0x80],runtime,
+10003710,10003828,CALL dword ptr [0x1001a180],IAT,USER32.DLL!RegisterClassA
+10003710,10003833,CALL dword ptr [0x1001a184],IAT,USER32.DLL!GetCursorPos
+10003710,10003868,CALL dword ptr [0x1001a140],IAT,USER32.DLL!CreateWindowExA
+10003710,1000387c,CALL dword ptr [0x1001a188],IAT,USER32.DLL!PeekMessageA
+10003710,10003898,CALL dword ptr [0x1001a18c],IAT,USER32.DLL!ScreenToClient
+10003710,100038a2,CALL dword ptr [0x1001a190],IAT,USER32.DLL!ShowCursor
+10003710,100038ad,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10003710,100038c0,CALL dword ptr [0x1001a004],IAT,GDI32.DLL!GetPixel
+10003710,100038cc,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+10003710,100038e0,CALL EBP,local register candidate,USER32.DLL!SetCursor
+10003710,100038e9,CALL dword ptr [0x1001a190],IAT,USER32.DLL!ShowCursor
+10003710,100038fb,CALL EBP,local register candidate,USER32.DLL!SetCursor
+10003710,1000390b,CALL dword ptr [EAX + 0x64],runtime,
+10003710,10003947,CALL dword ptr [EDX + 0x80],runtime,
+10003710,10003956,CALL EBP,local register candidate,USER32.DLL!ShowCursor
+10003710,1000395d,CALL dword ptr [0x1001a134],IAT,USER32.DLL!GetDC
+10003710,10003970,CALL dword ptr [0x1001a004],IAT,GDI32.DLL!GetPixel
+10003710,1000398a,CALL dword ptr [0x1001a008],IAT,GDI32.DLL!SetPixel
+10003710,100039a4,CALL dword ptr [0x1001a138],IAT,USER32.DLL!ReleaseDC
+10003710,100039ab,CALL dword ptr [0x1001a198],IAT,USER32.DLL!DestroyWindow
+10003710,100039bd,CALL dword ptr [0x1001a19c],IAT,USER32.DLL!UnregisterClassA
+10003710,100039c9,CALL EBP,runtime,
+10003710,100039dc,CALL EBP,runtime,
+10003710,100039e6,CALL dword ptr [0x1001a194],IAT,USER32.DLL!SetCursor
+10003a40,10003a58,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+10003a40,10003a61,CALL ESI,local register candidate,USER32.DLL!GetSystemMetrics
+10003a40,10003a86,CALL dword ptr [0x1001a124],IAT,USER32.DLL!ClientToScreen
+10003a40,10003a91,CALL dword ptr [0x1001a184],IAT,USER32.DLL!GetCursorPos
+10003a40,10003ade,CALL ESI,local register candidate,USER32.DLL!ShowCursor
+10003af0,10003b08,CALL EDI,local register candidate,USER32.DLL!ShowCursor
+10003b20,10003b58,CALL dword ptr [0x1001a104],IAT,KERNEL32.DLL!GetProfileIntA
+10003b20,10003b66,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10003b20,10003bd6,CALL EDI,runtime,
+10003b20,10003bdd,CALL EDI,runtime,
+10003b20,10003be4,CALL EDI,runtime,
+10003b20,10003bed,CALL dword ptr [0x1001a054],IAT,KERNEL32.DLL!SetFilePointer
+10003b20,10003c07,CALL EDI,runtime,
+10003b20,10003c0a,CALL EDI,runtime,
+10003b20,10003c11,CALL EDI,runtime,
+10003b20,10003c26,CALL dword ptr [0x1001a0f8],IAT,KERNEL32.DLL!CreateFileA
+10003b20,10003c51,CALL EDI,runtime,
+10003b20,10003c8c,CALL EDI,runtime,
+10003b20,10003d26,CALL dword ptr [0x1001a058],IAT,KERNEL32.DLL!OutputDebugStringA
+10003b20,10003de0,CALL dword ptr [0x1001a058],IAT,KERNEL32.DLL!OutputDebugStringA
+10003b20,10003eec,CALL dword ptr [0x1001a058],IAT,KERNEL32.DLL!OutputDebugStringA
+10003b20,100041b7,CALL dword ptr [0x1001a0f4],IAT,KERNEL32.DLL!CloseHandle
+10003b20,100041ff,CALL dword ptr [0x1001a058],IAT,KERNEL32.DLL!OutputDebugStringA
+10003b20,10004259,CALL dword ptr [0x1001a0f4],IAT,KERNEL32.DLL!CloseHandle
+10003b20,10004299,CALL dword ptr [0x1001a0f0],IAT,KERNEL32.DLL!ReadFile
+10003b20,10004451,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10003b20,100044c1,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10003b20,100044c8,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10003b20,100044cf,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10004510,10004552,CALL EBX,local register candidate,WINMM.DLL!timeGetTime
+10004510,10004572,CALL dword ptr [0x1001a0f0],IAT,KERNEL32.DLL!ReadFile
+10004510,100045f0,CALL EBX,local register candidate,WINMM.DLL!timeGetTime
+10004510,100045fb,CALL EBX,runtime,
+10004620,10004631,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10004620,10004659,CALL dword ptr [0x1001a0f0],IAT,KERNEL32.DLL!ReadFile
+10004620,1000473e,CALL dword ptr [0x1001e944],runtime,
+10004620,1000477c,CALL dword ptr [0x1001a0f0],IAT,KERNEL32.DLL!ReadFile
+10004620,100047b7,CALL dword ptr [0x1001e944],runtime,
+10004620,10004807,CALL dword ptr [0x1001a0f0],IAT,KERNEL32.DLL!ReadFile
+10004620,1000488d,CALL ESI,local register candidate,WINMM.DLL!timeGetTime
+10004620,10004896,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10004b70,10004bec,CALL dword ptr [0x1001e93c],runtime,
+10004b70,10004d04,CALL dword ptr [0x1001a054],IAT,KERNEL32.DLL!SetFilePointer
+10004da0,10004fbd,CALL dword ptr [0x1001e648],runtime,
+10005070,100050d1,CALL dword ptr [0x1001e938],runtime,
+10005070,100051ed,CALL EAX,runtime,
+10005070,100051ff,CALL dword ptr [0x1001e944],runtime,
+10005070,10005264,CALL ECX,runtime,
+10005070,10005283,CALL dword ptr [0x1001e944],runtime,
+100052a0,100052d6,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100052a0,100052dd,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100052a0,100052e4,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100052a0,10005301,CALL dword ptr [0x1001e940],runtime,
+100052a0,1000538f,CALL dword ptr [0x1001a0f4],IAT,KERNEL32.DLL!CloseHandle
+10005420,1000543f,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10005420,10005562,CALL dword ptr [0x1001e944],runtime,
+10005580,10005695,CALL dword ptr [0x1001e944],runtime,
+10005a20,10005a58,CALL dword ptr [0x1001e938],runtime,
+10005a90,10005aa2,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10005bd0,10005beb,CALL EBP,local register candidate,WINMM.DLL!timeGetTime
+10005bd0,10005c64,CALL EBP,runtime,
+10005bd0,10005c91,CALL EBP,runtime,
+10005cc0,10005cf1,CALL dword ptr [0x1001e944],runtime,
+10005cc0,10005d49,CALL dword ptr [0x1001e944],runtime,
+10006630,10006647,CALL dword ptr [0x1001e944],runtime,
+10006630,10006680,CALL dword ptr [0x1001e944],runtime,
+10006630,100066d3,CALL dword ptr [0x1001e944],runtime,
+100066f0,1000670e,CALL dword ptr [0x1001e944],runtime,
+10006b70,10006b86,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10007030,100070a7,CALL ECX,runtime,
+100070c0,100070c9,JMP dword ptr [0x1001e944],runtime,
+100070d0,100070fb,CALL dword ptr [0x1001e944],runtime,
+100070d0,10007130,CALL dword ptr [0x1001e938],runtime,
+100070d0,10007177,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10007350,1000737d,CALL dword ptr [0x1001e660],runtime,
+10007350,100073d8,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10007350,100073e1,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10007350,100073ed,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10007350,10007418,CALL dword ptr [0x1001a178],IAT,USER32.DLL!LoadStringA
+10007350,10007442,CALL dword ptr [0x1001a17c],IAT,USER32.DLL!MessageBoxA
+10007350,1000745e,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007471,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007484,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007496,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100074a9,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100074bc,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100074ce,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100074e1,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100074f4,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007506,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007519,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,1000752c,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,1000753e,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007551,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007564,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007576,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007589,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,1000759c,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100075ae,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100075c1,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100075d4,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100075e6,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,100075f9,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,1000760c,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007350,10007615,CALL EAX,runtime,
+10007350,1000768a,CALL dword ptr [0x1001a0e8],IAT,KERNEL32.DLL!FreeLibrary
+100076b0,100076cc,CALL dword ptr [0x1001e65c],runtime,
+100076b0,1000770a,CALL dword ptr [0x1001e668],runtime,
+100076b0,1000773c,CALL dword ptr [0x1001e65c],runtime,
+100076b0,10007746,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+100076b0,10007784,CALL dword ptr [0x1001e66c],runtime,
+100076b0,100077ad,CALL dword ptr [0x1001e68c],runtime,
+100077c0,100077d3,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10007810,1000782c,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10007810,10007865,CALL dword ptr [0x1001e698],runtime,
+10007810,10007893,CALL dword ptr [0x1001e694],runtime,
+10007810,100078a4,CALL dword ptr [0x1001e694],runtime,
+10007810,100078b5,CALL dword ptr [0x1001e664],runtime,
+10007810,100078c8,CALL EDI,runtime,
+10007810,100078d9,CALL dword ptr [0x1001e69c],runtime,
+10007810,100078ea,CALL dword ptr [0x1001e664],runtime,
+10007810,100078f4,CALL dword ptr [0x1001e664],runtime,
+10007810,10007907,CALL EDI,runtime,
+10007940,10007949,CALL dword ptr [0x1001e674],runtime,
+10007940,10007977,CALL dword ptr [0x1001e670],runtime,
+10007940,10007985,CALL dword ptr [0x1001e680],runtime,
+10007940,10007992,CALL dword ptr [0x1001e690],runtime,
+10007940,1000799e,CALL dword ptr [0x1001e67c],runtime,
+100079b0,100079b9,CALL dword ptr [0x1001e6a0],runtime,
+100079e0,100079f2,CALL dword ptr [0x1001e6a0],runtime,
+100079e0,100079f8,CALL dword ptr [0x1001e68c],runtime,
+100079e0,10007a02,CALL dword ptr [0x1001e688],runtime,
+100079e0,10007a08,CALL dword ptr [0x1001e68c],runtime,
+100079e0,10007a12,CALL dword ptr [0x1001e664],runtime,
+100079e0,10007a1c,CALL dword ptr [0x1001e664],runtime,
+10007a60,10007aa2,CALL dword ptr [0x1001e67c],runtime,
+10007a60,10007ad5,CALL dword ptr [0x1001e6a4],runtime,
+10007af0,10007af9,CALL dword ptr [0x1001a0d0],IAT,KERNEL32.DLL!GetVersion
+10007af0,10007b16,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10007af0,10007b42,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007b54,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007b67,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007b7a,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007b8c,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007b9f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007bb2,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007bc4,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007bd7,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007bea,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007af0,10007bfc,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10007d10,10007d2a,CALL dword ptr [0x1001e6b4],runtime,
+10007df0,10007e08,CALL dword ptr [0x1001e6c0],runtime,
+10007e60,10007e67,CALL dword ptr [0x1001e944],runtime,
+10007e60,10007e80,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10007ed0,10007f1a,CALL dword ptr [0x1001e6b4],runtime,
+10007ed0,10007f8b,CALL dword ptr [0x1001a0ec],IAT,KERNEL32.DLL!lstrcpyA
+10007ed0,10007ff7,CALL dword ptr [0x1001e6d4],runtime,
+10007ed0,10008004,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10007ed0,10008012,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10008080,1000808f,CALL dword ptr [0x1001e6c0],runtime,
+100080b0,10008121,CALL dword ptr [0x1001e6c8],runtime,
+10008210,10008290,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008210,100082a5,CALL dword ptr [0x1001a1d8],IAT,WINMM.DLL!waveOutOpen
+10008210,100082d0,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008210,100082d7,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008210,100082de,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008210,10008332,CALL EDI,local register candidate,WINMM.DLL!waveOutPrepareHeader
+10008210,1000833e,CALL EDI,local register candidate,WINMM.DLL!waveOutPrepareHeader
+10008210,10008390,CALL dword ptr [0x1001a1e0],IAT,WINMM.DLL!waveOutWrite
+10008210,1000839c,CALL EBP,local register candidate,WINMM.DLL!timeGetTime
+10008210,100083a6,CALL EBP,local register candidate,WINMM.DLL!timeGetTime
+10008210,100083b9,CALL EBP,local register candidate,WINMM.DLL!timeGetTime
+100083f0,100083fe,CALL dword ptr [0x1001a1d0],IAT,WINMM.DLL!waveOutReset
+100083f0,1000842d,CALL EDI,local register candidate,WINMM.DLL!waveOutUnprepareHeader
+100083f0,10008439,CALL EDI,local register candidate,WINMM.DLL!waveOutUnprepareHeader
+100083f0,1000843f,CALL dword ptr [0x1001a1d4],IAT,WINMM.DLL!waveOutClose
+10008450,10008457,CALL dword ptr [0x1001e944],runtime,
+10008450,10008470,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+100084c0,10008588,CALL dword ptr [0x1001a1e0],IAT,WINMM.DLL!waveOutWrite
+100084c0,10008595,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+100084c0,100085a6,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10008610,10008620,CALL dword ptr [0x1001a1d0],IAT,WINMM.DLL!waveOutReset
+100086c0,10008734,CALL dword ptr [0x1001a1c8],IAT,WINMM.DLL!waveOutGetID
+100086c0,10008744,CALL dword ptr [0x1001a1cc],IAT,WINMM.DLL!waveOutSetVolume
+10008760,1000878f,CALL EAX,runtime,
+10008760,1000879c,CALL dword ptr [ECX + 0x18],runtime,
+10008760,100087b1,CALL EAX,runtime,
+10008760,100087da,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008760,100087e0,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008760,100087e7,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008760,10008806,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008760,1000880c,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008760,10008813,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008830,1000884d,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10008830,100088b4,CALL EAX,runtime,
+10008830,100088c4,CALL dword ptr [ECX + 0x10],runtime,
+10008830,100088d7,CALL EAX,runtime,
+10008830,10008943,CALL EAX,runtime,
+10008830,1000894b,CALL dword ptr [ECX + 0x48],runtime,
+10008830,10008955,CALL dword ptr [EDX + 0x34],runtime,
+10008830,10008968,CALL EAX,runtime,
+10008830,100089c8,CALL EAX,runtime,
+10008830,100089e7,CALL dword ptr [EDX + 0x2c],runtime,
+10008830,10008a59,CALL dword ptr [EBX + 0x4c],runtime,
+10008830,10008ae2,CALL EAX,runtime,
+10008830,10008b01,CALL dword ptr [ECX + 0x2c],runtime,
+10008830,10008c9e,CALL dword ptr [EDX + 0x4c],runtime,
+10008830,10008cb8,CALL EAX,runtime,
+10008830,10008cea,CALL EAX,runtime,
+10008830,10008cf6,CALL dword ptr [EDX + 0x30],runtime,
+10008830,10008d09,CALL EAX,runtime,
+10008d30,10008dc8,CALL EAX,runtime,
+10008d30,10008ddb,CALL dword ptr [ECX + 0xc],runtime,
+10008d30,10008dec,CALL dword ptr [ECX + 0x38],runtime,
+10008d30,10008df9,CALL dword ptr [ECX + 0x30],runtime,
+10008d30,10008e0e,CALL EAX,runtime,
+10008e30,10008e5d,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10008e30,10008e66,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10008e30,10008e72,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+10008e30,10008e86,CALL dword ptr [0x1001a0d4],IAT,KERNEL32.DLL!GetProcAddress
+10008f00,10008f2f,CALL dword ptr [0x1001a1e4],IAT,WINMM.DLL!timeGetTime
+10008fb0,10008ff0,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10008fb0,10009026,CALL EDI,runtime,
+10008fb0,1000902c,CALL EDI,runtime,
+10008fb0,10009033,CALL EDI,runtime,
+10008fb0,10009073,CALL EAX,runtime,
+10008fb0,1000907d,CALL dword ptr [EDX + 0x8],runtime,
+10008fb0,10009090,CALL EAX,runtime,
+10008fb0,100090c7,CALL dword ptr [0x1001e92c],runtime,
+10008fb0,100090d5,CALL dword ptr [0x1001e934],runtime,
+10008fb0,100090e1,CALL dword ptr [0x1001e928],runtime,
+10008fb0,100090f6,CALL dword ptr [0x1001a1c4],IAT,WINMM.DLL!timeSetEvent
+10009120,100091bf,CALL EAX,runtime,
+10009120,100091d3,CALL dword ptr [ECX + 0xc],runtime,
+10009120,100091e8,CALL EAX,runtime,
+10009120,1000920b,CALL EAX,runtime,
+10009120,1000921c,CALL dword ptr [ECX + 0xc],runtime,
+10009120,10009231,CALL EAX,runtime,
+10009120,1000925a,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10009120,10009260,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10009120,10009267,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10009120,1000929c,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10009120,100092a2,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+10009120,100092a9,CALL EDI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100092e0,100092fa,CALL dword ptr [0x1001e6f8],runtime,
+100092e0,10009328,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100092e0,1000932f,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100092e0,10009336,CALL ESI,local register candidate,KERNEL32.DLL!OutputDebugStringA
+100092e0,1000934c,CALL dword ptr [0x1001a0d8],IAT,KERNEL32.DLL!GetModuleHandleA
+100092e0,10009354,CALL dword ptr [0x1001a10c],IAT,KERNEL32.DLL!GetCurrentProcessId
+100092e0,1000935f,CALL dword ptr [0x1001a168],IAT,USER32.DLL!GetTopWindow
+100092e0,10009378,CALL dword ptr [0x1001a16c],IAT,USER32.DLL!GetWindowThreadProcessId
+100092e0,1000938d,CALL EBP,local register candidate,USER32.DLL!GetWindowLongA
+100092e0,10009396,CALL EBP,local register candidate,USER32.DLL!GetWindowLongA
+100092e0,100093aa,CALL dword ptr [0x1001a170],IAT,USER32.DLL!GetWindow
+100092e0,100093bb,CALL dword ptr [0x1001a174],IAT,USER32.DLL!GetActiveWindow
+100093f0,1000940e,CALL EAX,runtime,
+100093f0,10009416,CALL dword ptr [ECX + 0x48],runtime,
+100093f0,10009421,CALL dword ptr [EDX + 0x34],runtime,
+100093f0,10009434,CALL EAX,runtime,
+100094a0,100094c2,CALL EAX,runtime,
+100094a0,100094cc,CALL dword ptr [ECX + 0x8],runtime,
+100094a0,100094df,CALL EAX,runtime,
+100094f0,1000950e,CALL EAX,runtime,
+100094f0,10009516,CALL dword ptr [ECX + 0x48],runtime,
+100094f0,1000951f,CALL dword ptr [EDX + 0x8],runtime,
+100094f0,10009532,CALL EAX,runtime,
+100095a0,100095fc,CALL dword ptr [0x1001e930],runtime,
+100095a0,1000960b,CALL dword ptr [0x1001a1c0],IAT,WINMM.DLL!timeKillEvent
+10009640,100096c9,CALL EAX,runtime,
+10009640,100096d2,CALL dword ptr [ECX + 0x40],runtime,
+10009640,100096ee,CALL dword ptr [EDX + 0x3c],runtime,
+10009640,10009703,CALL EAX,runtime,
+1000a7c0,1000a7d7,JMP dword ptr [EAX*0x4 + 0x1000a940],indexed candidates,1000a7de 1000a804 1000a825 1000a838 1000a8ea 1000a8ea 1000a87b 1000a8a3 1000a8c1 1000a8d2
+1000a970,1000a999,JMP dword ptr [ESI*0x4 + 0x1000abdc],indexed candidates,1000a9a0 1000a9e2 1000aa23 1000aa71 1000abd5 1000abd5 1000aab2 1000aaff 1000ab45 1000ab97
+1000da1e,1000da4c,CALL dword ptr [0x1001a108],IAT,KERNEL32.DLL!HeapAlloc
+1000da54,1000da7b,CALL dword ptr [0x1001a0fc],IAT,KERNEL32.DLL!HeapFree
+1000dbb0,1000dbe5,JMP dword ptr [EDX*0x4 + 0x1000dcf8],indexed candidates,1000dd08 1000dd10 1000dd1c 1000dd30
+1000dbb0,1000dbfd,JMP dword ptr [EAX*0x4 + 0x1000dc10],runtime,
+1000dbb0,1000dc04,JMP dword ptr [ECX*0x4 + 0x1000dd08],runtime,
+1000dbb0,1000dc0c,JMP dword ptr [ECX*0x4 + 0x1000dc8c],indexed candidates,1000dcef 1000dcdc 1000dcd4 1000dccc 1000dcc4 1000dcbc 1000dcb4 1000dcac
+1000dbb0,1000dc42,JMP dword ptr [EDX*0x4 + 0x1000dcf8],indexed candidates,1000dd08 1000dd10 1000dd1c 1000dd30
+1000dc49,1000dc68,JMP dword ptr [EDX*0x4 + 0x1000dcf8],indexed candidates,1000dd08 1000dd10 1000dd1c 1000dd30
+1000dc70,1000dc82,JMP dword ptr [EDX*0x4 + 0x1000dcf8],indexed candidates,1000dd08 1000dd10 1000dd1c 1000dd30
+1000dc70,1000dcef,JMP dword ptr [EDX*0x4 + 0x1000dcf8],indexed candidates,1000dd08 1000dd10 1000dd1c 1000dd30
+1000dbb0,1000dd67,JMP dword ptr [EDX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000dd6e,1000dd72,JMP dword ptr [ECX*0x4 + 0x1000de40],indexed candidates,1000de87
+1000dd79,1000dd8d,JMP dword ptr [EAX*0x4 + 0x1000dd98],runtime,
+1000dd79,1000dd94,JMP dword ptr [ECX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000dd79,1000ddbe,JMP dword ptr [EDX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000ddc5,1000dde8,JMP dword ptr [EDX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000ddf0,1000de1a,JMP dword ptr [EDX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000ddf0,1000de87,JMP dword ptr [EDX*0x4 + 0x1000de90],indexed candidates,1000dea0 1000dea8 1000deb8 1000decc
+1000dee5,1000df8a,CALL dword ptr [EBP + 0x14],runtime,
+1000dee5,1000df9c,CALL dword ptr [EBP + 0x14],runtime,
+1000e039,1000e05d,CALL dword ptr [EBP + 0x14],runtime,
+1000e38d,1000e394,CALL dword ptr [0x1001a0d0],IAT,KERNEL32.DLL!GetVersion
+1000e38d,1000e3dd,CALL dword ptr [0x1001a100],IAT,KERNEL32.DLL!GetCommandLineA
+1000e445,1000e477,CALL EAX,runtime,
+1000e445,1000e4d3,CALL EAX,runtime,
+1000e4e2,1000e50c,CALL dword ptr [0x1001d70c],initial pointer,1001030e
+1000e515,1000e522,CALL EAX,runtime,
+1000e530,1000e541,CALL dword ptr [0x1001a09c],IAT,KERNEL32.DLL!HeapCreate
+1000e530,1000e55f,CALL dword ptr [0x1001a0a0],IAT,KERNEL32.DLL!HeapDestroy
+1000e56c,1000e59a,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+1000e56c,1000e5a5,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+1000e56c,1000e5b2,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+1000e56c,1000e5d0,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+1000e56c,1000e5d8,CALL dword ptr [0x1001a0a0],IAT,KERNEL32.DLL!HeapDestroy
+1000e5e1,1000e5ee,CALL dword ptr [0x1001a108],IAT,KERNEL32.DLL!HeapAlloc
+1000e64a,1000e8a1,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+1000e64a,1000e8fc,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+1000e64a,1000e90e,CALL dword ptr [0x1001a0fc],IAT,KERNEL32.DLL!HeapFree
+1000ec7e,1000eca6,CALL dword ptr [0x1001a090],IAT,KERNEL32.DLL!HeapReAlloc
+1000ec7e,1000ecda,CALL dword ptr [0x1001a108],IAT,KERNEL32.DLL!HeapAlloc
+1000ec7e,1000ecf4,CALL dword ptr [0x1001a094],IAT,KERNEL32.DLL!VirtualAlloc
+1000ec7e,1000ed0b,CALL dword ptr [0x1001a0fc],IAT,KERNEL32.DLL!HeapFree
+1000ed2f,1000ed80,CALL dword ptr [0x1001a094],IAT,KERNEL32.DLL!VirtualAlloc
+1000f035,1000f03a,CALL dword ptr [0x1001a0d8],IAT,KERNEL32.DLL!GetModuleHandleA
+1000f035,1000f04a,CALL dword ptr [0x1001a0d4],IAT,KERNEL32.DLL!GetProcAddress
+1000f035,1000f056,CALL EAX,runtime,
+1000f499,1000f6ae,CALL dword ptr [0x1001a08c],IAT,KERNEL32.DLL!RaiseException
+1000fd90,1000fdf5,JMP dword ptr [EBX],runtime,
+1000fdf7,1000fe81,JMP dword ptr [EBX],runtime,
+100102e1,100102ea,CALL EAX,runtime,
+1001032e,1001033e,CALL dword ptr [0x1001a080],IAT,KERNEL32.DLL!GetCurrentProcess
+1001032e,10010345,CALL dword ptr [0x1001a084],IAT,KERNEL32.DLL!TerminateProcess
+1001032e,10010380,CALL EAX,runtime,
+1001032e,100103bf,CALL dword ptr [0x1001a088],IAT,KERNEL32.DLL!ExitProcess
+100103c7,100103d8,CALL EAX,runtime,
+100103e1,1001043a,CALL dword ptr [0x1001a070],IAT,KERNEL32.DLL!GetStartupInfoA
+100103e1,100104e0,CALL dword ptr [0x1001a074],IAT,KERNEL32.DLL!GetFileType
+100103e1,10010539,CALL dword ptr [0x1001a078],IAT,KERNEL32.DLL!GetStdHandle
+100103e1,10010547,CALL dword ptr [0x1001a074],IAT,KERNEL32.DLL!GetFileType
+100103e1,1001057e,CALL dword ptr [0x1001a07c],IAT,KERNEL32.DLL!SetHandleCount
+10010668,1001068b,CALL dword ptr [0x1001a050],IAT,KERNEL32.DLL!GetModuleFileNameA
+100108b5,100108d0,CALL EBP,local register candidate,KERNEL32.DLL!GetEnvironmentStringsW
+100108b5,100108e4,CALL dword ptr [0x1001a060],IAT,KERNEL32.DLL!GetEnvironmentStrings
+100108b5,10010910,CALL EBP,runtime,
+100108b5,10010948,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+100108b5,1001096a,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+100108b5,10010983,CALL dword ptr [0x1001a068],IAT,KERNEL32.DLL!FreeEnvironmentStringsW
+100108b5,10010996,CALL dword ptr [0x1001a060],IAT,KERNEL32.DLL!GetEnvironmentStrings
+100108b5,100109d4,CALL dword ptr [0x1001a06c],IAT,KERNEL32.DLL!FreeEnvironmentStringsA
+100109e7,100109fb,CALL dword ptr [0x1001a0cc],IAT,KERNEL32.DLL!DisableThreadLibraryCalls
+10010a07,10010a32,CALL EAX,runtime,
+10010a40,10010aad,CALL dword ptr [0x1001a050],IAT,KERNEL32.DLL!GetModuleFileNameA
+10010a40,10010b83,CALL dword ptr [0x1001a078],IAT,KERNEL32.DLL!GetStdHandle
+10010a40,10010b8a,CALL dword ptr [0x1001a0c8],IAT,KERNEL32.DLL!WriteFile
+10010b93,10010bd5,CALL dword ptr [0x1001a0bc],IAT,KERNEL32.DLL!LCMapStringW
+10010b93,10010bf1,CALL dword ptr [0x1001a0c0],IAT,KERNEL32.DLL!LCMapStringA
+10010b93,10010c3a,CALL dword ptr [0x1001a0c0],IAT,KERNEL32.DLL!LCMapStringA
+10010b93,10010c72,CALL dword ptr [0x1001a0c4],IAT,KERNEL32.DLL!MultiByteToWideChar
+10010ca7,10010cca,CALL dword ptr [0x1001a0c4],IAT,KERNEL32.DLL!MultiByteToWideChar
+10010ca7,10010ce0,CALL dword ptr [0x1001a0bc],IAT,KERNEL32.DLL!LCMapStringW
+10010ca7,10010d13,CALL dword ptr [0x1001a0bc],IAT,KERNEL32.DLL!LCMapStringW
+10010d5b,10010d7b,CALL dword ptr [0x1001a0bc],IAT,KERNEL32.DLL!LCMapStringW
+10010d5b,10010da0,CALL dword ptr [0x1001a064],IAT,KERNEL32.DLL!WideCharToMultiByte
+10011847,1001184d,JMP dword ptr [EAX*0x4 + 0x1001dc3e],indexed candidates,10011854 1001185a 1001185f 10011865 1001186a 10011870 10011876 1001187c 10011882 1001189e 100118a3 100118b9 100118be 100118da 100118ea 100118fe 1001190e 1001192e 10011933 1001194d 10011952 10011972 10011986 1001199e 100119b2 100119d2 100119d7 100119f1 100119f6 10011a16 10011a2a 10011a42 10011a56 10011a76 10011a7b 10011a95 10011a9a 10011aba 10011ace 10011ae6 10011afa 10011b1a 10011b1f 10011b39 10011b3e 10011b5e 10011b72 10011b8a 10011b9e 10011bbe 10011bc3 10011bdd 10011be2 10011c02 10011c16 10011c2e 10011c42 10011c62 10011c67 10011c81 10011c86 10011ca6 10011cba 10011cd2
+1001261d,10012665,CALL dword ptr [0x1001a0b8],IAT,KERNEL32.DLL!GetCPInfo
+100127b6,100127d0,JMP dword ptr [0x1001a0b0],IAT,KERNEL32.DLL!GetOEMCP
+100127b6,100127e5,JMP dword ptr [0x1001a0b4],IAT,KERNEL32.DLL!GetACP
+1001285c,10012870,CALL dword ptr [0x1001a0b8],IAT,KERNEL32.DLL!GetCPInfo
+10012a00,10012a35,JMP dword ptr [EDX*0x4 + 0x10012b48],indexed candidates,10012b58 10012b60 10012b6c 10012b80
+10012a00,10012a4d,JMP dword ptr [EAX*0x4 + 0x10012a60],runtime,
+10012a00,10012a54,JMP dword ptr [ECX*0x4 + 0x10012b58],runtime,
+10012a00,10012a5c,JMP dword ptr [ECX*0x4 + 0x10012adc],indexed candidates,10012b3f 10012b2c 10012b24 10012b1c 10012b14 10012b0c 10012b04 10012afc
+10012a00,10012a92,JMP dword ptr [EDX*0x4 + 0x10012b48],indexed candidates,10012b58 10012b60 10012b6c 10012b80
+10012a99,10012ab8,JMP dword ptr [EDX*0x4 + 0x10012b48],indexed candidates,10012b58 10012b60 10012b6c 10012b80
+10012ac0,10012ad2,JMP dword ptr [EDX*0x4 + 0x10012b48],indexed candidates,10012b58 10012b60 10012b6c 10012b80
+10012ac0,10012b3f,JMP dword ptr [EDX*0x4 + 0x10012b48],indexed candidates,10012b58 10012b60 10012b6c 10012b80
+10012a00,10012bb7,JMP dword ptr [EDX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012bbe,10012bc2,JMP dword ptr [ECX*0x4 + 0x10012c90],indexed candidates,10012cd7
+10012bc9,10012bdd,JMP dword ptr [EAX*0x4 + 0x10012be8],runtime,
+10012bc9,10012be4,JMP dword ptr [ECX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012bc9,10012c0e,JMP dword ptr [EDX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012c15,10012c38,JMP dword ptr [EDX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012c40,10012c6a,JMP dword ptr [EDX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012c40,10012cd7,JMP dword ptr [EDX*0x4 + 0x10012ce0],indexed candidates,10012cf0 10012cf8 10012d08 10012d1c
+10012d35,10012d47,CALL dword ptr [0x1001a0dc],IAT,KERNEL32.DLL!LoadLibraryA
+10012d35,10012d5f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10012d35,10012d70,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10012d35,10012d7d,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10012d35,10012d8d,CALL EAX,runtime,
+10012d35,10012d9f,CALL EAX,runtime,
+10012d35,10012db0,CALL dword ptr [0x1001e914],runtime,
+10012f02,10012f56,CALL dword ptr [EBX + ESI*0x4 + 0x8],runtime,
+10012fb8,10012fff,CALL dword ptr [EDI + ECX*0x4 + 0x4],runtime,
+10012fb8,1001303b,CALL dword ptr [EDI + ECX*0x4 + 0x8],runtime,
+10013090,100130cf,CALL dword ptr [0x1001a0a4],IAT,KERNEL32.DLL!GetStringTypeW
+10013090,100130e9,CALL dword ptr [0x1001a0a8],IAT,KERNEL32.DLL!GetStringTypeA
+10013090,1001311d,CALL dword ptr [0x1001a0a8],IAT,KERNEL32.DLL!GetStringTypeA
+10013090,10013155,CALL dword ptr [0x1001a0c4],IAT,KERNEL32.DLL!MultiByteToWideChar
+1001318d,100131ab,CALL dword ptr [0x1001a0c4],IAT,KERNEL32.DLL!MultiByteToWideChar
+1001318d,100131bd,CALL dword ptr [0x1001a0a4],IAT,KERNEL32.DLL!GetStringTypeW
+1001337a,100133dd,JMP dword ptr [EAX*0x4 + 0x1001381b],indexed candidates,100133e4 10013433 1001348a 100134b4 1001350f 10013586 100135bc 10013606 100135e5 1001366a 10013654 10013620
+10013d7a,10013d7a,JMP dword ptr [0x1001a0ac],IAT,KERNEL32.DLL!RtlUnwind
+100147b0,100147ea,CALL dword ptr [0x1001cafc],runtime,
+10014930,100149cd,JMP dword ptr [ECX*0x4 + 0x1001cab0],runtime,
+10014da0,10014e39,JMP dword ptr [ECX*0x4 + 0x1001cab0],runtime,
+10015220,10015270,CALL dword ptr [0x1001d080],runtime,
+10015220,10015293,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10015220,1001533f,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10015220,100153f6,JMP dword ptr [0x1001d090],runtime,
+100153fc,10015424,JMP dword ptr [0x1001d090],runtime,
+10015470,10015470,CALL dword ptr [0x1001cafc],runtime,
+100154e0,10015530,CALL dword ptr [0x1001d070],runtime,
+100154e0,1001557f,CALL dword ptr [0x1001d070],runtime,
+100154e0,100155ce,CALL dword ptr [0x1001d070],runtime,
+100154e0,1001561d,CALL dword ptr [0x1001d070],runtime,
+100154e0,10015680,JMP dword ptr [0x1001d090],runtime,
+10015690,100156b4,JMP dword ptr [0x1001d090],runtime,
+10015700,10015700,CALL dword ptr [0x1001cafc],runtime,
+10015770,10015770,CALL dword ptr [0x1001d070],runtime,
+10015770,1001585f,JMP dword ptr [0x1001d090],runtime,
+10015870,10015894,JMP dword ptr [0x1001d090],runtime,
+100158e0,100158e0,CALL dword ptr [0x1001cafc],runtime,
+10015950,10015950,CALL dword ptr [0x1001d070],runtime,
+10015950,100159b5,CALL dword ptr [0x1001d070],runtime,
+10015950,10015a2e,JMP dword ptr [0x1001d090],runtime,
+10015a40,10015a64,JMP dword ptr [0x1001d090],runtime,
+10015ab0,10015ab0,CALL dword ptr [0x1001cafc],runtime,
+10015b20,10015b70,CALL dword ptr [0x1001d0a0],runtime,
+10015b20,10015b7c,CALL dword ptr [0x1001d0a0],runtime,
+10015b20,10015b88,CALL dword ptr [0x1001d070],runtime,
+10015b20,10015bd7,CALL dword ptr [0x1001d070],runtime,
+10015b20,10015c26,CALL dword ptr [0x1001d070],runtime,
+10015b20,10015c75,CALL dword ptr [0x1001d070],runtime,
+10015b20,10015cd8,JMP dword ptr [0x1001d090],runtime,
+10015cde,10015d04,JMP dword ptr [0x1001d090],runtime,
+10015d50,10015d50,CALL dword ptr [0x1001cafc],runtime,
+10015dc0,10015e93,JMP dword ptr [0x1001d090],runtime,
+10015ea0,10015ec6,JMP dword ptr [0x1001d090],runtime,
+10015f10,10015f10,CALL dword ptr [0x1001cafc],runtime,
+10015f80,10015fd0,CALL dword ptr [0x1001d080],runtime,
+10015f80,10015ff3,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10015f80,10016089,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10015f80,1001612a,JMP dword ptr [0x1001d090],runtime,
+10015f80,10016154,JMP dword ptr [0x1001d090],runtime,
+100161a0,100161a0,CALL dword ptr [0x1001cafc],runtime,
+10016210,10016210,CALL dword ptr [0x1001d070],runtime,
+10016210,100162d3,JMP dword ptr [0x1001d090],runtime,
+100162e0,10016304,JMP dword ptr [0x1001d090],runtime,
+10016350,10016350,CALL dword ptr [0x1001cafc],runtime,
+100163c0,100163c0,CALL dword ptr [0x1001d070],runtime,
+100163c0,1001640f,CALL dword ptr [0x1001d070],runtime,
+100163c0,10016472,JMP dword ptr [0x1001d090],runtime,
+10016480,100164a4,JMP dword ptr [0x1001d090],runtime,
+100164f0,100164f0,CALL dword ptr [0x1001cafc],runtime,
+10016560,100165b0,CALL dword ptr [0x1001d0a0],runtime,
+10016560,100165bc,CALL dword ptr [0x1001d0a0],runtime,
+10016560,100165c8,CALL dword ptr [0x1001d070],runtime,
+10016560,1001660c,CALL dword ptr [0x1001d070],runtime,
+10016560,10016650,CALL dword ptr [0x1001d070],runtime,
+10016560,10016694,CALL dword ptr [0x1001d070],runtime,
+10016560,100166ec,JMP dword ptr [0x1001d090],runtime,
+10016700,10016724,JMP dword ptr [0x1001d090],runtime,
+10016770,10016770,CALL dword ptr [0x1001cafc],runtime,
+100167e0,10016830,CALL dword ptr [0x1001d070],runtime,
+100167e0,10016874,CALL dword ptr [0x1001d070],runtime,
+100167e0,100168b8,CALL dword ptr [0x1001d070],runtime,
+100167e0,100168fc,CALL dword ptr [0x1001d070],runtime,
+100167e0,10016954,JMP dword ptr [0x1001d090],runtime,
+1001695a,10016984,JMP dword ptr [0x1001d090],runtime,
+100169d0,100169d0,CALL dword ptr [0x1001cafc],runtime,
+10016a40,10016a9f,JMP dword ptr [0x1001d090],runtime,
+10016ab0,10016acc,JMP dword ptr [0x1001d090],runtime,
+10016b20,10016b20,CALL dword ptr [0x1001cafc],runtime,
+10016b90,10016c4b,JMP dword ptr [0x1001d090],runtime,
+10016c60,10016c86,JMP dword ptr [0x1001d090],runtime,
+10016cd0,10016cd0,CALL dword ptr [0x1001cafc],runtime,
+10016d40,10016d90,CALL dword ptr [0x1001d080],runtime,
+10016d40,10016da7,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10016d40,10016dd5,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10016d40,10016e0c,JMP dword ptr [0x1001d090],runtime,
+10016e20,10016e44,JMP dword ptr [0x1001d090],runtime,
+10016e90,10016e90,CALL dword ptr [0x1001cafc],runtime,
+10016f00,10016f00,CALL dword ptr [0x1001d070],runtime,
+10016f00,10016f26,CALL dword ptr [0x1001d070],runtime,
+10016f00,10016f5c,JMP dword ptr [0x1001d090],runtime,
+10016f70,10016f94,JMP dword ptr [0x1001d090],runtime,
+10016fe0,10016fe0,CALL dword ptr [0x1001cafc],runtime,
+10017050,10017050,CALL dword ptr [0x1001d070],runtime,
+10017050,100170bd,JMP dword ptr [0x1001d090],runtime,
+100170d0,100170f4,JMP dword ptr [0x1001d090],runtime,
+10017140,10017140,CALL dword ptr [0x1001cafc],runtime,
+100171b0,10017200,CALL dword ptr [0x1001d0a0],runtime,
+100171b0,1001720c,CALL dword ptr [0x1001d0a0],runtime,
+100171b0,10017218,CALL dword ptr [0x1001d070],runtime,
+100171b0,1001722e,CALL dword ptr [0x1001d070],runtime,
+100171b0,10017244,CALL dword ptr [0x1001d070],runtime,
+100171b0,1001725a,CALL dword ptr [0x1001d070],runtime,
+100171b0,10017280,JMP dword ptr [0x1001d090],runtime,
+10017290,100172b4,JMP dword ptr [0x1001d090],runtime,
+10017300,10017300,CALL dword ptr [0x1001cafc],runtime,
+10017370,100173c0,CALL dword ptr [0x1001d070],runtime,
+10017370,100173d6,CALL dword ptr [0x1001d070],runtime,
+10017370,100173ec,CALL dword ptr [0x1001d070],runtime,
+10017370,10017402,CALL dword ptr [0x1001d070],runtime,
+10017370,10017428,JMP dword ptr [0x1001d090],runtime,
+1001742e,10017454,JMP dword ptr [0x1001d090],runtime,
+100174a0,100174a0,CALL dword ptr [0x1001cafc],runtime,
+10017510,100175d1,JMP dword ptr [0x1001d090],runtime,
+100175e0,10017606,JMP dword ptr [0x1001d090],runtime,
+10017650,10017650,CALL dword ptr [0x1001cafc],runtime,
+10018450,100184a0,CALL dword ptr [0x1001d080],runtime,
+10018450,100184b7,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10018450,100184d5,CALL dword ptr [EAX*0x4 + 0x1001cc70],indexed candidates,100176c0 100176cc 100176d8 100176e4 100176f0 10017700 10017710 10017720 10017730 1001773c 10017748 10017754 10017760 10017770 10017780 10017790 100177a0 100177ac 100177b8 100177c8 100177d4 100177e4 100177f4 10017804 10017814 10017820 1001782c 10017838 10017844 10017854 10017864 10017874 10017884 10017890 100178a0 100178ac 100178b8 100178c8 100178d8 100178e8 100178f8 10017904 10017910 1001791c 10017928 10017938 10017948 10017958 10017968 10017974 10017980 1001798c 10017998 100179a8 100179b8 100179c8 100179d8 100179e4 100179f0 100179fc 10017a08 10017a18 10017a28 10017a38 10017a48 10017a58 10017a68 10017a78 10017a88 10017a94 10017aa0 10017ab0 10017abc 10017ac8 10017ad4 10017ae0 10017aec 10017afc 10017b0c 10017b1c 10017b2c 10017b3c 10017b4c 10017b5c 10017b6c 10017b78 10017b80 10017b8c 10017b98 10017ba4 10017bb0 10017bb8 10017bc4 10017bd4 10017be4 10017bf4 10017c04 10017c14 10017c24 10017c34 10017c44 10017c54 10017c60 10017c6c 10017c7c 10017c8c 10017c98 10017ca4 10017cb4 10017cc4 10017cd4 10017ce4 10017cf4 10017d04 10017d14 10017d24 10017d34 10017d40 10017d4c 10017d5c 10017d68 10017d74 10017d80 10017d8c 10017d98 10017da8 10017db8 10017dc8 10017dd8 10017de4 10017df0 10017dfc 10017e08 10017e14 10017e20 10017e30 10017e3c 10017e44 10017e50 10017e58 10017e60 10017e6c 10017e78 10017e84 10017e90 10017e9c 10017eac 10017eb8 10017ec4 10017ed4 10017ee0 10017eec 10017efc 10017f08 10017f14 10017f20 10017f2c 10017f38 10017f48 10017f54 10017f60 10017f6c 10017f78 10017f84 10017f90 10017f9c 10017fa4 10017fb0 10017fbc 10017fc4 10017fd0 10017fd8 10017fe0 10017fec 10017ff8 10018004 10018010 1001801c 10018028 10018034 10018040 1001804c 10018058 10018068 10018074 1001807c 10018088 10018090 10018098 100180a4 100180b0 100180bc 100180c8 100180d8 100180e8 100180f8 10018108 10018118 10018128 10018138 10018148 10018154 10018160 1001816c 10018178 10018184 10018190 1001819c 100181a8 100181b8 100181c8 100181d8 100181e8 100181f8 10018208 10018218 10018228 10018234 10018240 1001824c 10018258 10018264 10018270 10018280 1001828c 1001829c 100182ac 100182bc 100182cc 100182dc 100182ec 100182fc 1001830c 10018318 10018324 10018330 1001833c 10018348 10018358 10018364 10018370 10018380 10018390 100183a0 100183b0 100183c0 100183d0 100183e0 100183f0 100183fc 10018408 10018414 10018420 1001842c 10018438 10018444
+10018450,100184fc,JMP dword ptr [0x1001d090],runtime,
+10018510,10018534,JMP dword ptr [0x1001d090],runtime,
+10018580,10018580,CALL dword ptr [0x1001cafc],runtime,
+100185f0,100185f0,CALL dword ptr [0x1001d070],runtime,
+100185f0,1001863d,JMP dword ptr [0x1001d090],runtime,
+10018650,10018670,JMP dword ptr [0x1001d090],runtime,
+100186c0,100186c0,CALL dword ptr [0x1001cafc],runtime,
+10018730,10018730,CALL dword ptr [0x1001d070],runtime,
+10018730,10018746,CALL dword ptr [0x1001d070],runtime,
+10018730,1001876c,JMP dword ptr [0x1001d090],runtime,
+10018780,100187a0,JMP dword ptr [0x1001d090],runtime,
+100187f0,100187f0,CALL dword ptr [0x1001cafc],runtime,
+10018860,100188b0,CALL dword ptr [0x1001d0a0],runtime,
+10018860,100188bc,CALL dword ptr [0x1001d0a0],runtime,
+10018860,100188c8,CALL dword ptr [0x1001d070],runtime,
+10018860,100188d6,CALL dword ptr [0x1001d070],runtime,
+10018860,100188e4,CALL dword ptr [0x1001d070],runtime,
+10018860,100188f2,CALL dword ptr [0x1001d070],runtime,
+10018860,10018910,JMP dword ptr [0x1001d090],runtime,
+10018920,10018940,JMP dword ptr [0x1001d090],runtime,
+10018990,10018990,CALL dword ptr [0x1001cafc],runtime,
+10018a00,10018a50,CALL dword ptr [0x1001d070],runtime,
+10018a00,10018a5e,CALL dword ptr [0x1001d070],runtime,
+10018a00,10018a6c,CALL dword ptr [0x1001d070],runtime,
+10018a00,10018a7a,CALL dword ptr [0x1001d070],runtime,
+10018a00,10018a98,JMP dword ptr [0x1001d090],runtime,
+10018a9e,10018ac0,JMP dword ptr [0x1001d090],runtime,
+10018b10,10018b10,CALL dword ptr [0x1001cafc],runtime,
+10018b80,10018bdf,JMP dword ptr [0x1001d090],runtime,
+10018bf0,10018c0c,JMP dword ptr [0x1001d090],runtime,
+10018c60,10018c60,CALL dword ptr [0x1001cafc],runtime,
+10018cd0,10018d79,JMP dword ptr [0x1001d090],runtime,
+10018d7f,10018da2,JMP dword ptr [0x1001d090],runtime,
+10018df0,10018df0,CALL dword ptr [0x1001cafc],runtime,
+100191d0,100191d0,CALL dword ptr [0x1001cafc],runtime,
+10019233,100192e4,JMP EAX,runtime,
+10019233,10019323,JMP EAX,runtime,

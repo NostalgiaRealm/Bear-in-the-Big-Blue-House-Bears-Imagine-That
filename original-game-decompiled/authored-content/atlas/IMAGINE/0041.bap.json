@@ -1,0 +1,151 @@
+{
+  "file": "atlas/IMAGINE/0041.bap",
+  "size": 359,
+  "sha256": "c0562240a0081da52407b07028c7c409fb97365d1e24776607f9c80839c4db42",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dRollerCharacters",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "BOOK",
+    "FORMS",
+    "AniBaOjoIcon",
+    "dStickOjo",
+    "AniBaPPIcon",
+    "dStickPnP",
+    "AniBaBearIcon",
+    "dStickBear",
+    "AniBaTreeloIcon",
+    "dStickTreelo",
+    "AniBaTutterIcon",
+    "dStickTutter",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 267,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 271,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dRollerCharacters"
+    },
+    {
+      "offset": 279,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 287,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "BOOK"
+      ]
+    },
+    {
+      "offset": 303,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "AniBaOjoIcon",
+        "dStickOjo",
+        "AniBaPPIcon",
+        "dStickPnP",
+        "AniBaBearIcon",
+        "dStickBear",
+        "AniBaTreeloIcon",
+        "dStickTreelo",
+        "AniBaTutterIcon",
+        "dStickTutter"
+      ]
+    },
+    {
+      "offset": 351,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 355,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

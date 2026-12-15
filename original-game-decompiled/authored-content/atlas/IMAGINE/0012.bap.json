@@ -1,0 +1,255 @@
+{
+  "file": "atlas/IMAGINE/0012.bap",
+  "size": 551,
+  "sha256": "b02989d9a169f7a7f1d61e4c4b0e25d5d2992ed102dd552753e7cc7af4115db3",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropMedPip",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaCastleFinalPipPop",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropFruitBowl",
+    "null",
+    "AniBaPropflowerVase",
+    "AniBaPropGoblets",
+    "AniBaPropCrown",
+    "AniBaPropprincessHat",
+    "AniBaPropSceptor",
+    "AniBaPropBirdcage",
+    "AniBaPropTreasureChest",
+    "AniBaPropKnight",
+    "AniBaPropPie2",
+    "AniBaPropWizHat",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 379,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 383,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropMedPip"
+    },
+    {
+      "offset": 391,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 399,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaCastleFinalPipPop"
+    },
+    {
+      "offset": 407,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 427,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaPropFruitBowl",
+        "null",
+        "null",
+        "AniBaPropflowerVase",
+        "null",
+        "null",
+        "AniBaPropGoblets",
+        "null",
+        "null",
+        "AniBaPropCrown",
+        "AniBaPropprincessHat",
+        "null",
+        "AniBaPropSceptor",
+        "AniBaPropBirdcage",
+        "AniBaPropTreasureChest",
+        "AniBaPropSceptor",
+        "AniBaPropKnight",
+        "null",
+        "AniBaPropFruitBowl",
+        "AniBaPropPie2",
+        "null",
+        "AniBaPropWizHat",
+        "null",
+        "null",
+        "AniBaPropCrown",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 543,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 547,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

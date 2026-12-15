@@ -1,0 +1,292 @@
+address,length,type,value,referenced_from_functions
+0040b216,30,string,GAIsProcessorFeaturePresent,
+0040b234,9,string,KERNEL32,004053a4
+0040b240,6,string,e+000,004054cb
+0040b2a6,12,unicode,null),00405ae0
+0040b2b5,6,string,null),00405ae0
+0040b2bc,16,string,runtime error ,
+0040b2d0,16,string,"TLOSS error
+",
+0040b2e0,16,string,"SING error
+",
+0040b2f0,16,string,"DOMAIN error
+",
+0040b300,40,string,"R6028
+- unable to initialize heap
+",
+0040b328,56,string,"R6027
+- not enough space for lowio initialization
+",
+0040b360,56,string,"R6026
+- not enough space for stdio initialization
+",
+0040b398,40,string,"R6025
+- pure virtual function call
+",
+0040b3c0,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+0040b3f8,44,string,"R6019
+- unable to open console device
+",
+0040b424,36,string,"R6018
+- unexpected heap error
+",
+0040b448,48,string,"R6017
+- unexpected multithread lock error
+",
+0040b478,44,string,"R6016
+- not enough space for thread data
+",
+0040b4a4,36,string,"
+abnormal program termination
+",
+0040b4c8,44,string,"R6009
+- not enough space for environment
+",00406c01;0040ccd4
+0040b4f4,44,string,"R6008
+- not enough space for arguments
+",
+0040b520,40,string,"R6002
+- floating point not loaded
+",
+0040b548,37,string,Microsoft Visual C++ Runtime Library,00406c01
+0040b574,26,string,"Runtime Error!
+
+Program: ",00406c01
+0040b594,23,string,<program name unknown>,00406c01
+0040b5c4,19,string,GetLastActivePopup,00409897
+0040b5d8,16,string,GetActiveWindow,00409897
+0040b5e8,12,string,MessageBoxA,00409897
+0040b5f4,11,string,user32.dll,00409897
+0040b618,7,string,1#QNAN,00409f80
+0040b620,6,string,1#INF,00409f80
+0040b628,6,string,1#IND,00409f80
+0040b630,7,string,1#SNAN,00409f80
+0040b8ce,15,TerminatedCString,FormatMessageA,
+0040b8e0,13,TerminatedCString,GetLastError,
+0040b8f0,12,TerminatedCString,FreeLibrary,
+0040b8fe,15,TerminatedCString,GetProcAddress,
+0040b910,13,TerminatedCString,LoadLibraryA,
+0040b920,6,TerminatedCString,Sleep,
+0040b928,25,TerminatedCString,GetPrivateProfileStringA,
+0040b944,19,TerminatedCString,OutputDebugStringA,
+0040b95a,20,TerminatedCString,GetSystemDirectoryA,
+0040b970,21,TerminatedCString,GetWindowsDirectoryA,
+0040b988,19,TerminatedCString,GetModuleFileNameA,
+0040b99e,22,TerminatedCString,GetVolumeInformationA,
+0040b9b6,18,TerminatedCString,GetDiskFreeSpaceA,
+0040b9ca,19,TerminatedCString,GetExitCodeProcess,
+0040b9de,13,TerminatedCString,KERNEL32.dll,
+0040b9ee,17,TerminatedCString,GetSystemMetrics,
+0040ba02,12,TerminatedCString,MessageBoxA,
+0040ba10,23,TerminatedCString,ChangeDisplaySettingsA,
+0040ba2a,21,TerminatedCString,EnumDisplaySettingsA,
+0040ba42,10,TerminatedCString,ReleaseDC,
+0040ba4e,6,TerminatedCString,GetDC,
+0040ba56,19,TerminatedCString,GetWindowPlacement,
+0040ba6c,16,TerminatedCString,IsWindowVisible,
+0040ba7e,12,TerminatedCString,EnumWindows,
+0040ba8c,9,TerminatedCString,IsWindow,
+0040ba98,19,TerminatedCString,SetWindowPlacement,
+0040baae,10,TerminatedCString,GetWindow,
+0040baba,14,TerminatedCString,GetClassNameA,
+0040baca,15,TerminatedCString,GetWindowTextA,
+0040badc,13,TerminatedCString,GetTopWindow,
+0040baec,10,TerminatedCString,wsprintfA,
+0040baf8,20,TerminatedCString,SetForegroundWindow,
+0040bb0c,11,TerminatedCString,USER32.dll,
+0040bb1a,14,TerminatedCString,GetDeviceCaps,
+0040bb28,10,TerminatedCString,GDI32.dll,
+0040bb34,12,TerminatedCString,RegFlushKey,
+0040bb42,12,TerminatedCString,RegCloseKey,
+0040bb50,14,TerminatedCString,RegDeleteKeyA,
+0040bb60,12,TerminatedCString,RegOpenKeyA,
+0040bb6c,13,TerminatedCString,ADVAPI32.dll,
+0040bb7c,16,TerminatedCString,ShellExecuteExA,
+0040bb8c,12,TerminatedCString,SHELL32.dll,
+0040bb9a,10,TerminatedCString,RtlUnwind,
+0040bba6,12,TerminatedCString,ExitProcess,
+0040bbb4,17,TerminatedCString,TerminateProcess,
+0040bbc8,18,TerminatedCString,GetCurrentProcess,
+0040bbdc,17,TerminatedCString,GetModuleHandleA,
+0040bbf0,16,TerminatedCString,GetStartupInfoA,
+0040bc02,16,TerminatedCString,GetCommandLineA,
+0040bc14,11,TerminatedCString,GetVersion,
+0040bc22,10,TerminatedCString,HeapAlloc,
+0040bc2e,9,TerminatedCString,HeapFree,
+0040bc3a,12,TerminatedCString,HeapReAlloc,
+0040bc48,9,TerminatedCString,HeapSize,
+0040bc54,25,TerminatedCString,UnhandledExceptionFilter,
+0040bc70,24,TerminatedCString,FreeEnvironmentStringsA,
+0040bc8a,24,TerminatedCString,FreeEnvironmentStringsW,
+0040bca4,20,TerminatedCString,WideCharToMultiByte,
+0040bcba,22,TerminatedCString,GetEnvironmentStrings,
+0040bcd2,23,TerminatedCString,GetEnvironmentStringsW,
+0040bcec,15,TerminatedCString,SetHandleCount,
+0040bcfe,13,TerminatedCString,GetStdHandle,
+0040bd0e,12,TerminatedCString,GetFileType,
+0040bd1c,12,TerminatedCString,HeapDestroy,
+0040bd2a,11,TerminatedCString,HeapCreate,
+0040bd38,12,TerminatedCString,VirtualFree,
+0040bd46,10,TerminatedCString,WriteFile,
+0040bd52,28,TerminatedCString,SetUnhandledExceptionFilter,
+0040bd70,13,TerminatedCString,IsBadReadPtr,
+0040bd80,14,TerminatedCString,IsBadWritePtr,
+0040bd90,13,TerminatedCString,IsBadCodePtr,
+0040bda0,13,TerminatedCString,VirtualAlloc,
+0040bdb0,20,TerminatedCString,MultiByteToWideChar,
+0040bdc6,15,TerminatedCString,GetStringTypeA,
+0040bdd8,15,TerminatedCString,GetStringTypeW,
+0040bdea,15,TerminatedCString,SetFilePointer,
+0040bdfc,10,TerminatedCString,GetCPInfo,
+0040be08,7,TerminatedCString,GetACP,
+0040be12,9,TerminatedCString,GetOEMCP,
+0040be1e,13,TerminatedCString,LCMapStringA,
+0040be2e,13,TerminatedCString,LCMapStringW,
+0040be3e,13,TerminatedCString,SetStdHandle,
+0040be4e,17,TerminatedCString,FlushFileBuffers,
+0040be62,12,TerminatedCString,CloseHandle,
+0040be70,19,TerminatedCString,GetFileAttributesA,
+0040c040,24,string,%EXTRNSTR_DEFAULT_STR%,00401180;004014c0;00401fc0;00402620;00402950;00402d30;00402f20;00403150;004033e0;00403550
+0040c058,10,string,NeedCDTit,00402620
+0040c068,59,string,Windows NT only: Unable to write settings to the registry.,00401a00
+0040c0a4,36,string,The graphics mode is not supported.,00401a00
+0040c0c8,55,string,The display driver failed the specified graphics mode.,00401a00
+0040c100,94,string,An invalid parameter was passed in. This can include an invalid flag or combination of flags.,00401a00
+0040c160,39,string,An invalid set of flags was passed in.,00401a00
+0040c188,71,string,The computer must be restarted in order for the graphics mode to work.,00401a00
+0040c1d0,36,string,The settings change was successful.,00401a00
+0040c1f4,11,string,Res Change,00401a00
+0040c20c,8,string,Strings,00402620;00402950;00402d30;00402f20;00403550;0040c208
+0040c214,6,string,Paths,00401fc0;00403150;004033e0;0040c204
+0040c21c,8,string,Product,00401fc0;00402f20;00403150;004033e0;00403550;0040c200
+0040c224,13,string,GetLastError,00401d90
+0040c234,16,string,Debug Message,00401d90
+0040c24c,10,string,SetupArgs,00401fc0;00403150
+0040c258,6,string,Setup,00401fc0;00403150
+0040c260,11,string,LaunchArgs,00401fc0;00403150
+0040c26c,7,string,Launch,00401fc0;00403150
+0040c274,8,string,ChkFile,00401fc0;004033e0
+0040c27c,10,string,VolumeKey,00401fc0
+0040c288,7,string,Volume,00401fc0;00402620
+0040c290,17,string,InstalledVersion,00401fc0;004033e0
+0040c2a4,14,string,IniKeyVersion,00401fc0
+0040c2b4,7,string,HDRoot,00401fc0
+0040c2bc,9,string,IniKeyHD,00401fc0
+0040c2c8,7,string,CDRoot,00401fc0;00402620
+0040c2d0,9,string,IniKeyCD,00401fc0
+0040c2dc,9,string,INSTMISC,00401fc0
+0040c2ec,9,string,IniGroup,00401fc0
+0040c2f8,8,string,IniFile,00401fc0
+0040c300,10,string,WinSysDir,00401fc0
+0040c30c,7,string,WinDir,00401fc0
+0040c314,8,string,Version,00401fc0;004030e0;004033e0
+0040c31c,10,string,Publisher,00401fc0
+0040c328,6,string,Title,00401fc0
+0040c330,9,string,ShortTit,00401fc0;004030e0
+0040c33c,7,string,ApRoot,00401fc0
+0040c344,6,string,DEBUG,00401fc0;00402620;00402f20
+0040c34c,8,string,showMsg,00401fc0
+0040c358,7,string,KA.INI,00401fc0;00402620;00403550
+0040c360,28,string,Cancelled trying to find cd,00402620
+0040c37c,10,string,NoCdCheck,00402620
+0040c388,7,string,NeedCD,00402620
+0040c398,18,string,Working Directory,00402840
+0040c3b0,11,string,DDEBusyTit,00402950
+0040c3bc,8,string,DDEBusy,00402950
+0040c3c4,11,string,DDEFailTit,00402950
+0040c3d0,8,string,DDEFail,00402950
+0040c3d8,14,string,DDETimeoutTit,00402950
+0040c3e8,11,string,DDETimeout,00402950
+0040c3f4,11,string,NoAssocTit,00402950
+0040c400,8,string,NoAssoc,00402950
+0040c408,12,string,BadAssocTit,00402950
+0040c414,9,string,BadAssoc,00402950
+0040c420,11,string,NoShareTit,00402950
+0040c42c,8,string,NoShare,00402950
+0040c434,15,string,DLLNotFoundTit,00402950
+0040c444,12,string,DLLNotFound,00402950
+0040c450,15,string,OutOfMemoryTit,00402950
+0040c460,12,string,OutOfMemory,00402950
+0040c46c,16,string,AccessDeniedTit,00402950
+0040c47c,13,string,AccessDenied,00402950
+0040c48c,16,string,PathNotFoundTit,00402950
+0040c49c,13,string,PathNotFound,00402950
+0040c4ac,16,string,FileNotFoundTit,00402950
+0040c4bc,13,string,FileNotFound,00402950
+0040c4cc,16,string,MayInstallTit,00402d30
+0040c4dc,12,string,MayInstall,00402d30
+0040c4e8,18,string,Using GetDiskFree,00402e20
+0040c4fc,20,string,GetDiskFreeSpaceExA,00402e20
+0040c510,20,string,Using GetDiskFreeEx,00402e20
+0040c524,13,string,KERNEL32.DLL,00402e20
+0040c534,20,string,NotEnoughHDSpaceTit,00402f20
+0040c548,17,string,NotEnoughHDSpace,00402f20
+0040c55c,48,string,Current HD Size=%d Minimum HD required=%d (Meg),00402f20
+0040c58c,10,string,CachePath,00402f20
+0040c598,17,string,MinimumCacheSize,00402f20
+0040c5b0,14,string,switched back,00403150
+0040c5c0,29,string,CHeck for dual startup crash,00403150
+0040c5e0,31,string,Application is already running,00403150
+0040c600,11,string,SetupClass,00403150
+0040c60c,11,string,SetupTitle,00403150
+0040c618,14,string,LaunchWorkDir,00403150
+0040c628,9,string,WinClass,00403150
+0040c634,9,string,WinTitle,00403150
+0040c640,50,string,"Had a previous instance, acording to winmain args",00403150
+0040c674,39,string,Application installed version is older,004033e0
+0040c69c,35,string,Application Doesn't have a chkfile,004033e0
+0040c6c0,22,string,couldn't find chkfile,004033e0
+0040c6d8,36,string,Application Doesn't have an install,004033e0
+0040c700,10,string,NoInstall,004033e0
+0040c70c,19,string,Video Change Error,00403550
+0040c720,12,string,NoVidChgTit,00403550
+0040c72c,41,string,This program performs best in 256 colors,00403550
+0040c758,44,string,"current mode < 8 bits, checking for >8 bits",00403550
+0040c784,44,string,"current mode != 8 bits, checking for 8 bits",00403550
+0040c7b0,14,string,Checking okay,00403550
+0040c7c0,37,string,"Current Mode = %d, Checking for = %d",00403550
+0040c7e8,10,string,VideoWarn,00403550
+0040c7f4,33,string,KA.INI sets this mode to a no no,00403550
+0040c818,9,string,"%d,%d,%d",00403550
+0040c824,19,string,NoVidChg requested,00403550
+0040c838,8,string,LCHCDAP,00403550
+0040c840,9,string,NoVidChg,00403550
+0040c84c,8,string,testing,00403550
+0040c854,34,string,No VideoMode switch variables set,00403550
+0040c884,20,string,No VideoMode switch,00403550
+0040c898,10,string,VideoMode,00403550
+0040c8a4,30,string,No VideoMode switch requested,00403550
+0040c8c4,50,string,No VideoMode switch because of lack of disk space,00403550
+0040c8f8,32,string,Deleted old uninstall referance,00403cf0
+0040c918,10,string,%s%s%#.2f,00403cf0
+0040c924,11,string,%s%s%#1.1f,00403cf0
+0040c930,51,string,Couldn't open Microsoft Uninstall path in Registry,00403cf0
+0040c964,52,string,SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall,00403cf0
+0040f162,30,TerminatedUnicode,StringFileInfo,
+0040f186,18,TerminatedUnicode,040904b0,
+0040f19e,18,TerminatedUnicode,Comments,
+0040f1b6,24,TerminatedUnicode,CompanyName,
+0040f1d0,40,TerminatedUnicode,Knowledge Adventure,
+0040f1fe,32,TerminatedUnicode,FileDescription,
+0040f220,16,TerminatedUnicode,lchcdap,
+0040f236,24,TerminatedUnicode,FileVersion,
+0040f250,10,TerminatedUnicode,1.05,
+0040f262,26,TerminatedUnicode,InternalName,
+0040f27c,16,TerminatedUnicode,lchcdap,
+0040f292,30,TerminatedUnicode,LegalCopyright,
+0040f2b0,74,TerminatedUnicode,Copyright © 1999 Knowledge Adventure,
+0040f302,32,TerminatedUnicode,LegalTrademarks,
+0040f32a,34,TerminatedUnicode,OriginalFilename,
+0040f34c,24,TerminatedUnicode,lchcdap.exe,
+0040f36a,26,TerminatedUnicode,PrivateBuild,
+0040f38a,24,TerminatedUnicode,ProductName,
+0040f3a4,22,TerminatedUnicode,KA lchcdap,
+0040f3c2,30,TerminatedUnicode,ProductVersion,
+0040f3e0,8,TerminatedUnicode,1.0,
+0040f3ee,26,TerminatedUnicode,SpecialBuild,
+0040f40e,24,TerminatedUnicode,VarFileInfo,
+0040f42e,24,TerminatedUnicode,Translation,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

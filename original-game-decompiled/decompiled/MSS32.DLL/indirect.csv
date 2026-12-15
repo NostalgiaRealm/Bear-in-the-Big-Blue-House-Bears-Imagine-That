@@ -1,0 +1,1507 @@
+owner,site,instruction,basis,targets
+21101030,21101114,CALL dword ptr [ESP + 0xc],runtime,
+21101030,21101174,CALL dword ptr [ESP + 0xc],runtime,
+21101030,211011d4,CALL dword ptr [ESP + 0xc],runtime,
+21101030,21101239,CALL dword ptr [ESP + 0xc],runtime,
+211013b0,211013cc,CALL dword ptr [0x2113e004],IAT,KERNEL32.DLL!SuspendThread
+211013b0,211014b5,CALL dword ptr [EAX + 0x4],runtime,
+211013b0,21101509,CALL dword ptr [0x2113e108],IAT,KERNEL32.DLL!ResumeThread
+21101513,21101547,CALL EBX,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21101513,21101582,CALL EBX,runtime,
+21101513,211015a6,CALL ESI,runtime,
+21101513,211015c6,CALL EDI,runtime,
+21101513,211015d6,CALL EBX,runtime,
+211015f0,2110164c,CALL dword ptr [ESP + 0x10],runtime,
+211015f0,211016c2,CALL dword ptr [ESP + 0x10],runtime,
+211015f0,21101718,CALL dword ptr [ESP + 0x10],runtime,
+211015f0,2110176e,CALL dword ptr [ESP + 0x10],runtime,
+211015f0,211017d8,CALL dword ptr [0x2113e018],IAT,KERNEL32.DLL!SetEvent
+211015f0,211017e7,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211015f0,211017f9,CALL ESI,local register candidate,KERNEL32.DLL!CloseHandle
+211015f0,21101802,CALL ESI,local register candidate,KERNEL32.DLL!CloseHandle
+21101850,2110186f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21101850,2110187e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21101890,2110189f,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211018c0,2110192d,CALL dword ptr [0x2113e02c],IAT,KERNEL32.DLL!CreateEventA
+211018c0,2110194a,CALL dword ptr [0x2113e028],IAT,KERNEL32.DLL!CreateThread
+211018c0,21101958,CALL dword ptr [0x2113e024],IAT,KERNEL32.DLL!SetThreadPriority
+21101bd0,21101bd4,CALL dword ptr [0x2113e034],IAT,KERNEL32.DLL!GetCurrentProcessId
+21101bd0,21101be0,CALL dword ptr [0x2113e030],IAT,KERNEL32.DLL!GetModuleHandleA
+21101bd0,21101bf3,CALL dword ptr [0x2113e16c],IAT,USER32.DLL!GetTopWindow
+21101bd0,21101c13,CALL dword ptr [0x2113e160],IAT,USER32.DLL!GetWindowThreadProcessId
+21101bd0,21101c26,CALL EDI,local register candidate,USER32.DLL!GetWindowLongA
+21101bd0,21101c2f,CALL EDI,local register candidate,USER32.DLL!GetWindowLongA
+21101bd0,21101c50,CALL EBX,local register candidate,USER32.DLL!GetWindow
+21101bd0,21101c64,CALL dword ptr [0x2113e170],IAT,USER32.DLL!GetActiveWindow
+21101cc0,21101cd2,CALL dword ptr [0x2113e040],IAT,KERNEL32.DLL!GetModuleFileNameA
+21101cc0,21101d0c,CALL dword ptr [0x2113e03c],IAT,KERNEL32.DLL!GetWindowsDirectoryA
+21101cc0,21101d36,CALL dword ptr [0x2113e15c],IAT,USER32.DLL!MessageBoxA
+21101cc0,21101d4f,CALL dword ptr [0x2113e038],IAT,KERNEL32.DLL!GetSystemDirectoryA
+21101cc0,21101d79,CALL dword ptr [0x2113e15c],IAT,USER32.DLL!MessageBoxA
+21101df0,21101e16,JMP dword ptr [EAX*0x4 + 0x21101ec4],indexed candidates,21101e1d 21101e26 21101e33 21101e44 21101e59
+21101df0,21101e21,CALL dword ptr [ESI + 0x1],runtime,
+21101df0,21101e2e,CALL dword ptr [ESI + 0x1],runtime,
+21101df0,21101e3f,CALL dword ptr [ESI + 0x1],runtime,
+21101df0,21101e54,CALL dword ptr [ESI + 0x1],runtime,
+21101df0,21101e6d,CALL dword ptr [ESI + 0x1],runtime,
+21101ee0,21101f1a,CALL dword ptr [0x2113e050],IAT,KERNEL32.DLL!GetVersionExA
+21101ee0,21101f2d,CALL dword ptr [0x2113e04c],IAT,KERNEL32.DLL!QueryPerformanceFrequency
+21101ee0,21101f46,CALL dword ptr [0x2113e048],IAT,KERNEL32.DLL!QueryPerformanceCounter
+21101ee0,21101f6b,CALL ESI,local register candidate,KERNEL32.DLL!GetModuleHandleA
+21101ee0,21101f74,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21101ee0,21101f85,CALL ESI,local register candidate,KERNEL32.DLL!GetModuleHandleA
+21101ee0,21101f88,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21101ee0,21101fbe,CALL ECX,runtime,
+21101ee0,21101fe4,CALL dword ptr [0x2113e15c],IAT,USER32.DLL!MessageBoxA
+21102000,21102012,CALL dword ptr [0x2114f824],runtime,
+21102020,21102031,CALL dword ptr [0x2113e048],IAT,KERNEL32.DLL!QueryPerformanceCounter
+21102020,21102075,CALL dword ptr [0x2113e184],IAT,WINMM.DLL!timeGetTime
+21102080,21102091,CALL dword ptr [0x2113e048],IAT,KERNEL32.DLL!QueryPerformanceCounter
+21102080,211020d5,CALL dword ptr [0x2113e184],IAT,WINMM.DLL!timeGetTime
+211022c0,21102305,CALL dword ptr [0x2113e054],IAT,KERNEL32.DLL!OutputDebugStringA
+21102310,21102346,CALL ESI,local register candidate,KERNEL32.DLL!GetCurrentProcess
+21102310,21102349,CALL dword ptr [0x2113e060],IAT,KERNEL32.DLL!GetCurrentThread
+21102310,21102350,CALL ESI,local register candidate,KERNEL32.DLL!GetCurrentProcess
+21102310,21102353,CALL dword ptr [0x2113e05c],IAT,KERNEL32.DLL!DuplicateHandle
+21102310,21102386,CALL ESI,local register candidate,KERNEL32.DLL!GetProfileStringA
+21102310,211023d8,CALL ESI,runtime,
+21102310,211024a7,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102310,211024b5,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102310,211024e5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102530,2110264d,CALL dword ptr [0x2114f828],runtime,
+21102530,21102669,CALL dword ptr [0x2113e15c],IAT,USER32.DLL!MessageBoxA
+21102680,211026fc,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102680,2110270b,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102680,2110273d,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102680,21102776,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211029b0,21102a25,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211029b0,21102a33,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211029b0,21102a6e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102bf0,21102c58,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21102c80,21102cef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102c80,21102cfd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102c80,21102d37,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102d80,21102df5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102d80,21102e03,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102d80,21102e3e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102e80,21102ef5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102e80,21102f04,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102e80,21102f3e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21102f50,21102fc5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21102f50,21102fd4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21102f50,2110300e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103020,21103095,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103020,211030a4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103020,211030de,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211030f0,2110315f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211030f0,2110316e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211030f0,211031a6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211031c0,21103229,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211031c0,21103238,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211031c0,2110326a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103280,211032ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103280,211032fe,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103280,21103336,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103350,211033b9,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103350,211033c8,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103350,211033fa,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103410,2110347f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103410,2110348e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103410,211034c6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211034e0,21103549,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211034e0,21103558,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211034e0,2110358a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211035a0,21103621,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211035a0,2110362f,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211035a0,2110366c,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211036b0,2110371f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211036b0,2110372e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211036b0,21103766,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103780,211037ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103780,211037fd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103780,21103837,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103880,211038ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103880,211038fd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103880,21103937,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103980,211039ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103980,211039fd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103980,21103a37,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103a80,21103aef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103a80,21103afe,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103a80,21103b36,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103b50,21103bbf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103b50,21103bcd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103b50,21103c07,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103c50,21103cc5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103c50,21103cd3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103c50,21103d0e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103d50,21103dbf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103d50,21103dcd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103d50,21103e07,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103e50,21103ebf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103e50,21103ecd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103e50,21103f07,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21103f50,21103fbf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21103f50,21103fcd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21103f50,21104007,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104050,211040cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104050,211040d9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104050,21104115,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104160,211041cf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104160,211041de,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104160,21104216,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104230,2110429f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104230,211042ae,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104230,211042e6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104300,2110437b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104300,21104389,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104300,211043c5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104410,21104496,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104410,211044a4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104410,211044e7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104530,211045ab,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104530,211045b9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104530,211045f5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104640,211046bb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104640,211046c9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104640,21104705,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104750,211047cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104750,211047da,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104750,21104816,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104830,211048ab,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104830,211048ba,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104830,211048f6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104910,21104985,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104910,21104994,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104910,211049ce,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211049e0,21104a4f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211049e0,21104a5e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211049e0,21104a96,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104ab0,21104b1f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104ab0,21104b2e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104ab0,21104b66,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104b80,21104bef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104b80,21104bfe,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104b80,21104c36,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104c50,21104cbf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104c50,21104cce,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104c50,21104d06,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104d20,21104d95,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104d20,21104da4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104d20,21104dde,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104df0,21104e65,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104df0,21104e74,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104df0,21104eae,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104ec0,21104f35,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104ec0,21104f44,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104ec0,21104f7e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21104f90,21105005,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21104f90,21105014,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21104f90,2110504e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105060,211050db,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105060,211050ea,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105060,21105126,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105140,211051af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105140,211051bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105140,211051f7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105240,211052af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105240,211052bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105240,211052f7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105340,211053af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105340,211053bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105340,211053f7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105440,211054af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105440,211054bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105440,211054f7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105540,211055af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105540,211055bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105540,211055f7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105640,211056ce,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105640,211056dd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105640,21105724,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105740,211057c1,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105740,211057d0,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105740,2110580e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105820,21105895,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105820,211058a4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105820,211058de,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211058f0,2110595f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211058f0,2110596d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211058f0,211059a7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211059f0,21105a6b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211059f0,21105a79,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211059f0,21105ab5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105b00,21105b6f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105b00,21105b7d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105b00,21105bb7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105c00,21105c81,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105c00,21105c90,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105c00,21105cce,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105ce0,21105d66,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105ce0,21105d74,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105ce0,21105db7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105e00,21105e6f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105e00,21105e7d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105e00,21105eb7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105f00,21105f75,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105f00,21105f84,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105f00,21105fbe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21105fd0,2110603f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21105fd0,2110604d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21105fd0,21106087,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211060d0,21106145,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211060d0,21106153,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211060d0,2110618e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211061d0,21106245,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211061d0,21106253,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211061d0,2110628e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211062d0,21106345,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211062d0,21106353,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211062d0,2110638e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211063d0,21106445,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211063d0,21106453,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211063d0,2110648e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211064d0,2110654b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211064d0,2110655a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211064d0,21106596,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211065b0,21106625,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211065b0,21106633,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211065b0,2110666e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211066b0,2110671f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211066b0,2110672d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211066b0,21106767,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211067b0,21106831,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211067b0,21106840,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211067b0,2110687e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106890,2110690b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106890,2110691a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106890,21106944,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106960,211069d6,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106960,211069e5,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106960,21106a0d,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106a50,21106acb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106a50,21106ad9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106a50,21106b15,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106b60,21106bcf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106b60,21106bde,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106b60,21106c16,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106c30,21106c9f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106c30,21106cad,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106c30,21106ce7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106d30,21106d9f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106d30,21106dad,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106d30,21106de7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106e60,21106ecf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106e60,21106edd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106e60,21106f17,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21106f60,21106fcf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21106f60,21106fde,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21106f60,21107016,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107030,211070ab,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107030,211070b9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107030,211070f5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107140,211071af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107140,211071be,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107140,211071f6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107210,2110727f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107210,2110728e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107210,211072c6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211072e0,2110734f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211072e0,2110735e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211072e0,21107396,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211073b0,2110741f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211073b0,2110742e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211073b0,21107466,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107480,211074fb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107480,2110750a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107480,21107546,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107560,211075db,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107560,211075ea,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107560,21107626,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107640,211076b5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107640,211076c4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107640,211076fe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107710,2110777f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107710,2110778d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107710,211077c7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107810,2110787f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107810,2110788d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107810,211078c7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107910,2110797f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107910,2110798d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107910,211079c7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107a10,21107a7f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107a10,21107a8d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107a10,21107ac7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107b10,21107b85,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107b10,21107b94,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107b10,21107bce,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107be0,21107c4f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107be0,21107c5d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107be0,21107c97,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107ce0,21107d4f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107ce0,21107d5d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107ce0,21107d97,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107de0,21107e5b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107de0,21107e69,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107de0,21107ea5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107ef0,21107f65,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107ef0,21107f73,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107ef0,21107fae,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21107ff0,2110806b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21107ff0,2110807a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21107ff0,211080b6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211080d0,21108145,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211080d0,21108154,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211080d0,2110818e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211081a0,21108215,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211081a0,21108223,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211081a0,2110825e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211082a0,21108315,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211082a0,21108323,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211082a0,2110835e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211083a0,21108415,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211083a0,21108423,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211083a0,2110845e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211084a0,21108515,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211084a0,21108523,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211084a0,2110855e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211085a0,21108615,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211085a0,21108623,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211085a0,2110865e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211086a0,21108715,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211086a0,21108723,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211086a0,2110875e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211087a0,2110881b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211087a0,2110882a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211087a0,21108866,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108880,211088f5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108880,21108903,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108880,2110893e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108980,211089f5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108980,21108a04,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108980,21108a3e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108a50,21108abf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108a50,21108acd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108a50,21108b07,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108b50,21108bc5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108b50,21108bd4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108b50,21108c0e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108c20,21108c9b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108c20,21108caa,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108c20,21108ce6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108d00,21108d75,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108d00,21108d83,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108d00,21108dbe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108e00,21108e86,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108e00,21108e95,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108e00,21108ed9,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108ef0,21108f65,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108ef0,21108f74,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108ef0,21108fae,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21108fc0,21109041,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21108fc0,2110904f,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21108fc0,2110908c,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211090d0,2110913f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211090d0,2110914e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211090d0,21109186,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21109560,211095c9,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21109560,211095d8,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21109560,2110960a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21109560,21109612,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+2110abe0,2110ac5b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110abe0,2110ac69,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110abe0,2110aca5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110acf0,2110ad5f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110acf0,2110ad6e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110acf0,2110ada6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110adc0,2110ae35,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110adc0,2110ae43,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110adc0,2110ae7e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110aec0,2110af2f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110aec0,2110af3e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110aec0,2110af76,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110af90,2110b005,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110af90,2110b014,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110af90,2110b04e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b060,2110b0d5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b060,2110b0e4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b060,2110b11e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b130,2110b1a5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b130,2110b1b4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b130,2110b1ee,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b200,2110b26f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b200,2110b27d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b200,2110b2b7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b300,2110b36f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b300,2110b37d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b300,2110b3b7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b400,2110b475,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b400,2110b484,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b400,2110b4be,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b4d0,2110b53f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b4d0,2110b54d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b4d0,2110b587,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b5d0,2110b63f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b5d0,2110b64d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b5d0,2110b687,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b6d0,2110b74b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b6d0,2110b75a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b6d0,2110b796,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b7b0,2110b825,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b7b0,2110b834,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b7b0,2110b86e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b880,2110b8ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b880,2110b8fd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b880,2110b937,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110b980,2110b9f5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110b980,2110ba04,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110b980,2110ba3e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ba50,2110babf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ba50,2110bacd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ba50,2110bb07,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110bb50,2110bbd6,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110bb50,2110bbe5,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110bb50,2110bc29,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110bc40,2110bcb5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110bc40,2110bcc3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110bc40,2110bcfe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110bd40,2110bdb5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110bd40,2110bdc4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110bd40,2110bdfe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110be10,2110be8b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110be10,2110be9a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110be10,2110bed6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110bef0,2110bf65,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110bef0,2110bf73,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110bef0,2110bfae,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110bff0,2110c07e,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110bff0,2110c08d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110bff0,2110c0d4,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c0f0,2110c171,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c0f0,2110c180,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c0f0,2110c1be,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c1d0,2110c260,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c1d0,2110c26e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c1d0,2110c2ba,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c300,2110c375,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c300,2110c384,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c300,2110c3be,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c3d0,2110c44b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c3d0,2110c459,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c3d0,2110c495,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c4e0,2110c55b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c4e0,2110c569,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c4e0,2110c5a5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c5f0,2110c665,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c5f0,2110c674,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c5f0,2110c6ae,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c6c0,2110c72f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c6c0,2110c73e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c6c0,2110c776,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c790,2110c81e,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c790,2110c82d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c790,2110c874,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c890,2110c911,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c890,2110c920,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c890,2110c95e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110c970,2110c9eb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110c970,2110c9fa,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110c970,2110ca36,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ca50,2110cac5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ca50,2110cad4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ca50,2110cb0e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110cb20,2110cb9b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110cb20,2110cbaa,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110cb20,2110cbe6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110cc00,2110cc7b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110cc00,2110cc8a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110cc00,2110ccc6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110cce0,2110cd55,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110cce0,2110cd64,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110cce0,2110cd9e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110cdb0,2110ce2b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110cdb0,2110ce3a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110cdb0,2110ce76,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ce90,2110cf05,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ce90,2110cf14,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ce90,2110cf4e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110cf60,2110cfd5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110cf60,2110cfe4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110cf60,2110d01e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110d030,2110d09f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110d030,2110d0ad,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110d030,2110d0e7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110d130,2110d19f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110d130,2110d1ad,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110d130,2110d1e7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110d230,2110d29f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110d230,2110d2ad,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110d230,2110d2e7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110d820,2110d88f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110d820,2110d89d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110d820,2110d8c3,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110d910,2110d98b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110d910,2110d999,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110d910,2110d9b9,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110da00,2110da75,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110da00,2110da83,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110da00,2110daa2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110daf0,2110db5f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110daf0,2110db6e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110daf0,2110db8b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110dba0,2110dc1b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110dba0,2110dc29,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110dba0,2110dc50,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110dca0,2110dd1b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110dca0,2110dd29,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110dca0,2110dd50,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110dda0,2110de24,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110dda0,2110de33,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110dda0,2110de72,CALL dword ptr [ESP + 0x10],runtime,
+2110dda0,2110de8b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110dea0,2110df24,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110dea0,2110df32,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110dea0,2110df8a,CALL dword ptr [ESP + 0x18],runtime,
+2110dea0,2110dfa4,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110dfc0,2110e03b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110dfc0,2110e04a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110dfc0,2110e06e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e080,2110e0fb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e080,2110e10a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e080,2110e12e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e140,2110e1c4,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e140,2110e1d3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e140,2110e215,CALL dword ptr [ESP + 0x14],runtime,
+2110e140,2110e22c,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e240,2110e2c4,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e240,2110e2d2,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e240,2110e325,CALL dword ptr [ESP + 0x1c],runtime,
+2110e240,2110e33d,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e350,2110e3cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e350,2110e3da,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e350,2110e3fe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e410,2110e48b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e410,2110e49a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e410,2110e4be,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e4d0,2110e54b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e4d0,2110e559,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e4d0,2110e579,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e5c0,2110e62f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e5c0,2110e63d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e5c0,2110e65b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e6a0,2110e70f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e6a0,2110e71e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e6a0,2110e73b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e750,2110e7cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e750,2110e7d9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e750,2110e800,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e850,2110e8cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e850,2110e8d9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e850,2110e900,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110e950,2110e9cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110e950,2110e9da,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110e950,2110ea20,CALL dword ptr [ESP + 0x18],runtime,
+2110e950,2110ea39,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ea50,2110eacb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ea50,2110ead9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ea50,2110eb0e,CALL dword ptr [EAX + 0xa0],runtime,
+2110ea50,2110eb2a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110eb40,2110ebbb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110eb40,2110ebca,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110eb40,2110ec07,CALL dword ptr [ESP + 0x1c],runtime,
+2110eb40,2110ec1e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ec30,2110ecab,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ec30,2110ecb9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ec30,2110ece9,CALL dword ptr [EAX + 0xa4],runtime,
+2110ec30,2110ed03,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ed20,2110ed8f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ed20,2110ed9d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ed20,2110edbb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ee00,2110ee6f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ee00,2110ee7e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ee00,2110ee9b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110eeb0,2110ef1f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110eeb0,2110ef2e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110eeb0,2110ef4b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ef60,2110efcf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ef60,2110efde,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ef60,2110effb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f010,2110f07f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f010,2110f08e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f010,2110f0ab,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f0c0,2110f12f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f0c0,2110f13e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f0c0,2110f15b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f170,2110f1e5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f170,2110f1f3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f170,2110f212,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f260,2110f2d5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f260,2110f2e3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f260,2110f302,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f350,2110f3c5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f350,2110f3d4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f350,2110f3f3,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f410,2110f485,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f410,2110f494,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f410,2110f4b3,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f4d0,2110f545,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f4d0,2110f554,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f4d0,2110f573,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f590,2110f605,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f590,2110f614,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f590,2110f633,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f650,2110f6cb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f650,2110f6da,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f650,2110f6fb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f710,2110f789,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f710,2110f798,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f710,2110f7ba,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f7d0,2110f849,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f7d0,2110f858,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f7d0,2110f87a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f890,2110f919,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f890,2110f928,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f890,2110f950,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110f960,2110f9d9,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110f960,2110f9e8,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110f960,2110fa0a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fa20,2110fa95,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fa20,2110faa3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fa20,2110fac2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fb10,2110fb82,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fb10,2110fb91,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fb10,2110fbb2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fc10,2110fc82,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fc10,2110fc91,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fc10,2110fcb2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fd10,2110fd91,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fd10,2110fda0,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fd10,2110fdc5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fde0,2110fe52,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fde0,2110fe61,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fde0,2110fe82,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110fee0,2110ff4f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110fee0,2110ff5d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110fee0,2110ff7b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2110ffc0,2111002f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+2110ffc0,2111003d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2110ffc0,2111005b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211100a0,2111010f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211100a0,2111011d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211100a0,2111013b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110180,211101ef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110180,211101fd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110180,2111021b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110260,211102cf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110260,211102dd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110260,211102fb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110340,211103af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110340,211103bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110340,211103db,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110420,211104a3,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110420,211104b2,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110420,211104d8,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211104f0,2111056b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211104f0,2111057a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211104f0,2111059b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211105b0,2111062b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211105b0,2111063a,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211105b0,2111065b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110670,211106e5,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110670,211106f3,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110670,21110712,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110760,211107cf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110760,211107dd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110760,211107fb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110840,211108af,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110840,211108bd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110840,211108db,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110920,21110995,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110920,211109a4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110920,211109c3,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211109e0,21110a4f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211109e0,21110a5d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211109e0,21110a7b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110ac0,21110b35,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110ac0,21110b44,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110ac0,21110b63,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110b80,21110bef,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110b80,21110bfd,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110b80,21110c1b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110c60,21110ccf,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110c60,21110cde,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110c60,21110cfb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110d10,21110d7f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110d10,21110d8d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110d10,21110dab,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110df0,21110e5f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110df0,21110e6e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110df0,21110e8b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110ea0,21110f2e,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110ea0,21110f3d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110ea0,21110f69,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21110f80,21111019,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21110f80,21111028,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21110f80,21111059,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111070,211110fe,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111070,2111110d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111070,21111139,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111150,211111ff,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111150,2111120e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111150,21111249,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111260,211112e1,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111260,211112f0,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111260,21111315,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111330,211113b1,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111330,211113c0,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111330,211113e5,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111400,21111489,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21111400,2111149b,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111400,211114cd,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211114e0,21111559,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211114e0,21111568,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211114e0,2111158a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211115a0,21111615,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211115a0,21111624,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211115a0,21111643,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211117d0,211117d8,CALL dword ptr [0x2113e06c],IAT,KERNEL32.DLL!GlobalAlloc
+211117d0,211117df,CALL dword ptr [0x2113e068],IAT,KERNEL32.DLL!GlobalLock
+21111800,2111180a,CALL dword ptr [0x2113e078],IAT,KERNEL32.DLL!GlobalHandle
+21111800,21111817,CALL dword ptr [0x2113e074],IAT,KERNEL32.DLL!GlobalUnlock
+21111800,2111181e,CALL dword ptr [0x2113e070],IAT,KERNEL32.DLL!GlobalFree
+21111840,21111862,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+21111840,2111188d,CALL dword ptr [0x2113e07c],IAT,KERNEL32.DLL!GetFileSize
+21111840,21111896,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211118b0,211118d5,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+211118b0,21111902,CALL dword ptr [0x2113e07c],IAT,KERNEL32.DLL!GetFileSize
+211118b0,21111951,CALL dword ptr [0x2113e084],IAT,KERNEL32.DLL!ReadFile
+211118b0,21111962,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211118b0,21111990,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211119a0,211119c3,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+211119a0,211119fd,CALL dword ptr [0x2113e088],IAT,KERNEL32.DLL!WriteFile
+211119a0,21111a0e,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+21111a40,21111b0f,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+21111a40,21111b50,CALL EBX,local register candidate,KERNEL32.DLL!WriteFile
+21111a40,21111b60,CALL EBX,local register candidate,KERNEL32.DLL!WriteFile
+21111a40,21111b6e,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+21111bc0,21111be6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111bc0,21111bf8,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+21111bc0,21111c01,CALL dword ptr [0x2113e090],IAT,KERNEL32.DLL!LoadLibraryA
+21111bc0,21111c0d,CALL ESI,local register candidate,KERNEL32.DLL!SetErrorMode
+21111bc0,21111c11,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21111bc0,21111c36,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111bc0,21111c44,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111bc0,21111c69,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+21111bc0,21111c7b,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+21111bc0,21111c97,CALL dword ptr [0x2113e08c],IAT,KERNEL32.DLL!FreeLibrary
+21111cb0,21111cbf,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111cb0,21111ce7,CALL dword ptr [0x2113e08c],IAT,KERNEL32.DLL!FreeLibrary
+21111cb0,21111cf9,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21111cb0,21111d1e,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21111cb0,21111d2d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21111db5,CALL dword ptr [EDX + 0x8],runtime,
+21111d40,21111dc7,CALL dword ptr [ECX + 0x8],runtime,
+21111d40,21111ddf,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,21111e00,CALL EBX,local register candidate,KERNEL32.DLL!CreateMutexA
+21111d40,21111e0e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21111e28,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,21111e3b,CALL dword ptr [0x2114f8dc],runtime,
+21111d40,21111e5e,CALL EBX,local register candidate,KERNEL32.DLL!CreateMutexA
+21111d40,21111e76,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,21111e89,CALL EDI,runtime,
+21111d40,21111ea8,CALL EBX,runtime,
+21111d40,21111eb6,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21111ee5,CALL dword ptr [EDX + 0x10],runtime,
+21111d40,21111f21,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,21111f3c,CALL dword ptr [ECX + 0x18],runtime,
+21111d40,21111f5b,CALL EBX,runtime,
+21111d40,21111f69,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21111fbc,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,21111fd2,CALL dword ptr [EDX + 0xc],runtime,
+21111d40,21111ff1,CALL EBX,runtime,
+21111d40,21111fff,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,2111203a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,2111204a,CALL dword ptr [EDX + 0x38],runtime,
+21111d40,21112069,CALL EBX,runtime,
+21111d40,21112077,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,2111208f,CALL dword ptr [ECX + 0x14],runtime,
+21111d40,2111211e,CALL EBX,runtime,
+21111d40,2111212c,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21112159,CALL EBX,runtime,
+21111d40,21112167,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,21112189,CALL dword ptr [ECX + 0x8],runtime,
+21111d40,211121a0,CALL EBX,runtime,
+21111d40,211121ae,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,211121d0,CALL dword ptr [EDX + 0x8],runtime,
+21111d40,211121e7,CALL EBX,runtime,
+21111d40,211121f5,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,2111221b,CALL dword ptr [ECX + 0x8],runtime,
+21111d40,21112232,CALL EBX,runtime,
+21111d40,21112240,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21111d40,211122d2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21111d40,211122e7,CALL dword ptr [ECX + 0x30],runtime,
+21111d40,21112302,CALL EBX,runtime,
+21111d40,21112310,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21112330,2111235f,CALL dword ptr [ECX + 0xc],runtime,
+21112330,21112382,CALL dword ptr [EAX + 0x2c],runtime,
+21112330,2111238f,CALL dword ptr [EDX + 0x50],runtime,
+21112330,211123ba,CALL dword ptr [EAX + 0x2c],runtime,
+21112330,21112455,CALL dword ptr [EAX + 0x4c],runtime,
+21112550,21112576,CALL dword ptr [ECX + 0x8],runtime,
+21112550,21112590,CALL dword ptr [EDX + 0x8],runtime,
+21112550,211125aa,CALL dword ptr [ECX + 0x8],runtime,
+211125d0,211125e4,CALL dword ptr [0x2113e188],IAT,WINMM.DLL!waveOutPrepareHeader
+21112600,21112614,CALL dword ptr [0x2113e18c],IAT,WINMM.DLL!waveOutUnprepareHeader
+21112630,21112644,CALL dword ptr [0x2113e190],IAT,WINMM.DLL!waveOutGetDevCapsA
+21112690,2111269f,CALL dword ptr [0x2113e194],IAT,WINMM.DLL!waveOutGetID
+211126c0,211126e4,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211126c0,21112704,CALL dword ptr [0x2113e198],IAT,WINMM.DLL!waveOutOpen
+211126c0,21112726,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211126c0,21112734,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211126c0,21112836,CALL dword ptr [EDX + 0xc],runtime,
+211126c0,211129a6,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211126c0,211129bc,CALL dword ptr [ECX + 0xc],runtime,
+211126c0,211129de,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+211126c0,211129ec,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211126c0,21112a2d,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+211126c0,21112a3b,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211126c0,21112a64,CALL dword ptr [ECX + 0x10],runtime,
+21112ae0,21112afe,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21112ae0,21112b05,CALL dword ptr [0x2113e19c],IAT,WINMM.DLL!waveOutClose
+21112ae0,21112b2b,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21112ae0,21112b39,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21112b70,21112b8e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21112b70,21112b95,CALL dword ptr [0x2113e1a0],IAT,WINMM.DLL!waveOutReset
+21112b70,21112bbb,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21112b70,21112bc9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21112b70,21112bf6,CALL dword ptr [ECX + 0x48],runtime,
+21112b70,21112c09,CALL dword ptr [EDX + 0x50],runtime,
+21112b70,21112c1b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21112b70,21112c23,CALL EBP,local register candidate,KERNEL32.DLL!Sleep
+21112b70,21112c3d,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21112b70,21112c4b,CALL EBX,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21112c60,21112c7b,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21112c60,21112c8d,CALL dword ptr [0x2113e1a4],IAT,WINMM.DLL!waveOutWrite
+21112c60,21112cb3,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21112c60,21112cc1,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21112ce0,21112f08,CALL dword ptr [ESI + 0x218],runtime,
+21113050,211130e9,CALL dword ptr [ECX + 0x30],runtime,
+21113050,211130fc,CALL dword ptr [EDX + 0x50],runtime,
+21113050,2111310e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21113050,21113116,CALL EBX,local register candidate,KERNEL32.DLL!Sleep
+21113050,21113130,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+21113050,2111313e,CALL EBP,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21113160,211131fe,CALL dword ptr [ESI + 0x14c],runtime,
+21113160,211132a1,CALL dword ptr [ESI + 0x70],runtime,
+21113160,211132cb,CALL dword ptr [ESI + 0x74],runtime,
+21113160,211132f5,CALL dword ptr [ESI + 0x78],runtime,
+21113310,2111344c,CALL dword ptr [ESI + 0x148],runtime,
+21113310,211135ca,CALL dword ptr [EAX + 0x2c],runtime,
+21113310,21113602,CALL dword ptr [ESI + 0x218],runtime,
+21113680,2111369f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21113680,211136ae,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21113680,211136c8,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211136e0,211137c9,CALL dword ptr [ECX + 0x10],runtime,
+211136e0,21113896,CALL dword ptr [EDX + 0x2c],runtime,
+211136e0,211138b6,CALL dword ptr [EDX + 0x50],runtime,
+211136e0,211138e7,CALL dword ptr [ECX + 0x4c],runtime,
+21113a70,21113a86,CALL dword ptr [ESI + 0x124],runtime,
+21113aa0,21113b3c,CALL dword ptr [ESI + 0x264],runtime,
+21113c90,21113cb4,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21113c90,21113cc2,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21113c90,21113ce1,CALL dword ptr [0x2113e004],IAT,KERNEL32.DLL!SuspendThread
+21113c90,21113d28,CALL dword ptr [0x2113e108],IAT,KERNEL32.DLL!ResumeThread
+21113c90,21113d3f,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21113d50,21113ee1,CALL dword ptr [0x2113e058],IAT,KERNEL32.DLL!GetProfileStringA
+21113d50,21114020,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21113d50,21114027,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21113d50,21114047,CALL EBX,local register candidate,KERNEL32.DLL!CreateMutexA
+21113d50,21114055,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21113d50,211140cb,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21113d50,211140d3,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21113d50,211140f1,CALL EBX,local register candidate,KERNEL32.DLL!CreateMutexA
+21113d50,211140ff,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21113d50,21114661,CALL dword ptr [0x2113e178],IAT,USER32.DLL!KillTimer
+21113d50,211146d4,CALL dword ptr [0x2113e174],IAT,USER32.DLL!SetTimer
+21114820,211148bb,CALL dword ptr [0x2113e178],IAT,USER32.DLL!KillTimer
+21114820,21114911,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21114820,21114919,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21114820,21114937,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21114820,21114949,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21114820,21114a21,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21114820,21114a29,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21114820,21114a47,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21114820,21114a59,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21114a80,21114ae7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21114a80,21114aef,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21114a80,21114b0d,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21114a80,21114b1f,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21114a80,21114bb9,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21114a80,21114bc1,CALL dword ptr [0x2113e020],IAT,KERNEL32.DLL!Sleep
+21114a80,21114bdb,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21114a80,21114bed,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21115200,21115251,CALL dword ptr [ESI + 0x14c],runtime,
+211153c0,211153ec,CALL EAX,runtime,
+211153c0,211153f6,CALL EAX,runtime,
+21115590,21115595,JMP dword ptr [ECX*0x4 + 0x211155b4],indexed candidates,211155a2 211155a8 211155a8 211155ae 211155ae 2111559c 211155ae 211155a2
+211156b0,21115718,CALL ESI,local register candidate,KERNEL32.DLL!lstrcatA
+211156b0,21115720,CALL ESI,local register candidate,KERNEL32.DLL!lstrcatA
+21115770,211157d4,CALL dword ptr [ESI + 0x154],runtime,
+21115870,211158d3,CALL dword ptr [EDI + 0x154],runtime,
+21115ad0,21115aef,JMP dword ptr [EAX*0x4 + 0x21115cfc],indexed candidates,21115cf0 21115af6 21115cd2 21115cd2 21115b50 21115cd2 21115b85 21115b9c 21115bc5 21115c4b
+21115d40,21115d4e,CALL EAX,runtime,
+21115f60,21115f70,CALL EAX,runtime,
+211163d0,2111642e,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211163d0,2111643b,CALL dword ptr [ECX + 0x28],runtime,
+211163d0,21116452,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+211163d0,21116464,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211163d0,2111647d,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211163d0,21116487,CALL dword ptr [ESI + 0x14],runtime,
+211163d0,2111649e,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+211163d0,211164b0,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211163d0,21116572,CALL EAX,runtime,
+211163d0,211168b9,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211163d0,211168d0,CALL dword ptr [ESI],runtime,
+211163d0,211168e9,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+211163d0,211168fb,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211163d0,21116933,CALL dword ptr [EBP],runtime,
+211163d0,21116953,CALL dword ptr [EBP],runtime,
+211163d0,21116977,CALL dword ptr [EBP],runtime,
+211163d0,21116982,CALL dword ptr [EBX],runtime,
+211163d0,2111698e,CALL dword ptr [EBX],runtime,
+211163d0,2111699c,CALL dword ptr [EBX],runtime,
+21116c80,21116ef8,CALL dword ptr [ESP + 0x78],runtime,
+21116c80,211170aa,CALL dword ptr [ESP + 0x78],runtime,
+21116c80,21117135,CALL dword ptr [ESP + 0x68],runtime,
+211172a0,211175f1,CALL ECX,runtime,
+211172a0,21117676,CALL ECX,runtime,
+211172a0,211176b0,CALL ECX,runtime,
+211172a0,211177b3,CALL dword ptr [EAX + 0x28],runtime,
+21117930,21117949,JMP dword ptr [ECX*0x4 + 0x21117968],indexed candidates,21117950 21117958 21117960
+211179e0,21117a93,CALL dword ptr [EBP + 0x198],runtime,
+211179e0,21117aca,CALL dword ptr [0x2113e1a8],IAT,WINMM.DLL!midiOutLongMsg
+21117ae0,21117b78,JMP dword ptr [ECX*0x4 + 0x21117e70],indexed candidates,21117c1d 21117bdd 21117bc4 21117d58 21117d95 21117d6b 21117b7f 21117caf 21117ce8 21117c6a 21117c93 21117b9a
+21117ae0,21117bd2,CALL EAX,runtime,
+21117ae0,21117c89,CALL EAX,runtime,
+21117ae0,21117ca5,CALL EAX,runtime,
+21117ae0,21117e48,CALL EAX,runtime,
+21117f20,21117f65,CALL dword ptr [0x2113e1ac],IAT,WINMM.DLL!midiOutShortMsg
+21117f20,21117f9f,CALL dword ptr [0x2113e1ac],IAT,WINMM.DLL!midiOutShortMsg
+21117fb0,2111800c,JMP dword ptr [EDX*0x4 + 0x2111815c],indexed candidates,21118073 211180a3 21118133 211180b3 211180c3 211180d3 21118063 211180e3 211180f3 21118103 21118113 21118123 21118149 21118033 21118013 21118023 21118043 21118053 21118083 21118093 21118155
+211183e0,21118475,CALL dword ptr [0x2113e1b8],IAT,WINMM.DLL!midiOutUnprepareHeader
+211183e0,21118494,CALL dword ptr [0x2113e1b4],IAT,WINMM.DLL!midiOutReset
+211183e0,211184a1,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+211184e0,2111858a,CALL dword ptr [0x2113e1b8],IAT,WINMM.DLL!midiOutUnprepareHeader
+211184e0,211185a0,CALL dword ptr [0x2113e1b4],IAT,WINMM.DLL!midiOutReset
+211184e0,211185ad,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+211185e0,21118637,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211185e0,21118652,CALL dword ptr [0x2113e1c0],IAT,WINMM.DLL!midiOutOpen
+211185e0,21118678,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+211185e0,21118686,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211185e0,211186ab,CALL dword ptr [0x2113e1bc],IAT,WINMM.DLL!midiOutPrepareHeader
+21118710,2111877a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21118710,21118791,CALL dword ptr [0x2113e1c0],IAT,WINMM.DLL!midiOutOpen
+21118710,211187b7,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+21118710,211187c9,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21118710,21118838,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+21118710,21118953,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+21118710,211189c1,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+21118710,21118a21,CALL dword ptr [0x2113e1bc],IAT,WINMM.DLL!midiOutPrepareHeader
+21118710,21118a7b,CALL dword ptr [0x2113e1b0],IAT,WINMM.DLL!midiOutClose
+21118c20,21118dc9,CALL dword ptr [EDX + 0x19c],runtime,
+211192d0,211192fb,CALL EAX,runtime,
+21119540,21119592,JMP dword ptr [EDX*0x4 + 0x21119674],indexed candidates,211195db 211195fc 21119607 21119612 2111961d 211195d0 21119628 21119633 2111963e 21119649 21119654 2111965f 211195af 21119599 211195a4 211195ba 211195c5 211195e6 211195f1 2111966a
+21119c50,21119cdf,CALL EAX,runtime,
+2111a480,2111a4f8,JMP dword ptr [EDX*0x4 + 0x2111a820],indexed candidates,2111a7b1 2111a659 2111a4ff 2111a5ed 2111a60d 2111a555
+2111a480,2111a50f,JMP dword ptr [ECX*0x4 + 0x2111a89c],indexed candidates,2111a55e 2111a516 2111a5a6 2111a555
+2111a930,2111a98f,JMP dword ptr [EDX*0x4 + 0x2111aa78],indexed candidates,2111a9f6 2111aa66 2111aa06 2111aa16 2111aa26 2111aa36 2111aa46 2111aa56 2111a996 2111a9a6 2111a9b6 2111a9c6 2111a9d6 2111a9e6 2111aa72
+21120a30,21120a58,CALL EBP,local register candidate,WINMM.DLL!mciSendCommandA
+21120a30,21120a71,CALL EBP,local register candidate,WINMM.DLL!mciSendCommandA
+21120a30,21120aa3,CALL EBP,runtime,
+21120a30,21120ad5,CALL dword ptr [0x2113e1e0],IAT,WINMM.DLL!mixerGetNumDevs
+21120a30,21120afd,CALL dword ptr [0x2113e1d8],IAT,WINMM.DLL!mixerOpen
+21120a30,21120b38,CALL dword ptr [0x2113e1d4],IAT,WINMM.DLL!mixerGetLineInfoA
+21120a30,21120ba6,CALL EBX,local register candidate,WINMM.DLL!mixerGetLineControlsA
+21120a30,21120c00,CALL dword ptr [0x2113e1d0],IAT,WINMM.DLL!mixerGetControlDetailsA
+21120a30,21120c11,CALL dword ptr [0x2113e1cc],IAT,WINMM.DLL!mixerClose
+21120a30,21120c3e,CALL dword ptr [0x2113e1c8],IAT,WINMM.DLL!auxGetNumDevs
+21120a30,21120c59,CALL EDI,local register candidate,WINMM.DLL!auxGetDevCapsA
+21120cd0,21120cea,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21120cd0,21120d0d,CALL dword ptr [0x2113e1cc],IAT,WINMM.DLL!mixerClose
+21120d30,21120d4d,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21120d70,21120d8d,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21120db0,21120ddb,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21120e30,21120e63,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21120e80,21120ee7,CALL EDI,local register candidate,WINMM.DLL!mciSendCommandA
+21120e80,21120f18,CALL EDI,local register candidate,WINMM.DLL!mciSendCommandA
+21121000,2112102d,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21121050,2112107d,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+211210a0,211210d4,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+211210f0,21121112,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+21121130,21121164,CALL dword ptr [0x2113e1e4],IAT,WINMM.DLL!mciSendCommandA
+211211c0,211211e4,CALL dword ptr [0x2113e1d0],IAT,WINMM.DLL!mixerGetControlDetailsA
+211211c0,211211fe,CALL dword ptr [0x2113e1e8],IAT,WINMM.DLL!auxGetVolume
+21121220,21121266,CALL dword ptr [0x2113e1f0],IAT,WINMM.DLL!mixerSetControlDetails
+21121220,21121287,CALL dword ptr [0x2113e1ec],IAT,WINMM.DLL!auxSetVolume
+21121370,21121389,JMP dword ptr [ECX*0x4 + 0x211213a8],indexed candidates,21121390 21121398 211213a0
+21121d50,21121d96,JMP dword ptr [EDX*0x4 + 0x21121f6c],indexed candidates,21121d9d 21121daf 21121de7 21121da6 21121f52
+21122430,21122498,CALL EDI,local register candidate,KERNEL32.DLL!Sleep
+21122430,211224ca,CALL EDI,local register candidate,KERNEL32.DLL!Sleep
+21122840,21122957,CALL dword ptr [ESI + 0xac],runtime,
+21122970,2112297f,CALL EDI,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21122970,211229d3,CALL EDI,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21122a20,21122a71,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21122a20,21122ab7,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+21122a20,21122ae4,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+21122a20,21122af2,CALL EBP,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21122a20,21122b48,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21122a20,21122b7d,CALL EDI,runtime,
+21122a20,21122b8b,CALL EBP,runtime,
+21122a20,21122d4d,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+21122a20,21122d7c,CALL dword ptr [0x2113e02c],IAT,KERNEL32.DLL!CreateEventA
+21122a20,21122d99,CALL dword ptr [0x2113e028],IAT,KERNEL32.DLL!CreateThread
+21122dd0,21122e12,CALL EBX,local register candidate,KERNEL32.DLL!SetFilePointer
+21122dd0,21122e2a,CALL EBX,local register candidate,KERNEL32.DLL!SetFilePointer
+21122dd0,21122e40,CALL EBX,local register candidate,KERNEL32.DLL!SetFilePointer
+21122dd0,21122e59,CALL EDI,runtime,
+21122dd0,21122e7b,CALL EDI,runtime,
+21122dd0,21122e8f,CALL EDI,runtime,
+21122dd0,21122eb1,CALL EDI,runtime,
+21122dd0,21122ed8,CALL EDI,runtime,
+21122dd0,21122efa,CALL EBX,local register candidate,KERNEL32.DLL!SetFilePointer
+21122dd0,21122f0e,CALL EDI,runtime,
+21122dd0,21122f28,CALL EDI,runtime,
+21122dd0,21122f34,CALL EBX,local register candidate,KERNEL32.DLL!SetFilePointer
+21122dd0,21122f52,CALL EDI,runtime,
+21122dd0,21122f7d,CALL EDI,runtime,
+21122dd0,21122f91,CALL EDI,runtime,
+21122dd0,21122fa5,CALL EDI,runtime,
+21122dd0,21122fe7,CALL EBX,runtime,
+21122dd0,21122ffb,CALL EDI,runtime,
+21122dd0,21123019,CALL EDI,runtime,
+21122dd0,21123039,CALL EBX,runtime,
+21122dd0,2112304d,CALL EDI,runtime,
+21122dd0,2112306a,CALL EDI,runtime,
+21122dd0,21123076,CALL EBX,runtime,
+21122dd0,211230e5,CALL EDI,runtime,
+21122dd0,21123102,CALL EBX,runtime,
+21122dd0,2112313d,CALL dword ptr [EAX + 0x10],runtime,
+21122dd0,21123150,CALL EBX,runtime,
+21122dd0,2112315d,CALL dword ptr [EAX + 0x10],runtime,
+21122dd0,2112316e,CALL dword ptr [EAX + 0x10],runtime,
+21122dd0,21123188,CALL dword ptr [EAX + 0x10],runtime,
+21122dd0,21123198,CALL dword ptr [EAX + 0x10],runtime,
+21123300,21123388,CALL dword ptr [0x2113e018],IAT,KERNEL32.DLL!SetEvent
+21123300,21123397,CALL EBX,runtime,
+21123300,211233a0,CALL EDI,runtime,
+21123300,211233a8,CALL EDI,runtime,
+21123300,211233f4,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21123300,211233fe,CALL EDI,runtime,
+21123300,2112341e,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+21123300,2112342c,CALL EBX,runtime,
+21123490,2112367f,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211236d0,21123729,CALL dword ptr [0x2113e084],IAT,KERNEL32.DLL!ReadFile
+211236d0,21123817,CALL dword ptr [0x2113e09c],IAT,KERNEL32.DLL!SetFilePointer
+211236d0,2112382d,CALL dword ptr [EAX + 0x8],runtime,
+211236d0,211238f8,CALL dword ptr [0x2113e09c],IAT,KERNEL32.DLL!SetFilePointer
+211236d0,2112390e,CALL dword ptr [ESI + 0x8],runtime,
+21123920,21123a3e,CALL dword ptr [EAX + 0x8],runtime,
+21123920,21123a62,CALL dword ptr [0x2113e09c],IAT,KERNEL32.DLL!SetFilePointer
+21123ba0,21123c0d,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21123ba0,21123c39,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+21123ba0,21123c48,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21123c60,21123cd7,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21123c60,21123d02,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21123c60,21123d10,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21123f50,21123f61,CALL dword ptr [EAX + 0xac],runtime,
+21124260,211242f9,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21124260,21124300,CALL dword ptr [0x2113e090],IAT,KERNEL32.DLL!LoadLibraryA
+21124260,21124320,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21124260,21124332,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21124260,21124360,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,2112436b,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,21124376,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,21124381,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,2112438c,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,21124397,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,211243a2,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,211243ad,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,211243b8,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,211243c3,CALL EDI,local register candidate,KERNEL32.DLL!GetProcAddress
+21124260,21124490,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21124260,211244ba,CALL dword ptr [ESI + 0x8],runtime,
+21124260,211244d9,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21124260,211244eb,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21124260,21124522,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21124260,21124534,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21124260,21124557,CALL EAX,runtime,
+21124260,21124573,CALL dword ptr [0x2113e08c],IAT,KERNEL32.DLL!FreeLibrary
+21124590,211245b5,CALL EBP,local register candidate,KERNEL32.DLL!ReleaseMutex
+21124590,211245c0,CALL dword ptr [EBX + 0x10],runtime,
+21124590,211245e7,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21124590,211245f5,CALL EDI,local register candidate,KERNEL32.DLL!WaitForSingleObject
+21124590,2112460d,CALL EBP,local register candidate,KERNEL32.DLL!ReleaseMutex
+21124590,21124613,CALL dword ptr [0x2113e08c],IAT,KERNEL32.DLL!FreeLibrary
+21124590,21124631,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21124590,2112463f,CALL EDI,local register candidate,KERNEL32.DLL!WaitForSingleObject
+211246a0,211246ed,CALL dword ptr [0x2113e0a4],IAT,KERNEL32.DLL!GetTempPathA
+211246a0,21124730,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211246a0,2112476f,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211246a0,2112477d,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211246a0,211247bf,CALL dword ptr [0x2113e0a0],IAT,KERNEL32.DLL!OpenFile
+211246a0,211247e3,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211246a0,211247f1,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211246a0,2112481a,CALL EAX,runtime,
+21124870,21124893,CALL dword ptr [ESI + 0x14],runtime,
+211248e0,21124906,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211248e0,21124919,CALL EAX,runtime,
+211248e0,2112493d,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211248e0,21124963,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211248e0,21124976,CALL EAX,runtime,
+211248e0,21124996,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211248e0,211249a4,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+211248e0,21124a19,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+211248e0,21124a2d,CALL EAX,runtime,
+211248e0,21124a4d,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+211248e0,21124a5b,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21124a80,21124a98,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21124a80,21124aa9,CALL EAX,runtime,
+21124a80,21124ac9,CALL ESI,local register candidate,KERNEL32.DLL!CreateMutexA
+21124a80,21124ad7,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21124af0,21124b31,CALL dword ptr [0x2113e040],IAT,KERNEL32.DLL!GetModuleFileNameA
+21124af0,21124b44,CALL dword ptr [EBX + 0x24],runtime,
+211263b0,21126450,CALL dword ptr [0x2113e0a8],IAT,KERNEL32.DLL!CreateDirectoryA
+21126780,211268c2,CALL dword ptr [EDI + 0x8aa4],runtime,
+21126780,21126ed5,CALL dword ptr [EDI + 0x8aa8],runtime,
+21126780,21126fad,CALL dword ptr [EDI + 0x20],runtime,
+21126780,21126fc5,CALL dword ptr [EDI + 0x24],runtime,
+21126780,21126fd9,CALL dword ptr [EDI + 0x8aac],runtime,
+21126780,21126fe4,CALL dword ptr [EDI + 0x28],runtime,
+211279c0,21127d44,CALL EAX,runtime,
+21128030,2112805d,CALL EAX,runtime,
+211285a0,21128667,CALL EAX,runtime,
+211285a0,2112878c,CALL EAX,runtime,
+211288a0,21128ab4,CALL ECX,runtime,
+21128e40,21129250,CALL dword ptr [ESP + 0x28],runtime,
+21128e40,2112925c,CALL dword ptr [ESP + 0x24],runtime,
+21128e40,211292b9,CALL dword ptr [ESP + 0x20],runtime,
+21128e40,211292f2,CALL dword ptr [ESP + 0x20],runtime,
+21128e40,21129349,CALL dword ptr [ESP + 0x24],runtime,
+211296a0,211296b4,JMP dword ptr [ECX*0x4 + 0x21129778],indexed candidates,211296bb 211296de 211296ea 211296f6 21129702 2112970e 2112971a 21129726 2112972d 21129734 21129749 21129755
+21129c20,21129c40,JMP dword ptr [ECX*0x4 + 0x21129cac],indexed candidates,21129c47 21129c4e 21129c5f 21129c66 21129c6d 21129c74 21129c7b 21129c82 21129ca6
+21129d50,21129dc8,JMP dword ptr [EDX*0x4 + 0x21129f1c],indexed candidates,21129dcf 21129de8 21129e26 21129e01
+2112b6a0,2112b6be,CALL EBP,local register candidate,KERNEL32.DLL!SetErrorMode
+2112b6a0,2112b6c7,CALL dword ptr [0x2113e090],IAT,KERNEL32.DLL!LoadLibraryA
+2112b6a0,2112b6d6,CALL EBP,local register candidate,KERNEL32.DLL!SetErrorMode
+2112b710,2112b76a,CALL dword ptr [0x2113e08c],IAT,KERNEL32.DLL!FreeLibrary
+2112c460,2112c470,JMP dword ptr [EAX*0x4 + 0x2112c534],indexed candidates,2112c477 2112c486 2112c4b2 2112c4de 2112c506
+2112c550,2112c633,CALL ESI,runtime,
+2112c700,2112c7bd,CALL ESI,runtime,
+2112c950,2112c9bf,CALL dword ptr [0x2113e0b4],IAT,KERNEL32.DLL!FindFirstFileA
+2112c950,2112ca42,CALL dword ptr [0x2113e0b0],IAT,KERNEL32.DLL!FindNextFileA
+2112c950,2112ca4d,CALL dword ptr [0x2113e0ac],IAT,KERNEL32.DLL!FindClose
+2112cb40,2112cbaf,CALL dword ptr [ESP + 0x8],runtime,
+2112cbd0,2112d3ca,CALL dword ptr [EBP],runtime,
+2112d3e0,2112d3f6,CALL dword ptr [ESI + 0x14],runtime,
+2112d410,2112d44d,CALL dword ptr [EBX + 0x18],runtime,
+2112d460,2112d47b,CALL dword ptr [EAX + 0x1c],runtime,
+2112d490,2112d4ab,CALL dword ptr [EAX + 0x20],runtime,
+2112d4c0,2112d4db,CALL dword ptr [EAX + 0x24],runtime,
+2112d4f0,2112d50b,CALL dword ptr [EAX + 0x28],runtime,
+2112d520,2112d53b,CALL dword ptr [EAX + 0x2c],runtime,
+2112d550,2112d57a,CALL dword ptr [EAX + 0x30],runtime,
+2112d590,2112d5ef,CALL dword ptr [ESI + 0x30],runtime,
+2112d600,2112d620,CALL dword ptr [EAX + 0x34],runtime,
+2112d630,2112d650,CALL dword ptr [EAX + 0x38],runtime,
+2112d660,2112d680,CALL dword ptr [EAX + 0x3c],runtime,
+2112d690,2112d6b0,CALL dword ptr [EAX + 0x40],runtime,
+2112d6c0,2112d6e5,CALL dword ptr [EAX + 0x44],runtime,
+2112d6f0,2112d715,CALL dword ptr [EAX + 0x48],runtime,
+2112d720,2112d745,CALL dword ptr [EAX + 0x4c],runtime,
+2112d750,2112d775,CALL dword ptr [EAX + 0x50],runtime,
+2112d780,2112d7a5,CALL dword ptr [EAX + 0x54],runtime,
+2112d7b0,2112d7d5,CALL dword ptr [EAX + 0x58],runtime,
+2112d7e0,2112d805,CALL dword ptr [EAX + 0x5c],runtime,
+2112d810,2112d856,CALL dword ptr [ECX + 0x60],runtime,
+2112d860,2112d885,CALL dword ptr [EAX + 0x64],runtime,
+2112d8f0,2112d903,CALL dword ptr [EAX + 0x68],runtime,
+2112d910,2112d94d,CALL dword ptr [EBX + 0x6c],runtime,
+2112d960,2112d97b,CALL dword ptr [EAX + 0x70],runtime,
+2112d990,2112d9cd,CALL dword ptr [EBX + 0x74],runtime,
+2112d9e0,2112d9fb,CALL dword ptr [EAX + 0x78],runtime,
+2112da10,2112da3a,CALL dword ptr [EAX + 0x7c],runtime,
+2112da50,2112da7f,CALL dword ptr [EAX + 0x80],runtime,
+2112da90,2112daba,CALL dword ptr [EAX + 0x84],runtime,
+2112dad0,2112dba9,CALL dword ptr [ECX + 0x88],runtime,
+2112dbc0,2112dbea,CALL dword ptr [EAX + 0x8c],runtime,
+2112dc00,2112dc2a,CALL dword ptr [EAX + 0x90],runtime,
+2112dc40,2112dc79,CALL dword ptr [EAX + 0x94],runtime,
+2112dc90,2112dcb0,CALL dword ptr [EAX + 0x98],runtime,
+2112dcc0,2112dce0,CALL dword ptr [EAX + 0x9c],runtime,
+2112dcf0,2112dd13,CALL EAX,runtime,
+2112dd20,2112dd3f,CALL EAX,runtime,
+2112dd50,2112dd73,CALL EAX,runtime,
+2112dd80,2112dd9f,CALL EAX,runtime,
+2112ddb0,2112ddda,CALL EAX,runtime,
+2112dde0,2112de0a,CALL EAX,runtime,
+2112de10,2112de44,CALL EAX,runtime,
+2112de50,2112de7a,CALL EAX,runtime,
+2112de80,2112dec7,CALL dword ptr [ESP + 0xc],runtime,
+2112ded0,2112df17,CALL dword ptr [ESP + 0xc],runtime,
+2112df20,2112df82,CALL EAX,runtime,
+2112df90,2112dfd7,CALL dword ptr [ESP + 0xc],runtime,
+2112dfe0,2112e019,CALL EAX,runtime,
+2112e080,2112e097,CALL dword ptr [ESI + 0x1c],runtime,
+2112e0b0,2112e0c7,CALL dword ptr [ESI + 0x20],runtime,
+2112e0e0,2112e14f,CALL dword ptr [ESP + 0x8],runtime,
+2112e170,2112e3d2,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+2112e170,2112e3e1,CALL dword ptr [EDI],runtime,
+2112e170,2112e400,CALL EDI,local register candidate,KERNEL32.DLL!CreateMutexA
+2112e170,2112e40e,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+2112e470,2112e47d,CALL dword ptr [ESI + 0x18],runtime,
+2112e8d0,2112ea82,JMP dword ptr [ECX*0x4 + 0x2112f898],indexed candidates,2112ea89 2112eaba 2112eafe 2112eb2f 2112f13c 2112f158 2112f173 2112f199 2112f2d9 2112f2f5 2112f321 2112f336 2112f25f 2112f34b 2112f827
+2112e8d0,2112eb59,JMP dword ptr [EDX*0x4 + 0x2112f954],indexed candidates,2112eb60 2112eb7e 2112eb9d 2112ebbc 2112ebda 2112ebf9 2112ec18 2112ec36 2112ec55 2112ec74 2112ec92 2112ecb1 2112ecd0 2112ecee 2112ecf9 2112ed0b 2112ed1c 2112ed27 2112ed39 2112ed4a 2112ed55 2112ed67 2112ed78 2112ed83 2112ed95 2112eda6 2112edb1 2112edc3 2112edd4 2112eddf 2112edf1 2112ee02 2112ee0d 2112ee1f 2112ee30 2112ee4d 2112ee71 2112ee8e 2112eeb2 2112eecf 2112eee1 2112eef2 2112eefd 2112ef0f 2112ef20 2112ef2b 2112ef3d 2112ef4e 2112ef59 2112ef6e 2112ef83 2112ef95 2112efa6 2112efb1 2112efc3 2112efd4 2112efdf 2112eff1 2112f002 2112f00d 2112f01f 2112f030 2112f03b 2112f050 2112f062 2112f073 2112f088 2112f0a5 2112f0ba 2112f0cf 2112f0e4 2112f0f6 2112f10b
+2112e8d0,2112f37f,JMP dword ptr [EDX*0x4 + 0x2112faf8],indexed candidates,2112f386 2112f3c0 2112f402 2112f431 2112f460 2112f496 2112f4cc 2112f502 2112f538 2112f570 2112f59d 2112f5d2 2112f646 2112f6ae 2112f6f6 2112f739 2112f78b 2112f7da 2112f800
+2112fcd0,2112fd90,JMP dword ptr [ECX*0x4 + 0x21130190],indexed candidates,2112fd97 2112fdb5 2112fdbc 2112fdda 2112fdf8 211300d0 211300ee 2113010c 2113012a 21130148
+21130440,21130477,CALL dword ptr [0x21152b88],runtime,
+21130490,21130871,CALL dword ptr [ESP + 0x38],runtime,
+21130490,2113087e,CALL dword ptr [ESP + 0x20],runtime,
+21130490,211308a0,CALL dword ptr [ESP + 0x1c],runtime,
+21130490,211308b4,CALL dword ptr [ESP + 0x1c],runtime,
+21130490,211308c8,CALL dword ptr [ESP + 0x1c],runtime,
+21130490,211308dd,CALL EAX,runtime,
+21130490,211308ea,CALL dword ptr [ESP + 0x10],runtime,
+21130490,2113092b,CALL dword ptr [ESP + 0x10],runtime,
+21130490,2113094f,CALL dword ptr [ESP + 0x24],runtime,
+21130490,21130967,CALL dword ptr [ESP + 0x24],runtime,
+21130490,21130995,CALL dword ptr [ESP + 0x10],runtime,
+21130da0,21130e31,CALL EAX,runtime,
+21130da0,211311b1,CALL dword ptr [ESP + 0xd4],runtime,
+21130da0,21131512,CALL EAX,runtime,
+21131530,21131662,CALL ECX,runtime,
+21131530,211317b1,JMP dword ptr [EDX*0x4 + 0x2113206c],indexed candidates,211317b8 21131818 211317c9 211317f6 21131807 211317da 211318ad
+21131530,21131b39,CALL ECX,runtime,
+21131530,21131f34,CALL dword ptr [ESP + 0xbc4],runtime,
+21131530,21132056,CALL EAX,runtime,
+21132100,21132500,CALL ECX,runtime,
+21132100,21132570,CALL dword ptr [ESP + 0x38],runtime,
+21132100,2113257d,CALL dword ptr [ESP + 0x34],runtime,
+21132100,21132597,CALL dword ptr [0x21152b88],runtime,
+21132100,211325ad,CALL dword ptr [0x21152b88],runtime,
+21132100,211325c3,CALL dword ptr [0x21152b88],runtime,
+21132100,211325da,CALL EAX,runtime,
+21132100,211325e6,CALL dword ptr [ESP + 0x1c],runtime,
+21132100,2113262b,CALL dword ptr [ESP + 0x1c],runtime,
+21132100,21132661,CALL dword ptr [ESP + 0x34],runtime,
+21132100,21132673,CALL dword ptr [ESP + 0x28],runtime,
+21132100,2113268d,CALL dword ptr [ESP + 0x28],runtime,
+21132100,2113269c,CALL dword ptr [ESP + 0x1c],runtime,
+21132100,2113278a,CALL dword ptr [ESP + 0x28],runtime,
+21132100,21132791,CALL EBX,runtime,
+21132100,211327c4,CALL dword ptr [ESP + 0x34],runtime,
+21132100,211327ec,CALL dword ptr [ESP + 0x1c],runtime,
+21132100,2113280e,CALL EAX,runtime,
+21132850,21132c6f,CALL EBP,runtime,
+21132850,21132cc6,CALL dword ptr [ESP + 0x38],runtime,
+21132850,21132cd3,CALL dword ptr [ESP + 0x20],runtime,
+21132850,21132cf6,CALL EBP,runtime,
+21132850,21132d03,CALL dword ptr [ESP + 0x14],runtime,
+21132850,21132d37,CALL dword ptr [ESP + 0x14],runtime,
+21132850,21132d75,CALL dword ptr [ESP + 0x28],runtime,
+21132850,21132d95,CALL dword ptr [ESP + 0x20],runtime,
+21132850,21132d9c,CALL EBP,runtime,
+21132850,21132dcc,CALL dword ptr [ESP + 0x28],runtime,
+21132850,21132e1d,CALL dword ptr [ESP + 0x20],runtime,
+21132850,21132e32,CALL dword ptr [ESP + 0x20],runtime,
+21132850,21132ead,CALL dword ptr [ESP + 0x14],runtime,
+21132850,21132ebe,CALL EBP,runtime,
+21133170,2113370f,CALL dword ptr [EDI*0x8 + 0x2114c924],runtime,
+211338b0,211338e7,CALL dword ptr [EDI + 0x14],runtime,
+211338b0,21133910,CALL dword ptr [0x2113e1f4],IAT,WINMM.DLL!waveInAddBuffer
+211338b0,2113392b,CALL dword ptr [0x2113e17c],IAT,USER32.DLL!wsprintfA
+21133990,21133a7a,CALL dword ptr [0x2113e00c],IAT,KERNEL32.DLL!ReleaseMutex
+21133990,21133a97,CALL dword ptr [0x2113e1fc],IAT,WINMM.DLL!waveInOpen
+21133990,21133ab3,CALL dword ptr [0x2113e01c],IAT,KERNEL32.DLL!CreateMutexA
+21133990,21133ac5,CALL dword ptr [0x2113e010],IAT,KERNEL32.DLL!WaitForSingleObject
+21133990,21133ae1,CALL dword ptr [0x2113e17c],IAT,USER32.DLL!wsprintfA
+21133990,21133b5d,CALL ESI,local register candidate,WINMM.DLL!waveInPrepareHeader
+21133990,21133b8b,CALL ESI,local register candidate,WINMM.DLL!waveInPrepareHeader
+21133990,21133ba2,CALL dword ptr [0x2113e17c],IAT,USER32.DLL!wsprintfA
+21133c30,21133c73,CALL EDI,local register candidate,WINMM.DLL!waveInUnprepareHeader
+21133c30,21133c7f,CALL EDI,local register candidate,WINMM.DLL!waveInUnprepareHeader
+21133c30,21133c85,CALL dword ptr [0x2113e200],IAT,WINMM.DLL!waveInClose
+21133cd0,21133d04,CALL EDI,local register candidate,WINMM.DLL!waveInAddBuffer
+21133cd0,21133d1b,CALL dword ptr [0x2113e17c],IAT,USER32.DLL!wsprintfA
+21133cd0,21133d46,CALL EDI,runtime,
+21133cd0,21133d5d,CALL dword ptr [0x2113e20c],IAT,WINMM.DLL!waveInStart
+21133cd0,21133d90,CALL dword ptr [0x2113e208],IAT,WINMM.DLL!waveInReset
+21133cd0,21133db8,CALL EBP,local register candidate,KERNEL32.DLL!Sleep
+2113418d,2113419a,CALL dword ptr [0x2113e0c0],IAT,KERNEL32.DLL!GetLocalTime
+2113418d,211341a4,CALL dword ptr [0x2113e0bc],IAT,KERNEL32.DLL!GetSystemTime
+2113418d,211341f9,CALL dword ptr [0x2113e0b8],IAT,KERNEL32.DLL!GetTimeZoneInformation
+211347f0,21134825,JMP dword ptr [EDX*0x4 + 0x21134938],indexed candidates,21134948 21134950 2113495c 21134970
+211347f0,2113483d,JMP dword ptr [EAX*0x4 + 0x21134850],runtime,
+211347f0,21134844,JMP dword ptr [ECX*0x4 + 0x21134948],runtime,
+211347f0,2113484c,JMP dword ptr [ECX*0x4 + 0x211348cc],indexed candidates,2113492f 2113491c 21134914 2113490c 21134904 211348fc 211348f4 211348ec
+211347f0,21134882,JMP dword ptr [EDX*0x4 + 0x21134938],indexed candidates,21134948 21134950 2113495c 21134970
+21134889,211348a8,JMP dword ptr [EDX*0x4 + 0x21134938],indexed candidates,21134948 21134950 2113495c 21134970
+211348b0,211348c2,JMP dword ptr [EDX*0x4 + 0x21134938],indexed candidates,21134948 21134950 2113495c 21134970
+211348b0,2113492f,JMP dword ptr [EDX*0x4 + 0x21134938],indexed candidates,21134948 21134950 2113495c 21134970
+211347f0,211349a7,JMP dword ptr [EDX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+211349ae,211349b2,JMP dword ptr [ECX*0x4 + 0x21134a80],indexed candidates,21134ac7
+211349b9,211349cd,JMP dword ptr [EAX*0x4 + 0x211349d8],runtime,
+211349b9,211349d4,JMP dword ptr [ECX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+211349b9,211349fe,JMP dword ptr [EDX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+21134a05,21134a28,JMP dword ptr [EDX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+21134a30,21134a5a,JMP dword ptr [EDX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+21134a30,21134ac7,JMP dword ptr [EDX*0x4 + 0x21134ad0],indexed candidates,21134ae0 21134ae8 21134af8 21134b0c
+21134b28,21134b67,CALL EAX,runtime,
+21134b28,21134b9d,JMP dword ptr [EDX + 0x14],runtime,
+21134c1f,21134c46,CALL dword ptr [0x2113e0c4],IAT,KERNEL32.DLL!HeapFree
+21134c4e,21134c55,CALL dword ptr [0x2113e0cc],IAT,KERNEL32.DLL!GetVersion
+21134c4e,21134c9e,CALL dword ptr [0x2113e0c8],IAT,KERNEL32.DLL!GetCommandLineA
+21134d06,21134d38,CALL EAX,runtime,
+21134d06,21134d94,CALL EAX,runtime,
+21134da3,21134dcd,CALL dword ptr [0x2114d440],initial pointer,21137fc4
+21134ea0,21134f0e,JMP dword ptr [EAX*0x4 + 0x211355c1],indexed candidates,2113503f 21134f15 21134f30 21134f7c 21134fb3 21134fbb 21134ff0 21135083
+21134ea0,2113524a,CALL dword ptr [0x2114d4fc],initial pointer,21139d48
+21134ea0,2113526b,CALL dword ptr [0x2114d508],initial pointer,21139d48
+21134ea0,21135282,CALL dword ptr [0x2114d500],initial pointer,21139d48
+211357d4,2113580c,CALL dword ptr [0x2113e0b8],IAT,KERNEL32.DLL!GetTimeZoneInformation
+211357d4,211358a1,CALL ESI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+211357d4,211358db,CALL ESI,runtime,
+211360c1,21136126,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211360c1,21136130,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+211362fc,21136301,CALL dword ptr [0x2113e030],IAT,KERNEL32.DLL!GetModuleHandleA
+211362fc,21136311,CALL dword ptr [0x2113e044],IAT,KERNEL32.DLL!GetProcAddress
+211362fc,2113631d,CALL EAX,runtime,
+2113682b,2113686d,CALL dword ptr [0x2113e0e0],IAT,KERNEL32.DLL!LCMapStringW
+2113682b,21136889,CALL dword ptr [0x2113e0dc],IAT,KERNEL32.DLL!LCMapStringA
+2113682b,211368d2,CALL dword ptr [0x2113e0dc],IAT,KERNEL32.DLL!LCMapStringA
+2113682b,2113690a,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+2113693f,21136962,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+2113693f,21136978,CALL dword ptr [0x2113e0e0],IAT,KERNEL32.DLL!LCMapStringW
+2113693f,211369ab,CALL dword ptr [0x2113e0e0],IAT,KERNEL32.DLL!LCMapStringW
+211369f3,21136a13,CALL dword ptr [0x2113e0e0],IAT,KERNEL32.DLL!LCMapStringW
+211369f3,21136a38,CALL dword ptr [0x2113e0d0],IAT,KERNEL32.DLL!WideCharToMultiByte
+21136d00,21136d65,JMP dword ptr [EBX],runtime,
+21136d67,21136df1,JMP dword ptr [EBX],runtime,
+21137296,211372ea,CALL dword ptr [EBX + ESI*0x4 + 0x8],runtime,
+211373a7,211373b8,CALL dword ptr [0x2113e0ec],IAT,KERNEL32.DLL!HeapCreate
+211373a7,211373d6,CALL dword ptr [0x2113e0e8],IAT,KERNEL32.DLL!HeapDestroy
+211373e3,21137411,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+211373e3,2113741c,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+211373e3,21137429,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+211373e3,21137447,CALL EBP,local register candidate,KERNEL32.DLL!HeapFree
+211373e3,2113744f,CALL dword ptr [0x2113e0e8],IAT,KERNEL32.DLL!HeapDestroy
+21137458,21137465,CALL dword ptr [0x2113e0f4],IAT,KERNEL32.DLL!HeapAlloc
+211374c1,21137718,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+211374c1,21137773,CALL EDI,local register candidate,KERNEL32.DLL!VirtualFree
+211374c1,21137785,CALL dword ptr [0x2113e0c4],IAT,KERNEL32.DLL!HeapFree
+21137af5,21137b1d,CALL dword ptr [0x2113e0fc],IAT,KERNEL32.DLL!HeapReAlloc
+21137af5,21137b51,CALL dword ptr [0x2113e0f4],IAT,KERNEL32.DLL!HeapAlloc
+21137af5,21137b6b,CALL dword ptr [0x2113e0f8],IAT,KERNEL32.DLL!VirtualAlloc
+21137af5,21137b82,CALL dword ptr [0x2113e0c4],IAT,KERNEL32.DLL!HeapFree
+21137ba6,21137bf7,CALL dword ptr [0x2113e0f8],IAT,KERNEL32.DLL!VirtualAlloc
+21137f97,21137fa0,CALL EAX,runtime,
+21137fe4,21137ff4,CALL dword ptr [0x2113e064],IAT,KERNEL32.DLL!GetCurrentProcess
+21137fe4,21137ffb,CALL dword ptr [0x2113e104],IAT,KERNEL32.DLL!TerminateProcess
+21137fe4,21138036,CALL EAX,runtime,
+21137fe4,21138075,CALL dword ptr [0x2113e100],IAT,KERNEL32.DLL!ExitProcess
+2113807d,2113808e,CALL EAX,runtime,
+21138097,211380f0,CALL dword ptr [0x2113e114],IAT,KERNEL32.DLL!GetStartupInfoA
+21138097,21138196,CALL dword ptr [0x2113e110],IAT,KERNEL32.DLL!GetFileType
+21138097,211381ef,CALL dword ptr [0x2113e10c],IAT,KERNEL32.DLL!GetStdHandle
+21138097,211381fd,CALL dword ptr [0x2113e110],IAT,KERNEL32.DLL!GetFileType
+21138097,21138234,CALL dword ptr [0x2113e000],IAT,KERNEL32.DLL!SetHandleCount
+2113831e,21138341,CALL dword ptr [0x2113e040],IAT,KERNEL32.DLL!GetModuleFileNameA
+2113856b,21138586,CALL EBP,local register candidate,KERNEL32.DLL!GetEnvironmentStringsW
+2113856b,2113859a,CALL dword ptr [0x2113e120],IAT,KERNEL32.DLL!GetEnvironmentStrings
+2113856b,211385c6,CALL EBP,runtime,
+2113856b,211385fe,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+2113856b,21138620,CALL EDI,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+2113856b,21138639,CALL dword ptr [0x2113e11c],IAT,KERNEL32.DLL!FreeEnvironmentStringsW
+2113856b,2113864c,CALL dword ptr [0x2113e120],IAT,KERNEL32.DLL!GetEnvironmentStrings
+2113856b,2113868a,CALL dword ptr [0x2113e118],IAT,KERNEL32.DLL!FreeEnvironmentStringsA
+2113869d,211386c8,CALL EAX,runtime,
+211386d6,21138743,CALL dword ptr [0x2113e040],IAT,KERNEL32.DLL!GetModuleFileNameA
+211386d6,21138819,CALL dword ptr [0x2113e10c],IAT,KERNEL32.DLL!GetStdHandle
+211386d6,21138820,CALL dword ptr [0x2113e088],IAT,KERNEL32.DLL!WriteFile
+21138867,21138895,CALL dword ptr [0x2113e0f4],IAT,KERNEL32.DLL!HeapAlloc
+211389fb,21138a44,CALL dword ptr [0x2113e0d0],IAT,KERNEL32.DLL!WideCharToMultiByte
+21138b55,21138ba4,CALL dword ptr [0x2113e09c],IAT,KERNEL32.DLL!SetFilePointer
+21138b55,21138bb1,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+21138bef,21138cc7,CALL dword ptr [0x2113e088],IAT,KERNEL32.DLL!WriteFile
+21138bef,21138d14,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+21138bef,21138d2c,CALL dword ptr [0x2113e088],IAT,KERNEL32.DLL!WriteFile
+21138bef,21138d41,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+211390d1,2113927d,CALL dword ptr [0x2113e080],IAT,KERNEL32.DLL!CreateFileA
+211390d1,2113928a,CALL dword ptr [0x2113e110],IAT,KERNEL32.DLL!GetFileType
+211390d1,21139295,CALL dword ptr [0x2113e014],IAT,KERNEL32.DLL!CloseHandle
+211390d1,2113929b,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+21139486,211394d6,CALL dword ptr [0x2113e128],IAT,KERNEL32.DLL!SetStdHandle
+211394fd,21139550,CALL dword ptr [0x2113e128],IAT,KERNEL32.DLL!SetStdHandle
+211395b4,211395e0,CALL dword ptr [0x2113e12c],IAT,KERNEL32.DLL!FlushFileBuffers
+211395b4,211395ea,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+21139d5c,21139da3,CALL dword ptr [EDI + ECX*0x4 + 0x4],runtime,
+21139d5c,21139ddf,CALL dword ptr [EDI + ECX*0x4 + 0x8],runtime,
+21139e34,21139e73,CALL dword ptr [0x2113e134],IAT,KERNEL32.DLL!GetStringTypeW
+21139e34,21139e8d,CALL dword ptr [0x2113e130],IAT,KERNEL32.DLL!GetStringTypeA
+21139e34,21139ec1,CALL dword ptr [0x2113e130],IAT,KERNEL32.DLL!GetStringTypeA
+21139e34,21139ef9,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+21139f31,21139f4f,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+21139f31,21139f61,CALL dword ptr [0x2113e134],IAT,KERNEL32.DLL!GetStringTypeW
+2113a097,2113a09d,JMP dword ptr [EAX*0x4 + 0x2114dd5e],indexed candidates,2113a0a4 2113a0aa 2113a0af 2113a0b5 2113a0ba 2113a0c0 2113a0c6 2113a0cc 2113a0d2 2113a0ee 2113a0f3 2113a109 2113a10e 2113a12a 2113a13a 2113a14e 2113a15e 2113a17e 2113a183 2113a19d 2113a1a2 2113a1c2 2113a1d6 2113a1ee 2113a202 2113a222 2113a227 2113a241 2113a246 2113a266 2113a27a 2113a292 2113a2a6 2113a2c6 2113a2cb 2113a2e5 2113a2ea 2113a30a 2113a31e 2113a336 2113a34a 2113a36a 2113a36f 2113a389 2113a38e 2113a3ae 2113a3c2 2113a3da 2113a3ee 2113a40e 2113a413 2113a42d 2113a432 2113a452 2113a466 2113a47e 2113a492 2113a4b2 2113a4b7 2113a4d1 2113a4d6 2113a4f6 2113a50a 2113a522
+2113afc3,2113b00b,CALL dword ptr [0x2113e138],IAT,KERNEL32.DLL!GetCPInfo
+2113b15c,2113b176,JMP dword ptr [0x2113e140],IAT,KERNEL32.DLL!GetOEMCP
+2113b15c,2113b18b,JMP dword ptr [0x2113e13c],IAT,KERNEL32.DLL!GetACP
+2113b202,2113b216,CALL dword ptr [0x2113e138],IAT,KERNEL32.DLL!GetCPInfo
+2113b3b0,2113b3e5,JMP dword ptr [EDX*0x4 + 0x2113b4f8],indexed candidates,2113b508 2113b510 2113b51c 2113b530
+2113b3b0,2113b3fd,JMP dword ptr [EAX*0x4 + 0x2113b410],runtime,
+2113b3b0,2113b404,JMP dword ptr [ECX*0x4 + 0x2113b508],runtime,
+2113b3b0,2113b40c,JMP dword ptr [ECX*0x4 + 0x2113b48c],indexed candidates,2113b4ef 2113b4dc 2113b4d4 2113b4cc 2113b4c4 2113b4bc 2113b4b4 2113b4ac
+2113b3b0,2113b442,JMP dword ptr [EDX*0x4 + 0x2113b4f8],indexed candidates,2113b508 2113b510 2113b51c 2113b530
+2113b449,2113b468,JMP dword ptr [EDX*0x4 + 0x2113b4f8],indexed candidates,2113b508 2113b510 2113b51c 2113b530
+2113b470,2113b482,JMP dword ptr [EDX*0x4 + 0x2113b4f8],indexed candidates,2113b508 2113b510 2113b51c 2113b530
+2113b470,2113b4ef,JMP dword ptr [EDX*0x4 + 0x2113b4f8],indexed candidates,2113b508 2113b510 2113b51c 2113b530
+2113b3b0,2113b567,JMP dword ptr [EDX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b56e,2113b572,JMP dword ptr [ECX*0x4 + 0x2113b640],indexed candidates,2113b687
+2113b579,2113b58d,JMP dword ptr [EAX*0x4 + 0x2113b598],runtime,
+2113b579,2113b594,JMP dword ptr [ECX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b579,2113b5be,JMP dword ptr [EDX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b5c5,2113b5e8,JMP dword ptr [EDX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b5f0,2113b61a,JMP dword ptr [EDX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b5f0,2113b687,JMP dword ptr [EDX*0x4 + 0x2113b690],indexed candidates,2113b6a0 2113b6a8 2113b6b8 2113b6cc
+2113b6e5,2113b6f7,CALL dword ptr [0x2113e090],IAT,KERNEL32.DLL!LoadLibraryA
+2113b6e5,2113b70f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+2113b6e5,2113b720,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+2113b6e5,2113b72d,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+2113b6e5,2113b73d,CALL EAX,runtime,
+2113b6e5,2113b74f,CALL EAX,runtime,
+2113b6e5,2113b760,CALL dword ptr [0x21152ea0],runtime,
+2113b76e,2113b77b,CALL EAX,runtime,
+2113b789,2113b7ce,CALL dword ptr [0x2113e0f4],IAT,KERNEL32.DLL!HeapAlloc
+2113b89d,2113b8c0,CALL EBX,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+2113b89d,2113b8e2,CALL EBX,local register candidate,KERNEL32.DLL!WideCharToMultiByte
+2113b90b,2113ba04,CALL dword ptr [0x2113e144],IAT,KERNEL32.DLL!SetEndOfFile
+2113b90b,2113ba22,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+2113ba51,2113bad5,CALL dword ptr [0x2113e084],IAT,KERNEL32.DLL!ReadFile
+2113ba51,2113badf,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+2113ba51,2113bba6,CALL dword ptr [0x2113e084],IAT,KERNEL32.DLL!ReadFile
+2113ba51,2113bbb0,CALL dword ptr [0x2113e0d4],IAT,KERNEL32.DLL!GetLastError
+2113bde8,2113be4b,JMP dword ptr [EAX*0x4 + 0x2113c289],indexed candidates,2113be52 2113bea1 2113bef8 2113bf22 2113bf7d 2113bff4 2113c02a 2113c074 2113c053 2113c0d8 2113c0c2 2113c08e
+2113c54c,2113c761,CALL dword ptr [0x2113e148],IAT,KERNEL32.DLL!RaiseException
+2113cad5,2113cb13,CALL dword ptr [0x2113e150],IAT,KERNEL32.DLL!CompareStringW
+2113cad5,2113cb30,CALL dword ptr [0x2113e14c],IAT,KERNEL32.DLL!CompareStringA
+2113cad5,2113cb8e,CALL dword ptr [0x2113e14c],IAT,KERNEL32.DLL!CompareStringA
+2113cad5,2113cbdf,CALL dword ptr [0x2113e138],IAT,KERNEL32.DLL!GetCPInfo
+2113cad5,2113cc5e,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+2113cc90,2113ccbf,CALL ESI,local register candidate,KERNEL32.DLL!MultiByteToWideChar
+2113cc90,2113ccd2,CALL ESI,local register candidate,KERNEL32.DLL!MultiByteToWideChar
+2113ccff,2113cd1e,CALL dword ptr [0x2113e0d8],IAT,KERNEL32.DLL!MultiByteToWideChar
+2113ccff,2113cd36,CALL dword ptr [0x2113e150],IAT,KERNEL32.DLL!CompareStringW
+2113cd52,2113cec5,CALL dword ptr [0x2113e154],IAT,KERNEL32.DLL!SetEnvironmentVariableA
+2113d2aa,2113d359,CALL dword ptr [0x2113e0f4],IAT,KERNEL32.DLL!HeapAlloc
+2113d2aa,2113d39a,CALL dword ptr [0x2113e0fc],IAT,KERNEL32.DLL!HeapReAlloc
+2113d53c,2113d53c,JMP dword ptr [0x2113e0e4],IAT,KERNEL32.DLL!RtlUnwind

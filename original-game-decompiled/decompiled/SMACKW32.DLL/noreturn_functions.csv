@@ -1,0 +1,16 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+1000ef68,"__break",1,false,false,0
+1000ef69,"__break",1,false,false,0
+1000ef6a,"__break",1,false,false,0
+1000ef6b,"__break",1,false,false,0
+1000ef6c,"__break",1,false,false,0
+1000ef6d,"__break",1,false,false,0
+1000ef6e,"__break",1,false,false,0
+1000ef6f,"__break",1,false,false,0
+1000ff5a,"__break",1,false,false,0
+1000ff5b,"__break",1,false,false,0
+1000ff5c,"__break",1,false,false,0
+1000ff5d,"__break",1,false,false,0
+1000ff5e,"__break",1,false,false,0
+1000ff5f,"__break",1,false,false,0
+1001030e,"__exit",17,false,true,2

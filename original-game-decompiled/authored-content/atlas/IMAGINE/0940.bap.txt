@@ -1,0 +1,11 @@
+0000b2  BEGIN DATADICT
+0000b6    NAME = dSongIntros
+0000be    MAXSIZE = 10
+0000c6    TEMPLATE = ["SPRITE"]
+0000d2    FORMS
+            row[0] {"SPRITE": "VidPpSongIntro1"}
+            row[1] {"SPRITE": "VidPpSongIntro2"}
+            row[2] {"SPRITE": "VidPpSongIntro3"}
+            row[3] {"SPRITE": "VidPpSongIntro4"}
+0000ea  END DATADICT
+0000ee  EOF

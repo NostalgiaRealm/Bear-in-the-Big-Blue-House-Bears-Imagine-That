@@ -1,0 +1,17 @@
+000141  BEGIN DATADICT
+000145    NAME = dPropSpaceBear
+00014d    MAXSIZE = 10
+000155    FINAL = AniBaSpaceFinalBear
+00015d    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000171    FORMS
+            row[0] {"Anim1": "AniBaPropHelmet", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropBackPack", "Anim2": "AniBaPropRobot", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropFlag", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropBuggy", "Anim2": "AniBaPropTalkies", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropAlien1", "Anim2": "AniBaPropAlien2", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropPlant", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropAlien1", "Anim2": "AniBaPropAlien2", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropBackPack", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropTalkies", "Anim2": "AniBaPropFlag", "Anim3": "null"}
+0001e5  END DATADICT
+0001e9  EOF

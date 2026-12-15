@@ -1,0 +1,12 @@
+address,name,body_bytes,external,has_ret_instruction,caller_count
+21134b28,"_longjmp",120,false,false,2
+21134ba1,"__break",1,false,false,0
+21134ba2,"__break",1,false,false,0
+21134ba3,"__break",1,false,false,0
+21136eca,"__break",1,false,false,0
+21136ecb,"__break",1,false,false,0
+21136ecc,"__break",1,false,false,0
+21136ecd,"__break",1,false,false,0
+21136ece,"__break",1,false,false,0
+21136ecf,"__break",1,false,false,0
+21137fc4,"__exit",17,false,true,2

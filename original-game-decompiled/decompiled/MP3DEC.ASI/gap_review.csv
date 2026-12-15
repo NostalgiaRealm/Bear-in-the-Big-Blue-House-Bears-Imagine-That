@@ -1,0 +1,72 @@
+start,end_inclusive,bytes,finding,pointer_candidates
+26f010ab,26f010af,5,fill,0
+26f016d5,26f016df,11,fill,0
+26f01728,26f017af,136,embedded addresses and switch data,6
+26f017cd,26f017cf,3,fill,0
+26f0181f,26f0181f,1,fill,0
+26f01866,26f0186f,10,fill,0
+26f019a2,26f019af,14,fill,0
+26f019db,26f019df,5,fill,0
+26f01acc,26f01acf,4,fill,0
+26f01b33,26f01b3f,13,fill,0
+26f01d86,26f01dcf,74,embedded addresses and switch data,16
+26f01e1b,26f01e1f,5,fill,0
+26f0229a,26f0229f,6,fill,0
+26f026d7,26f026df,9,fill,0
+26f02719,26f0271f,7,fill,0
+26f02c9c,26f02c9f,4,fill,0
+26f030fa,26f030ff,6,fill,0
+26f03ab3,26f03abf,13,fill,0
+26f04262,26f0426f,14,fill,0
+26f0523a,26f0523f,6,fill,0
+26f05426,26f0542f,10,fill,0
+26f05d32,26f05d3f,14,fill,0
+26f063a2,26f063af,14,fill,0
+26f07e04,26f07e4f,76,vendor text,0
+26f0a5b7,26f0a5fc,70,vendor text,0
+26f0a64d,26f0a64f,3,fill,0
+26f0aea9,26f0aeaf,7,fill,0
+26f0b0b7,26f0b0bf,9,fill,0
+26f0b28a,26f0b28f,6,fill,0
+26f0b2e3,26f0b2ef,13,fill,0
+26f0c5e6,26f0c5ef,10,fill,0
+26f0c5f7,26f0c5ff,9,alignment instructions,0
+26f0c871,26f0c87f,15,fill,0
+26f0c8d8,26f0c8df,8,fill,0
+26f0c93b,26f0c93b,1,fill,0
+26f0c943,26f0c94f,13,embedded addresses and switch data,3
+26f0c99f,26f0c99f,1,fill,0
+26f0c9b9,26f0c9db,35,embedded addresses and switch data,8
+26f0ca26,26f0ca37,18,embedded addresses and switch data,4
+26f0ca3f,26f0ca3f,1,fill,0
+26f0ca4b,26f0ca4b,1,fill,0
+26f0ca77,26f0ca77,1,fill,0
+26f0cacb,26f0cad7,13,embedded addresses and switch data,3
+26f0cb1f,26f0cb1f,1,fill,0
+26f0cb51,26f0cb73,35,embedded addresses and switch data,8
+26f0cbbe,26f0cbcf,18,embedded addresses and switch data,4
+26f0cbd7,26f0cbd7,1,fill,0
+26f0cbfb,26f0cbfb,1,fill,0
+26f0cc15,26f0cc1f,11,fill,0
+26f0cca4,26f0ccaf,12,fill,0
+26f0e9bf,26f0e9bf,1,fill,0
+26f0ea1b,26f0ea1b,1,fill,0
+26f0ea23,26f0ea2f,13,embedded addresses and switch data,3
+26f0ea7f,26f0ea7f,1,fill,0
+26f0ea99,26f0eabb,35,embedded addresses and switch data,8
+26f0eb06,26f0eb17,18,embedded addresses and switch data,4
+26f0eb1f,26f0eb1f,1,fill,0
+26f0eb2b,26f0eb2b,1,fill,0
+26f0eb57,26f0eb57,1,fill,0
+26f0ebab,26f0ebb7,13,embedded addresses and switch data,3
+26f0ebff,26f0ebff,1,fill,0
+26f0ec31,26f0ec53,35,embedded addresses and switch data,8
+26f0ec9e,26f0ecaf,18,embedded addresses and switch data,4
+26f0ecb7,26f0ecb7,1,fill,0
+26f0ecdb,26f0ecdb,1,fill,0
+26f0ed7e,26f0ed7f,2,fill,0
+26f0f858,26f0f887,48,embedded addresses and switch data,12
+26f100bf,26f100bf,1,fill,0
+26f101ae,26f101b7,10,VC20XC00 marker,0
+26f1055b,26f1055b,1,fill,0
+26f10586,26f10fff,2682,fill,0

@@ -1,0 +1,17 @@
+000145  BEGIN DATADICT
+000149    NAME = dPropMedTutter
+000151    MAXSIZE = 10
+000159    FINAL = AniBaCastleFinalTutter
+000161    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000175    FORMS
+            row[0] {"Anim1": "AniBaPropBirdcage", "Anim2": "null", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropCrown", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropKnight", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropflowerVase", "Anim2": "AniBaPropShield1", "Anim3": "AniBaPropShield2"}
+            row[4] {"Anim1": "AniBaPropFruitBowl", "Anim2": "AniBaPropTreasureChest", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropKnight", "Anim2": "null", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropBirdcage", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropTreasureChest", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropflowerVase", "Anim2": "AniBaPropCrown", "Anim3": "null"}
+0001e9  END DATADICT
+0001ed  EOF

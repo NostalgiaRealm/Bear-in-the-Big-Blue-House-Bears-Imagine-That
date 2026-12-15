@@ -1,0 +1,274 @@
+{
+  "file": "atlas/IMAGINE/2093.bap",
+  "size": 680,
+  "sha256": "1436cb61ad028f877363aa40e25130f8dcc435ea5eae56aeaff9586cc4fcf1ba",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dFrontHall",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoFrontHallMS",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptHoStairsUp",
+    "dUpStairs",
+    "AniCoNavArrowUp",
+    "SptHoKitchen",
+    "dKitchen",
+    "AniCoNavArrowLeft",
+    "SptHoLivingRoom",
+    "dLivingRoom",
+    "AniCoNavArrowRight",
+    "SptHoUmbrella",
+    "AniHoUmbrella",
+    "VidHoFrontHallUmbrella",
+    "SptHoPictures",
+    "AniHoPaint",
+    "VidHoFrontHallPaintings",
+    "SptHoBearStatue",
+    "AniHoClay",
+    "VidHoFrontHallSculpture",
+    "SptHoFrontHallRail",
+    "null",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 500,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 504,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dFrontHall"
+    },
+    {
+      "offset": 512,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 520,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoFrontHallMS"
+    },
+    {
+      "offset": 528,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 552,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          33
+        ]
+      ],
+      "value": [
+        "SptHoStairsUp",
+        1,
+        "dUpStairs",
+        "AniCoNavArrowUp",
+        "SptHoKitchen",
+        1,
+        "dKitchen",
+        "AniCoNavArrowLeft",
+        "SptHoLivingRoom",
+        1,
+        "dLivingRoom",
+        "AniCoNavArrowRight",
+        "SptHoUmbrella",
+        2,
+        "AniHoUmbrella",
+        "VidHoFrontHallUmbrella",
+        "SptHoPictures",
+        2,
+        "AniHoPaint",
+        "VidHoFrontHallPaintings",
+        "SptHoBearStatue",
+        2,
+        "AniHoClay",
+        "VidHoFrontHallSculpture",
+        "SptHoFrontHallRail",
+        0,
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 672,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 676,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

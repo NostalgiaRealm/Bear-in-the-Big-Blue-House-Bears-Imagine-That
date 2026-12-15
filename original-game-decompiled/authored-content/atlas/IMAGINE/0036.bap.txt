@@ -1,0 +1,17 @@
+000132  BEGIN DATADICT
+000136    NAME = dPropSpaceTutter
+00013e    MAXSIZE = 10
+000146    FINAL = AniBaSpaceFinalTutter
+00014e    TEMPLATE = ["Anim1", "Anim2", "Anim3"]
+000162    FORMS
+            row[0] {"Anim1": "AniBaPropRocket", "Anim2": "AniBaPropHelmet", "Anim3": "null"}
+            row[1] {"Anim1": "AniBaPropBuggy", "Anim2": "null", "Anim3": "null"}
+            row[2] {"Anim1": "AniBaPropPlant", "Anim2": "null", "Anim3": "null"}
+            row[3] {"Anim1": "AniBaPropAlien1", "Anim2": "AniBaPropRocket", "Anim3": "null"}
+            row[4] {"Anim1": "AniBaPropAlien2", "Anim2": "null", "Anim3": "null"}
+            row[5] {"Anim1": "AniBaPropBuggy", "Anim2": "AniBaPropAlien2", "Anim3": "null"}
+            row[6] {"Anim1": "AniBaPropTalkies", "Anim2": "null", "Anim3": "null"}
+            row[7] {"Anim1": "AniBaPropRocket", "Anim2": "null", "Anim3": "null"}
+            row[8] {"Anim1": "AniBaPropFlag", "Anim2": "null", "Anim3": "null"}
+0001d6  END DATADICT
+0001da  EOF

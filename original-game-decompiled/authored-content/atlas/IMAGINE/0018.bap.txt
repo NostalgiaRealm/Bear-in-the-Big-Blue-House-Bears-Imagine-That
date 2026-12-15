@@ -1,0 +1,14 @@
+0001ad  BEGIN DATADICT
+0001b1    NAME = dBaBgCarnival
+0001b9    MAXSIZE = 10
+0001c1    TEMPLATE = ["SPRITE", "BG", "SPEC_MATTE", "SPEC_SPOT"]
+0001d9    FORMS
+            row[0] {"SPRITE": "AniBaBkgIconCarn2", "BG": "AniBaBkgCarn2", "SPEC_MATTE": "SptBaFaceMask", "SPEC_SPOT": "AniBaCarnFace"}
+            row[1] {"SPRITE": "AniBaBkgIconCarn4", "BG": "AniBaBkgCarn4", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[2] {"SPRITE": "AniBaBkgIconCarn6", "BG": "AniBaBkgCarn6", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[3] {"SPRITE": "AniBaBkgIconCarn7", "BG": "AniBaBkgCarn7", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[4] {"SPRITE": "AniBaBkgIconCarn1", "BG": "AniBaBkgCarn1", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[5] {"SPRITE": "AniBaBkgIconCarn5", "BG": "AniBaBkgCarn5", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+            row[6] {"SPRITE": "AniBaBkgIconCarn3", "BG": "AniBaBkgCarn3", "SPEC_MATTE": "null", "SPEC_SPOT": "null"}
+000251  END DATADICT
+000255  EOF

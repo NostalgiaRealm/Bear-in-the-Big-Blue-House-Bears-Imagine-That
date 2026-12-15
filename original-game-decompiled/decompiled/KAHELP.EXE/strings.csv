@@ -1,0 +1,172 @@
+address,length,type,value,referenced_from_functions
+004070a8,16,string,runtime error ,
+004070bc,16,string,"TLOSS error
+",
+004070cc,16,string,"SING error
+",
+004070dc,16,string,"DOMAIN error
+",
+004070ec,40,string,"R6028
+- unable to initialize heap
+",
+00407114,56,string,"R6027
+- not enough space for lowio initialization
+",
+0040714c,56,string,"R6026
+- not enough space for stdio initialization
+",
+00407184,40,string,"R6025
+- pure virtual function call
+",
+004071ac,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+004071e4,44,string,"R6019
+- unable to open console device
+",
+00407210,36,string,"R6018
+- unexpected heap error
+",
+00407234,48,string,"R6017
+- unexpected multithread lock error
+",
+00407264,44,string,"R6016
+- not enough space for thread data
+",
+00407290,36,string,"
+abnormal program termination
+",
+004072b4,44,string,"R6009
+- not enough space for environment
+",00405820;00408664
+004072e0,44,string,"R6008
+- not enough space for arguments
+",
+0040730c,40,string,"R6002
+- floating point not loaded
+",
+00407334,37,string,Microsoft Visual C++ Runtime Library,00405820
+00407360,28,string,"Runtime Error!
+
+Program: ",00405820
+00407380,24,string,<program name unknown>,00405820
+00407398,19,string,GetLastActivePopup,00406760
+004073ac,16,string,GetActiveWindow,00406760
+004073bc,12,string,MessageBoxA,00406760
+004073c8,11,string,user32.dll,00406760
+00408030,24,string,%EXTRNSTR_DEFAULT_STR%,00401180;004014c0;00401ac0;00402260;00402620;004027e0
+00408058,8,string,Strings,00402260;00402620;00408054
+00408060,6,string,Paths,00401ac0;004027e0;00408050
+00408068,8,string,Product,00401ac0;0040804c
+00408070,16,string,Debug Message,00401a50
+00408080,10,string,SetupArgs,00401ac0;00402710
+0040808c,6,string,Setup,00401ac0;00402710
+00408094,11,string,LaunchArgs,00401ac0;00402710
+004080a0,7,string,Launch,00401ac0;00402710
+004080a8,8,string,ChkFile,00401ac0
+004080b0,10,string,VolumeKey,00401ac0
+004080bc,7,string,Volume,00401ac0
+004080c4,17,string,InstalledVersion,00401ac0
+004080d8,14,string,IniKeyVersion,00401ac0
+004080e8,7,string,HDRoot,00401ac0
+004080f0,9,string,IniKeyHD,00401ac0
+004080fc,7,string,CDRoot,00401ac0
+00408104,9,string,IniKeyCD,00401ac0
+00408110,9,string,INSTMISC,00401ac0
+00408120,9,string,IniGroup,00401ac0
+0040812c,8,string,IniFile,00401ac0
+00408134,10,string,WinSysDir,00401ac0
+00408140,7,string,WinDir,00401ac0
+00408148,8,string,Version,00401ac0
+00408150,10,string,Publisher,00401ac0
+0040815c,6,string,Title,00401ac0
+00408164,9,string,ShortTit,00401ac0
+00408170,7,string,ApRoot,00401ac0
+00408178,6,string,DEBUG,00401ac0
+00408180,8,string,showMsg,00401ac0
+0040818c,7,string,KA.INI,00401ac0
+004081a0,11,string,DDEBusyTit,00402260
+004081ac,8,string,DDEBusy,00402260
+004081b4,11,string,DDEFailTit,00402260
+004081c0,8,string,DDEFail,00402260
+004081c8,14,string,DDETimeoutTit,00402260
+004081d8,11,string,DDETimeout,00402260
+004081e4,11,string,NoAssocTit,00402260
+004081f0,8,string,NoAssoc,00402260
+004081f8,12,string,BadAssocTit,00402260
+00408204,9,string,BadAssoc,00402260
+00408210,11,string,NoShareTit,00402260
+0040821c,8,string,NoShare,00402260
+00408224,15,string,DLLNotFoundTit,00402260
+00408234,12,string,DLLNotFound,00402260
+00408240,15,string,OutOfMemoryTit,00402260
+00408250,12,string,OutOfMemory,00402260
+0040825c,16,string,AccessDeniedTit,00402260
+0040826c,13,string,AccessDenied,00402260
+0040827c,16,string,PathNotFoundTit,00402260
+0040828c,13,string,PathNotFound,00402260
+0040829c,16,string,FileNotFoundTit,00402260
+004082ac,13,string,FileNotFound,00402260
+004082bc,16,string,MayInstallTit,00402620
+004082cc,12,string,MayInstall,00402620
+004082d8,13,string,We Can't Run,004027e0
+004082e8,16,string,We got the Path,004027e0
+004082f8,6,string,%s\%s,004027e0
+00408300,10,string,Extension,004027e0
+0040830c,20,string,shell\open\command,004027e0
+0040c226,25,TerminatedCString,GetPrivateProfileStringA,
+0040c242,20,TerminatedCString,GetSystemDirectoryA,
+0040c258,21,TerminatedCString,GetWindowsDirectoryA,
+0040c270,19,TerminatedCString,GetModuleFileNameA,
+0040c284,13,TerminatedCString,KERNEL32.dll,
+0040c294,12,TerminatedCString,MessageBoxA,
+0040c2a2,10,TerminatedCString,wsprintfA,
+0040c2ac,11,TerminatedCString,USER32.dll,
+0040c2ba,12,TerminatedCString,RegCloseKey,
+0040c2c8,15,TerminatedCString,RegQueryValueA,
+0040c2da,14,TerminatedCString,RegOpenKeyExA,
+0040c2e8,13,TerminatedCString,ADVAPI32.dll,
+0040c2f8,16,TerminatedCString,ShellExecuteExA,
+0040c308,12,TerminatedCString,SHELL32.dll,
+0040c316,10,TerminatedCString,RtlUnwind,
+0040c322,12,TerminatedCString,ExitProcess,
+0040c330,17,TerminatedCString,TerminateProcess,
+0040c344,18,TerminatedCString,GetCurrentProcess,
+0040c358,13,TerminatedCString,GetLastError,
+0040c368,19,TerminatedCString,GetFileAttributesA,
+0040c37e,17,TerminatedCString,GetModuleHandleA,
+0040c392,16,TerminatedCString,GetStartupInfoA,
+0040c3a4,16,TerminatedCString,GetCommandLineA,
+0040c3b6,11,TerminatedCString,GetVersion,
+0040c3c4,10,TerminatedCString,HeapAlloc,
+0040c3d0,9,TerminatedCString,HeapFree,
+0040c3dc,12,TerminatedCString,HeapReAlloc,
+0040c3ea,9,TerminatedCString,HeapSize,
+0040c3f6,20,TerminatedCString,MultiByteToWideChar,
+0040c40c,20,TerminatedCString,WideCharToMultiByte,
+0040c422,13,TerminatedCString,LCMapStringA,
+0040c432,13,TerminatedCString,LCMapStringW,
+0040c442,25,TerminatedCString,UnhandledExceptionFilter,
+0040c45e,24,TerminatedCString,FreeEnvironmentStringsA,
+0040c478,24,TerminatedCString,FreeEnvironmentStringsW,
+0040c492,22,TerminatedCString,GetEnvironmentStrings,
+0040c4aa,23,TerminatedCString,GetEnvironmentStringsW,
+0040c4c4,10,TerminatedCString,GetCPInfo,
+0040c4d0,7,TerminatedCString,GetACP,
+0040c4da,9,TerminatedCString,GetOEMCP,
+0040c4e6,15,TerminatedCString,SetHandleCount,
+0040c4f8,13,TerminatedCString,GetStdHandle,
+0040c508,12,TerminatedCString,GetFileType,
+0040c516,12,TerminatedCString,HeapDestroy,
+0040c524,11,TerminatedCString,HeapCreate,
+0040c532,12,TerminatedCString,VirtualFree,
+0040c540,10,TerminatedCString,WriteFile,
+0040c54c,28,TerminatedCString,SetUnhandledExceptionFilter,
+0040c56a,13,TerminatedCString,IsBadReadPtr,
+0040c57a,14,TerminatedCString,IsBadWritePtr,
+0040c58a,13,TerminatedCString,IsBadCodePtr,
+0040c59a,13,TerminatedCString,VirtualAlloc,
+0040c5aa,15,TerminatedCString,GetProcAddress,
+0040c5bc,13,TerminatedCString,LoadLibraryA,
+0040c5cc,15,TerminatedCString,GetStringTypeA,
+0040c5de,15,TerminatedCString,GetStringTypeW,

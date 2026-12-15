@@ -1,0 +1,11 @@
+0000a2  BEGIN DATADICT
+0000a6    NAME = dPaperBacks
+0000ae    MAXSIZE = 5
+0000b6    TEMPLATE = ["SPRITE"]
+0000c2    FORMS
+            row[0] {"SPRITE": "AniPpPaper1"}
+            row[1] {"SPRITE": "AniPpPaper2"}
+            row[2] {"SPRITE": "AniPpPaper3"}
+            row[3] {"SPRITE": "AniPpPaper4"}
+0000da  END DATADICT
+0000de  EOF

@@ -1,0 +1,97 @@
+{
+  "file": "atlas/IMAGINE/2126.bap",
+  "size": 202,
+  "sha256": "7437f2eb3ac0d7fabb399da919ee18f8d471e21c69443258ac14086c265e44f4",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dVidInLivingRoom2",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "FORMS",
+    "AniImagSongBG3",
+    "AniImagSongBG2",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 146,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 150,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dVidInLivingRoom2"
+    },
+    {
+      "offset": 158,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 166,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ]
+      ],
+      "value": [
+        "SPRITE"
+      ]
+    },
+    {
+      "offset": 178,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "AniImagSongBG3",
+        "AniImagSongBG2"
+      ]
+    },
+    {
+      "offset": 194,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 198,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

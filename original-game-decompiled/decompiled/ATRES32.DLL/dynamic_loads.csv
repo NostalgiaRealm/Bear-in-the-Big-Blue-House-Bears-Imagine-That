@@ -1,0 +1,5 @@
+owner,site,instruction,basis,targets
+10002c65,10002c77,CALL dword ptr [0x1000406c],IAT,KERNEL32.DLL!LoadLibraryA
+10002c65,10002c8f,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10002c65,10002ca0,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress
+10002c65,10002cad,CALL ESI,local register candidate,KERNEL32.DLL!GetProcAddress

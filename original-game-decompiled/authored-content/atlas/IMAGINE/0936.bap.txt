@@ -1,0 +1,22 @@
+00022e  BEGIN DATADICT
+000232    NAME = dSongIndex
+00023a    MAXSIZE = 5
+000242    TEMPLATE = ["SPRITE", "DCT"]
+000252    FORMS
+            row[0] {"SPRITE": "AniPpSongTitle1", "DCT": "dPpSong1"}
+            row[1] {"SPRITE": "AniPpSongTitle2", "DCT": "dPpSong2"}
+            row[2] {"SPRITE": "AniPpSongTitle3", "DCT": "dPpSong3"}
+            row[3] {"SPRITE": "AniPpSongTitle4", "DCT": "dPpSong4"}
+            row[4] {"SPRITE": "AniPpSongTitle5", "DCT": "dPpSong5"}
+            row[5] {"SPRITE": "AniPpSongTitle6", "DCT": "dPpSong6"}
+            row[6] {"SPRITE": "AniPpSongTitle7", "DCT": "dPpSong7"}
+            row[7] {"SPRITE": "AniPpSongTitle8", "DCT": "dPpSong8"}
+            row[8] {"SPRITE": "AniPpSongTitle9", "DCT": "dPpSong9"}
+            row[9] {"SPRITE": "AniPpSongTitle10", "DCT": "dPpSong10"}
+            row[10] {"SPRITE": "AniPpSongTitle11", "DCT": "dPpSong11"}
+            row[11] {"SPRITE": "AniPpSongTitle12", "DCT": "dPpSong12"}
+            row[12] {"SPRITE": "AniPpSongTitle13", "DCT": "dPpSong13"}
+            row[13] {"SPRITE": "AniPpSongTitle14", "DCT": "dPpSong14"}
+            row[14] {"SPRITE": "AniPpSongTitle15", "DCT": "dPpSong15"}
+0002d2  END DATADICT
+0002d6  EOF

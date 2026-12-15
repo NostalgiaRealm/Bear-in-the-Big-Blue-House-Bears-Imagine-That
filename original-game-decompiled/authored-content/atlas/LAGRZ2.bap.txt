@@ -1,0 +1,688 @@
+0005c5  BEGIN APP
+0005c9    NAME = DARC
+0005d1    TITLE = "Bear's Imagine That!"
+0005d9    PERSONALITY = "LaSign16.dll"
+0005e1    PERSONALITY32 = "LaSign32.dll"
+0005e9    SCENES = ["La", "Si"]
+0005f9    SCENES_PRE = []
+000601  END APP
+000605  BEGIN SCENE
+000609    NAME = La
+000611    TYPE = FRAME
+000619    PPORTS = ["SceneP"]
+000625    MPORTS = ["MouseP"]
+000631    SIZE = [640, 480, 16]
+000645    AUTOPLAY = true
+00064d    SPRITES = ["VidKASplash", "VidHensonSplash", "SndSiKeyboard", "LaFullSpot", "LaButtonText", "LaAdobeYesText", "LaAdobeYesSpot", "LaAdobeWarnText", "LaAdobeNoText", "LaAdobeNoSpot", "AniLaCursor"]
+000681    SPRITES_PRE = ["SndSiKeyboard"]
+00068d  END SCENE
+000691  BEGIN BLOB
+000695    NAME = LaBack
+00069d    TYPE = BackgroundBitmap
+0006a5    RESOURCE = 1 -> LAGRZ2/0001.bmp @ RES+0x44
+0006ad  END BLOB
+0006b1  BEGIN DATADICT
+0006b5    NAME = ScenesPans
+0006bd    BAP = 2 -> LAGRZ2/0002.bap @ RES+0x9607a
+0006c5  END DATADICT
+0006c9  BEGIN SPRITE
+0006cd    NAME = VidKASplash
+0006d5    TYPE = VIDEO
+0006dd    HOME = [0, 0, 15]
+0006f1    VISIBLE = true
+0006f9    COLLIDABLE = true
+000701    XFILE = "Mixkamov.smk"
+000709    TRANSPARENCY = false
+000711    FXS = ["Anim"]
+00071d    BEGIN FX
+000721      NAME = Anim
+000729    END FX
+00072d  END SPRITE
+000731  BEGIN SPRITE
+000735    NAME = VidHensonSplash
+00073d    TYPE = VIDEO
+000745    HOME = [0, 0, 15]
+000759    VISIBLE = true
+000761    COLLIDABLE = true
+000769    XFILE = "fztexx02.smk"
+000771    TRANSPARENCY = false
+000779    FXS = ["Anim"]
+000785    BEGIN FX
+000789      NAME = Anim
+000791    END FX
+000795  END SPRITE
+000799  BEGIN SPRITE
+00079d    NAME = SndSiKeyboard
+0007a5    HOME = [0, 0, 32]
+0007b9    VISIBLE = true
+0007c1    INTERACTIVE = true
+0007c9    FXS = ["Empty", "KeyPress", "Error"]
+0007dd    BEGIN FX
+0007e1      NAME = KeyPress
+0007e9      SOUND = 3 -> LAGRZ2/0003.wav @ RES+0x961de
+0007f1    END FX
+0007f5    BEGIN FX
+0007f9      NAME = Error
+000801      SOUND = 4 -> LAGRZ2/0004.wav @ RES+0x98bca
+000809    END FX
+00080d    BEGIN FX
+000811      NAME = Empty
+000819    END FX
+00081d  END SPRITE
+000821  BEGIN SPRITE
+000825    NAME = LaFullSpot
+00082d    TYPE = SPOT
+000835    HOME = [0, 0, 10]
+000849    INTERACTIVE = true
+000851    SIZE = [640, 480]
+000861    FXS = []
+000869  END SPRITE
+00086d  BEGIN SPRITE
+000871    NAME = LaButtonText
+000879    TYPE = TEXT
+000881    HOME = [0, 0, 19]
+000895    VISIBLE = true
+00089d    SIZE = [210, 30]
+0008ad    FONTNAME = "Arial"
+0008b5    FONTSTYLE = ["BOLD"]
+0008c1    FONTSIZE = 30
+0008c9    ALIGNMENT = ["LEFT", "LEFT"]
+0008d9    FXS = []
+0008e1  END SPRITE
+0008e5  BEGIN SPRITE
+0008e9    NAME = LaAdobeYesText
+0008f1    TYPE = TEXT
+0008f9    HOME = [0, 0, 7]
+00090d    SIZE = [123, 34]
+00091d    FONTNAME = "Arial"
+000925    FONTSTYLE = ["BOLD"]
+000931    FONTSIZE = 25
+000939    ALIGNMENT = ["LEFT", "LEFT"]
+000949    FXS = []
+000951  END SPRITE
+000955  BEGIN SPRITE
+000959    NAME = LaAdobeYesSpot
+000961    TYPE = SPOT
+000969    HOME = [0, 0, 6]
+00097d    INTERACTIVE = true
+000985    COLLIDABLE = true
+00098d    CURSOR = HANDOPEN
+000995    SIZE = [190, 40]
+0009a5    FXS = []
+0009ad  END SPRITE
+0009b1  BEGIN SPRITE
+0009b5    NAME = LaAdobeWarnText
+0009bd    TYPE = TEXT
+0009c5    HOME = [0, 0, 7]
+0009d9    SIZE = [375, 141]
+0009e9    FONTNAME = "Arial"
+0009f1    FONTSTYLE = ["BOLD"]
+0009fd    FONTSIZE = 23
+000a05    COLOR = [0, 90, 156]
+000a19    ALIGNMENT = ["LEFT", "LEFT"]
+000a29    FXS = ["still"]
+000a35    BEGIN FX
+000a39      NAME = still
+000a41      TEXT = "It appears that you need Adobe Acrobat Reader in order to view the manual. Would you like to install it now?"
+000a49    END FX
+000a4d  END SPRITE
+000a51  BEGIN SPRITE
+000a55    NAME = LaAdobeNoText
+000a5d    TYPE = TEXT
+000a65    HOME = [0, 0, 7]
+000a79    SIZE = [74, 33]
+000a89    FONTNAME = "Arial"
+000a91    FONTSTYLE = ["BOLD"]
+000a9d    FONTSIZE = 25
+000aa5    ALIGNMENT = ["LEFT", "LEFT"]
+000ab5    FXS = []
+000abd  END SPRITE
+000ac1  BEGIN SPRITE
+000ac5    NAME = LaAdobeNoSpot
+000acd    TYPE = SPOT
+000ad5    HOME = [0, 0, 6]
+000ae9    INTERACTIVE = true
+000af1    COLLIDABLE = true
+000af9    SIZE = [139, 40]
+000b09    FXS = []
+000b11  END SPRITE
+000b15  BEGIN SPRITE
+000b19    NAME = AniLaCursor
+000b21    HOME = [2, 2, 1]
+000b35    FXS = ["Anim"]
+000b41    BEGIN FX
+000b45      NAME = Anim
+000b4d      ANIMREPEAT = -1
+000b55      ANIM = 5 -> LAGRZ2/0005.bmp @ RES+0x9ec86
+000b5d      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, -1, -1]]
+              frame[1] [[1, -1, -2]]
+              frame[2] [[2, -1, -2]]
+000bb5      RECTLIST = 6 -> LAGRZ2/0006.rcb @ RES+0x9f7e2
+000bbd    END FX
+000bc1  END SPRITE
+000bc5  BEGIN SCENE
+000bc9    NAME = Si
+000bd1    SPRITES = ["SndSiHighlight", "TxtSiName", "SptSiPlay", "SptSiName", "EdtSiName", "BtnSiUpArrow", "BtnSiPlay", "BtnSiOk", "BtnSiNewPlayer", "BtnSiDownArrow", "BtnSiDeleteYes", "BtnSiDeletePlayer", "BtnSiDeleteNo", "AniSiErrorDialog", "AniSiDeleteDialog", "BtnSiExit"]
+000c19    SPRITES_PRE = []
+000c21  END SCENE
+000c25  BEGIN DATADICT
+000c29    NAME = SiListBox
+000c31    BAP = 7 -> LAGRZ2/0007.bap @ RES+0x9f7fa
+000c39  END DATADICT
+000c3d  BEGIN SPRITE
+000c41    NAME = SndSiHighlight
+000c49    FXS = ["Empty", "Enter", "BtnSiPlayPressed", "BtnSiPlay", "BtnSiExit"]
+000c65    BEGIN FX
+000c69      NAME = Enter
+000c71      STREAMING = true
+000c79      SOUND = 8 -> LAGRZ2/0008.wav @ RES+0x9fbbd
+000c81    END FX
+000c85    BEGIN FX
+000c89      NAME = Empty
+000c91      STREAMING = true
+000c99    END FX
+000c9d    BEGIN FX
+000ca1      NAME = BtnSiPlayPressed
+000ca9      STREAMING = true
+000cb1      SOUND = 9 -> LAGRZ2/0009.wav @ RES+0x10fbe9
+000cb9    END FX
+000cbd    BEGIN FX
+000cc1      NAME = BtnSiPlay
+000cc9      STREAMING = true
+000cd1      SOUND = 10 -> LAGRZ2/0010.wav @ RES+0x12e015
+000cd9    END FX
+000cdd    BEGIN FX
+000ce1      NAME = BtnSiExit
+000ce9      STREAMING = true
+000cf1      SOUND = 11 -> LAGRZ2/0011.wav @ RES+0x14d841
+000cf9    END FX
+000cfd  END SPRITE
+000d01  BEGIN SPRITE
+000d05    NAME = TxtSiName
+000d0d    TYPE = TEXT
+000d15    HOME = [76, 165, 30]
+000d29    VISIBLE = true
+000d31    INTERACTIVE = true
+000d39    CURSOR = HANDOPEN
+000d41    SIZE = [311, 26]
+000d51    FONTNAME = "Arial"
+000d59    COLOR = [72, 88, 117]
+000d6d    ALIGNMENT = ["MIDDLE", "LEFT"]
+000d7d    FXS = []
+000d85  END SPRITE
+000d89  BEGIN SPRITE
+000d8d    NAME = SptSiPlay
+000d95    TYPE = SPOT
+000d9d    HOME = [0, 0, 38]
+000db1    VISIBLE = true
+000db9    INTERACTIVE = true
+000dc1    COLLIDABLE = true
+000dc9    CURSOR = HANDOPEN
+000dd1    CURSORCOLLIDABLE = true
+000dd9    FXS = ["Still"]
+000de5    BEGIN FX
+000de9      NAME = Still
+000df1      MASK = 12 -> LAGRZ2/0012.bmp @ RES+0x16c06d
+000df9      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 276, 275]]
+000e29    END FX
+000e2d  END SPRITE
+000e31  BEGIN SPRITE
+000e35    NAME = SptSiName
+000e3d    TYPE = SPOT
+000e45    HOME = [66, 122, 30]
+000e59    INTERACTIVE = true
+000e61    CURSOR = CURSORNULL
+000e69    SIZE = [322, 24]
+000e79    COLOR = [110, 130, 171]
+000e8d    BGCOLOR = [37, 28, 5]
+000ea1    ALIGNMENT = ["MIDDLE", "LEFT"]
+000eb1    FONTNAME = "Arial"
+000eb9    FONTSTYLE = ["BOLD"]
+000ec5    FONTSIZE = 24
+000ecd    FXS = []
+000ed5  END SPRITE
+000ed9  BEGIN SPRITE
+000edd    NAME = EdtSiName
+000ee5    TYPE = EDIT
+000eed    HOME = [66, 122, 30]
+000f01    INTERACTIVE = true
+000f09    CURSOR = CURSORARROW
+000f11    SIZE = [322, 24]
+000f21    COLOR = [110, 130, 171]
+000f35    BGCOLOR = [37, 28, 5]
+000f49    ALIGNMENT = ["MIDDLE", "LEFT"]
+000f59    FONTNAME = "Arial"
+000f61    FONTSTYLE = ["BOLD"]
+000f6d    FONTSIZE = 24
+000f75    FXS = []
+000f7d  END SPRITE
+000f81  BEGIN SPRITE
+000f85    NAME = BtnSiUpArrow
+000f8d    TYPE = BUTTON
+000f95    HOME = [0, 0, 36]
+000fa9    INTERACTIVE = true
+000fb1    CURSOR = HANDOPEN
+000fb9    CURSORCOLLIDABLE = true
+000fc1    FXS = ["up", "Still", "rollover", "Flash", "down"]
+000fdd    BEGIN FX
+000fe1      NAME = up
+000fe9      ANIM = 13 -> LAGRZ2/0013.bmp @ RES+0x16e43f
+000ff1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 410, 161]]
+001021      RECTLIST = 14 -> LAGRZ2/0014.rcb @ RES+0x16f4ad
+001029    END FX
+00102d    BEGIN FX
+001031      NAME = Still
+001039      ANIM = 13 -> LAGRZ2/0013.bmp @ RES+0x16e43f
+001041      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 410, 161]]
+001071      RECTLIST = 14 -> LAGRZ2/0014.rcb @ RES+0x16f4ad
+001079    END FX
+00107d    BEGIN FX
+001081      NAME = rollover
+001089      ANIM = 13 -> LAGRZ2/0013.bmp @ RES+0x16e43f
+001091      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 410, 161]]
+0010c1      RECTLIST = 14 -> LAGRZ2/0014.rcb @ RES+0x16f4ad
+0010c9    END FX
+0010cd    BEGIN FX
+0010d1      NAME = Flash
+0010d9      ANIM = 13 -> LAGRZ2/0013.bmp @ RES+0x16e43f
+0010e1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 410, 161]]
+              frame[1] [[0, 410, 161]]
+              frame[2] [[0, 410, 161]]
+              frame[3] [[0, 410, 161]]
+              frame[4] [[0, 410, 161]]
+              frame[5] [[1, 410, 161]]
+              frame[6] [[1, 410, 161]]
+              frame[7] [[1, 410, 161]]
+              frame[8] [[1, 410, 161]]
+              frame[9] [[1, 410, 161]]
+0011c5      RECTLIST = 14 -> LAGRZ2/0014.rcb @ RES+0x16f4ad
+0011cd    END FX
+0011d1    BEGIN FX
+0011d5      NAME = down
+0011dd      ANIM = 13 -> LAGRZ2/0013.bmp @ RES+0x16e43f
+0011e5      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 410, 161]]
+001215      RECTLIST = 14 -> LAGRZ2/0014.rcb @ RES+0x16f4ad
+00121d    END FX
+001221  END SPRITE
+001225  BEGIN SPRITE
+001229    NAME = BtnSiPlay
+001231    TYPE = BUTTON
+001239    HOME = [0, 0, 37]
+00124d    INTERACTIVE = true
+001255    COLLIDABLE = true
+00125d    CURSOR = HANDOPEN
+001265    CURSORCOLLIDABLE = true
+00126d    HOTSPOTS = BOUNDING
+001275    FXS = ["up", "rollover", "flash", "down", "disabled"]
+001291    BEGIN FX
+001295      NAME = up
+00129d      ANIM = 15 -> LAGRZ2/0015.bmp @ RES+0x16f4bd
+0012a5      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 541, 189]]
+0012d5      RECTLIST = 16 -> LAGRZ2/0016.rcb @ RES+0x1730fb
+0012dd    END FX
+0012e1    BEGIN FX
+0012e5      NAME = rollover
+0012ed      ANIM = 15 -> LAGRZ2/0015.bmp @ RES+0x16f4bd
+0012f5      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 541, 189]]
+001325      RECTLIST = 16 -> LAGRZ2/0016.rcb @ RES+0x1730fb
+00132d    END FX
+001331    BEGIN FX
+001335      NAME = flash
+00133d      ANIM = 15 -> LAGRZ2/0015.bmp @ RES+0x16f4bd
+001345      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 541, 189]]
+              frame[1] [[1, 541, 189]]
+              frame[2] [[1, 541, 189]]
+              frame[3] [[1, 541, 189]]
+              frame[4] [[1, 541, 189]]
+              frame[5] [[0, 541, 189]]
+              frame[6] [[0, 541, 189]]
+              frame[7] [[0, 541, 189]]
+              frame[8] [[0, 541, 189]]
+              frame[9] [[0, 541, 189]]
+001429      RECTLIST = 16 -> LAGRZ2/0016.rcb @ RES+0x1730fb
+001431    END FX
+001435    BEGIN FX
+001439      NAME = down
+001441      ANIM = 15 -> LAGRZ2/0015.bmp @ RES+0x16f4bd
+001449      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 541, 189]]
+001479      RECTLIST = 16 -> LAGRZ2/0016.rcb @ RES+0x1730fb
+001481    END FX
+001485    BEGIN FX
+001489      NAME = disabled
+001491      ANIM = 15 -> LAGRZ2/0015.bmp @ RES+0x16f4bd
+001499      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 541, 189]]
+0014c9      RECTLIST = 16 -> LAGRZ2/0016.rcb @ RES+0x1730fb
+0014d1    END FX
+0014d5  END SPRITE
+0014d9  BEGIN SPRITE
+0014dd    NAME = BtnSiOk
+0014e5    HOME = [0, 0, 3]
+0014f9    VISIBLE = true
+001501    INTERACTIVE = true
+001509    COLLIDABLE = true
+001511    CURSOR = HANDOPEN
+001519    FXS = ["up", "rollover", "flash", "down"]
+001531    BEGIN FX
+001535      NAME = up
+00153d      ANIM = 17 -> LAGRZ2/0017.bmp @ RES+0x17310b
+001545      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 296, 251]]
+001575      RECTLIST = 18 -> LAGRZ2/0018.rcb @ RES+0x173aff
+00157d    END FX
+001581    BEGIN FX
+001585      NAME = rollover
+00158d      ANIM = 17 -> LAGRZ2/0017.bmp @ RES+0x17310b
+001595      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 296, 251]]
+0015c5      RECTLIST = 18 -> LAGRZ2/0018.rcb @ RES+0x173aff
+0015cd    END FX
+0015d1    BEGIN FX
+0015d5      NAME = flash
+0015dd      ANIM = 17 -> LAGRZ2/0017.bmp @ RES+0x17310b
+0015e5      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 296, 251]]
+001615      RECTLIST = 18 -> LAGRZ2/0018.rcb @ RES+0x173aff
+00161d    END FX
+001621    BEGIN FX
+001625      NAME = down
+00162d      ANIM = 17 -> LAGRZ2/0017.bmp @ RES+0x17310b
+001635      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 296, 251]]
+001665      RECTLIST = 18 -> LAGRZ2/0018.rcb @ RES+0x173aff
+00166d    END FX
+001671  END SPRITE
+001675  BEGIN SPRITE
+001679    NAME = BtnSiNewPlayer
+001681    TYPE = BUTTON
+001689    HOME = [0, 0, 37]
+00169d    INTERACTIVE = true
+0016a5    COLLIDABLE = true
+0016ad    CURSOR = HANDOPEN
+0016b5    FXS = ["up", "rollover", "flash", "down"]
+0016cd    BEGIN FX
+0016d1      NAME = up
+0016d9      ANIM = 19 -> LAGRZ2/0019.bmp @ RES+0x173b0f
+0016e1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 402, 112]]
+001711      RECTLIST = 20 -> LAGRZ2/0020.rcb @ RES+0x1758d1
+001719    END FX
+00171d    BEGIN FX
+001721      NAME = rollover
+001729      ANIM = 19 -> LAGRZ2/0019.bmp @ RES+0x173b0f
+001731      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 402, 112]]
+001761      RECTLIST = 20 -> LAGRZ2/0020.rcb @ RES+0x1758d1
+001769    END FX
+00176d    BEGIN FX
+001771      NAME = flash
+001779      ANIM = 19 -> LAGRZ2/0019.bmp @ RES+0x173b0f
+001781      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 402, 112]]
+0017b1      RECTLIST = 20 -> LAGRZ2/0020.rcb @ RES+0x1758d1
+0017b9    END FX
+0017bd    BEGIN FX
+0017c1      NAME = down
+0017c9      ANIM = 19 -> LAGRZ2/0019.bmp @ RES+0x173b0f
+0017d1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 402, 112]]
+001801      RECTLIST = 20 -> LAGRZ2/0020.rcb @ RES+0x1758d1
+001809    END FX
+00180d  END SPRITE
+001811  BEGIN SPRITE
+001815    NAME = BtnSiDownArrow
+00181d    TYPE = BUTTON
+001825    HOME = [0, 0, 36]
+001839    INTERACTIVE = true
+001841    COLLIDABLE = true
+001849    CURSOR = HANDOPEN
+001851    CURSORCOLLIDABLE = true
+001859    FXS = ["up", "Still", "rollover", "Flash", "down"]
+001875    BEGIN FX
+001879      NAME = up
+001881      ANIM = 21 -> LAGRZ2/0021.bmp @ RES+0x1758e1
+001889      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 409, 364]]
+0018b9      RECTLIST = 22 -> LAGRZ2/0022.rcb @ RES+0x176abf
+0018c1    END FX
+0018c5    BEGIN FX
+0018c9      NAME = Still
+0018d1      ANIM = 21 -> LAGRZ2/0021.bmp @ RES+0x1758e1
+0018d9      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 409, 364]]
+001909      RECTLIST = 22 -> LAGRZ2/0022.rcb @ RES+0x176abf
+001911    END FX
+001915    BEGIN FX
+001919      NAME = rollover
+001921      ANIM = 21 -> LAGRZ2/0021.bmp @ RES+0x1758e1
+001929      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 409, 364]]
+001959      RECTLIST = 22 -> LAGRZ2/0022.rcb @ RES+0x176abf
+001961    END FX
+001965    BEGIN FX
+001969      NAME = Flash
+001971      ANIM = 21 -> LAGRZ2/0021.bmp @ RES+0x1758e1
+001979      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 409, 364]]
+              frame[1] [[0, 409, 364]]
+              frame[2] [[0, 409, 364]]
+              frame[3] [[0, 409, 364]]
+              frame[4] [[0, 409, 364]]
+              frame[5] [[1, 409, 364]]
+              frame[6] [[1, 409, 364]]
+              frame[7] [[1, 409, 364]]
+              frame[8] [[1, 409, 364]]
+              frame[9] [[1, 409, 364]]
+001a5d      RECTLIST = 22 -> LAGRZ2/0022.rcb @ RES+0x176abf
+001a65    END FX
+001a69    BEGIN FX
+001a6d      NAME = down
+001a75      ANIM = 21 -> LAGRZ2/0021.bmp @ RES+0x1758e1
+001a7d      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 409, 364]]
+001aad      RECTLIST = 22 -> LAGRZ2/0022.rcb @ RES+0x176abf
+001ab5    END FX
+001ab9  END SPRITE
+001abd  BEGIN SPRITE
+001ac1    NAME = BtnSiDeleteYes
+001ac9    HOME = [0, 0, 23]
+001add    INTERACTIVE = true
+001ae5    COLLIDABLE = true
+001aed    CURSOR = HANDOPEN
+001af5    FXS = ["up", "rollover", "flash", "down"]
+001b0d    BEGIN FX
+001b11      NAME = up
+001b19      ANIM = 23 -> LAGRZ2/0023.bmp @ RES+0x176acf
+001b21      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 243, 249]]
+001b51      RECTLIST = 24 -> LAGRZ2/0024.rcb @ RES+0x177471
+001b59    END FX
+001b5d    BEGIN FX
+001b61      NAME = rollover
+001b69      ANIM = 23 -> LAGRZ2/0023.bmp @ RES+0x176acf
+001b71      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 243, 249]]
+001ba1      RECTLIST = 24 -> LAGRZ2/0024.rcb @ RES+0x177471
+001ba9    END FX
+001bad    BEGIN FX
+001bb1      NAME = flash
+001bb9      ANIM = 23 -> LAGRZ2/0023.bmp @ RES+0x176acf
+001bc1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 243, 249]]
+001bf1      RECTLIST = 24 -> LAGRZ2/0024.rcb @ RES+0x177471
+001bf9    END FX
+001bfd    BEGIN FX
+001c01      NAME = down
+001c09      ANIM = 23 -> LAGRZ2/0023.bmp @ RES+0x176acf
+001c11      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 245, 248]]
+001c41      RECTLIST = 24 -> LAGRZ2/0024.rcb @ RES+0x177471
+001c49    END FX
+001c4d  END SPRITE
+001c51  BEGIN SPRITE
+001c55    NAME = BtnSiDeletePlayer
+001c5d    TYPE = BUTTON
+001c65    HOME = [0, 0, 37]
+001c79    INTERACTIVE = true
+001c81    COLLIDABLE = true
+001c89    CURSOR = HANDOPEN
+001c91    FXS = ["up", "rollover", "flash", "down"]
+001ca9    BEGIN FX
+001cad      NAME = up
+001cb5      ANIM = 25 -> LAGRZ2/0025.bmp @ RES+0x177481
+001cbd      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 405, 325]]
+001ced      RECTLIST = 26 -> LAGRZ2/0026.rcb @ RES+0x178b67
+001cf5    END FX
+001cf9    BEGIN FX
+001cfd      NAME = rollover
+001d05      ANIM = 25 -> LAGRZ2/0025.bmp @ RES+0x177481
+001d0d      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 405, 325]]
+001d3d      RECTLIST = 26 -> LAGRZ2/0026.rcb @ RES+0x178b67
+001d45    END FX
+001d49    BEGIN FX
+001d4d      NAME = flash
+001d55      ANIM = 25 -> LAGRZ2/0025.bmp @ RES+0x177481
+001d5d      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 405, 325]]
+001d8d      RECTLIST = 26 -> LAGRZ2/0026.rcb @ RES+0x178b67
+001d95    END FX
+001d99    BEGIN FX
+001d9d      NAME = down
+001da5      ANIM = 25 -> LAGRZ2/0025.bmp @ RES+0x177481
+001dad      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 405, 325]]
+001ddd      RECTLIST = 26 -> LAGRZ2/0026.rcb @ RES+0x178b67
+001de5    END FX
+001de9  END SPRITE
+001ded  BEGIN SPRITE
+001df1    NAME = BtnSiDeleteNo
+001df9    HOME = [0, 0, 23]
+001e0d    INTERACTIVE = true
+001e15    COLLIDABLE = true
+001e1d    CURSOR = HANDOPEN
+001e25    FXS = ["up", "rollover", "flash", "down"]
+001e3d    BEGIN FX
+001e41      NAME = up
+001e49      ANIM = 27 -> LAGRZ2/0027.bmp @ RES+0x178b77
+001e51      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 334, 249]]
+001e81      RECTLIST = 28 -> LAGRZ2/0028.rcb @ RES+0x1795a7
+001e89    END FX
+001e8d    BEGIN FX
+001e91      NAME = rollover
+001e99      ANIM = 27 -> LAGRZ2/0027.bmp @ RES+0x178b77
+001ea1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 334, 249]]
+001ed1      RECTLIST = 28 -> LAGRZ2/0028.rcb @ RES+0x1795a7
+001ed9    END FX
+001edd    BEGIN FX
+001ee1      NAME = flash
+001ee9      ANIM = 27 -> LAGRZ2/0027.bmp @ RES+0x178b77
+001ef1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 334, 249]]
+001f21      RECTLIST = 28 -> LAGRZ2/0028.rcb @ RES+0x1795a7
+001f29    END FX
+001f2d    BEGIN FX
+001f31      NAME = down
+001f39      ANIM = 27 -> LAGRZ2/0027.bmp @ RES+0x178b77
+001f41      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 335, 250]]
+001f71      RECTLIST = 28 -> LAGRZ2/0028.rcb @ RES+0x1795a7
+001f79    END FX
+001f7d  END SPRITE
+001f81  BEGIN SPRITE
+001f85    NAME = AniSiErrorDialog
+001f8d    HOME = [0, 0, 5]
+001fa1    VISIBLE = true
+001fa9    CURSOR = HANDOPEN
+001fb1    FXS = ["Still"]
+001fbd    BEGIN FX
+001fc1      NAME = Still
+001fc9      ANIM = 29 -> LAGRZ2/0029.bmp @ RES+0x1795b7
+001fd1      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 148, 177]]
+002001      RECTLIST = 30 -> LAGRZ2/0030.rcb @ RES+0x17b0eb
+002009    END FX
+00200d  END SPRITE
+002011  BEGIN SPRITE
+002015    NAME = AniSiDeleteDialog
+00201d    HOME = [0, 0, 25]
+002031    CURSOR = HANDOPEN
+002039    FXS = ["Still"]
+002045    BEGIN FX
+002049      NAME = Still
+002051      ANIM = 31 -> LAGRZ2/0031.bmp @ RES+0x17b0f3
+002059      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 147, 176]]
+002089      RECTLIST = 32 -> LAGRZ2/0032.rcb @ RES+0x17c8df
+002091    END FX
+002095  END SPRITE
+002099  BEGIN SPRITE
+00209d    NAME = BtnSiExit
+0020a5    HOME = [0, 0, 8]
+0020b9    VISIBLE = true
+0020c1    INTERACTIVE = true
+0020c9    COLLIDABLE = true
+0020d1    HOTSPOTS = BOUNDING
+0020d9    CURSORCOLLIDABLE = true
+0020e1    CURSOR = HANDOPEN
+0020e9    FXS = ["up", "rollover", "flash", "down", "disabled"]
+002105    BEGIN FX
+002109      NAME = up
+002111      ANIM = 33 -> LAGRZ2/0033.bmp @ RES+0x17c8e7
+002119      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 18, 423]]
+002149      RECTLIST = 34 -> LAGRZ2/0034.rcb @ RES+0x18020b
+002151    END FX
+002155    BEGIN FX
+002159      NAME = rollover
+002161      ANIM = 33 -> LAGRZ2/0033.bmp @ RES+0x17c8e7
+002169      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 18, 423]]
+002199      RECTLIST = 34 -> LAGRZ2/0034.rcb @ RES+0x18020b
+0021a1    END FX
+0021a5    BEGIN FX
+0021a9      NAME = flash
+0021b1      ANIM = 33 -> LAGRZ2/0033.bmp @ RES+0x17c8e7
+0021b9      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 18, 423]]
+              frame[1] [[1, 18, 423]]
+              frame[2] [[1, 18, 423]]
+              frame[3] [[1, 18, 423]]
+              frame[4] [[1, 18, 423]]
+              frame[5] [[0, 18, 423]]
+              frame[6] [[0, 18, 423]]
+              frame[7] [[0, 18, 423]]
+              frame[8] [[0, 18, 423]]
+              frame[9] [[0, 18, 423]]
+00229d      RECTLIST = 34 -> LAGRZ2/0034.rcb @ RES+0x18020b
+0022a5    END FX
+0022a9    BEGIN FX
+0022ad      NAME = down
+0022b5      ANIM = 33 -> LAGRZ2/0033.bmp @ RES+0x17c8e7
+0022bd      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[1, 18, 423]]
+0022ed      RECTLIST = 34 -> LAGRZ2/0034.rcb @ RES+0x18020b
+0022f5    END FX
+0022f9    BEGIN FX
+0022fd      NAME = disabled
+002305      ANIM = 33 -> LAGRZ2/0033.bmp @ RES+0x17c8e7
+00230d      SEQUENCEREG period=100 layers=1 frames [tile,x,y]
+              frame[0] [[0, 18, 423]]
+00233d      RECTLIST = 34 -> LAGRZ2/0034.rcb @ RES+0x18020b
+002345    END FX
+002349  END SPRITE
+00234d  EOF

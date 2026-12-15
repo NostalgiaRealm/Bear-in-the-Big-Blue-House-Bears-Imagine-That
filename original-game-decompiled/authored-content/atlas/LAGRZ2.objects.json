@@ -1,0 +1,2865 @@
+[
+  {
+    "kind": "APP",
+    "start": 1477,
+    "attributes": {
+      "NAME": "DARC",
+      "TITLE": "Bear's Imagine That!",
+      "PERSONALITY": "LaSign16.dll",
+      "PERSONALITY32": "LaSign32.dll",
+      "SCENES": [
+        "La",
+        "Si"
+      ],
+      "SCENES_PRE": []
+    },
+    "path": "DARC"
+  },
+  {
+    "kind": "SCENE",
+    "start": 1541,
+    "attributes": {
+      "NAME": "La",
+      "TYPE": "FRAME",
+      "PPORTS": [
+        "SceneP"
+      ],
+      "MPORTS": [
+        "MouseP"
+      ],
+      "SIZE": [
+        640,
+        480,
+        16
+      ],
+      "AUTOPLAY": "true",
+      "SPRITES": [
+        "VidKASplash",
+        "VidHensonSplash",
+        "SndSiKeyboard",
+        "LaFullSpot",
+        "LaButtonText",
+        "LaAdobeYesText",
+        "LaAdobeYesSpot",
+        "LaAdobeWarnText",
+        "LaAdobeNoText",
+        "LaAdobeNoSpot",
+        "AniLaCursor"
+      ],
+      "SPRITES_PRE": [
+        "SndSiKeyboard"
+      ]
+    },
+    "path": "La"
+  },
+  {
+    "kind": "BLOB",
+    "start": 1681,
+    "attributes": {
+      "NAME": "LaBack",
+      "TYPE": "BackgroundBitmap",
+      "RESOURCE": 1
+    },
+    "path": "LaBack"
+  },
+  {
+    "kind": "DATADICT",
+    "start": 1713,
+    "attributes": {
+      "NAME": "ScenesPans",
+      "BAP": 2
+    },
+    "path": "ScenesPans"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 1737,
+    "attributes": {
+      "NAME": "VidKASplash",
+      "TYPE": "VIDEO",
+      "HOME": [
+        0,
+        0,
+        15
+      ],
+      "VISIBLE": "true",
+      "COLLIDABLE": "true",
+      "XFILE": "Mixkamov.smk",
+      "TRANSPARENCY": "false",
+      "FXS": [
+        "Anim"
+      ]
+    },
+    "path": "VidKASplash"
+  },
+  {
+    "kind": "FX",
+    "start": 1821,
+    "attributes": {
+      "NAME": "Anim"
+    },
+    "path": "VidKASplash/Anim"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 1841,
+    "attributes": {
+      "NAME": "VidHensonSplash",
+      "TYPE": "VIDEO",
+      "HOME": [
+        0,
+        0,
+        15
+      ],
+      "VISIBLE": "true",
+      "COLLIDABLE": "true",
+      "XFILE": "fztexx02.smk",
+      "TRANSPARENCY": "false",
+      "FXS": [
+        "Anim"
+      ]
+    },
+    "path": "VidHensonSplash"
+  },
+  {
+    "kind": "FX",
+    "start": 1925,
+    "attributes": {
+      "NAME": "Anim"
+    },
+    "path": "VidHensonSplash/Anim"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 1945,
+    "attributes": {
+      "NAME": "SndSiKeyboard",
+      "HOME": [
+        0,
+        0,
+        32
+      ],
+      "VISIBLE": "true",
+      "INTERACTIVE": "true",
+      "FXS": [
+        "Empty",
+        "KeyPress",
+        "Error"
+      ]
+    },
+    "path": "SndSiKeyboard"
+  },
+  {
+    "kind": "FX",
+    "start": 2013,
+    "attributes": {
+      "NAME": "KeyPress",
+      "SOUND": 3
+    },
+    "path": "SndSiKeyboard/KeyPress"
+  },
+  {
+    "kind": "FX",
+    "start": 2037,
+    "attributes": {
+      "NAME": "Error",
+      "SOUND": 4
+    },
+    "path": "SndSiKeyboard/Error"
+  },
+  {
+    "kind": "FX",
+    "start": 2061,
+    "attributes": {
+      "NAME": "Empty"
+    },
+    "path": "SndSiKeyboard/Empty"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2081,
+    "attributes": {
+      "NAME": "LaFullSpot",
+      "TYPE": "SPOT",
+      "HOME": [
+        0,
+        0,
+        10
+      ],
+      "INTERACTIVE": "true",
+      "SIZE": [
+        640,
+        480
+      ],
+      "FXS": []
+    },
+    "path": "LaFullSpot"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2157,
+    "attributes": {
+      "NAME": "LaButtonText",
+      "TYPE": "TEXT",
+      "HOME": [
+        0,
+        0,
+        19
+      ],
+      "VISIBLE": "true",
+      "SIZE": [
+        210,
+        30
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 30,
+      "ALIGNMENT": [
+        "LEFT",
+        "LEFT"
+      ],
+      "FXS": []
+    },
+    "path": "LaButtonText"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2277,
+    "attributes": {
+      "NAME": "LaAdobeYesText",
+      "TYPE": "TEXT",
+      "HOME": [
+        0,
+        0,
+        7
+      ],
+      "SIZE": [
+        123,
+        34
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 25,
+      "ALIGNMENT": [
+        "LEFT",
+        "LEFT"
+      ],
+      "FXS": []
+    },
+    "path": "LaAdobeYesText"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2389,
+    "attributes": {
+      "NAME": "LaAdobeYesSpot",
+      "TYPE": "SPOT",
+      "HOME": [
+        0,
+        0,
+        6
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "SIZE": [
+        190,
+        40
+      ],
+      "FXS": []
+    },
+    "path": "LaAdobeYesSpot"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2481,
+    "attributes": {
+      "NAME": "LaAdobeWarnText",
+      "TYPE": "TEXT",
+      "HOME": [
+        0,
+        0,
+        7
+      ],
+      "SIZE": [
+        375,
+        141
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 23,
+      "COLOR": [
+        0,
+        90,
+        156
+      ],
+      "ALIGNMENT": [
+        "LEFT",
+        "LEFT"
+      ],
+      "FXS": [
+        "still"
+      ]
+    },
+    "path": "LaAdobeWarnText"
+  },
+  {
+    "kind": "FX",
+    "start": 2613,
+    "attributes": {
+      "NAME": "still",
+      "TEXT": "It appears that you need Adobe Acrobat Reader in order to view the manual. Would you like to install it now?"
+    },
+    "path": "LaAdobeWarnText/still"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2641,
+    "attributes": {
+      "NAME": "LaAdobeNoText",
+      "TYPE": "TEXT",
+      "HOME": [
+        0,
+        0,
+        7
+      ],
+      "SIZE": [
+        74,
+        33
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 25,
+      "ALIGNMENT": [
+        "LEFT",
+        "LEFT"
+      ],
+      "FXS": []
+    },
+    "path": "LaAdobeNoText"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2753,
+    "attributes": {
+      "NAME": "LaAdobeNoSpot",
+      "TYPE": "SPOT",
+      "HOME": [
+        0,
+        0,
+        6
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "SIZE": [
+        139,
+        40
+      ],
+      "FXS": []
+    },
+    "path": "LaAdobeNoSpot"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 2837,
+    "attributes": {
+      "NAME": "AniLaCursor",
+      "HOME": [
+        2,
+        2,
+        1
+      ],
+      "FXS": [
+        "Anim"
+      ]
+    },
+    "path": "AniLaCursor"
+  },
+  {
+    "kind": "FX",
+    "start": 2881,
+    "attributes": {
+      "NAME": "Anim",
+      "ANIMREPEAT": 65535,
+      "ANIM": 5,
+      "SEQUENCEREG": [
+        3,
+        3,
+        3,
+        1,
+        100,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        65535,
+        65535,
+        1,
+        65535,
+        65534,
+        2,
+        65535,
+        65534
+      ],
+      "RECTLIST": 6
+    },
+    "path": "AniLaCursor/Anim",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            -1,
+            -2
+          ]
+        ],
+        [
+          [
+            2,
+            -1,
+            -2
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SCENE",
+    "start": 3013,
+    "attributes": {
+      "NAME": "Si",
+      "SPRITES": [
+        "SndSiHighlight",
+        "TxtSiName",
+        "SptSiPlay",
+        "SptSiName",
+        "EdtSiName",
+        "BtnSiUpArrow",
+        "BtnSiPlay",
+        "BtnSiOk",
+        "BtnSiNewPlayer",
+        "BtnSiDownArrow",
+        "BtnSiDeleteYes",
+        "BtnSiDeletePlayer",
+        "BtnSiDeleteNo",
+        "AniSiErrorDialog",
+        "AniSiDeleteDialog",
+        "BtnSiExit"
+      ],
+      "SPRITES_PRE": []
+    },
+    "path": "Si"
+  },
+  {
+    "kind": "DATADICT",
+    "start": 3109,
+    "attributes": {
+      "NAME": "SiListBox",
+      "BAP": 7
+    },
+    "path": "SiListBox"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3133,
+    "attributes": {
+      "NAME": "SndSiHighlight",
+      "FXS": [
+        "Empty",
+        "Enter",
+        "BtnSiPlayPressed",
+        "BtnSiPlay",
+        "BtnSiExit"
+      ]
+    },
+    "path": "SndSiHighlight"
+  },
+  {
+    "kind": "FX",
+    "start": 3173,
+    "attributes": {
+      "NAME": "Enter",
+      "STREAMING": "true",
+      "SOUND": 8
+    },
+    "path": "SndSiHighlight/Enter"
+  },
+  {
+    "kind": "FX",
+    "start": 3205,
+    "attributes": {
+      "NAME": "Empty",
+      "STREAMING": "true"
+    },
+    "path": "SndSiHighlight/Empty"
+  },
+  {
+    "kind": "FX",
+    "start": 3229,
+    "attributes": {
+      "NAME": "BtnSiPlayPressed",
+      "STREAMING": "true",
+      "SOUND": 9
+    },
+    "path": "SndSiHighlight/BtnSiPlayPressed"
+  },
+  {
+    "kind": "FX",
+    "start": 3261,
+    "attributes": {
+      "NAME": "BtnSiPlay",
+      "STREAMING": "true",
+      "SOUND": 10
+    },
+    "path": "SndSiHighlight/BtnSiPlay"
+  },
+  {
+    "kind": "FX",
+    "start": 3293,
+    "attributes": {
+      "NAME": "BtnSiExit",
+      "STREAMING": "true",
+      "SOUND": 11
+    },
+    "path": "SndSiHighlight/BtnSiExit"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3329,
+    "attributes": {
+      "NAME": "TxtSiName",
+      "TYPE": "TEXT",
+      "HOME": [
+        76,
+        165,
+        30
+      ],
+      "VISIBLE": "true",
+      "INTERACTIVE": "true",
+      "CURSOR": "HANDOPEN",
+      "SIZE": [
+        311,
+        26
+      ],
+      "FONTNAME": "Arial",
+      "COLOR": [
+        72,
+        88,
+        117
+      ],
+      "ALIGNMENT": [
+        "MIDDLE",
+        "LEFT"
+      ],
+      "FXS": []
+    },
+    "path": "TxtSiName"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3465,
+    "attributes": {
+      "NAME": "SptSiPlay",
+      "TYPE": "SPOT",
+      "HOME": [
+        0,
+        0,
+        38
+      ],
+      "VISIBLE": "true",
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "CURSORCOLLIDABLE": "true",
+      "FXS": [
+        "Still"
+      ]
+    },
+    "path": "SptSiPlay"
+  },
+  {
+    "kind": "FX",
+    "start": 3557,
+    "attributes": {
+      "NAME": "Still",
+      "MASK": 12,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        276,
+        275
+      ]
+    },
+    "path": "SptSiPlay/Still",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            276,
+            275
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3633,
+    "attributes": {
+      "NAME": "SptSiName",
+      "TYPE": "SPOT",
+      "HOME": [
+        66,
+        122,
+        30
+      ],
+      "INTERACTIVE": "true",
+      "CURSOR": "CURSORNULL",
+      "SIZE": [
+        322,
+        24
+      ],
+      "COLOR": [
+        110,
+        130,
+        171
+      ],
+      "BGCOLOR": [
+        37,
+        28,
+        5
+      ],
+      "ALIGNMENT": [
+        "MIDDLE",
+        "LEFT"
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 24,
+      "FXS": []
+    },
+    "path": "SptSiName"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3801,
+    "attributes": {
+      "NAME": "EdtSiName",
+      "TYPE": "EDIT",
+      "HOME": [
+        66,
+        122,
+        30
+      ],
+      "INTERACTIVE": "true",
+      "CURSOR": "CURSORARROW",
+      "SIZE": [
+        322,
+        24
+      ],
+      "COLOR": [
+        110,
+        130,
+        171
+      ],
+      "BGCOLOR": [
+        37,
+        28,
+        5
+      ],
+      "ALIGNMENT": [
+        "MIDDLE",
+        "LEFT"
+      ],
+      "FONTNAME": "Arial",
+      "FONTSTYLE": [
+        "BOLD"
+      ],
+      "FONTSIZE": 24,
+      "FXS": []
+    },
+    "path": "EdtSiName"
+  },
+  {
+    "kind": "SPRITE",
+    "start": 3969,
+    "attributes": {
+      "NAME": "BtnSiUpArrow",
+      "TYPE": "BUTTON",
+      "HOME": [
+        0,
+        0,
+        36
+      ],
+      "INTERACTIVE": "true",
+      "CURSOR": "HANDOPEN",
+      "CURSORCOLLIDABLE": "true",
+      "FXS": [
+        "up",
+        "Still",
+        "rollover",
+        "Flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiUpArrow"
+  },
+  {
+    "kind": "FX",
+    "start": 4061,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 13,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        410,
+        161
+      ],
+      "RECTLIST": 14
+    },
+    "path": "BtnSiUpArrow/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4141,
+    "attributes": {
+      "NAME": "Still",
+      "ANIM": 13,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        410,
+        161
+      ],
+      "RECTLIST": 14
+    },
+    "path": "BtnSiUpArrow/Still",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4221,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 13,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        410,
+        161
+      ],
+      "RECTLIST": 14
+    },
+    "path": "BtnSiUpArrow/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4301,
+    "attributes": {
+      "NAME": "Flash",
+      "ANIM": 13,
+      "SEQUENCEREG": [
+        3,
+        10,
+        10,
+        1,
+        100,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        0,
+        410,
+        161,
+        0,
+        410,
+        161,
+        0,
+        410,
+        161,
+        0,
+        410,
+        161,
+        0,
+        410,
+        161,
+        1,
+        410,
+        161,
+        1,
+        410,
+        161,
+        1,
+        410,
+        161,
+        1,
+        410,
+        161,
+        1,
+        410,
+        161
+      ],
+      "RECTLIST": 14
+    },
+    "path": "BtnSiUpArrow/Flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ],
+        [
+          [
+            1,
+            410,
+            161
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4561,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 13,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        410,
+        161
+      ],
+      "RECTLIST": 14
+    },
+    "path": "BtnSiUpArrow/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            410,
+            161
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 4645,
+    "attributes": {
+      "NAME": "BtnSiPlay",
+      "TYPE": "BUTTON",
+      "HOME": [
+        0,
+        0,
+        37
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "CURSORCOLLIDABLE": "true",
+      "HOTSPOTS": "BOUNDING",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down",
+        "disabled"
+      ]
+    },
+    "path": "BtnSiPlay"
+  },
+  {
+    "kind": "FX",
+    "start": 4753,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 15,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        541,
+        189
+      ],
+      "RECTLIST": 16
+    },
+    "path": "BtnSiPlay/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4833,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 15,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        541,
+        189
+      ],
+      "RECTLIST": 16
+    },
+    "path": "BtnSiPlay/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 4913,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 15,
+      "SEQUENCEREG": [
+        3,
+        10,
+        10,
+        1,
+        100,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        1,
+        541,
+        189,
+        1,
+        541,
+        189,
+        1,
+        541,
+        189,
+        1,
+        541,
+        189,
+        1,
+        541,
+        189,
+        0,
+        541,
+        189,
+        0,
+        541,
+        189,
+        0,
+        541,
+        189,
+        0,
+        541,
+        189,
+        0,
+        541,
+        189
+      ],
+      "RECTLIST": 16
+    },
+    "path": "BtnSiPlay/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ],
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5173,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 15,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        541,
+        189
+      ],
+      "RECTLIST": 16
+    },
+    "path": "BtnSiPlay/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            541,
+            189
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5253,
+    "attributes": {
+      "NAME": "disabled",
+      "ANIM": 15,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        541,
+        189
+      ],
+      "RECTLIST": 16
+    },
+    "path": "BtnSiPlay/disabled",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            541,
+            189
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 5337,
+    "attributes": {
+      "NAME": "BtnSiOk",
+      "HOME": [
+        0,
+        0,
+        3
+      ],
+      "VISIBLE": "true",
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiOk"
+  },
+  {
+    "kind": "FX",
+    "start": 5425,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 17,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        296,
+        251
+      ],
+      "RECTLIST": 18
+    },
+    "path": "BtnSiOk/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            296,
+            251
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5505,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 17,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        296,
+        251
+      ],
+      "RECTLIST": 18
+    },
+    "path": "BtnSiOk/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            296,
+            251
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5585,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 17,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        296,
+        251
+      ],
+      "RECTLIST": 18
+    },
+    "path": "BtnSiOk/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            296,
+            251
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5665,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 17,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        296,
+        251
+      ],
+      "RECTLIST": 18
+    },
+    "path": "BtnSiOk/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            296,
+            251
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 5749,
+    "attributes": {
+      "NAME": "BtnSiNewPlayer",
+      "TYPE": "BUTTON",
+      "HOME": [
+        0,
+        0,
+        37
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiNewPlayer"
+  },
+  {
+    "kind": "FX",
+    "start": 5837,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 19,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        402,
+        112
+      ],
+      "RECTLIST": 20
+    },
+    "path": "BtnSiNewPlayer/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            402,
+            112
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5917,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 19,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        402,
+        112
+      ],
+      "RECTLIST": 20
+    },
+    "path": "BtnSiNewPlayer/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            402,
+            112
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 5997,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 19,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        402,
+        112
+      ],
+      "RECTLIST": 20
+    },
+    "path": "BtnSiNewPlayer/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            402,
+            112
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 6077,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 19,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        402,
+        112
+      ],
+      "RECTLIST": 20
+    },
+    "path": "BtnSiNewPlayer/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            402,
+            112
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 6161,
+    "attributes": {
+      "NAME": "BtnSiDownArrow",
+      "TYPE": "BUTTON",
+      "HOME": [
+        0,
+        0,
+        36
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "CURSORCOLLIDABLE": "true",
+      "FXS": [
+        "up",
+        "Still",
+        "rollover",
+        "Flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiDownArrow"
+  },
+  {
+    "kind": "FX",
+    "start": 6261,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 21,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        409,
+        364
+      ],
+      "RECTLIST": 22
+    },
+    "path": "BtnSiDownArrow/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 6341,
+    "attributes": {
+      "NAME": "Still",
+      "ANIM": 21,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        409,
+        364
+      ],
+      "RECTLIST": 22
+    },
+    "path": "BtnSiDownArrow/Still",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 6421,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 21,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        409,
+        364
+      ],
+      "RECTLIST": 22
+    },
+    "path": "BtnSiDownArrow/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 6501,
+    "attributes": {
+      "NAME": "Flash",
+      "ANIM": 21,
+      "SEQUENCEREG": [
+        3,
+        10,
+        10,
+        1,
+        100,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        0,
+        409,
+        364,
+        0,
+        409,
+        364,
+        0,
+        409,
+        364,
+        0,
+        409,
+        364,
+        0,
+        409,
+        364,
+        1,
+        409,
+        364,
+        1,
+        409,
+        364,
+        1,
+        409,
+        364,
+        1,
+        409,
+        364,
+        1,
+        409,
+        364
+      ],
+      "RECTLIST": 22
+    },
+    "path": "BtnSiDownArrow/Flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ],
+        [
+          [
+            1,
+            409,
+            364
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 6761,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 21,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        409,
+        364
+      ],
+      "RECTLIST": 22
+    },
+    "path": "BtnSiDownArrow/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            409,
+            364
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 6845,
+    "attributes": {
+      "NAME": "BtnSiDeleteYes",
+      "HOME": [
+        0,
+        0,
+        23
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiDeleteYes"
+  },
+  {
+    "kind": "FX",
+    "start": 6925,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 23,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        243,
+        249
+      ],
+      "RECTLIST": 24
+    },
+    "path": "BtnSiDeleteYes/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            243,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7005,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 23,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        243,
+        249
+      ],
+      "RECTLIST": 24
+    },
+    "path": "BtnSiDeleteYes/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            243,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7085,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 23,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        243,
+        249
+      ],
+      "RECTLIST": 24
+    },
+    "path": "BtnSiDeleteYes/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            243,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7165,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 23,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        245,
+        248
+      ],
+      "RECTLIST": 24
+    },
+    "path": "BtnSiDeleteYes/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            245,
+            248
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 7249,
+    "attributes": {
+      "NAME": "BtnSiDeletePlayer",
+      "TYPE": "BUTTON",
+      "HOME": [
+        0,
+        0,
+        37
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiDeletePlayer"
+  },
+  {
+    "kind": "FX",
+    "start": 7337,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 25,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        405,
+        325
+      ],
+      "RECTLIST": 26
+    },
+    "path": "BtnSiDeletePlayer/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            405,
+            325
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7417,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 25,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        405,
+        325
+      ],
+      "RECTLIST": 26
+    },
+    "path": "BtnSiDeletePlayer/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            405,
+            325
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7497,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 25,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        405,
+        325
+      ],
+      "RECTLIST": 26
+    },
+    "path": "BtnSiDeletePlayer/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            405,
+            325
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7577,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 25,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        405,
+        325
+      ],
+      "RECTLIST": 26
+    },
+    "path": "BtnSiDeletePlayer/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            405,
+            325
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 7661,
+    "attributes": {
+      "NAME": "BtnSiDeleteNo",
+      "HOME": [
+        0,
+        0,
+        23
+      ],
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down"
+      ]
+    },
+    "path": "BtnSiDeleteNo"
+  },
+  {
+    "kind": "FX",
+    "start": 7741,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 27,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        334,
+        249
+      ],
+      "RECTLIST": 28
+    },
+    "path": "BtnSiDeleteNo/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            334,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7821,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 27,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        334,
+        249
+      ],
+      "RECTLIST": 28
+    },
+    "path": "BtnSiDeleteNo/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            334,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7901,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 27,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        334,
+        249
+      ],
+      "RECTLIST": 28
+    },
+    "path": "BtnSiDeleteNo/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            334,
+            249
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 7981,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 27,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        335,
+        250
+      ],
+      "RECTLIST": 28
+    },
+    "path": "BtnSiDeleteNo/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            335,
+            250
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 8065,
+    "attributes": {
+      "NAME": "AniSiErrorDialog",
+      "HOME": [
+        0,
+        0,
+        5
+      ],
+      "VISIBLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "Still"
+      ]
+    },
+    "path": "AniSiErrorDialog"
+  },
+  {
+    "kind": "FX",
+    "start": 8125,
+    "attributes": {
+      "NAME": "Still",
+      "ANIM": 29,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        148,
+        177
+      ],
+      "RECTLIST": 30
+    },
+    "path": "AniSiErrorDialog/Still",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            148,
+            177
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 8209,
+    "attributes": {
+      "NAME": "AniSiDeleteDialog",
+      "HOME": [
+        0,
+        0,
+        25
+      ],
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "Still"
+      ]
+    },
+    "path": "AniSiDeleteDialog"
+  },
+  {
+    "kind": "FX",
+    "start": 8261,
+    "attributes": {
+      "NAME": "Still",
+      "ANIM": 31,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        147,
+        176
+      ],
+      "RECTLIST": 32
+    },
+    "path": "AniSiDeleteDialog/Still",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            147,
+            176
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "SPRITE",
+    "start": 8345,
+    "attributes": {
+      "NAME": "BtnSiExit",
+      "HOME": [
+        0,
+        0,
+        8
+      ],
+      "VISIBLE": "true",
+      "INTERACTIVE": "true",
+      "COLLIDABLE": "true",
+      "HOTSPOTS": "BOUNDING",
+      "CURSORCOLLIDABLE": "true",
+      "CURSOR": "HANDOPEN",
+      "FXS": [
+        "up",
+        "rollover",
+        "flash",
+        "down",
+        "disabled"
+      ]
+    },
+    "path": "BtnSiExit"
+  },
+  {
+    "kind": "FX",
+    "start": 8453,
+    "attributes": {
+      "NAME": "up",
+      "ANIM": 33,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        18,
+        423
+      ],
+      "RECTLIST": 34
+    },
+    "path": "BtnSiExit/up",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 8533,
+    "attributes": {
+      "NAME": "rollover",
+      "ANIM": 33,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        18,
+        423
+      ],
+      "RECTLIST": 34
+    },
+    "path": "BtnSiExit/rollover",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 8613,
+    "attributes": {
+      "NAME": "flash",
+      "ANIM": 33,
+      "SEQUENCEREG": [
+        3,
+        10,
+        10,
+        1,
+        100,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1,
+        6,
+        1,
+        7,
+        1,
+        8,
+        1,
+        9,
+        1,
+        1,
+        18,
+        423,
+        1,
+        18,
+        423,
+        1,
+        18,
+        423,
+        1,
+        18,
+        423,
+        1,
+        18,
+        423,
+        0,
+        18,
+        423,
+        0,
+        18,
+        423,
+        0,
+        18,
+        423,
+        0,
+        18,
+        423,
+        0,
+        18,
+        423
+      ],
+      "RECTLIST": 34
+    },
+    "path": "BtnSiExit/flash",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ],
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 8873,
+    "attributes": {
+      "NAME": "down",
+      "ANIM": 33,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        1,
+        18,
+        423
+      ],
+      "RECTLIST": 34
+    },
+    "path": "BtnSiExit/down",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            1,
+            18,
+            423
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "kind": "FX",
+    "start": 8953,
+    "attributes": {
+      "NAME": "disabled",
+      "ANIM": 33,
+      "SEQUENCEREG": [
+        3,
+        1,
+        1,
+        1,
+        100,
+        0,
+        1,
+        0,
+        18,
+        423
+      ],
+      "RECTLIST": 34
+    },
+    "path": "BtnSiExit/disabled",
+    "sequence": {
+      "period": 100,
+      "layers": 1,
+      "frames": [
+        [
+          [
+            0,
+            18,
+            423
+          ]
+        ]
+      ]
+    }
+  }
+]

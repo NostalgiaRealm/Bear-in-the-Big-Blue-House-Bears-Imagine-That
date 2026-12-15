@@ -1,0 +1,153 @@
+000217  BEGIN APP
+00021b    NAME = Grizzly2_HD
+000223    SCENES = ["Common"]
+00022f    SCENES_PRE = []
+000237  END APP
+00023b  BEGIN SCENE
+00023f    NAME = Common
+000247    TYPE = FRAME
+00024f    PPORTS = ["SceneP"]
+00025b    MPORTS = ["pMouse"]
+000267    SPRITES = ["SndBaMusicSpace", "SndBaMusicCastle", "SndBaMusicCarnival", "SndBaMusicBeach", "SndBcMusic", "SndPpMusic", "SndPtMusic1", "SndPtMusic2", "SndPtMusic3", "SndSbMusic2", "SndSbMusic", "SndBaModeMusic"]
+00029f    SPRITES_PRE = []
+0002a7  END SCENE
+0002ab  BEGIN SPRITE
+0002af    NAME = SndBaMusicSpace
+0002b7    HOME = [0, 0, 30]
+0002cb    VISIBLE = true
+0002d3    FXS = ["Play"]
+0002df    BEGIN FX
+0002e3      NAME = Play
+0002eb      SOUNDREPEAT = -1
+0002f3      SOUND = 1 -> IMAGINE2/0001.wav @ RES+0x44
+0002fb    END FX
+0002ff  END SPRITE
+000303  BEGIN SPRITE
+000307    NAME = SndBaMusicCastle
+00030f    HOME = [0, 0, 30]
+000323    VISIBLE = true
+00032b    FXS = ["Play"]
+000337    BEGIN FX
+00033b      NAME = Play
+000343      SOUNDREPEAT = -1
+00034b      SOUND = 2 -> IMAGINE2/0002.wav @ RES+0x1e0c66
+000353    END FX
+000357  END SPRITE
+00035b  BEGIN SPRITE
+00035f    NAME = SndBaMusicCarnival
+000367    HOME = [0, 0, 30]
+00037b    VISIBLE = true
+000383    FXS = ["Play"]
+00038f    BEGIN FX
+000393      NAME = Play
+00039b      SOUNDREPEAT = -1
+0003a3      SOUND = 3 -> IMAGINE2/0003.wav @ RES+0x3b5c92
+0003ab    END FX
+0003af  END SPRITE
+0003b3  BEGIN SPRITE
+0003b7    NAME = SndBaMusicBeach
+0003bf    HOME = [0, 0, 30]
+0003d3    VISIBLE = true
+0003db    FXS = ["Play"]
+0003e7    BEGIN FX
+0003eb      NAME = Play
+0003f3      SOUNDREPEAT = -1
+0003fb      SOUND = 4 -> IMAGINE2/0004.wav @ RES+0x564c1e
+000403    END FX
+000407  END SPRITE
+00040b  BEGIN SPRITE
+00040f    NAME = SndBcMusic
+000417    HOME = [0, 0, 30]
+00042b    VISIBLE = true
+000433    FXS = ["Play"]
+00043f    BEGIN FX
+000443      NAME = Play
+00044b      STREAMING = true
+000453      SOUNDREPEAT = -1
+00045b      SOUND = 5 -> IMAGINE2/0005.wav @ RES+0x76964a
+000463    END FX
+000467  END SPRITE
+00046b  BEGIN SPRITE
+00046f    NAME = SndPpMusic
+000477    HOME = [0, 0, 30]
+00048b    VISIBLE = true
+000493    FXS = ["Play"]
+00049f    BEGIN FX
+0004a3      NAME = Play
+0004ab      STREAMING = true
+0004b3      SOUNDREPEAT = -1
+0004bb      SOUND = 6 -> IMAGINE2/0006.wav @ RES+0x7d1902
+0004c3    END FX
+0004c7  END SPRITE
+0004cb  BEGIN SPRITE
+0004cf    NAME = SndPtMusic1
+0004d7    HOME = [0, 0, 30]
+0004eb    VISIBLE = true
+0004f3    FXS = ["Anim"]
+0004ff    BEGIN FX
+000503      NAME = Anim
+00050b      STREAMING = true
+000513      SOUNDREPEAT = -1
+00051b      SOUND = 7 -> IMAGINE2/0007.wav @ RES+0x827b96
+000523    END FX
+000527  END SPRITE
+00052b  BEGIN SPRITE
+00052f    NAME = SndPtMusic2
+000537    HOME = [0, 0, 30]
+00054b    VISIBLE = true
+000553    FXS = ["Anim"]
+00055f    BEGIN FX
+000563      NAME = Anim
+00056b      STREAMING = true
+000573      SOUNDREPEAT = -1
+00057b      SOUND = 8 -> IMAGINE2/0008.wav @ RES+0x92a140
+000583    END FX
+000587  END SPRITE
+00058b  BEGIN SPRITE
+00058f    NAME = SndPtMusic3
+000597    HOME = [0, 0, 30]
+0005ab    VISIBLE = true
+0005b3    FXS = ["Anim"]
+0005bf    BEGIN FX
+0005c3      NAME = Anim
+0005cb      STREAMING = true
+0005d3      SOUNDREPEAT = -1
+0005db      SOUND = 9 -> IMAGINE2/0009.wav @ RES+0xbf7dac
+0005e3    END FX
+0005e7  END SPRITE
+0005eb  BEGIN SPRITE
+0005ef    NAME = SndSbMusic2
+0005f7    HOME = [0, 0, 30]
+00060b    VISIBLE = true
+000613    FXS = ["Play"]
+00061f    BEGIN FX
+000623      NAME = Play
+00062b      STREAMING = true
+000633      SOUNDREPEAT = -1
+00063b      SOUND = 10 -> IMAGINE2/0010.wav @ RES+0xf14172
+000643    END FX
+000647  END SPRITE
+00064b  BEGIN SPRITE
+00064f    NAME = SndSbMusic
+000657    HOME = [0, 0, 30]
+00066b    VISIBLE = true
+000673    FXS = ["Play"]
+00067f    BEGIN FX
+000683      NAME = Play
+00068b      STREAMING = true
+000693      SOUNDREPEAT = -1
+00069b      SOUND = 11 -> IMAGINE2/0011.wav @ RES+0x11c4b9c
+0006a3    END FX
+0006a7  END SPRITE
+0006ab  BEGIN SPRITE
+0006af    NAME = SndBaModeMusic
+0006b7    HOME = [0, 0, 30]
+0006cb    VISIBLE = true
+0006d3    FXS = ["Play"]
+0006df    BEGIN FX
+0006e3      NAME = Play
+0006eb      STREAMING = true
+0006f3      SOUND = 12 -> IMAGINE2/0012.wav @ RES+0x124380e
+0006fb    END FX
+0006ff  END SPRITE
+000703  EOF

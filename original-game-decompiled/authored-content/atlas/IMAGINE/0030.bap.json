@@ -1,0 +1,260 @@
+{
+  "file": "atlas/IMAGINE/0030.bap",
+  "size": 616,
+  "sha256": "fd63bcf94c63a2328c77a9b2d5953b6073f8def892b8f1ccdc871aeb0a98c9ac",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaBgBeach",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "BG",
+    "SPEC_MATTE",
+    "SPEC_SPOT",
+    "FORMS",
+    "AniBaBkgIconBeach2",
+    "AniBaBkgBeach2",
+    "null",
+    "AniBaBkgIconBeach3",
+    "AniBaBkgBeach3",
+    "SptBaBeachNetMask",
+    "SptBaBeachNet",
+    "AniBaBkgIconBeach6",
+    "AniBaBkgBeach6",
+    "AniBaBkgIconBeach1",
+    "AniBaBkgBeach1",
+    "AniBaBkgIconBeach5",
+    "AniBaBkgBeach5",
+    "AniBaBkgIconBeach4",
+    "AniBaBkgBeach4",
+    "AniBaBkgIconBeach7",
+    "AniBaBkgBeach7",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 444,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 448,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaBgBeach"
+    },
+    {
+      "offset": 456,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 464,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "BG",
+        "SPEC_MATTE",
+        "SPEC_SPOT"
+      ]
+    },
+    {
+      "offset": 488,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaBkgIconBeach2",
+        "AniBaBkgBeach2",
+        "null",
+        "null",
+        "AniBaBkgIconBeach3",
+        "AniBaBkgBeach3",
+        "SptBaBeachNetMask",
+        "SptBaBeachNet",
+        "AniBaBkgIconBeach6",
+        "AniBaBkgBeach6",
+        "null",
+        "null",
+        "AniBaBkgIconBeach1",
+        "AniBaBkgBeach1",
+        "null",
+        "null",
+        "AniBaBkgIconBeach5",
+        "AniBaBkgBeach5",
+        "null",
+        "null",
+        "AniBaBkgIconBeach4",
+        "AniBaBkgBeach4",
+        "null",
+        "null",
+        "AniBaBkgIconBeach7",
+        "AniBaBkgBeach7",
+        "null",
+        "null"
+      ]
+    },
+    {
+      "offset": 608,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 612,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

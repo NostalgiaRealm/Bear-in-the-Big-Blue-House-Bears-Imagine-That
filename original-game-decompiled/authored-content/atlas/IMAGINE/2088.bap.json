@@ -1,0 +1,159 @@
+{
+  "file": "atlas/IMAGINE/2088.bap",
+  "size": 348,
+  "sha256": "d24cf1895facf2e6e509fb35839b6a1699b8a605c777c98a882492424237fe7d",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dEC_Clay",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoClayBg",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullLeftSide",
+    "dLivingRoom",
+    "AniCoNavArrowLeft",
+    "SptCoFullRightSide",
+    "AniCoNavArrowRight",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 248,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 252,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dEC_Clay"
+    },
+    {
+      "offset": 260,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 268,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoClayBg"
+    },
+    {
+      "offset": 276,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 300,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          18
+        ]
+      ],
+      "value": [
+        "SptCoFullLeftSide",
+        1,
+        "dLivingRoom",
+        "AniCoNavArrowLeft",
+        "SptCoFullRightSide",
+        1,
+        "dLivingRoom",
+        "AniCoNavArrowRight"
+      ]
+    },
+    {
+      "offset": 340,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 344,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

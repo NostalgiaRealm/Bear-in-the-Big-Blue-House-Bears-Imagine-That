@@ -1,0 +1,251 @@
+{
+  "file": "atlas/IMAGINE/2107.bap",
+  "size": 599,
+  "sha256": "42f2f25bb860aa5ef8f562302cef491198bc2bd68faa9f13dfcc477af9d1b772",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dAttic",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoAtticMS",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullRightSide",
+    "dUpStairs",
+    "AniCoNavArrowRight",
+    "SptBcBear",
+    "dAttic2S",
+    "AniCoMagnaGlassCur",
+    "SptHoAtticBlocks",
+    "dEC_Blocks",
+    "SptHoAtticSled",
+    "AniHoSnow",
+    "SndHoAtticSled",
+    "SptHoAtticTelescope",
+    "AniHoStars",
+    "SndHoAtticTelescope",
+    "SptHoAtticTrain",
+    "AniHoWhistle",
+    "SndHoAtticTrain",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 435,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 439,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dAttic"
+    },
+    {
+      "offset": 447,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 455,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoAtticMS"
+    },
+    {
+      "offset": 463,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 487,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "value": [
+        "SptCoFullRightSide",
+        1,
+        "dUpStairs",
+        "AniCoNavArrowRight",
+        "SptBcBear",
+        1,
+        "dAttic2S",
+        "AniCoMagnaGlassCur",
+        "SptHoAtticBlocks",
+        1,
+        "dEC_Blocks",
+        "AniCoMagnaGlassCur",
+        "SptHoAtticSled",
+        3,
+        "AniHoSnow",
+        "SndHoAtticSled",
+        "SptHoAtticTelescope",
+        3,
+        "AniHoStars",
+        "SndHoAtticTelescope",
+        "SptHoAtticTrain",
+        3,
+        "AniHoWhistle",
+        "SndHoAtticTrain"
+      ]
+    },
+    {
+      "offset": 591,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 595,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

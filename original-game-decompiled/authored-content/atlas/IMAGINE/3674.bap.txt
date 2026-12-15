@@ -1,0 +1,14 @@
+0000d7  BEGIN DATADICT
+0000db    NAME = DctBcTurtle
+0000e3    MAXSIZE = 7
+0000eb    SHADOW = AniBcTurtle
+0000f3    STARTERS = 2
+0000fb    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+00010f    FORMS
+            row[0] {"SPRITE": "AniBcSpoolVer", "XLOC": 2, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcSpoolVer", "XLOC": 65534, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcBowl", "XLOC": 0, "YLOC": 3}
+            row[3] {"SPRITE": "AniBcTennisBall", "XLOC": 3, "YLOC": 3}
+            row[4] {"SPRITE": "AniBcEyeBall", "XLOC": 3, "YLOC": 5}
+000153  END DATADICT
+000157  EOF

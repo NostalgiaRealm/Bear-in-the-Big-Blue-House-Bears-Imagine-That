@@ -1,0 +1,252 @@
+{
+  "file": "atlas/IMAGINE/0011.bap",
+  "size": 497,
+  "sha256": "64a43f67829e5316fa491afa7a223b17af80cc6cae537f81316d179db43e19de",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPropMedTutter",
+    "MAXSIZE",
+    "FINAL",
+    "AniBaCastleFinalTutter",
+    "TEMPLATE",
+    "Anim1",
+    "Anim2",
+    "Anim3",
+    "FORMS",
+    "AniBaPropBirdcage",
+    "null",
+    "AniBaPropCrown",
+    "AniBaPropKnight",
+    "AniBaPropflowerVase",
+    "AniBaPropShield1",
+    "AniBaPropShield2",
+    "AniBaPropFruitBowl",
+    "AniBaPropTreasureChest",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 325,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 329,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPropMedTutter"
+    },
+    {
+      "offset": 337,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 345,
+      "op": "SET",
+      "name": "FINAL",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBaCastleFinalTutter"
+    },
+    {
+      "offset": 353,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "Anim1",
+        "Anim2",
+        "Anim3"
+      ]
+    },
+    {
+      "offset": 373,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ]
+      ],
+      "value": [
+        "AniBaPropBirdcage",
+        "null",
+        "null",
+        "AniBaPropCrown",
+        "null",
+        "null",
+        "AniBaPropKnight",
+        "null",
+        "null",
+        "AniBaPropflowerVase",
+        "AniBaPropShield1",
+        "AniBaPropShield2",
+        "AniBaPropFruitBowl",
+        "AniBaPropTreasureChest",
+        "null",
+        "AniBaPropKnight",
+        "null",
+        "null",
+        "AniBaPropBirdcage",
+        "null",
+        "null",
+        "AniBaPropTreasureChest",
+        "null",
+        "null",
+        "AniBaPropflowerVase",
+        "AniBaPropCrown",
+        "null"
+      ]
+    },
+    {
+      "offset": 489,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 493,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

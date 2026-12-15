@@ -1,0 +1,65 @@
+{
+  "file": "atlas/IMAGINE/2105.bap",
+  "size": 127,
+  "sha256": "651524e98913b736d3e7839508ff82d7be13456ce59524ddd8370aa1e02d7d84",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dHouseSettings",
+    "MAXSIZE",
+    "TRIGGER",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 91,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 95,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dHouseSettings"
+    },
+    {
+      "offset": 103,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 111,
+      "op": "SET",
+      "name": "TRIGGER",
+      "name_id": 6,
+      "type": 1,
+      "raw": 30000,
+      "value": 30000
+    },
+    {
+      "offset": 119,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 123,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

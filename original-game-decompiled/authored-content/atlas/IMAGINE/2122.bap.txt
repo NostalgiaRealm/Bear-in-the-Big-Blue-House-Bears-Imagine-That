@@ -1,0 +1,27 @@
+0003e4  BEGIN DATADICT
+0003e8    NAME = dHoSketchpad
+0003f0    MAXSIZE = 10
+0003f8    TEMPLATE = ["SPRITE", "PRINT"]
+000408    FORMS
+            row[0] {"SPRITE": "AniHoSketchpadStill19", "PRINT": "AniHoSketchPrint19"}
+            row[1] {"SPRITE": "AniHoSketchpadStill18", "PRINT": "AniHoSketchPrint18"}
+            row[2] {"SPRITE": "AniHoSketchpadStill15", "PRINT": "AniHoSketchPrint15"}
+            row[3] {"SPRITE": "AniHoSketchpadStill2", "PRINT": "AniHoSketchPrint2"}
+            row[4] {"SPRITE": "AniHoSketchpadStill9", "PRINT": "AniHoSketchPrint9"}
+            row[5] {"SPRITE": "AniHoSketchpadStill1", "PRINT": "AniHoSketchPrint"}
+            row[6] {"SPRITE": "AniHoSketchpadStill10", "PRINT": "AniHoSketchPrint10"}
+            row[7] {"SPRITE": "AniHoSketchpadStill8", "PRINT": "AniHoSketchPrint8"}
+            row[8] {"SPRITE": "AniHoSketchpadStill4", "PRINT": "AniHoSketchPrint4"}
+            row[9] {"SPRITE": "AniHoSketchpadStill7", "PRINT": "AniHoSketchPrint7"}
+            row[10] {"SPRITE": "AniHoSketchpadStill3", "PRINT": "AniHoSketchPrint3"}
+            row[11] {"SPRITE": "AniHoSketchpadStill11", "PRINT": "AniHoSketchPrint11"}
+            row[12] {"SPRITE": "AniHoSketchpadStill5", "PRINT": "AniHoSketchPrint5"}
+            row[13] {"SPRITE": "AniHoSketchpadStill17", "PRINT": "AniHoSketchPrint17"}
+            row[14] {"SPRITE": "AniHoSketchpadStill6", "PRINT": "AniHoSketchPrint6"}
+            row[15] {"SPRITE": "AniHoSketchpadStill14", "PRINT": "AniHoSketchPrint14"}
+            row[16] {"SPRITE": "AniHoSketchpadStill16", "PRINT": "AniHoSketchPrint16"}
+            row[17] {"SPRITE": "AniHoSketchpadStill20", "PRINT": "AniHoSketchPrint20"}
+            row[18] {"SPRITE": "AniHoSketchpadStill13", "PRINT": "AniHoSketchPrint13"}
+            row[19] {"SPRITE": "AniHoSketchpadStill12", "PRINT": "AniHoSketchPrint12"}
+0004b0  END DATADICT
+0004b4  EOF

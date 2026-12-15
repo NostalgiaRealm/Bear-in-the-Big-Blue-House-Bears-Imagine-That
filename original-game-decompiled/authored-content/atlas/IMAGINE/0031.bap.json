@@ -1,0 +1,157 @@
+{
+  "file": "atlas/IMAGINE/0031.bap",
+  "size": 350,
+  "sha256": "4c46a8af3f67afd38ad4f91567e96fcc153b84d4d6615848bd1e0636fc176811",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaStoryBeach",
+    "MAXSIZE",
+    "PROPDICT",
+    "dBaPropBeach",
+    "BACKDICT",
+    "dBaBgBeach",
+    "CHARDICT",
+    "dBaCharBeach",
+    "MUSIC",
+    "SndBaMusicBeach",
+    "TEMPLATE",
+    "BACKG",
+    "FORMS",
+    "AniBaBkgBeach4",
+    "null",
+    "AniBaBkgBeach7",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 250,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 254,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaStoryBeach"
+    },
+    {
+      "offset": 262,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 270,
+      "op": "SET",
+      "name": "PROPDICT",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "dBaPropBeach"
+    },
+    {
+      "offset": 278,
+      "op": "SET",
+      "name": "BACKDICT",
+      "name_id": 8,
+      "type": 2,
+      "raw": 9,
+      "value": "dBaBgBeach"
+    },
+    {
+      "offset": 286,
+      "op": "SET",
+      "name": "CHARDICT",
+      "name_id": 10,
+      "type": 2,
+      "raw": 11,
+      "value": "dBaCharBeach"
+    },
+    {
+      "offset": 294,
+      "op": "SET",
+      "name": "MUSIC",
+      "name_id": 12,
+      "type": 2,
+      "raw": 13,
+      "value": "SndBaMusicBeach"
+    },
+    {
+      "offset": 302,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 14,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          15
+        ]
+      ],
+      "value": [
+        "BACKG"
+      ]
+    },
+    {
+      "offset": 314,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 16,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "AniBaBkgBeach4",
+        "null",
+        "null",
+        "null",
+        "AniBaBkgBeach7"
+      ]
+    },
+    {
+      "offset": 342,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 346,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

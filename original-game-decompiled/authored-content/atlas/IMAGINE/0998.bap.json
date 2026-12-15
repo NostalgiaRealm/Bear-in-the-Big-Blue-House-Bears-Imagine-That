@@ -1,0 +1,307 @@
+{
+  "file": "atlas/IMAGINE/0998.bap",
+  "size": 698,
+  "sha256": "d2bb8e13a615923d5aeb1e770544158e57334772fe60bad79806f0599f8bbd44",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPpSong13",
+    "MAXSIZE",
+    "SND",
+    "SndPpVOStory4",
+    "TEMPLATE",
+    "SPRITE",
+    "ICON",
+    "SMACK",
+    "FORMS",
+    "AniPpSong13P1L1",
+    "null",
+    "AniPpSong13P1L2",
+    "AniPpSong13P1L3",
+    "AniPpSong13P1L4",
+    "dStanzaS13P1",
+    "VidPpTreeIoSwingsStanza1",
+    "AniPpSong13P2L1",
+    "AniPpSong13P2L2",
+    "AniPpSong13P2L3",
+    "AniPpSong13P2L4",
+    "dStanzaS13P2",
+    "VidPpTreeIoSwingsStanza2",
+    "AniPpSong13P3L1",
+    "AniPpSong13P3L2",
+    "AniPpSong13P3L3",
+    "AniPpSong13P3L4",
+    "dStanzaS13P3",
+    "VidPpTreeIoSwingsStanza3",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 490,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 494,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPpSong13"
+    },
+    {
+      "offset": 502,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 5,
+      "value": 5
+    },
+    {
+      "offset": 510,
+      "op": "SET",
+      "name": "SND",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "SndPpVOStory4"
+    },
+    {
+      "offset": 518,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "ICON",
+        "SMACK"
+      ]
+    },
+    {
+      "offset": 538,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 12,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ]
+      ],
+      "value": [
+        "AniPpSong13P1L1",
+        "null",
+        "null",
+        "AniPpSong13P1L2",
+        "null",
+        "null",
+        "AniPpSong13P1L3",
+        "null",
+        "null",
+        "AniPpSong13P1L4",
+        "dStanzaS13P1",
+        "VidPpTreeIoSwingsStanza1",
+        "AniPpSong13P2L1",
+        "null",
+        "null",
+        "AniPpSong13P2L2",
+        "null",
+        "null",
+        "AniPpSong13P2L3",
+        "null",
+        "null",
+        "AniPpSong13P2L4",
+        "dStanzaS13P2",
+        "VidPpTreeIoSwingsStanza2",
+        "AniPpSong13P3L1",
+        "null",
+        "null",
+        "AniPpSong13P3L2",
+        "null",
+        "null",
+        "AniPpSong13P3L3",
+        "null",
+        "null",
+        "AniPpSong13P3L4",
+        "dStanzaS13P3",
+        "VidPpTreeIoSwingsStanza3"
+      ]
+    },
+    {
+      "offset": 690,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 694,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

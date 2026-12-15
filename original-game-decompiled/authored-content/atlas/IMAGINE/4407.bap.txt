@@ -1,0 +1,39 @@
+000298  BEGIN DATADICT
+00029c    NAME = BalloonIndex
+0002a4    MAXSIZE = 40
+0002ac    NAME = BalloonIndex
+0002b4    INDEX = 0
+0002bc    TEMPLATE = ["SKILL", "SCOPE_AND_SEQUENCE", "DICT"]
+0002d0    FORMS
+            row[0] {"SKILL": "L1R1", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R1"}
+            row[1] {"SKILL": "L1R2", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R2"}
+            row[2] {"SKILL": "L1R3", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R3"}
+            row[3] {"SKILL": "L1R4", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R4"}
+            row[4] {"SKILL": "L1R5", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R5"}
+            row[5] {"SKILL": "L1R6", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL1R6"}
+            row[6] {"SKILL": "L2R1", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R1"}
+            row[7] {"SKILL": "L2R2", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R2"}
+            row[8] {"SKILL": "L2R3", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R3"}
+            row[9] {"SKILL": "L2R4", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R4"}
+            row[10] {"SKILL": "L2R5", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R5"}
+            row[11] {"SKILL": "L2R6", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL2R6"}
+            row[12] {"SKILL": "L3R1", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R1"}
+            row[13] {"SKILL": "L3R2", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R2"}
+            row[14] {"SKILL": "L3R3", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R3"}
+            row[15] {"SKILL": "L3R4", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R4"}
+            row[16] {"SKILL": "L3R5", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R5"}
+            row[17] {"SKILL": "L3R6", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL3R6"}
+            row[18] {"SKILL": "L4R1", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R1"}
+            row[19] {"SKILL": "L4R2", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R2"}
+            row[20] {"SKILL": "L4R3", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R3"}
+            row[21] {"SKILL": "L4R4", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R4"}
+            row[22] {"SKILL": "L4R5", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R5"}
+            row[23] {"SKILL": "L4R6", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL4R6"}
+            row[24] {"SKILL": "L5R1", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R1"}
+            row[25] {"SKILL": "L5R2", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R2"}
+            row[26] {"SKILL": "L5R3", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R3"}
+            row[27] {"SKILL": "L5R4", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R4"}
+            row[28] {"SKILL": "L5R5", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R5"}
+            row[29] {"SKILL": "L5R6", "SCOPE_AND_SEQUENCE": "something", "DICT": "dCsL5R6"}
+000440  END DATADICT
+000444  EOF

@@ -1,0 +1,458 @@
+{
+  "file": "SUPPORT/W32/Bear2/Resource/IMAGINE2.RES",
+  "sha256": "ad0c892375bd4a67e597002fa2f4f1d190ce7da888097509ae8d0f64f8b2c5bb",
+  "offset_table": 20829752,
+  "metadata_table": 20831125,
+  "table_bytes": 104,
+  "members": {
+    "1": {
+      "offset": 68,
+      "size": 1969186,
+      "sha256": "bae192d921933ede0d51c83bb0c9e36641a92ae8ed43de1c4998eb2786d12eac",
+      "member": "IMAGINE2/0001.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\Music.spriteblock\\SndBaMusicSpace\\Play\\SndBaMusicSpace.wav",
+      "source_size": 1969186,
+      "source_time": 953152912,
+      "metadata_offset": 20829856,
+      "metadata_size": 121,
+      "metadata_sha256": "c3df22ecd5823dfb8fa5b9bcec8360a2948b82821b75e89d14b8a722fe0e66ac",
+      "references": [
+        {
+          "offset": 755,
+          "owner": "SndBaMusicSpace/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 112,
+        "data_size": 1969142,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 1969142
+          }
+        ]
+      }
+    },
+    "2": {
+      "offset": 1969254,
+      "size": 1921068,
+      "sha256": "11564cc05e7ee92b38a97879310772ccf588c80b5516bbca7f4826280bf76fe6",
+      "member": "IMAGINE2/0002.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\Music.spriteblock\\SndBaMusicCastle\\Play\\SndBaMusicCastle.wav",
+      "source_size": 1921068,
+      "source_time": 953152862,
+      "metadata_offset": 20829977,
+      "metadata_size": 123,
+      "metadata_sha256": "2c2a5898daa8c7210fcf348477903900331a6caf9f3185f0573511d1b4ad37db",
+      "references": [
+        {
+          "offset": 843,
+          "owner": "SndBaMusicCastle/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 1969298,
+        "data_size": 1921024,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 1921024
+          }
+        ]
+      }
+    },
+    "3": {
+      "offset": 3890322,
+      "size": 1765260,
+      "sha256": "94d045f9a21acc75b4920089da3f7cfa098f87dfb6ad08f0624a2493b5f5245c",
+      "member": "IMAGINE2/0003.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\Music.spriteblock\\SndBaMusicCarnival\\Play\\SndBaMusicCarnival.wav",
+      "source_size": 1765260,
+      "source_time": 953152848,
+      "metadata_offset": 20830100,
+      "metadata_size": 127,
+      "metadata_sha256": "f474fb63ccf3707d0fc7d48701e4252e64bb334e23028a4484a644179b4a6df6",
+      "references": [
+        {
+          "offset": 931,
+          "owner": "SndBaMusicCarnival/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 3890366,
+        "data_size": 1765216,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 1765216
+          }
+        ]
+      }
+    },
+    "4": {
+      "offset": 5655582,
+      "size": 2116140,
+      "sha256": "5db0bcda61df7f9358297ac842e32a9eebedf5b7e2afaf820d6070de17dad069",
+      "member": "IMAGINE2/0004.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\Music.spriteblock\\SndBaMusicBeach\\Play\\sndbamusicbeach.WAV",
+      "source_size": 2116140,
+      "source_time": 953156192,
+      "metadata_offset": 20830227,
+      "metadata_size": 121,
+      "metadata_sha256": "7184d8256794ac4acce458d644d7e0ff410b64beb0155b2b2d937d015dac0dfe",
+      "references": [
+        {
+          "offset": 1019,
+          "owner": "SndBaMusicBeach/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 5655626,
+        "data_size": 2116096,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 2116096
+          }
+        ]
+      }
+    },
+    "5": {
+      "offset": 7771722,
+      "size": 426680,
+      "sha256": "a8444b4bd46b104b4255db4e6fea1895653b2601476dd1443a692626769f19a6",
+      "member": "IMAGINE2/0005.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndBcMusic\\Play\\SndBcLoop.WAV",
+      "source_size": 426680,
+      "source_time": 954979924,
+      "metadata_offset": 20830348,
+      "metadata_size": 92,
+      "metadata_sha256": "973e5643a96fe066ab4ea9e36b069d43800b85e6c374dfd30ae25b41fbda1086",
+      "references": [
+        {
+          "offset": 1115,
+          "owner": "SndBcMusic/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 7771766,
+        "data_size": 426636,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 426636
+          }
+        ]
+      }
+    },
+    "6": {
+      "offset": 8198402,
+      "size": 352916,
+      "sha256": "2bddc3a44959e013e212ea77c009b8e0e336857453ee8458cb9e769fbd039690",
+      "member": "IMAGINE2/0006.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndPpMusic\\Play\\SndPPLoop.WAV",
+      "source_size": 352916,
+      "source_time": 951412896,
+      "metadata_offset": 20830440,
+      "metadata_size": 92,
+      "metadata_sha256": "173f844cc0da6a99eb9fb8e0b676af79bc3730e5f7711fb460de06f5353d5e64",
+      "references": [
+        {
+          "offset": 1211,
+          "owner": "SndPpMusic/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 8198446,
+        "data_size": 352872,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 352872
+          }
+        ]
+      }
+    },
+    "7": {
+      "offset": 8551318,
+      "size": 1058218,
+      "sha256": "427b973cadf54e838c7c1b64ad4d146a6c06de906a9d0463041fdc744ad445bf",
+      "member": "IMAGINE2/0007.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndPtMusic1\\Anim\\SndPtMusicDramatic.wav",
+      "source_size": 1058218,
+      "source_time": 954980886,
+      "metadata_offset": 20830532,
+      "metadata_size": 102,
+      "metadata_sha256": "06d28bf1e798c6ac36cf631d44f664d8838fd0a825242fdfbc79037ee5b5ee54",
+      "references": [
+        {
+          "offset": 1307,
+          "owner": "SndPtMusic1/Anim",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 8551362,
+        "data_size": 1058174,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 1058174
+          }
+        ]
+      }
+    },
+    "8": {
+      "offset": 9609536,
+      "size": 2940012,
+      "sha256": "b1afea6bd590cfc0169db57be08486819bee8d7438f90aac3089ea2e665d62b2",
+      "member": "IMAGINE2/0008.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndPtMusic2\\Anim\\SndPtMusicWhimsy.wav",
+      "source_size": 2940012,
+      "source_time": 954980142,
+      "metadata_offset": 20830634,
+      "metadata_size": 100,
+      "metadata_sha256": "5964cebc6c0031e9f5dac2050a2aa57bc4000a61e4edaed8089d9cfdf862abc3",
+      "references": [
+        {
+          "offset": 1403,
+          "owner": "SndPtMusic2/Anim",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 9609580,
+        "data_size": 2939968,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 2939968
+          }
+        ]
+      }
+    },
+    "9": {
+      "offset": 12549548,
+      "size": 3261382,
+      "sha256": "de270e4a25159831396b0827e8c8ea1b408f401b9eab92283f7768f7ad983055",
+      "member": "IMAGINE2/0009.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndPtMusic3\\Anim\\SndPtMusicSlow.wav",
+      "source_size": 3261382,
+      "source_time": 954980846,
+      "metadata_offset": 20830734,
+      "metadata_size": 98,
+      "metadata_sha256": "ef7e867bab0234bdbdede83417193f054fcb743390fd252ebaff2975b45cf8f7",
+      "references": [
+        {
+          "offset": 1499,
+          "owner": "SndPtMusic3/Anim",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 12549592,
+        "data_size": 3261294,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 3261294
+          },
+          {
+            "tag": "smpl",
+            "offset": 3261346,
+            "size": 36
+          }
+        ]
+      }
+    },
+    "10": {
+      "offset": 15810930,
+      "size": 2820650,
+      "sha256": "dbcc81445facf14e84ddfe5bea0e868ab0816ee060f8b560aeac4b775ea5503c",
+      "member": "IMAGINE2/0010.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndSbMusic2\\Play\\SndHoBackLoop04.wav",
+      "source_size": 2820650,
+      "source_time": 952624328,
+      "metadata_offset": 20830832,
+      "metadata_size": 99,
+      "metadata_sha256": "100a4d491bca405dc52c39a6098ddf8466defac647c6a0c355adccdb85fdf1bd",
+      "references": [
+        {
+          "offset": 1595,
+          "owner": "SndSbMusic2/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 15810974,
+        "data_size": 2820606,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 2820606
+          }
+        ]
+      }
+    },
+    "11": {
+      "offset": 18631580,
+      "size": 519282,
+      "sha256": "291d46e32f996e3fafc3f87b6bcda4d545fc26657843ca4c5f95cf41e00862c1",
+      "member": "IMAGINE2/0011.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndSbMusic\\Play\\SndSbLoop.WAV",
+      "source_size": 519282,
+      "source_time": 951412898,
+      "metadata_offset": 20830931,
+      "metadata_size": 92,
+      "metadata_sha256": "c6a9af2aae27b2c1ece932b6e93ae8b3b1fb06e48c9ba16d9ef5b15c43e6f69a",
+      "references": [
+        {
+          "offset": 1691,
+          "owner": "SndSbMusic/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 18631624,
+        "data_size": 519238,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 519238
+          }
+        ]
+      }
+    },
+    "12": {
+      "offset": 19150862,
+      "size": 1678890,
+      "sha256": "1fe7312062b4372299658159aa08208c6bc292831626e97b1162cc439561b110",
+      "member": "IMAGINE2/0012.wav",
+      "type": 2,
+      "original": "D:\\usr\\Grizzly2\\DarcHD\\Grizzly2_HD\\Common\\SndBaModeMusic\\Play\\SndHoBackLoop05.wav",
+      "source_size": 1678890,
+      "source_time": 952624298,
+      "metadata_offset": 20831023,
+      "metadata_size": 102,
+      "metadata_sha256": "048182b4caf9ebaa16a860966656496233132ba4a2d22cb9d0733c72edd39d59",
+      "references": [
+        {
+          "offset": 1779,
+          "owner": "SndBaModeMusic/Play",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 19150906,
+        "data_size": 1678846,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 1678846
+          }
+        ]
+      }
+    }
+  }
+}

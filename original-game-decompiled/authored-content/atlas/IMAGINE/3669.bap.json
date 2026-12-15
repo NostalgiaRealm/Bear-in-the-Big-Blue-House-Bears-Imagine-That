@@ -1,0 +1,197 @@
+{
+  "file": "atlas/IMAGINE/3669.bap",
+  "size": 377,
+  "sha256": "e9d768cdd99474ff7ae697ad422a9403e5d01b5b1b92c287d1006b0954d2eb3e",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "DctBcRocket",
+    "MAXSIZE",
+    "SHADOW",
+    "AniBcRocket",
+    "STARTERS",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "YLOC",
+    "FORMS",
+    "AniBcLTriangleBlockUpL",
+    "AniBcCoffeeCanUp",
+    "AniBcLTriangleBlockDownR",
+    "AniBcFunnelDownUp",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 245,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 249,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "DctBcRocket"
+    },
+    {
+      "offset": 257,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 7,
+      "value": 7
+    },
+    {
+      "offset": 265,
+      "op": "SET",
+      "name": "SHADOW",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniBcRocket"
+    },
+    {
+      "offset": 273,
+      "op": "SET",
+      "name": "STARTERS",
+      "name_id": 8,
+      "type": 1,
+      "raw": 1,
+      "value": 1
+    },
+    {
+      "offset": 281,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC",
+        "YLOC"
+      ]
+    },
+    {
+      "offset": 301,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          65530
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      "value": [
+        "AniBcLTriangleBlockUpL",
+        65530,
+        1,
+        "AniBcCoffeeCanUp",
+        0,
+        1,
+        "AniBcLTriangleBlockDownR",
+        6,
+        1,
+        "AniBcCoffeeCanUp",
+        0,
+        7,
+        "AniBcFunnelDownUp",
+        0,
+        13
+      ]
+    },
+    {
+      "offset": 369,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 373,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

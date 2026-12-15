@@ -1,0 +1,196 @@
+{
+  "file": "atlas/IMAGINE/0003.bap",
+  "size": 484,
+  "sha256": "16b893aaaa2034b5624941739ccf552b86d15e9bbb1f77ce0163e77cb045a83e",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dStoryTitles",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPOTSP",
+    "VID1",
+    "VID2",
+    "STORYDATA",
+    "FORMS",
+    "BtnBaChoice1",
+    "VidBaFlipCoverSpace",
+    "null",
+    "dBaStorySpace",
+    "BtnBaChoice2",
+    "VidBaFlipCoverCarnival",
+    "dBaStoryCarnival",
+    "BtnBaChoice3",
+    "VidBaFlipCoverBeach",
+    "dBaStoryBeach",
+    "BtnBaChoice4",
+    "VidBaFlipCoverCastle",
+    "dBaStoryCastle",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 360,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 364,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dStoryTitles"
+    },
+    {
+      "offset": 372,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 380,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SPOTSP",
+        "VID1",
+        "VID2",
+        "STORYDATA"
+      ]
+    },
+    {
+      "offset": 404,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          24
+        ]
+      ],
+      "value": [
+        "BtnBaChoice1",
+        "VidBaFlipCoverSpace",
+        "null",
+        "dBaStorySpace",
+        "BtnBaChoice2",
+        "VidBaFlipCoverCarnival",
+        "null",
+        "dBaStoryCarnival",
+        "BtnBaChoice3",
+        "VidBaFlipCoverBeach",
+        "null",
+        "dBaStoryBeach",
+        "BtnBaChoice4",
+        "VidBaFlipCoverCastle",
+        "null",
+        "dBaStoryCastle"
+      ]
+    },
+    {
+      "offset": 476,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 480,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

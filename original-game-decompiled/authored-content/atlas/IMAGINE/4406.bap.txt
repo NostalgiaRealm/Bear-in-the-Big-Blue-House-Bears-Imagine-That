@@ -1,0 +1,47 @@
+00031d  BEGIN DATADICT
+000321    NAME = Balloon
+000329    MAXSIZE = 70
+000331    NAME = Balloon
+000339    INDEX = 0
+000341    MASTERY_PERCENTAGE = 85
+000349    REPLAYING_ROUND_OPTIONS = REPLACE_ALWAYS
+000351    POINTS = 100
+000359    SCORE_PER_ATTEMPT = [100, 85, 75, 60]
+000371    LEVELS_LIST = ["L1", "L2", "L3", "L4", "L5"]
+00038d    L1 = ["Round_1_1", "Round_1_2", "Round_1_3", "Round_1_4", "Round_1_5", "Round_1_6"]
+0003ad    L2 = ["Round_2_1", "Round_2_2", "Round_2_3", "Round_2_4", "Round_2_5", "Round_2_6"]
+0003cd    L3 = ["Round_3_1", "Round_3_2", "Round_3_3", "Round_3_4", "Round_3_5", "Round_3_6"]
+0003ed    L4 = ["Round_4_1", "Round_4_2", "Round_4_3", "Round_4_4", "Round_4_5", "Round_4_6"]
+00040d    L5 = ["Round_5_1", "Round_5_2", "Round_5_3", "Round_5_4", "Round_5_5", "Round_5_6"]
+00042d    Round_1_1 = [5, "SEQUENTIAL", "L1R1"]
+000441    Round_1_2 = [5, "SEQUENTIAL", "L1R2"]
+000455    Round_1_3 = [5, "SEQUENTIAL", "L1R3"]
+000469    Round_1_4 = [5, "SEQUENTIAL", "L1R4"]
+00047d    Round_1_5 = [5, "SEQUENTIAL", "L1R5"]
+000491    Round_1_6 = [5, "SEQUENTIAL", "L1R6"]
+0004a5    Round_2_1 = [5, "SEQUENTIAL", "L2R1"]
+0004b9    Round_2_2 = [5, "SEQUENTIAL", "L2R2"]
+0004cd    Round_2_3 = [5, "SEQUENTIAL", "L2R3"]
+0004e1    Round_2_4 = [5, "SEQUENTIAL", "L2R4"]
+0004f5    Round_2_5 = [5, "SEQUENTIAL", "L2R5"]
+000509    Round_2_6 = [5, "SEQUENTIAL", "L2R6"]
+00051d    Round_3_1 = [5, "SEQUENTIAL", "L3R1"]
+000531    Round_3_2 = [5, "SEQUENTIAL", "L3R2"]
+000545    Round_3_3 = [5, "SEQUENTIAL", "L3R3"]
+000559    Round_3_4 = [5, "SEQUENTIAL", "L3R4"]
+00056d    Round_3_5 = [5, "SEQUENTIAL", "L3R5"]
+000581    Round_3_6 = [5, "SEQUENTIAL", "L3R6"]
+000595    Round_4_1 = [5, "SEQUENTIAL", "L4R1"]
+0005a9    Round_4_2 = [5, "SEQUENTIAL", "L4R2"]
+0005bd    Round_4_3 = [5, "SEQUENTIAL", "L4R3"]
+0005d1    Round_4_4 = [5, "SEQUENTIAL", "L4R4"]
+0005e5    Round_4_5 = [5, "SEQUENTIAL", "L4R5"]
+0005f9    Round_4_6 = [5, "SEQUENTIAL", "L4R6"]
+00060d    Round_5_1 = [5, "SEQUENTIAL", "L5R1"]
+000621    Round_5_2 = [5, "SEQUENTIAL", "L5R2"]
+000635    Round_5_3 = [5, "SEQUENTIAL", "L5R3"]
+000649    Round_5_4 = [5, "SEQUENTIAL", "L5R4"]
+00065d    Round_5_5 = [5, "SEQUENTIAL", "L5R5"]
+000671    Round_5_6 = [5, "SEQUENTIAL", "L5R6"]
+000685  END DATADICT
+000689  EOF

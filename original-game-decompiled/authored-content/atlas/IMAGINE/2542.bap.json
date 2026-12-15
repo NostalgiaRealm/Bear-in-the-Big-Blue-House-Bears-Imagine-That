@@ -1,0 +1,124 @@
+{
+  "file": "atlas/IMAGINE/2542.bap",
+  "size": 236,
+  "sha256": "a9009f8fe6c7e753ce2b45310cadf6052b1277e7403b501e2dcfbf94309e08b5",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPuppets2",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "XLOC",
+    "FORMS",
+    "AniPtPippop",
+    "AniPtPrince",
+    "AniPtRapunzleTower",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 160,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 164,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPuppets2"
+    },
+    {
+      "offset": 172,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 180,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "XLOC"
+      ]
+    },
+    {
+      "offset": 196,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          1,
+          463
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          313
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          1,
+          206
+        ]
+      ],
+      "value": [
+        "AniPtPippop",
+        463,
+        "AniPtPrince",
+        313,
+        "AniPtRapunzleTower",
+        206
+      ]
+    },
+    {
+      "offset": 228,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 232,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

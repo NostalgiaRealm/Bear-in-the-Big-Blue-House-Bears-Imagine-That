@@ -1,0 +1,19 @@
+000242  BEGIN DATADICT
+000246    NAME = dBaPropBeach
+00024e    MAXSIZE = 10
+000256    TEMPLATE = ["SPRITE", "SND"]
+000266    FORMS
+            row[0] {"SPRITE": "AniBaPropVolleyBall", "SND": "SndBaPropVolleyball"}
+            row[1] {"SPRITE": "AniBaPropTideCridders", "SND": "SndBaPropSea"}
+            row[2] {"SPRITE": "AniBaPropSandCastle", "SND": "SndBaPropSandCastle"}
+            row[3] {"SPRITE": "AniBaPropSailBoats", "SND": "SndBaPropToyBoats"}
+            row[4] {"SPRITE": "AniBaPropHat", "SND": "SndBaPropSunHat"}
+            row[5] {"SPRITE": "AniBaPropBall", "SND": "SndBaPropBeachBall"}
+            row[6] {"SPRITE": "AniBaPropPail", "SND": "SndBaPropSandPail"}
+            row[7] {"SPRITE": "AniBaPropRug", "SND": "SndBaPropBlanket"}
+            row[8] {"SPRITE": "AniBaPropBasket", "SND": "SndBaPropPicnic"}
+            row[9] {"SPRITE": "AniBaPropCrab", "SND": "SndBaPropCrabs"}
+            row[10] {"SPRITE": "AniBaPropSunGlasses", "SND": "SndBaPropSunGlasses"}
+            row[11] {"SPRITE": "AniBaPropSkateBoard", "SND": "SndBaPropSkateBoard"}
+0002ce  END DATADICT
+0002d2  EOF

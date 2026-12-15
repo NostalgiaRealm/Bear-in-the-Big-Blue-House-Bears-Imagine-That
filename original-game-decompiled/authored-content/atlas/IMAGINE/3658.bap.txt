@@ -1,0 +1,20 @@
+00011a  BEGIN DATADICT
+00011e    NAME = DctBcAlien
+000126    MAXSIZE = 7
+00012e    SHADOW = AniBcAlien
+000136    STARTERS = 2
+00013e    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000152    FORMS
+            row[0] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 1, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 65535, "YLOC": 1}
+            row[2] {"SPRITE": "AniBcBowl", "XLOC": 0, "YLOC": 5}
+            row[3] {"SPRITE": "AniBcPipeCleanerRight", "XLOC": 65532, "YLOC": 8}
+            row[4] {"SPRITE": "AniBcPipeCleanerLeft", "XLOC": 4, "YLOC": 8}
+            row[5] {"SPRITE": "AniBcCottonBall", "XLOC": 65532, "YLOC": 7}
+            row[6] {"SPRITE": "AniBcCottonBall", "XLOC": 0, "YLOC": 7}
+            row[7] {"SPRITE": "AniBcCottonBall", "XLOC": 4, "YLOC": 7}
+            row[8] {"SPRITE": "AniBcQtip", "XLOC": 65535, "YLOC": 8}
+            row[9] {"SPRITE": "AniBcQtip", "XLOC": 1, "YLOC": 8}
+            row[10] {"SPRITE": "AniBcEyeBall", "XLOC": 100, "YLOC": 108}
+0001de  END DATADICT
+0001e2  EOF

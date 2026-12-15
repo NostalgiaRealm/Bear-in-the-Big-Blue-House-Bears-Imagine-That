@@ -1,0 +1,330 @@
+{
+  "file": "atlas/IMAGINE/2525.bap",
+  "size": 899,
+  "sha256": "70c7b1aaad471a48b15a16bc0cf080518cdf099d7a55bd3615288071cec4da03",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dPuppetToStill",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SPRITE",
+    "STILL",
+    "FORMS",
+    "AniPtWitch",
+    "AniPtBtnWitch",
+    "AniPtBearD",
+    "AniPtBtnBearA",
+    "AniPtBearB",
+    "AniPtBtnBearB",
+    "AniPtBearC",
+    "AniPtBtnBearC",
+    "AniPtGoldie",
+    "AniPtBtnGoldie",
+    "AniPtGranny",
+    "AniPtBtnGranny",
+    "AniPtPigA",
+    "AniPtBtnPigA",
+    "AniPtPigB",
+    "AniPtBtnPigB",
+    "AniPtPigC",
+    "AniPtBtnPigC",
+    "AniPtPigD",
+    "AniPtBtnPigD",
+    "AniPtPP",
+    "AniPtBtnPipPop",
+    "AniPtPrince",
+    "AniPtBtnPrince",
+    "AniPtRupunzel",
+    "AniPtBtnRapunzel",
+    "AniPtRed",
+    "AniPtBtnRed",
+    "AniPtTreelo",
+    "AniPtBtnTreelo",
+    "AniPtTutter",
+    "AniPtBtnTutter",
+    "AniPtBear",
+    "AniPtBtnBear",
+    "AniPtWolfA",
+    "AniPtBtnWolfA",
+    "AniPtWolfB",
+    "AniPtBtnWolfB",
+    "AniPtWolfFlowers",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 687,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 691,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dPuppetToStill"
+    },
+    {
+      "offset": 699,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 707,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "STILL"
+      ]
+    },
+    {
+      "offset": 723,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          2,
+          47
+        ]
+      ],
+      "value": [
+        "AniPtWitch",
+        "AniPtBtnWitch",
+        "AniPtBearD",
+        "AniPtBtnBearA",
+        "AniPtBearB",
+        "AniPtBtnBearB",
+        "AniPtBearC",
+        "AniPtBtnBearC",
+        "AniPtGoldie",
+        "AniPtBtnGoldie",
+        "AniPtGranny",
+        "AniPtBtnGranny",
+        "AniPtPigA",
+        "AniPtBtnPigA",
+        "AniPtPigB",
+        "AniPtBtnPigB",
+        "AniPtPigC",
+        "AniPtBtnPigC",
+        "AniPtPigD",
+        "AniPtBtnPigD",
+        "AniPtPP",
+        "AniPtBtnPipPop",
+        "AniPtPrince",
+        "AniPtBtnPrince",
+        "AniPtRupunzel",
+        "AniPtBtnRapunzel",
+        "AniPtRed",
+        "AniPtBtnRed",
+        "AniPtTreelo",
+        "AniPtBtnTreelo",
+        "AniPtTutter",
+        "AniPtBtnTutter",
+        "AniPtBear",
+        "AniPtBtnBear",
+        "AniPtWolfA",
+        "AniPtBtnWolfA",
+        "AniPtWolfB",
+        "AniPtBtnWolfB",
+        "AniPtWolfFlowers",
+        "AniPtBtnWolfB"
+      ]
+    },
+    {
+      "offset": 891,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 895,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

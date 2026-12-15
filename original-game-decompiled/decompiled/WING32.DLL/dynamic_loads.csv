@@ -1,0 +1,3 @@
+owner,site,instruction,basis,targets
+200021d0,200021d0,JMP dword ptr [0x20008114],IAT,KERNEL32.DLL!GetProcAddress
+200021d6,200021d6,JMP dword ptr [0x20008100],IAT,KERNEL32.DLL!GetModuleHandleA

@@ -1,0 +1,85 @@
+{
+  "file": "atlas/IMAGINE/4403.bap",
+  "size": 166,
+  "sha256": "7e156a58be92a3075d9bb8e66d8065b1d1197c351c99cd2f69486fda989f30f9",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dToolbarSettings",
+    "MAXSIZE",
+    "BARSPEED",
+    "LOWERY",
+    "TRIGGERY",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 114,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 118,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dToolbarSettings"
+    },
+    {
+      "offset": 126,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 134,
+      "op": "SET",
+      "name": "BARSPEED",
+      "name_id": 6,
+      "type": 1,
+      "raw": 300,
+      "value": 300
+    },
+    {
+      "offset": 142,
+      "op": "SET",
+      "name": "LOWERY",
+      "name_id": 7,
+      "type": 1,
+      "raw": 95,
+      "value": 95
+    },
+    {
+      "offset": 150,
+      "op": "SET",
+      "name": "TRIGGERY",
+      "name_id": 8,
+      "type": 1,
+      "raw": 400,
+      "value": 400
+    },
+    {
+      "offset": 158,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 162,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

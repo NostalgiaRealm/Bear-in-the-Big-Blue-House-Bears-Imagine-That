@@ -1,0 +1,251 @@
+{
+  "file": "atlas/IMAGINE/2095.bap",
+  "size": 636,
+  "sha256": "783384e1a4e82bc5136576660159ca8de3d4a448a99efd62a92f7165cf59af80",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dOtterPond",
+    "MAXSIZE",
+    "ROOM_BG",
+    "AniHoOtterPondMS",
+    "TEMPLATE",
+    "SPRITE",
+    "TYPE",
+    "TARGET",
+    "CURSOR",
+    "FORMS",
+    "SptCoFullLeftSide",
+    "dKitchen",
+    "AniCoNavArrowLeft",
+    "SptCoFullRightSide",
+    "AniCoNavArrowRight",
+    "SptHoOtterBeehive",
+    "AniHoHoney",
+    "VidHoOtterPondBeeHive",
+    "SptHoOtterBridge",
+    "AniHoBalloon",
+    "VidHoOtterPondBridge",
+    "SptHoOtterFlower",
+    "AniHoPie",
+    "VidHoOtterPondBerryBush",
+    "SptHoOtterPond",
+    "AniHoFish",
+    "VidHoOtterPondPond",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 472,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 476,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dOtterPond"
+    },
+    {
+      "offset": 484,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 492,
+      "op": "SET",
+      "name": "ROOM_BG",
+      "name_id": 6,
+      "type": 2,
+      "raw": 7,
+      "value": "AniHoOtterPondMS"
+    },
+    {
+      "offset": 500,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 8,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "value": [
+        "SPRITE",
+        "TYPE",
+        "TARGET",
+        "CURSOR"
+      ]
+    },
+    {
+      "offset": 524,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 13,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          14
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "value": [
+        "SptCoFullLeftSide",
+        1,
+        "dKitchen",
+        "AniCoNavArrowLeft",
+        "SptCoFullRightSide",
+        1,
+        "dKitchen",
+        "AniCoNavArrowRight",
+        "SptHoOtterBeehive",
+        2,
+        "AniHoHoney",
+        "VidHoOtterPondBeeHive",
+        "SptHoOtterBridge",
+        2,
+        "AniHoBalloon",
+        "VidHoOtterPondBridge",
+        "SptHoOtterFlower",
+        2,
+        "AniHoPie",
+        "VidHoOtterPondBerryBush",
+        "SptHoOtterPond",
+        2,
+        "AniHoFish",
+        "VidHoOtterPondPond"
+      ]
+    },
+    {
+      "offset": 628,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 632,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

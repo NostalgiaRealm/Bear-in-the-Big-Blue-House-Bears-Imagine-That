@@ -1,0 +1,264 @@
+{
+  "paths": [
+    "disc/SUPPORT/WINSYS/WING32.DLL"
+  ],
+  "sha256": "bb1f552e2525e784b61d2fe0ca23f3402adec05aa5f92f4c1dfbea3966a84cbb",
+  "base": "20000000",
+  "entry": "20001000",
+  "image_bytes": 40960,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "20001000",
+      "file_offset": 1024,
+      "raw_size": 5120,
+      "virtual_size": 4661,
+      "flags": "60000020"
+    },
+    {
+      "name": ".bss",
+      "va": "20003000",
+      "file_offset": 0,
+      "raw_size": 2560,
+      "virtual_size": 2288,
+      "flags": "d0000080"
+    },
+    {
+      "name": ".rdata",
+      "va": "20004000",
+      "file_offset": 6144,
+      "raw_size": 1536,
+      "virtual_size": 1145,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "20005000",
+      "file_offset": 7680,
+      "raw_size": 1536,
+      "virtual_size": 1260,
+      "flags": "d0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "20006000",
+      "file_offset": 9216,
+      "raw_size": 1024,
+      "virtual_size": 928,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".edata",
+      "va": "20007000",
+      "file_offset": 10240,
+      "raw_size": 512,
+      "virtual_size": 340,
+      "flags": "40000040"
+    },
+    {
+      "name": ".idata",
+      "va": "20008000",
+      "file_offset": 10752,
+      "raw_size": 1024,
+      "virtual_size": 762,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "20009000",
+      "file_offset": 11776,
+      "raw_size": 1024,
+      "virtual_size": 578,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "200080c0",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleBitmap"
+    },
+    {
+      "iat": "200080c4",
+      "dll": "GDI32.DLL",
+      "name": "GetDeviceCaps"
+    },
+    {
+      "iat": "200080c8",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleDC"
+    },
+    {
+      "iat": "200080cc",
+      "dll": "GDI32.DLL",
+      "name": "GetObjectA"
+    },
+    {
+      "iat": "200080d0",
+      "dll": "GDI32.DLL",
+      "name": "BitBlt"
+    },
+    {
+      "iat": "200080d4",
+      "dll": "GDI32.DLL",
+      "name": "SetStretchBltMode"
+    },
+    {
+      "iat": "200080d8",
+      "dll": "GDI32.DLL",
+      "name": "StretchBlt"
+    },
+    {
+      "iat": "200080dc",
+      "dll": "GDI32.DLL",
+      "name": "CreatePalette"
+    },
+    {
+      "iat": "200080e0",
+      "dll": "GDI32.DLL",
+      "name": "GetSystemPaletteEntries"
+    },
+    {
+      "iat": "200080e4",
+      "dll": "GDI32.DLL",
+      "name": "CreatePatternBrush"
+    },
+    {
+      "iat": "200080e8",
+      "dll": "GDI32.DLL",
+      "name": "SetDIBits"
+    },
+    {
+      "iat": "200080ec",
+      "dll": "GDI32.DLL",
+      "name": "SetBitmapBits"
+    },
+    {
+      "iat": "200080f0",
+      "dll": "GDI32.DLL",
+      "name": "CreateSolidBrush"
+    },
+    {
+      "iat": "200080f4",
+      "dll": "GDI32.DLL",
+      "name": "DeleteObject"
+    },
+    {
+      "iat": "200080fc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "20008100",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "20008104",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "20008108",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLastError"
+    },
+    {
+      "iat": "2000810c",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcmpA"
+    },
+    {
+      "iat": "20008110",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDirectoryA"
+    },
+    {
+      "iat": "20008114",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "2000811c",
+      "dll": "USER32.DLL",
+      "name": "GetDC"
+    },
+    {
+      "iat": "20008120",
+      "dll": "USER32.DLL",
+      "name": "MessageBoxA"
+    },
+    {
+      "iat": "20008124",
+      "dll": "USER32.DLL",
+      "name": "wsprintfA"
+    },
+    {
+      "iat": "20008128",
+      "dll": "USER32.DLL",
+      "name": "ReleaseDC"
+    }
+  ],
+  "exports": [
+    {
+      "va": "200012a0",
+      "ordinal": 1,
+      "name": "WinGBitBlt",
+      "forwarder": ""
+    },
+    {
+      "va": "20001210",
+      "ordinal": 2,
+      "name": "WinGCreateBitmap",
+      "forwarder": ""
+    },
+    {
+      "va": "200011f0",
+      "ordinal": 3,
+      "name": "WinGCreateDC",
+      "forwarder": ""
+    },
+    {
+      "va": "20001284",
+      "ordinal": 4,
+      "name": "WinGCreateHalftoneBrush",
+      "forwarder": ""
+    },
+    {
+      "va": "200016ac",
+      "ordinal": 5,
+      "name": "WinGCreateHalftonePalette",
+      "forwarder": ""
+    },
+    {
+      "va": "20001244",
+      "ordinal": 6,
+      "name": "WinGGetDIBColorTable",
+      "forwarder": ""
+    },
+    {
+      "va": "2000122c",
+      "ordinal": 7,
+      "name": "WinGGetDIBPointer",
+      "forwarder": ""
+    },
+    {
+      "va": "200011fc",
+      "ordinal": 8,
+      "name": "WinGRecommendDIBFormat",
+      "forwarder": ""
+    },
+    {
+      "va": "20001264",
+      "ordinal": 9,
+      "name": "WinGSetDIBColorTable",
+      "forwarder": ""
+    },
+    {
+      "va": "200012d0",
+      "ordinal": 10,
+      "name": "WinGStretchBlt",
+      "forwarder": ""
+    }
+  ]
+}

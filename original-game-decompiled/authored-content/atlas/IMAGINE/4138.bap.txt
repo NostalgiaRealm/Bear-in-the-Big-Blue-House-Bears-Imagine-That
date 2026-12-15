@@ -1,0 +1,22 @@
+0006d9  BEGIN DATADICT
+0006dd    NAME = dSundaeToppings
+0006e5    MAXSIZE = 10
+0006ed    TEMPLATE = ["SPRITE", "SPT", "ICON", "CURS", "ORDERSND", "FREESOUND"]
+00070d    FORMS
+            row[0] {"SPRITE": "AniSbBanaTop", "SPT": "SptSbBannaTop", "ICON": "AniSbBanaIcon", "CURS": "AniSbScoopBanna", "ORDERSND": "SbVBananasOjo", "FREESOUND": "SbVDMbananatutter"}
+            row[1] {"SPRITE": "AniSbButterTop", "SPT": "SptSbButterTop", "ICON": "AniSbButterIcon", "CURS": "AniSbScoopButter", "ORDERSND": "SbVButterscotchSyrupOjo", "FREESOUND": "SbVDMbutterscotchsyruptutter"}
+            row[2] {"SPRITE": "AniSbCheeseTop", "SPT": "SptSbCheeseTop", "ICON": "AniSbCheeIcon", "CURS": "AniSbScoopCheese", "ORDERSND": "SbVCheeseOjo", "FREESOUND": "SbVDMcheesetutter"}
+            row[3] {"SPRITE": "AniSbCherryTop", "SPT": "SptSbCherryTop", "ICON": "AniSbCherryIcon", "CURS": "AniSbScoopCherry", "ORDERSND": "SbVCherriesOjo", "FREESOUND": "SbVDMcherrytutter"}
+            row[4] {"SPRITE": "AniSbChocTop", "SPT": "SptSbChocTop", "ICON": "AniSbChocIcon", "CURS": "AniSbScoopChoc", "ORDERSND": "SbVChocolateSyrupOjo", "FREESOUND": "SbVDMchocolatesyruptutter"}
+            row[5] {"SPRITE": "AniSbClamTop", "SPT": "SptSbClamTop", "ICON": "AniSbClamIcon", "CURS": "AniSbScoopClams", "ORDERSND": "SbVClamsOjo", "FREESOUND": "SbVDMclamstutter"}
+            row[6] {"SPRITE": "AniSbHoneyTop", "SPT": "SptSbHoneyTop", "ICON": "AniSbHoneyIcon", "CURS": "AniSbScoopHoney", "ORDERSND": "SbVHoneyOjo", "FREESOUND": "SbVDMhoneytutter"}
+            row[7] {"SPRITE": "AniSbLeaveTop", "SPT": "SptSbLeaveTop", "ICON": "AniSbLeaveIcon", "CURS": "AniSbScoopLeaf", "ORDERSND": "SbVLeavesOjo", "FREESOUND": "SbVDMleavestutter"}
+            row[8] {"SPRITE": "AniSbMMTop", "SPT": "SptSbMMTop", "ICON": "AniSbMMIcon", "CURS": "AniSbScoopMM", "ORDERSND": "SbVChocolateCandiesOjo", "FREESOUND": "SbVDMchocolatecandytutter"}
+            row[9] {"SPRITE": "AniSbNutTop", "SPT": "SptSbNutTop", "ICON": "AniSbNutIcon", "CURS": "AniSbScoopNuts", "ORDERSND": "SbVNutsOjo", "FREESOUND": "SbVDMnutstutter"}
+            row[10] {"SPRITE": "AniSbPJTop", "SPT": "SptSbPJTop", "ICON": "AniSbPJIcon", "CURS": "AniSbScoopPbnJ", "ORDERSND": "SbVPBJOjo", "FREESOUND": "SbVDMPBJtutter"}
+            row[11] {"SPRITE": "AniSbSprinkTop", "SPT": "SptSbSprinkTop", "ICON": "AniSbSprinkIcon", "CURS": "AniSbScoopSprinx", "ORDERSND": "SbVSprinklesOjo", "FREESOUND": "SbVDMsprinklestutter"}
+            row[12] {"SPRITE": "AniSbStrawbTop", "SPT": "SptSbStrawBTop", "ICON": "AniSbStrawIcon", "CURS": "AniSbScoopStrab", "ORDERSND": "SbVStrawberriesOjo", "FREESOUND": "SbVDMstrawberrytutter"}
+            row[13] {"SPRITE": "AniSbStrawTop", "SPT": "SptSbStrawTop", "ICON": "AniSbStrawSIcon", "CURS": "AniSbScoopStrawT", "ORDERSND": "SbVStrawberrySyrupOjo", "FREESOUND": "SbVDMstrawberrysyruptutter"}
+            row[14] {"SPRITE": "AniSbWhippTop1", "SPT": "SptSbWhippTop", "ICON": "AniSbWhippIcon", "CURS": "AniSbScoopWhip", "ORDERSND": "SbvWhippedCreamOjo", "FREESOUND": "SbVDMwhippedcreamtutter"}
+00087d  END DATADICT
+000881  EOF

@@ -1,0 +1,14 @@
+000111  BEGIN DATADICT
+000115    NAME = DctBcHouse
+00011d    MAXSIZE = 7
+000125    SHADOW = AniBcHouse
+00012d    STARTERS = 1
+000135    TEMPLATE = ["SPRITE", "XLOC", "YLOC"]
+000149    FORMS
+            row[0] {"SPRITE": "AniBcSaltineBoxHor", "XLOC": 0, "YLOC": 1}
+            row[1] {"SPRITE": "AniBcLTriangleBlockUpL", "XLOC": 65532, "YLOC": 5}
+            row[2] {"SPRITE": "AniBcLTriangleBlockDownR", "XLOC": 4, "YLOC": 5}
+            row[3] {"SPRITE": "AniBcToiletPaperRollVer", "XLOC": 3, "YLOC": 6}
+            row[4] {"SPRITE": "AniBcPipeCleanerPig", "XLOC": 6, "YLOC": 12}
+00018d  END DATADICT
+000191  EOF

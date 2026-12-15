@@ -1,0 +1,1347 @@
+{
+  "file": "Resource/LAGRZ2.RES",
+  "sha256": "654cc1d4a60174633e511f1f5ead3141ae0d1a33af96b12fc2029300a43fb055",
+  "offset_table": 1573403,
+  "metadata_table": 1576765,
+  "table_bytes": 280,
+  "members": {
+    "1": {
+      "offset": 68,
+      "size": 614454,
+      "sha256": "bb0b51b1fa84f2fe99f84f14db3c340cf992777a1244a99085b83e41aa01ec5f",
+      "member": "LAGRZ2/0001.bmp",
+      "type": 9,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\La\\LaBack.blob\\SiBackground.BMP",
+      "source_size": 614454,
+      "source_time": 954437076,
+      "metadata_offset": 1573683,
+      "metadata_size": 75,
+      "metadata_sha256": "ef3b78885e5695f995d47e616b9e4d6231c775d37ec36aa76114aea90cac4ae7",
+      "references": [
+        {
+          "offset": 1701,
+          "owner": "LaBack",
+          "property": "RESOURCE"
+        }
+      ],
+      "image": {
+        "width": 640,
+        "height": 480,
+        "bpp": 16,
+        "compression": 0
+      }
+    },
+    "2": {
+      "offset": 614522,
+      "size": 356,
+      "sha256": "a7bcd3ee150d1abc99fa8acbe23dca17fb7cab7a138a8cf5f9d4e9454abcd7c3",
+      "member": "LAGRZ2/0002.bap",
+      "type": 10,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\databap.ignore\\ScenesPans.bap",
+      "source_size": 356,
+      "source_time": 955251000,
+      "metadata_offset": 1573758,
+      "metadata_size": 73,
+      "metadata_sha256": "0e3beb6c75abc3794ae18d3349945ef97ae4596b26138c1c1101e50c966673c1",
+      "references": [
+        {
+          "offset": 1725,
+          "owner": "ScenesPans",
+          "property": "BAP"
+        }
+      ]
+    },
+    "3": {
+      "offset": 614878,
+      "size": 10732,
+      "sha256": "088b5e23abf33eee37c1154e2b2570fe37ecada12a2e467b8f7382ada7e49c44",
+      "member": "LAGRZ2/0003.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\La\\SndSiKeyboard\\KeyPress\\SndSiRightFX.wav",
+      "source_size": 10732,
+      "source_time": 954894648,
+      "metadata_offset": 1573831,
+      "metadata_size": 86,
+      "metadata_sha256": "f1e71649258edc1590d8a2ba6b88558e9d77d40b79836af880a97c876a865299",
+      "references": [
+        {
+          "offset": 2025,
+          "owner": "SndSiKeyboard/KeyPress",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 614922,
+        "data_size": 10688,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 10688
+          }
+        ]
+      }
+    },
+    "4": {
+      "offset": 625610,
+      "size": 24764,
+      "sha256": "9e1172cfbb209421f8650353aaf30da1019733dfb7cfcd7fdd19a67e59841686",
+      "member": "LAGRZ2/0004.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\La\\SndSiKeyboard\\Error\\SndSiWrongFX.wav",
+      "source_size": 24764,
+      "source_time": 954894650,
+      "metadata_offset": 1573917,
+      "metadata_size": 83,
+      "metadata_sha256": "b28fd25f7714595badc73087633bdd1a853d896a44cb41081c8e3ea6ed4517ee",
+      "references": [
+        {
+          "offset": 2049,
+          "owner": "SndSiKeyboard/Error",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 625654,
+        "data_size": 24720,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 24720
+          }
+        ]
+      }
+    },
+    "5": {
+      "offset": 650374,
+      "size": 2908,
+      "sha256": "7945fdb95c279eda9b778a584a8390e58b322cf3adbf68fea4e6ca9dd33d33ec",
+      "member": "LAGRZ2/0005.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\La\\AniLaCursor\\AniSiCursor.bmp",
+      "source_size": 2908,
+      "source_time": 955048986,
+      "metadata_offset": 1574000,
+      "metadata_size": 74,
+      "metadata_sha256": "29a5d4bc922752a582cab1968b48d5e0bae9b75fb14a09b6bec17e4781d0228f",
+      "references": [
+        {
+          "offset": 2901,
+          "owner": "AniLaCursor/Anim",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 117,
+        "height": 41,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "6": {
+      "offset": 653282,
+      "size": 24,
+      "sha256": "25a33bd54c19f162471f3c2db4a28376f6797563cac73b18ef618a3856b85e10",
+      "member": "LAGRZ2/0006.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\La\\AniLaCursor\\AniSiCursor.RCB",
+      "source_size": 26,
+      "source_time": 955048986,
+      "metadata_offset": 1574074,
+      "metadata_size": 74,
+      "metadata_sha256": "6e2a7db562d662854fc6a8573c26eb29ae2e7a574f40630a7ae9dfba838ac602",
+      "references": [
+        {
+          "offset": 2997,
+          "owner": "AniLaCursor/Anim",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          76,
+          1,
+          116,
+          39
+        ],
+        [
+          0,
+          1,
+          40,
+          40
+        ],
+        [
+          40,
+          1,
+          76,
+          39
+        ]
+      ]
+    },
+    "7": {
+      "offset": 653306,
+      "size": 963,
+      "sha256": "ef1796c49d26302812914cecdf8f062327c3b069f3d977c4f1b22569efeb9864",
+      "member": "LAGRZ2/0007.bap",
+      "type": 10,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\databap.ignore\\SiListBox.bap",
+      "source_size": 963,
+      "source_time": 955251000,
+      "metadata_offset": 1574148,
+      "metadata_size": 72,
+      "metadata_sha256": "1c5eddb8b43de46fa386ac6c8a43122d84383c9df5ab611089f73a48a6bbed08",
+      "references": [
+        {
+          "offset": 3121,
+          "owner": "SiListBox",
+          "property": "BAP"
+        }
+      ]
+    },
+    "8": {
+      "offset": 654269,
+      "size": 458796,
+      "sha256": "d61a285afe711f23e91cb0d601accfc333791e4a190f2a2dc9aadcfd423e154c",
+      "member": "LAGRZ2/0008.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SndSiHighlight\\Enter\\SndSiOpening1.WAV",
+      "source_size": 458796,
+      "source_time": 955055074,
+      "metadata_offset": 1574220,
+      "metadata_size": 85,
+      "metadata_sha256": "4f1d32377458a86f3496476242f17a5ddd24357c2fb6efc0f4bfce846e4ee526",
+      "references": [
+        {
+          "offset": 3193,
+          "owner": "SndSiHighlight/Enter",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 654313,
+        "data_size": 458752,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 458752
+          }
+        ]
+      }
+    },
+    "9": {
+      "offset": 1113065,
+      "size": 123948,
+      "sha256": "ea919c3cd18fc79fa28647401e6f72e35e7eb43b4e32ff8642631b585ad1120b",
+      "member": "LAGRZ2/0009.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SndSiHighlight\\BtnSiPlayPressed\\SiVPathBear.wav",
+      "source_size": 123948,
+      "source_time": 954975884,
+      "metadata_offset": 1574305,
+      "metadata_size": 94,
+      "metadata_sha256": "941a2ce5b44d8ad77c9a4bda3abc74085d1422c2c2e3633fea81dcdb51d605bc",
+      "references": [
+        {
+          "offset": 3249,
+          "owner": "SndSiHighlight/BtnSiPlayPressed",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 1113109,
+        "data_size": 123904,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 123904
+          }
+        ]
+      }
+    },
+    "10": {
+      "offset": 1237013,
+      "size": 129068,
+      "sha256": "1b0b8b7d8931b472a4463aacbaa06d1cef0c4aeaa04c9c60736fe2d931b90465",
+      "member": "LAGRZ2/0010.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SndSiHighlight\\BtnSiPlay\\SiRollPathBear.wav",
+      "source_size": 129068,
+      "source_time": 954975924,
+      "metadata_offset": 1574399,
+      "metadata_size": 90,
+      "metadata_sha256": "8f1692079a9564696661f36ea2239cf387dbd2e4a49b809186fe497938d6ec13",
+      "references": [
+        {
+          "offset": 3281,
+          "owner": "SndSiHighlight/BtnSiPlay",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 1237057,
+        "data_size": 129024,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 129024
+          }
+        ]
+      }
+    },
+    "11": {
+      "offset": 1366081,
+      "size": 124972,
+      "sha256": "1b130d7dafe82bacc0fe9bf6b21c885bb08c09002c155f43a49f100741523162",
+      "member": "LAGRZ2/0011.wav",
+      "type": 2,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SndSiHighlight\\BtnSiExit\\SiVRollExitBear.wav",
+      "source_size": 124972,
+      "source_time": 954975872,
+      "metadata_offset": 1574489,
+      "metadata_size": 91,
+      "metadata_sha256": "ebda1d1adcd981b8a1fe901429e149a1e6348852b2b3ea3296e9e167e2c0dee9",
+      "references": [
+        {
+          "offset": 3313,
+          "owner": "SndSiHighlight/BtnSiExit",
+          "property": "SOUND"
+        }
+      ],
+      "audio": {
+        "format": 1,
+        "channels": 1,
+        "hz": 22050,
+        "bytes_per_second": 44100,
+        "block_align": 2,
+        "bits_header": 16,
+        "data_offset": 1366125,
+        "data_size": 124928,
+        "chunks": [
+          {
+            "tag": "data",
+            "offset": 44,
+            "size": 124928
+          }
+        ]
+      }
+    },
+    "12": {
+      "offset": 1491053,
+      "size": 9170,
+      "sha256": "0a4038d0ae1c835661830ad41a82b81483bbb73802bbc48fdad5603cfa6a5fa8",
+      "member": "LAGRZ2/0012.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\SptSiPlay\\SptSiPath.bmp",
+      "source_size": 9170,
+      "source_time": 955060414,
+      "metadata_offset": 1574580,
+      "metadata_size": 89,
+      "metadata_sha256": "0610352fb2e14d51301a2fad4f2bfe9be6587411f1868372b6eee97b98f5c2bd",
+      "references": [
+        {
+          "offset": 3569,
+          "owner": "SptSiPlay/Still",
+          "property": "MASK"
+        }
+      ],
+      "image": {
+        "width": 321,
+        "height": 207,
+        "bpp": 1,
+        "compression": 0
+      }
+    },
+    "13": {
+      "offset": 1500223,
+      "size": 4206,
+      "sha256": "daf07c51bc45f16216f3cef8aa5c5995effcbc8f74c59dfb6a53e79cc094a698",
+      "member": "LAGRZ2/0013.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiUpArrow\\BtnSiScrollUp.bmp",
+      "source_size": 4206,
+      "source_time": 955062234,
+      "metadata_offset": 1574669,
+      "metadata_size": 96,
+      "metadata_sha256": "f30d123574695adb54b863b2619dd38081d57e94dcfd80ef5f1a9f5f72248c7e",
+      "references": [
+        {
+          "offset": 4073,
+          "owner": "BtnSiUpArrow/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4153,
+          "owner": "BtnSiUpArrow/Still",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4233,
+          "owner": "BtnSiUpArrow/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4313,
+          "owner": "BtnSiUpArrow/Flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4573,
+          "owner": "BtnSiUpArrow/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 33,
+        "height": 80,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "14": {
+      "offset": 1504429,
+      "size": 16,
+      "sha256": "0ab7ff0fb1cce8e449a062ff14a67d3c70d20c5bcfb073269bcdf05d5265739d",
+      "member": "LAGRZ2/0014.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiUpArrow\\BtnSiScrollUp.RCB",
+      "source_size": 18,
+      "source_time": 955062234,
+      "metadata_offset": 1574765,
+      "metadata_size": 96,
+      "metadata_sha256": "1e07a7b7922fce8c6c0b8b14ed412452d7b8b064eab8499e13f2fea3656b85d1",
+      "references": [
+        {
+          "offset": 4129,
+          "owner": "BtnSiUpArrow/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 4209,
+          "owner": "BtnSiUpArrow/Still",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 4289,
+          "owner": "BtnSiUpArrow/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 4549,
+          "owner": "BtnSiUpArrow/Flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 4629,
+          "owner": "BtnSiUpArrow/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          40,
+          32,
+          79
+        ],
+        [
+          0,
+          1,
+          32,
+          40
+        ]
+      ]
+    },
+    "15": {
+      "offset": 1504445,
+      "size": 15422,
+      "sha256": "75ba8d5d07e8d9761dbd97c7fda78f59ae8b8e5230202f33f4a54e7dd4f53055",
+      "member": "LAGRZ2/0015.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiPlay\\BtnSiBearSign.bmp",
+      "source_size": 15422,
+      "source_time": 952127052,
+      "metadata_offset": 1574861,
+      "metadata_size": 93,
+      "metadata_sha256": "d4f7c58416c60c785f4aba06766c61ffded70666a14fe24ef7078f58c37e7f9c",
+      "references": [
+        {
+          "offset": 4765,
+          "owner": "BtnSiPlay/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4845,
+          "owner": "BtnSiPlay/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 4925,
+          "owner": "BtnSiPlay/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5185,
+          "owner": "BtnSiPlay/down",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5265,
+          "owner": "BtnSiPlay/disabled",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 89,
+        "height": 210,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "16": {
+      "offset": 1519867,
+      "size": 16,
+      "sha256": "f567d323e859dc040969c134e72262544b84c945bc12f94aaa5dc65bf5cc5c9f",
+      "member": "LAGRZ2/0016.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiPlay\\BtnSiBearSign.RCB",
+      "source_size": 18,
+      "source_time": 952127052,
+      "metadata_offset": 1574954,
+      "metadata_size": 93,
+      "metadata_sha256": "a6f18805b26eb32a5196e836a2f5ed78bf39c7330cad5e50c1893a56278c092d",
+      "references": [
+        {
+          "offset": 4821,
+          "owner": "BtnSiPlay/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 4901,
+          "owner": "BtnSiPlay/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5161,
+          "owner": "BtnSiPlay/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5241,
+          "owner": "BtnSiPlay/down",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5321,
+          "owner": "BtnSiPlay/disabled",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          105,
+          88,
+          209
+        ],
+        [
+          0,
+          1,
+          88,
+          105
+        ]
+      ]
+    },
+    "17": {
+      "offset": 1519883,
+      "size": 2548,
+      "sha256": "db22e7ccf315969d945eecea9513c78b889a7e0e0a0cb4f9ab1a9ea0502d262d",
+      "member": "LAGRZ2/0017.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiOk\\BtnSiOKBtn.bmp",
+      "source_size": 2548,
+      "source_time": 954533064,
+      "metadata_offset": 1575047,
+      "metadata_size": 88,
+      "metadata_sha256": "fe4bb12fac2e32d072b4aecba479a4f96cc4b9e878a5004e89184e7d60345431",
+      "references": [
+        {
+          "offset": 5437,
+          "owner": "BtnSiOk/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5517,
+          "owner": "BtnSiOk/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5597,
+          "owner": "BtnSiOk/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5677,
+          "owner": "BtnSiOk/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 61,
+        "height": 75,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "18": {
+      "offset": 1522431,
+      "size": 16,
+      "sha256": "973bd5f5d526a971d6aaf97c14f86f70cda5632c49c748985ef905f2be70a9ea",
+      "member": "LAGRZ2/0018.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiOk\\BtnSiOKBtn.RCB",
+      "source_size": 18,
+      "source_time": 954533064,
+      "metadata_offset": 1575135,
+      "metadata_size": 88,
+      "metadata_sha256": "4ef892fd4e6728dd455c3351337faa55414d197282b71bce27e57196e509a9e8",
+      "references": [
+        {
+          "offset": 5493,
+          "owner": "BtnSiOk/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5573,
+          "owner": "BtnSiOk/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5653,
+          "owner": "BtnSiOk/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5733,
+          "owner": "BtnSiOk/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          38,
+          60,
+          74
+        ],
+        [
+          0,
+          1,
+          60,
+          38
+        ]
+      ]
+    },
+    "19": {
+      "offset": 1522447,
+      "size": 7618,
+      "sha256": "89ec87724db906c7e90a18ab9716cca366c2f84ec3a45db1db27f69d262b8e8f",
+      "member": "LAGRZ2/0019.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiNewPlayer\\BtnSiButton.bmp",
+      "source_size": 7618,
+      "source_time": 954441822,
+      "metadata_offset": 1575223,
+      "metadata_size": 96,
+      "metadata_sha256": "777604aaff24136f3faadf8af633db5b5bc5ee22cca6cee12ee177bfb0ad7bbb",
+      "references": [
+        {
+          "offset": 5849,
+          "owner": "BtnSiNewPlayer/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 5929,
+          "owner": "BtnSiNewPlayer/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6009,
+          "owner": "BtnSiNewPlayer/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6089,
+          "owner": "BtnSiNewPlayer/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 57,
+        "height": 98,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "20": {
+      "offset": 1530065,
+      "size": 16,
+      "sha256": "3768b437986b8dd8e2b98b2a9bab737f321bc4dbf225bd30abd16ada07af18e2",
+      "member": "LAGRZ2/0020.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiNewPlayer\\BtnSiButton.RCB",
+      "source_size": 18,
+      "source_time": 954441822,
+      "metadata_offset": 1575319,
+      "metadata_size": 96,
+      "metadata_sha256": "0834a74650806ab0304db098f227ef6afbffd57cfcf8bb53d949287dffbcbf44",
+      "references": [
+        {
+          "offset": 5905,
+          "owner": "BtnSiNewPlayer/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 5985,
+          "owner": "BtnSiNewPlayer/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6065,
+          "owner": "BtnSiNewPlayer/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6145,
+          "owner": "BtnSiNewPlayer/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          49,
+          56,
+          97
+        ],
+        [
+          0,
+          1,
+          56,
+          49
+        ]
+      ]
+    },
+    "21": {
+      "offset": 1530081,
+      "size": 4574,
+      "sha256": "95a17aff84d74d46e8c06cb4b4935ef41128febdd2d1f10b7e40ed7684531977",
+      "member": "LAGRZ2/0021.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDownArrow\\BtnSiScrollDown.bmp",
+      "source_size": 4574,
+      "source_time": 955062226,
+      "metadata_offset": 1575415,
+      "metadata_size": 100,
+      "metadata_sha256": "a6903f374afaad4b07ea5617e4a9cd70c2945b444d045d11c706b5173cc7f82b",
+      "references": [
+        {
+          "offset": 6273,
+          "owner": "BtnSiDownArrow/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6353,
+          "owner": "BtnSiDownArrow/Still",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6433,
+          "owner": "BtnSiDownArrow/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6513,
+          "owner": "BtnSiDownArrow/Flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 6773,
+          "owner": "BtnSiDownArrow/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 41,
+        "height": 76,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "22": {
+      "offset": 1534655,
+      "size": 16,
+      "sha256": "9c96f08dd375cd480c445c275d0205320b597026ceb1d39036405ca125304190",
+      "member": "LAGRZ2/0022.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDownArrow\\BtnSiScrollDown.RCB",
+      "source_size": 18,
+      "source_time": 955062226,
+      "metadata_offset": 1575515,
+      "metadata_size": 100,
+      "metadata_sha256": "a0621519f6ba876d6e14396b167f1b88c5906daf998031f67dd7f47fd91db2c9",
+      "references": [
+        {
+          "offset": 6329,
+          "owner": "BtnSiDownArrow/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6409,
+          "owner": "BtnSiDownArrow/Still",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6489,
+          "owner": "BtnSiDownArrow/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6749,
+          "owner": "BtnSiDownArrow/Flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 6829,
+          "owner": "BtnSiDownArrow/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          38,
+          40,
+          75
+        ],
+        [
+          0,
+          1,
+          40,
+          38
+        ]
+      ]
+    },
+    "23": {
+      "offset": 1534671,
+      "size": 2466,
+      "sha256": "1eeb65cfab9a86c31be8c7c00e846b5be8f3fb96f8fb054df631d33b4b70140c",
+      "member": "LAGRZ2/0023.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeleteYes\\BtnSiDeleteYesBtn.bmp",
+      "source_size": 2466,
+      "source_time": 954533074,
+      "metadata_offset": 1575615,
+      "metadata_size": 102,
+      "metadata_sha256": "704f655ce4a1721ba2ed86668280ddcb086c159073b6571b6ff5b3c7c7b0970b",
+      "references": [
+        {
+          "offset": 6937,
+          "owner": "BtnSiDeleteYes/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7017,
+          "owner": "BtnSiDeleteYes/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7097,
+          "owner": "BtnSiDeleteYes/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7177,
+          "owner": "BtnSiDeleteYes/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 125,
+        "height": 39,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "24": {
+      "offset": 1537137,
+      "size": 16,
+      "sha256": "1f5df5fcc052f81ca780b2c0f65c7e6ddd54cb81710e1bcb514b14e3c2445e59",
+      "member": "LAGRZ2/0024.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeleteYes\\BtnSiDeleteYesBtn.RCB",
+      "source_size": 18,
+      "source_time": 954533074,
+      "metadata_offset": 1575717,
+      "metadata_size": 102,
+      "metadata_sha256": "bca954fed92b8f322d9e28dbe824d0bb5b0d5740bf890619fda1d84c4f8ae2c5",
+      "references": [
+        {
+          "offset": 6993,
+          "owner": "BtnSiDeleteYes/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7073,
+          "owner": "BtnSiDeleteYes/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7153,
+          "owner": "BtnSiDeleteYes/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7233,
+          "owner": "BtnSiDeleteYes/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          1,
+          60,
+          38
+        ],
+        [
+          60,
+          1,
+          124,
+          37
+        ]
+      ]
+    },
+    "25": {
+      "offset": 1537153,
+      "size": 5862,
+      "sha256": "a8827543eb4f08578736e2f9e7cd2c632b1f85e106e00753fd71ea4383f43c00",
+      "member": "LAGRZ2/0025.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeletePlayer\\BtnSiButtonX.bmp",
+      "source_size": 5862,
+      "source_time": 954809182,
+      "metadata_offset": 1575819,
+      "metadata_size": 100,
+      "metadata_sha256": "82c6af9499c09b343191a95f1878d1d3452be9e55f9637d131d694db7e3fc86d",
+      "references": [
+        {
+          "offset": 7349,
+          "owner": "BtnSiDeletePlayer/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7429,
+          "owner": "BtnSiDeletePlayer/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7509,
+          "owner": "BtnSiDeletePlayer/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7589,
+          "owner": "BtnSiDeletePlayer/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 53,
+        "height": 76,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "26": {
+      "offset": 1543015,
+      "size": 16,
+      "sha256": "8aba07058950d57e0f48724addd26870c208240912db1fad5461deb000ca39ac",
+      "member": "LAGRZ2/0026.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeletePlayer\\BtnSiButtonX.RCB",
+      "source_size": 18,
+      "source_time": 954809182,
+      "metadata_offset": 1575919,
+      "metadata_size": 100,
+      "metadata_sha256": "e3e5fc07a9ca5a673e677ab541d0456f59d3d9add5db6ea717da5b36e2919d9d",
+      "references": [
+        {
+          "offset": 7405,
+          "owner": "BtnSiDeletePlayer/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7485,
+          "owner": "BtnSiDeletePlayer/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7565,
+          "owner": "BtnSiDeletePlayer/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7645,
+          "owner": "BtnSiDeletePlayer/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          38,
+          52,
+          75
+        ],
+        [
+          0,
+          1,
+          52,
+          38
+        ]
+      ]
+    },
+    "27": {
+      "offset": 1543031,
+      "size": 2608,
+      "sha256": "387bb45a56b3a19dc63cfd36f14bd580f1719d459fd58ba25172cf92da72b081",
+      "member": "LAGRZ2/0027.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeleteNo\\BtnSiDeleteNoBtn.bmp",
+      "source_size": 2608,
+      "source_time": 954533070,
+      "metadata_offset": 1576019,
+      "metadata_size": 100,
+      "metadata_sha256": "729f7daf2d382c9b656bffc4402cd8fc2df42ed7787d5907af51a714cc1df956",
+      "references": [
+        {
+          "offset": 7753,
+          "owner": "BtnSiDeleteNo/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7833,
+          "owner": "BtnSiDeleteNo/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7913,
+          "owner": "BtnSiDeleteNo/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 7993,
+          "owner": "BtnSiDeleteNo/down",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 57,
+        "height": 70,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "28": {
+      "offset": 1545639,
+      "size": 16,
+      "sha256": "87d3bc6db265df4f28b62618a640e01071d395818b597097d93634e5f3cfc08a",
+      "member": "LAGRZ2/0028.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\BtnSiDeleteNo\\BtnSiDeleteNoBtn.RCB",
+      "source_size": 18,
+      "source_time": 954533070,
+      "metadata_offset": 1576119,
+      "metadata_size": 100,
+      "metadata_sha256": "a97c99da29b16d5e3a7234a383a9bdce9bacd4bc057268772b20d8c34b7f81fe",
+      "references": [
+        {
+          "offset": 7809,
+          "owner": "BtnSiDeleteNo/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7889,
+          "owner": "BtnSiDeleteNo/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 7969,
+          "owner": "BtnSiDeleteNo/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 8049,
+          "owner": "BtnSiDeleteNo/down",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          36,
+          56,
+          69
+        ],
+        [
+          0,
+          1,
+          56,
+          36
+        ]
+      ]
+    },
+    "29": {
+      "offset": 1545655,
+      "size": 6964,
+      "sha256": "6161a25c2ed8d9cbcdc4ce9b5e143b90b6941c2f384d333e714fafed42f57d18",
+      "member": "LAGRZ2/0029.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\AniSiErrorDialog\\AniSiDialogDup.bmp",
+      "source_size": 6964,
+      "source_time": 954533066,
+      "metadata_offset": 1576219,
+      "metadata_size": 101,
+      "metadata_sha256": "af796ee56a1e63400fb199d29f883732f9b1b6769c6f19c71403dc3a6d564f08",
+      "references": [
+        {
+          "offset": 8137,
+          "owner": "AniSiErrorDialog/Still",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 349,
+        "height": 129,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "30": {
+      "offset": 1552619,
+      "size": 8,
+      "sha256": "6eb8cd74b5b6514604f3ede7cf8ba03963d69e9db5dd5e22c30948e918e9eabf",
+      "member": "LAGRZ2/0030.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\AniSiErrorDialog\\AniSiDialogDup.RCB",
+      "source_size": 10,
+      "source_time": 954533066,
+      "metadata_offset": 1576320,
+      "metadata_size": 101,
+      "metadata_sha256": "e1a5c0a2df970d99ca02958c4ab69436b810eefae38c9f5cb9114054ea011cff",
+      "references": [
+        {
+          "offset": 8193,
+          "owner": "AniSiErrorDialog/Still",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          1,
+          348,
+          128
+        ]
+      ]
+    },
+    "31": {
+      "offset": 1552627,
+      "size": 6124,
+      "sha256": "cc2f9f29f50dbddbbc96ba5e495ca2240b9ffd1d881ff78540ab192d489085ec",
+      "member": "LAGRZ2/0031.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\AniSiDeleteDialog\\AniSiDelete.bmp",
+      "source_size": 6124,
+      "source_time": 954533076,
+      "metadata_offset": 1576421,
+      "metadata_size": 99,
+      "metadata_sha256": "79cb483334a0dc361e388b14707e9cda78c8ef21afa5f405b22b39dca05d3fac",
+      "references": [
+        {
+          "offset": 8273,
+          "owner": "AniSiDeleteDialog/Still",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 349,
+        "height": 129,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "32": {
+      "offset": 1558751,
+      "size": 8,
+      "sha256": "6eb8cd74b5b6514604f3ede7cf8ba03963d69e9db5dd5e22c30948e918e9eabf",
+      "member": "LAGRZ2/0032.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\SignIn.spriteblock\\AniSiDeleteDialog\\AniSiDelete.RCB",
+      "source_size": 10,
+      "source_time": 954533076,
+      "metadata_offset": 1576520,
+      "metadata_size": 99,
+      "metadata_sha256": "f772d066b25e8ec3488f610e72bd24fac4e52e78a61501825c77b6319f16e6dc",
+      "references": [
+        {
+          "offset": 8329,
+          "owner": "AniSiDeleteDialog/Still",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          1,
+          348,
+          128
+        ]
+      ]
+    },
+    "33": {
+      "offset": 1558759,
+      "size": 14628,
+      "sha256": "ef3126afe154bea565dc43e832577bc09f73eaf1983bec195379b27010c60003",
+      "member": "LAGRZ2/0033.bmp",
+      "type": 4,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\BtnSiExit\\BtnSiExitBtn.bmp",
+      "source_size": 14628,
+      "source_time": 952127298,
+      "metadata_offset": 1576619,
+      "metadata_size": 73,
+      "metadata_sha256": "e181bbcb8fa175d1279c107caa49303a965e95b121ee8bf3f4edb23bd40c9809",
+      "references": [
+        {
+          "offset": 8465,
+          "owner": "BtnSiExit/up",
+          "property": "ANIM"
+        },
+        {
+          "offset": 8545,
+          "owner": "BtnSiExit/rollover",
+          "property": "ANIM"
+        },
+        {
+          "offset": 8625,
+          "owner": "BtnSiExit/flash",
+          "property": "ANIM"
+        },
+        {
+          "offset": 8885,
+          "owner": "BtnSiExit/down",
+          "property": "ANIM"
+        },
+        {
+          "offset": 8965,
+          "owner": "BtnSiExit/disabled",
+          "property": "ANIM"
+        }
+      ],
+      "image": {
+        "width": 101,
+        "height": 116,
+        "bpp": 8,
+        "compression": 1
+      }
+    },
+    "34": {
+      "offset": 1573387,
+      "size": 16,
+      "sha256": "508508e2dc42520e9fcc7df907c7e833ec479bc6f7390242d80d040995c8b7dd",
+      "member": "LAGRZ2/0034.rcb",
+      "type": 7,
+      "original": "H:\\Bear2\\LAUNCHER\\Darc\\Si\\BtnSiExit\\BtnSiExitBtn.RCB",
+      "source_size": 18,
+      "source_time": 952127298,
+      "metadata_offset": 1576692,
+      "metadata_size": 73,
+      "metadata_sha256": "2801cb250249f85d18cbaa233bcee824d56b86051aed248f064f788528645d27",
+      "references": [
+        {
+          "offset": 8521,
+          "owner": "BtnSiExit/up",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 8601,
+          "owner": "BtnSiExit/rollover",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 8861,
+          "owner": "BtnSiExit/flash",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 8941,
+          "owner": "BtnSiExit/down",
+          "property": "RECTLIST"
+        },
+        {
+          "offset": 9021,
+          "owner": "BtnSiExit/disabled",
+          "property": "RECTLIST"
+        }
+      ],
+      "rects": [
+        [
+          0,
+          58,
+          100,
+          115
+        ],
+        [
+          0,
+          1,
+          100,
+          58
+        ]
+      ]
+    }
+  }
+}

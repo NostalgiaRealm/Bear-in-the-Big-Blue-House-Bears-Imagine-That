@@ -1,0 +1,11 @@
+000168  BEGIN DATADICT
+00016c    NAME = dStoryTitles
+000174    MAXSIZE = 10
+00017c    TEMPLATE = ["SPOTSP", "VID1", "VID2", "STORYDATA"]
+000194    FORMS
+            row[0] {"SPOTSP": "BtnBaChoice1", "VID1": "VidBaFlipCoverSpace", "VID2": "null", "STORYDATA": "dBaStorySpace"}
+            row[1] {"SPOTSP": "BtnBaChoice2", "VID1": "VidBaFlipCoverCarnival", "VID2": "null", "STORYDATA": "dBaStoryCarnival"}
+            row[2] {"SPOTSP": "BtnBaChoice3", "VID1": "VidBaFlipCoverBeach", "VID2": "null", "STORYDATA": "dBaStoryBeach"}
+            row[3] {"SPOTSP": "BtnBaChoice4", "VID1": "VidBaFlipCoverCastle", "VID2": "null", "STORYDATA": "dBaStoryCastle"}
+0001dc  END DATADICT
+0001e0  EOF

@@ -1,0 +1,5329 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/MSVCRT.DLL"
+  ],
+  "sha256": "2d5670881a6d13a100e37da297f6eeb876f68b63073a28eb5d650625c60f9bf7",
+  "base": "78000000",
+  "entry": "780017fd",
+  "image_bytes": 262144,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "78001000",
+      "file_offset": 8192,
+      "raw_size": 184320,
+      "virtual_size": 181269,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "7802e000",
+      "file_offset": 192512,
+      "raw_size": 28672,
+      "virtual_size": 28050,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "78035000",
+      "file_offset": 221184,
+      "raw_size": 28672,
+      "virtual_size": 26480,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "7803c000",
+      "file_offset": 249856,
+      "raw_size": 4096,
+      "virtual_size": 936,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "7803d000",
+      "file_offset": 253952,
+      "raw_size": 12288,
+      "virtual_size": 8908,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "7802e000",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "7802e004",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "7802e008",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadReadPtr"
+    },
+    {
+      "iat": "7802e00c",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadWritePtr"
+    },
+    {
+      "iat": "7802e010",
+      "dll": "KERNEL32.DLL",
+      "name": "IsBadCodePtr"
+    },
+    {
+      "iat": "7802e014",
+      "dll": "KERNEL32.DLL",
+      "name": "SetUnhandledExceptionFilter"
+    },
+    {
+      "iat": "7802e018",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "7802e01c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameW"
+    },
+    {
+      "iat": "7802e020",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "7802e024",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "7802e028",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "7802e02c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "7802e030",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "7802e034",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "7802e038",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "7802e03c",
+      "dll": "KERNEL32.DLL",
+      "name": "InitializeCriticalSection"
+    },
+    {
+      "iat": "7802e040",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteCriticalSection"
+    },
+    {
+      "iat": "7802e044",
+      "dll": "KERNEL32.DLL",
+      "name": "EnterCriticalSection"
+    },
+    {
+      "iat": "7802e048",
+      "dll": "KERNEL32.DLL",
+      "name": "LeaveCriticalSection"
+    },
+    {
+      "iat": "7802e04c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "iat": "7802e050",
+      "dll": "KERNEL32.DLL",
+      "name": "ResumeThread"
+    },
+    {
+      "iat": "7802e054",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateThread"
+    },
+    {
+      "iat": "7802e058",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsSetValue"
+    },
+    {
+      "iat": "7802e05c",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitThread"
+    },
+    {
+      "iat": "7802e060",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "7802e064",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThreadId"
+    },
+    {
+      "iat": "7802e068",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsAlloc"
+    },
+    {
+      "iat": "7802e06c",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsFree"
+    },
+    {
+      "iat": "7802e070",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLastError"
+    },
+    {
+      "iat": "7802e074",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsGetValue"
+    },
+    {
+      "iat": "7802e078",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThread"
+    },
+    {
+      "iat": "7802e07c",
+      "dll": "KERNEL32.DLL",
+      "name": "FindNextFileA"
+    },
+    {
+      "iat": "7802e080",
+      "dll": "KERNEL32.DLL",
+      "name": "FindFirstFileA"
+    },
+    {
+      "iat": "7802e084",
+      "dll": "KERNEL32.DLL",
+      "name": "FindClose"
+    },
+    {
+      "iat": "7802e088",
+      "dll": "KERNEL32.DLL",
+      "name": "FindNextFileW"
+    },
+    {
+      "iat": "7802e08c",
+      "dll": "KERNEL32.DLL",
+      "name": "FindFirstFileW"
+    },
+    {
+      "iat": "7802e090",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "7802e094",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "7802e098",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "7802e09c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentVariableA"
+    },
+    {
+      "iat": "7802e0a0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersionExA"
+    },
+    {
+      "iat": "7802e0a4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "7802e0a8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "7802e0ac",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "7802e0b0",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "7802e0b4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "7802e0b8",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "7802e0bc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "7802e0c0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "7802e0c4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "7802e0c8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "7802e0cc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "7802e0d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "7802e0d4",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "7802e0d8",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "7802e0dc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineW"
+    },
+    {
+      "iat": "7802e0e0",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "7802e0e4",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "7802e0e8",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "7802e0ec",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "7802e0f0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "7802e0f4",
+      "dll": "KERNEL32.DLL",
+      "name": "UnhandledExceptionFilter"
+    },
+    {
+      "iat": "7802e0f8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeA"
+    },
+    {
+      "iat": "7802e0fc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeW"
+    },
+    {
+      "iat": "7802e100",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringA"
+    },
+    {
+      "iat": "7802e104",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringW"
+    },
+    {
+      "iat": "7802e108",
+      "dll": "KERNEL32.DLL",
+      "name": "SetConsoleCtrlHandler"
+    },
+    {
+      "iat": "7802e10c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEnvironmentVariableW"
+    },
+    {
+      "iat": "7802e110",
+      "dll": "KERNEL32.DLL",
+      "name": "InterlockedDecrement"
+    },
+    {
+      "iat": "7802e114",
+      "dll": "KERNEL32.DLL",
+      "name": "InterlockedIncrement"
+    },
+    {
+      "iat": "7802e118",
+      "dll": "KERNEL32.DLL",
+      "name": "FlushFileBuffers"
+    },
+    {
+      "iat": "7802e11c",
+      "dll": "KERNEL32.DLL",
+      "name": "RaiseException"
+    },
+    {
+      "iat": "7802e120",
+      "dll": "KERNEL32.DLL",
+      "name": "SetStdHandle"
+    },
+    {
+      "iat": "7802e124",
+      "dll": "KERNEL32.DLL",
+      "name": "Sleep"
+    },
+    {
+      "iat": "7802e128",
+      "dll": "KERNEL32.DLL",
+      "name": "CompareStringA"
+    },
+    {
+      "iat": "7802e12c",
+      "dll": "KERNEL32.DLL",
+      "name": "CompareStringW"
+    },
+    {
+      "iat": "7802e130",
+      "dll": "KERNEL32.DLL",
+      "name": "IsValidLocale"
+    },
+    {
+      "iat": "7802e134",
+      "dll": "KERNEL32.DLL",
+      "name": "IsValidCodePage"
+    },
+    {
+      "iat": "7802e138",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLocaleInfoA"
+    },
+    {
+      "iat": "7802e13c",
+      "dll": "KERNEL32.DLL",
+      "name": "EnumSystemLocalesA"
+    },
+    {
+      "iat": "7802e140",
+      "dll": "KERNEL32.DLL",
+      "name": "GetUserDefaultLCID"
+    },
+    {
+      "iat": "7802e144",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLocaleInfoW"
+    },
+    {
+      "iat": "7802e148",
+      "dll": "KERNEL32.DLL",
+      "name": "GetTimeZoneInformation"
+    },
+    {
+      "iat": "7802e14c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEnvironmentVariableA"
+    },
+    {
+      "iat": "7802e150",
+      "dll": "KERNEL32.DLL",
+      "name": "Beep"
+    },
+    {
+      "iat": "7802e154",
+      "dll": "KERNEL32.DLL",
+      "name": "FileTimeToSystemTime"
+    },
+    {
+      "iat": "7802e158",
+      "dll": "KERNEL32.DLL",
+      "name": "FileTimeToLocalFileTime"
+    },
+    {
+      "iat": "7802e15c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDiskFreeSpaceA"
+    },
+    {
+      "iat": "7802e160",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLogicalDrives"
+    },
+    {
+      "iat": "7802e164",
+      "dll": "KERNEL32.DLL",
+      "name": "SetErrorMode"
+    },
+    {
+      "iat": "7802e168",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileAttributesA"
+    },
+    {
+      "iat": "7802e16c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentDirectoryA"
+    },
+    {
+      "iat": "7802e170",
+      "dll": "KERNEL32.DLL",
+      "name": "SetCurrentDirectoryA"
+    },
+    {
+      "iat": "7802e174",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFileAttributesA"
+    },
+    {
+      "iat": "7802e178",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFullPathNameA"
+    },
+    {
+      "iat": "7802e17c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDriveTypeA"
+    },
+    {
+      "iat": "7802e180",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcessId"
+    },
+    {
+      "iat": "7802e184",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateDirectoryA"
+    },
+    {
+      "iat": "7802e188",
+      "dll": "KERNEL32.DLL",
+      "name": "RemoveDirectoryA"
+    },
+    {
+      "iat": "7802e18c",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteFileA"
+    },
+    {
+      "iat": "7802e190",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileAttributesW"
+    },
+    {
+      "iat": "7802e194",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentDirectoryW"
+    },
+    {
+      "iat": "7802e198",
+      "dll": "KERNEL32.DLL",
+      "name": "SetCurrentDirectoryW"
+    },
+    {
+      "iat": "7802e19c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFileAttributesW"
+    },
+    {
+      "iat": "7802e1a0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFullPathNameW"
+    },
+    {
+      "iat": "7802e1a4",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateDirectoryW"
+    },
+    {
+      "iat": "7802e1a8",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteFileW"
+    },
+    {
+      "iat": "7802e1ac",
+      "dll": "KERNEL32.DLL",
+      "name": "MoveFileW"
+    },
+    {
+      "iat": "7802e1b0",
+      "dll": "KERNEL32.DLL",
+      "name": "RemoveDirectoryW"
+    },
+    {
+      "iat": "7802e1b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDriveTypeW"
+    },
+    {
+      "iat": "7802e1b8",
+      "dll": "KERNEL32.DLL",
+      "name": "MoveFileA"
+    },
+    {
+      "iat": "7802e1bc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetExitCodeProcess"
+    },
+    {
+      "iat": "7802e1c0",
+      "dll": "KERNEL32.DLL",
+      "name": "WaitForSingleObject"
+    },
+    {
+      "iat": "7802e1c4",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "iat": "7802e1c8",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateProcessA"
+    },
+    {
+      "iat": "7802e1cc",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateProcessW"
+    },
+    {
+      "iat": "7802e1d0",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapValidate"
+    },
+    {
+      "iat": "7802e1d4",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCompact"
+    },
+    {
+      "iat": "7802e1d8",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapWalk"
+    },
+    {
+      "iat": "7802e1dc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapSize"
+    },
+    {
+      "iat": "7802e1e0",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadConsoleA"
+    },
+    {
+      "iat": "7802e1e4",
+      "dll": "KERNEL32.DLL",
+      "name": "SetConsoleMode"
+    },
+    {
+      "iat": "7802e1e8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetConsoleMode"
+    },
+    {
+      "iat": "7802e1ec",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEndOfFile"
+    },
+    {
+      "iat": "7802e1f0",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteConsoleA"
+    },
+    {
+      "iat": "7802e1f4",
+      "dll": "KERNEL32.DLL",
+      "name": "DuplicateHandle"
+    },
+    {
+      "iat": "7802e1f8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileInformationByHandle"
+    },
+    {
+      "iat": "7802e1fc",
+      "dll": "KERNEL32.DLL",
+      "name": "PeekNamedPipe"
+    },
+    {
+      "iat": "7802e200",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadConsoleInputA"
+    },
+    {
+      "iat": "7802e204",
+      "dll": "KERNEL32.DLL",
+      "name": "PeekConsoleInputA"
+    },
+    {
+      "iat": "7802e208",
+      "dll": "KERNEL32.DLL",
+      "name": "GetNumberOfConsoleInputEvents"
+    },
+    {
+      "iat": "7802e20c",
+      "dll": "KERNEL32.DLL",
+      "name": "LockFile"
+    },
+    {
+      "iat": "7802e210",
+      "dll": "KERNEL32.DLL",
+      "name": "UnlockFile"
+    },
+    {
+      "iat": "7802e214",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "7802e218",
+      "dll": "KERNEL32.DLL",
+      "name": "CreatePipe"
+    },
+    {
+      "iat": "7802e21c",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "iat": "7802e220",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileW"
+    },
+    {
+      "iat": "7802e224",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemTimeAsFileTime"
+    },
+    {
+      "iat": "7802e228",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFileTime"
+    },
+    {
+      "iat": "7802e22c",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalFileTimeToFileTime"
+    },
+    {
+      "iat": "7802e230",
+      "dll": "KERNEL32.DLL",
+      "name": "SystemTimeToFileTime"
+    },
+    {
+      "iat": "7802e234",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLocalTime"
+    },
+    {
+      "iat": "7802e238",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLocalTime"
+    },
+    {
+      "iat": "7802e23c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemTime"
+    }
+  ],
+  "exports": [
+    {
+      "va": "78027939",
+      "ordinal": 49,
+      "name": "$I10_OUTPUT",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b0df",
+      "ordinal": 1,
+      "name": "??0__non_rtti_object@@QAE@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b0bd",
+      "ordinal": 2,
+      "name": "??0__non_rtti_object@@QAE@PBD@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800af4f",
+      "ordinal": 3,
+      "name": "??0bad_cast@@QAE@ABQBD@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800af67",
+      "ordinal": 4,
+      "name": "??0bad_cast@@QAE@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b027",
+      "ordinal": 5,
+      "name": "??0bad_typeid@@QAE@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b00e",
+      "ordinal": 6,
+      "name": "??0bad_typeid@@QAE@PBD@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ca55",
+      "ordinal": 7,
+      "name": "??0exception@@QAE@ABQBD@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ca92",
+      "ordinal": 8,
+      "name": "??0exception@@QAE@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c9dd",
+      "ordinal": 9,
+      "name": "??0exception@@QAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b109",
+      "ordinal": 10,
+      "name": "??1__non_rtti_object@@UAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800af91",
+      "ordinal": 11,
+      "name": "??1bad_cast@@UAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b051",
+      "ordinal": 12,
+      "name": "??1bad_typeid@@UAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800af91",
+      "ordinal": 13,
+      "name": "??1exception@@UAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b175",
+      "ordinal": 14,
+      "name": "??1type_info@@UAE@XZ",
+      "forwarder": ""
+    },
+    {
+      "va": "78001d41",
+      "ordinal": 15,
+      "name": "??2@YAPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "78005783",
+      "ordinal": 16,
+      "name": "??3@YAXPAX@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b0f7",
+      "ordinal": 17,
+      "name": "??4__non_rtti_object@@QAEAAV0@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800af7f",
+      "ordinal": 18,
+      "name": "??4bad_cast@@QAEAAV0@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b03f",
+      "ordinal": 19,
+      "name": "??4bad_typeid@@QAEAAV0@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800cadc",
+      "ordinal": 20,
+      "name": "??4exception@@QAEAAV0@ABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b1ba",
+      "ordinal": 21,
+      "name": "??8type_info@@QBEHABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b1d5",
+      "ordinal": 22,
+      "name": "??9type_info@@QBEHABV0@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7802ee2c",
+      "ordinal": 23,
+      "name": "??_7__non_rtti_object@@6B@",
+      "forwarder": ""
+    },
+    {
+      "va": "7802ee14",
+      "ordinal": 24,
+      "name": "??_7bad_cast@@6B@",
+      "forwarder": ""
+    },
+    {
+      "va": "7802ee20",
+      "ordinal": 25,
+      "name": "??_7bad_typeid@@6B@",
+      "forwarder": ""
+    },
+    {
+      "va": "7802f194",
+      "ordinal": 26,
+      "name": "??_7exception@@6B@",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b12a",
+      "ordinal": 27,
+      "name": "??_E__non_rtti_object@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800afc3",
+      "ordinal": 28,
+      "name": "??_Ebad_cast@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b072",
+      "ordinal": 29,
+      "name": "??_Ebad_typeid@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ca0a",
+      "ordinal": 30,
+      "name": "??_Eexception@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b10e",
+      "ordinal": 31,
+      "name": "??_G__non_rtti_object@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800afa7",
+      "ordinal": 32,
+      "name": "??_Gbad_cast@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b056",
+      "ordinal": 33,
+      "name": "??_Gbad_typeid@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c9ee",
+      "ordinal": 34,
+      "name": "??_Gexception@@UAEPAXI@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800590a",
+      "ordinal": 35,
+      "name": "?_query_new_handler@@YAP6AHI@ZXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800596e",
+      "ordinal": 36,
+      "name": "?_query_new_mode@@YAHXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "780058e6",
+      "ordinal": 37,
+      "name": "?_set_new_handler@@YAP6AHI@ZP6AHI@Z@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "78005951",
+      "ordinal": 38,
+      "name": "?_set_new_mode@@YAHH@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b2b9",
+      "ordinal": 39,
+      "name": "?_set_se_translator@@YAP6AXIPAU_EXCEPTION_POINTERS@@@ZP6AXI0@Z@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b1f1",
+      "ordinal": 40,
+      "name": "?before@type_info@@QBEHABV1@@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b214",
+      "ordinal": 41,
+      "name": "?name@type_info@@QBEPBDXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b210",
+      "ordinal": 42,
+      "name": "?raw_name@type_info@@QBEPBDXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800592b",
+      "ordinal": 43,
+      "name": "?set_new_handler@@YAP6AXXZP6AXXZ@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b287",
+      "ordinal": 44,
+      "name": "?set_terminate@@YAP6AXXZP6AXXZ@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b2a0",
+      "ordinal": 45,
+      "name": "?set_unexpected@@YAP6AXXZP6AXXZ@Z",
+      "forwarder": ""
+    },
+    {
+      "va": "7800aa9e",
+      "ordinal": 46,
+      "name": "?terminate@@YAXXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800aba3",
+      "ordinal": 47,
+      "name": "?unexpected@@YAXXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800cafb",
+      "ordinal": 48,
+      "name": "?what@exception@@UBEPBDXZ",
+      "forwarder": ""
+    },
+    {
+      "va": "78028905",
+      "ordinal": 50,
+      "name": "_CIacos",
+      "forwarder": ""
+    },
+    {
+      "va": "78028a00",
+      "ordinal": 51,
+      "name": "_CIasin",
+      "forwarder": ""
+    },
+    {
+      "va": "78028acf",
+      "ordinal": 52,
+      "name": "_CIatan",
+      "forwarder": ""
+    },
+    {
+      "va": "78028bb4",
+      "ordinal": 53,
+      "name": "_CIatan2",
+      "forwarder": ""
+    },
+    {
+      "va": "78028bec",
+      "ordinal": 54,
+      "name": "_CIcos",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d1e",
+      "ordinal": 55,
+      "name": "_CIcosh",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d36",
+      "ordinal": 56,
+      "name": "_CIexp",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d47",
+      "ordinal": 57,
+      "name": "_CIfmod",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d6f",
+      "ordinal": 58,
+      "name": "_CIlog",
+      "forwarder": ""
+    },
+    {
+      "va": "78028e3b",
+      "ordinal": 59,
+      "name": "_CIlog10",
+      "forwarder": ""
+    },
+    {
+      "va": "78028f07",
+      "ordinal": 60,
+      "name": "_CIpow",
+      "forwarder": ""
+    },
+    {
+      "va": "7802917f",
+      "ordinal": 61,
+      "name": "_CIsin",
+      "forwarder": ""
+    },
+    {
+      "va": "78028ce0",
+      "ordinal": 62,
+      "name": "_CIsinh",
+      "forwarder": ""
+    },
+    {
+      "va": "7802922d",
+      "ordinal": 63,
+      "name": "_CIsqrt",
+      "forwarder": ""
+    },
+    {
+      "va": "780292e7",
+      "ordinal": 64,
+      "name": "_CItan",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d25",
+      "ordinal": 65,
+      "name": "_CItanh",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ac1a",
+      "ordinal": 66,
+      "name": "_CxxThrowException",
+      "forwarder": ""
+    },
+    {
+      "va": "78001496",
+      "ordinal": 67,
+      "name": "_EH_prolog",
+      "forwarder": ""
+    },
+    {
+      "va": "78013aeb",
+      "ordinal": 68,
+      "name": "_Getdays",
+      "forwarder": ""
+    },
+    {
+      "va": "78013b7a",
+      "ordinal": 69,
+      "name": "_Getmonths",
+      "forwarder": ""
+    },
+    {
+      "va": "78013c0f",
+      "ordinal": 70,
+      "name": "_Gettnames",
+      "forwarder": ""
+    },
+    {
+      "va": "7803a72c",
+      "ordinal": 71,
+      "name": "_HUGE",
+      "forwarder": ""
+    },
+    {
+      "va": "78013e63",
+      "ordinal": 72,
+      "name": "_Strftime",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f180",
+      "ordinal": 73,
+      "name": "_XcptFilter",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ace5",
+      "ordinal": 74,
+      "name": "__CxxFrameHandler",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ad1b",
+      "ordinal": 75,
+      "name": "__CxxLongjmpUnwind",
+      "forwarder": ""
+    },
+    {
+      "va": "78018306",
+      "ordinal": 76,
+      "name": "__RTCastToVoid",
+      "forwarder": ""
+    },
+    {
+      "va": "7801844e",
+      "ordinal": 77,
+      "name": "__RTDynamicCast",
+      "forwarder": ""
+    },
+    {
+      "va": "78018388",
+      "ordinal": 78,
+      "name": "__RTtypeid",
+      "forwarder": ""
+    },
+    {
+      "va": "78027f28",
+      "ordinal": 79,
+      "name": "__STRINGTOLD",
+      "forwarder": ""
+    },
+    {
+      "va": "78038ef4",
+      "ordinal": 80,
+      "name": "__argc",
+      "forwarder": ""
+    },
+    {
+      "va": "7803b3d8",
+      "ordinal": 81,
+      "name": "__argv",
+      "forwarder": ""
+    },
+    {
+      "va": "780394c8",
+      "ordinal": 82,
+      "name": "__badioinfo",
+      "forwarder": ""
+    },
+    {
+      "va": "78015131",
+      "ordinal": 83,
+      "name": "__crtCompareStringA",
+      "forwarder": ""
+    },
+    {
+      "va": "78004f0e",
+      "ordinal": 84,
+      "name": "__crtGetLocaleInfoW",
+      "forwarder": ""
+    },
+    {
+      "va": "78003fba",
+      "ordinal": 85,
+      "name": "__crtLCMapStringA",
+      "forwarder": ""
+    },
+    {
+      "va": "78002fe5",
+      "ordinal": 86,
+      "name": "__dllonexit",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c988",
+      "ordinal": 87,
+      "name": "__doserrno",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f7ae",
+      "ordinal": 88,
+      "name": "__fpecode",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ba5e",
+      "ordinal": 89,
+      "name": "__getmainargs",
+      "forwarder": ""
+    },
+    {
+      "va": "7803b3dc",
+      "ordinal": 90,
+      "name": "__initenv",
+      "forwarder": ""
+    },
+    {
+      "va": "780155b2",
+      "ordinal": 91,
+      "name": "__isascii",
+      "forwarder": ""
+    },
+    {
+      "va": "78015604",
+      "ordinal": 92,
+      "name": "__iscsym",
+      "forwarder": ""
+    },
+    {
+      "va": "780155c7",
+      "ordinal": 93,
+      "name": "__iscsymf",
+      "forwarder": ""
+    },
+    {
+      "va": "78037180",
+      "ordinal": 94,
+      "name": "__lc_codepage",
+      "forwarder": ""
+    },
+    {
+      "va": "78037734",
+      "ordinal": 95,
+      "name": "__lc_collate_cp",
+      "forwarder": ""
+    },
+    {
+      "va": "78037184",
+      "ordinal": 96,
+      "name": "__lc_handle",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e2eb",
+      "ordinal": 97,
+      "name": "__lconv_init",
+      "forwarder": ""
+    },
+    {
+      "va": "780371a4",
+      "ordinal": 98,
+      "name": "__mb_cur_max",
+      "forwarder": ""
+    },
+    {
+      "va": "780054fe",
+      "ordinal": 99,
+      "name": "__p___argc",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb1a",
+      "ordinal": 100,
+      "name": "__p___argv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb44",
+      "ordinal": 101,
+      "name": "__p___initenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb62",
+      "ordinal": 102,
+      "name": "__p___mb_cur_max",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb20",
+      "ordinal": 103,
+      "name": "__p___wargv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb4a",
+      "ordinal": 104,
+      "name": "__p___winitenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb0e",
+      "ordinal": 105,
+      "name": "__p__acmdln",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb14",
+      "ordinal": 106,
+      "name": "__p__amblksiz",
+      "forwarder": ""
+    },
+    {
+      "va": "78004635",
+      "ordinal": 107,
+      "name": "__p__commode",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb26",
+      "ordinal": 108,
+      "name": "__p__daylight",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb2c",
+      "ordinal": 109,
+      "name": "__p__dstbias",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb32",
+      "ordinal": 110,
+      "name": "__p__environ",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb3e",
+      "ordinal": 111,
+      "name": "__p__fileinfo",
+      "forwarder": ""
+    },
+    {
+      "va": "7800462f",
+      "ordinal": 112,
+      "name": "__p__fmode",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb50",
+      "ordinal": 113,
+      "name": "__p__iob",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb5c",
+      "ordinal": 114,
+      "name": "__p__mbcasemap",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb56",
+      "ordinal": 115,
+      "name": "__p__mbctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb68",
+      "ordinal": 116,
+      "name": "__p__osver",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb6e",
+      "ordinal": 117,
+      "name": "__p__pctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb7a",
+      "ordinal": 118,
+      "name": "__p__pgmptr",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb74",
+      "ordinal": 119,
+      "name": "__p__pwctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb86",
+      "ordinal": 120,
+      "name": "__p__timezone",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb8c",
+      "ordinal": 121,
+      "name": "__p__tzname",
+      "forwarder": ""
+    },
+    {
+      "va": "780054f8",
+      "ordinal": 122,
+      "name": "__p__wcmdln",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb38",
+      "ordinal": 123,
+      "name": "__p__wenviron",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb92",
+      "ordinal": 124,
+      "name": "__p__winmajor",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb98",
+      "ordinal": 125,
+      "name": "__p__winminor",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb9e",
+      "ordinal": 126,
+      "name": "__p__winver",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bb80",
+      "ordinal": 127,
+      "name": "__p__wpgmptr",
+      "forwarder": ""
+    },
+    {
+      "va": "78037780",
+      "ordinal": 128,
+      "name": "__pioinfo",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f7b7",
+      "ordinal": 129,
+      "name": "__pxcptinfoptrs",
+      "forwarder": ""
+    },
+    {
+      "va": "78004625",
+      "ordinal": 130,
+      "name": "__set_app_type",
+      "forwarder": ""
+    },
+    {
+      "va": "7803719c",
+      "ordinal": 131,
+      "name": "__setlc_active",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b38f",
+      "ordinal": 132,
+      "name": "__setusermatherr",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c07e",
+      "ordinal": 133,
+      "name": "__threadhandle",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c078",
+      "ordinal": 134,
+      "name": "__threadid",
+      "forwarder": ""
+    },
+    {
+      "va": "780155bf",
+      "ordinal": 135,
+      "name": "__toascii",
+      "forwarder": ""
+    },
+    {
+      "va": "78005974",
+      "ordinal": 136,
+      "name": "__unDName",
+      "forwarder": ""
+    },
+    {
+      "va": "78005a32",
+      "ordinal": 137,
+      "name": "__unDNameEx",
+      "forwarder": ""
+    },
+    {
+      "va": "780371a0",
+      "ordinal": 138,
+      "name": "__unguarded_readlc_active",
+      "forwarder": ""
+    },
+    {
+      "va": "78038ef8",
+      "ordinal": 139,
+      "name": "__wargv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800463b",
+      "ordinal": 140,
+      "name": "__wgetmainargs",
+      "forwarder": ""
+    },
+    {
+      "va": "7803910c",
+      "ordinal": 141,
+      "name": "__winitenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800eebf",
+      "ordinal": 142,
+      "name": "_abnormal_termination",
+      "forwarder": ""
+    },
+    {
+      "va": "78016bfc",
+      "ordinal": 143,
+      "name": "_access",
+      "forwarder": ""
+    },
+    {
+      "va": "78037174",
+      "ordinal": 144,
+      "name": "_acmdln",
+      "forwarder": ""
+    },
+    {
+      "va": "78029a0b",
+      "ordinal": 145,
+      "name": "_adj_fdiv_m16i",
+      "forwarder": ""
+    },
+    {
+      "va": "78029973",
+      "ordinal": 146,
+      "name": "_adj_fdiv_m32",
+      "forwarder": ""
+    },
+    {
+      "va": "78029a3f",
+      "ordinal": 147,
+      "name": "_adj_fdiv_m32i",
+      "forwarder": ""
+    },
+    {
+      "va": "780299bf",
+      "ordinal": 148,
+      "name": "_adj_fdiv_m64",
+      "forwarder": ""
+    },
+    {
+      "va": "780294ae",
+      "ordinal": 149,
+      "name": "_adj_fdiv_r",
+      "forwarder": ""
+    },
+    {
+      "va": "78029b0b",
+      "ordinal": 150,
+      "name": "_adj_fdivr_m16i",
+      "forwarder": ""
+    },
+    {
+      "va": "78029a73",
+      "ordinal": 151,
+      "name": "_adj_fdivr_m32",
+      "forwarder": ""
+    },
+    {
+      "va": "78029b3f",
+      "ordinal": 152,
+      "name": "_adj_fdivr_m32i",
+      "forwarder": ""
+    },
+    {
+      "va": "78029abf",
+      "ordinal": 153,
+      "name": "_adj_fdivr_m64",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a11c",
+      "ordinal": 154,
+      "name": "_adj_fpatan",
+      "forwarder": ""
+    },
+    {
+      "va": "78029da3",
+      "ordinal": 155,
+      "name": "_adj_fprem",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a05b",
+      "ordinal": 156,
+      "name": "_adj_fprem1",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a11f",
+      "ordinal": 157,
+      "name": "_adj_fptan",
+      "forwarder": ""
+    },
+    {
+      "va": "78037c2c",
+      "ordinal": 158,
+      "name": "_adjust_fdiv",
+      "forwarder": ""
+    },
+    {
+      "va": "78039350",
+      "ordinal": 159,
+      "name": "_aexit_rtn",
+      "forwarder": ""
+    },
+    {
+      "va": "7800badb",
+      "ordinal": 160,
+      "name": "_amsg_exit",
+      "forwarder": ""
+    },
+    {
+      "va": "7800eb11",
+      "ordinal": 161,
+      "name": "_assert",
+      "forwarder": ""
+    },
+    {
+      "va": "78028198",
+      "ordinal": 162,
+      "name": "_atodbl",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c7dd",
+      "ordinal": 163,
+      "name": "_atoi64",
+      "forwarder": ""
+    },
+    {
+      "va": "780281c5",
+      "ordinal": 164,
+      "name": "_atoldbl",
+      "forwarder": ""
+    },
+    {
+      "va": "78016427",
+      "ordinal": 165,
+      "name": "_beep",
+      "forwarder": ""
+    },
+    {
+      "va": "7800be16",
+      "ordinal": 166,
+      "name": "_beginthread",
+      "forwarder": ""
+    },
+    {
+      "va": "780025a8",
+      "ordinal": 167,
+      "name": "_beginthreadex",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b891",
+      "ordinal": 168,
+      "name": "_c_exit",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a13f",
+      "ordinal": 169,
+      "name": "_cabs",
+      "forwarder": ""
+    },
+    {
+      "va": "78005910",
+      "ordinal": 170,
+      "name": "_callnewh",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b882",
+      "ordinal": 171,
+      "name": "_cexit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a594",
+      "ordinal": 172,
+      "name": "_cgets",
+      "forwarder": ""
+    },
+    {
+      "va": "78016c42",
+      "ordinal": 173,
+      "name": "_chdir",
+      "forwarder": ""
+    },
+    {
+      "va": "78016d0b",
+      "ordinal": 174,
+      "name": "_chdrive",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a408",
+      "ordinal": 175,
+      "name": "_chgsign",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e316",
+      "ordinal": 176,
+      "name": "_chkesp",
+      "forwarder": ""
+    },
+    {
+      "va": "78016d7e",
+      "ordinal": 177,
+      "name": "_chmod",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a66b",
+      "ordinal": 178,
+      "name": "_chsize",
+      "forwarder": ""
+    },
+    {
+      "va": "7801125c",
+      "ordinal": 179,
+      "name": "_clearfp",
+      "forwarder": ""
+    },
+    {
+      "va": "78011f9c",
+      "ordinal": 180,
+      "name": "_close",
+      "forwarder": ""
+    },
+    {
+      "va": "78011ced",
+      "ordinal": 181,
+      "name": "_commit",
+      "forwarder": ""
+    },
+    {
+      "va": "78038ef0",
+      "ordinal": 182,
+      "name": "_commode",
+      "forwarder": ""
+    },
+    {
+      "va": "780042f7",
+      "ordinal": 183,
+      "name": "_control87",
+      "forwarder": ""
+    },
+    {
+      "va": "780042e1",
+      "ordinal": 184,
+      "name": "_controlfp",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a3e7",
+      "ordinal": 185,
+      "name": "_copysign",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f75e",
+      "ordinal": 186,
+      "name": "_cprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a7ed",
+      "ordinal": 187,
+      "name": "_cputs",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a845",
+      "ordinal": 188,
+      "name": "_creat",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ff7e",
+      "ordinal": 189,
+      "name": "_cscanf",
+      "forwarder": ""
+    },
+    {
+      "va": "780371ac",
+      "ordinal": 190,
+      "name": "_ctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7801882a",
+      "ordinal": 191,
+      "name": "_cwait",
+      "forwarder": ""
+    },
+    {
+      "va": "78039558",
+      "ordinal": 192,
+      "name": "_daylight",
+      "forwarder": ""
+    },
+    {
+      "va": "7803955c",
+      "ordinal": 193,
+      "name": "_dstbias",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a85b",
+      "ordinal": 194,
+      "name": "_dup",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a966",
+      "ordinal": 195,
+      "name": "_dup2",
+      "forwarder": ""
+    },
+    {
+      "va": "78015674",
+      "ordinal": 196,
+      "name": "_ecvt",
+      "forwarder": ""
+    },
+    {
+      "va": "7800bf20",
+      "ordinal": 197,
+      "name": "_endthread",
+      "forwarder": ""
+    },
+    {
+      "va": "78002660",
+      "ordinal": 198,
+      "name": "_endthreadex",
+      "forwarder": ""
+    },
+    {
+      "va": "78037c04",
+      "ordinal": 199,
+      "name": "_environ",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ab3e",
+      "ordinal": 200,
+      "name": "_eof",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c97f",
+      "ordinal": 201,
+      "name": "_errno",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e32e",
+      "ordinal": 202,
+      "name": "_except_handler2",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ef03",
+      "ordinal": 203,
+      "name": "_except_handler3",
+      "forwarder": ""
+    },
+    {
+      "va": "780188b9",
+      "ordinal": 204,
+      "name": "_execl",
+      "forwarder": ""
+    },
+    {
+      "va": "780188cd",
+      "ordinal": 205,
+      "name": "_execle",
+      "forwarder": ""
+    },
+    {
+      "va": "780188f5",
+      "ordinal": 206,
+      "name": "_execlp",
+      "forwarder": ""
+    },
+    {
+      "va": "78018906",
+      "ordinal": 207,
+      "name": "_execlpe",
+      "forwarder": ""
+    },
+    {
+      "va": "7801892e",
+      "ordinal": 208,
+      "name": "_execv",
+      "forwarder": ""
+    },
+    {
+      "va": "78018941",
+      "ordinal": 209,
+      "name": "_execve",
+      "forwarder": ""
+    },
+    {
+      "va": "78018ad8",
+      "ordinal": 210,
+      "name": "_execvp",
+      "forwarder": ""
+    },
+    {
+      "va": "78018aeb",
+      "ordinal": 211,
+      "name": "_execvpe",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b871",
+      "ordinal": 212,
+      "name": "_exit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a0e3",
+      "ordinal": 213,
+      "name": "_expand",
+      "forwarder": ""
+    },
+    {
+      "va": "7800fb69",
+      "ordinal": 214,
+      "name": "_fcloseall",
+      "forwarder": ""
+    },
+    {
+      "va": "78015641",
+      "ordinal": 215,
+      "name": "_fcvt",
+      "forwarder": ""
+    },
+    {
+      "va": "78020a06",
+      "ordinal": 216,
+      "name": "_fdopen",
+      "forwarder": ""
+    },
+    {
+      "va": "78020af4",
+      "ordinal": 217,
+      "name": "_fgetchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78020b00",
+      "ordinal": 218,
+      "name": "_fgetwchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78020b0c",
+      "ordinal": 219,
+      "name": "_filbuf",
+      "forwarder": ""
+    },
+    {
+      "va": "780394c0",
+      "ordinal": 220,
+      "name": "_fileinfo",
+      "forwarder": ""
+    },
+    {
+      "va": "7801abd3",
+      "ordinal": 221,
+      "name": "_filelength",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ac5d",
+      "ordinal": 222,
+      "name": "_filelengthi64",
+      "forwarder": ""
+    },
+    {
+      "va": "78020be7",
+      "ordinal": 223,
+      "name": "_fileno",
+      "forwarder": ""
+    },
+    {
+      "va": "780165ce",
+      "ordinal": 224,
+      "name": "_findclose",
+      "forwarder": ""
+    },
+    {
+      "va": "78016436",
+      "ordinal": 225,
+      "name": "_findfirst",
+      "forwarder": ""
+    },
+    {
+      "va": "78016652",
+      "ordinal": 226,
+      "name": "_findfirsti64",
+      "forwarder": ""
+    },
+    {
+      "va": "78016506",
+      "ordinal": 227,
+      "name": "_findnext",
+      "forwarder": ""
+    },
+    {
+      "va": "78016740",
+      "ordinal": 228,
+      "name": "_findnexti64",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a7e6",
+      "ordinal": 229,
+      "name": "_finite",
+      "forwarder": ""
+    },
+    {
+      "va": "7801058b",
+      "ordinal": 230,
+      "name": "_flsbuf",
+      "forwarder": ""
+    },
+    {
+      "va": "780055c1",
+      "ordinal": 231,
+      "name": "_flushall",
+      "forwarder": ""
+    },
+    {
+      "va": "78038eec",
+      "ordinal": 232,
+      "name": "_fmode",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a828",
+      "ordinal": 233,
+      "name": "_fpclass",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a8ba",
+      "ordinal": 234,
+      "name": "_fpieee_flt",
+      "forwarder": ""
+    },
+    {
+      "va": "78011270",
+      "ordinal": 235,
+      "name": "_fpreset",
+      "forwarder": ""
+    },
+    {
+      "va": "78020bef",
+      "ordinal": 236,
+      "name": "_fputchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c0b",
+      "ordinal": 237,
+      "name": "_fputwchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c27",
+      "ordinal": 238,
+      "name": "_fsopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ad11",
+      "ordinal": 239,
+      "name": "_fstat",
+      "forwarder": ""
+    },
+    {
+      "va": "7801afab",
+      "ordinal": 240,
+      "name": "_fstati64",
+      "forwarder": ""
+    },
+    {
+      "va": "78026a80",
+      "ordinal": 241,
+      "name": "_ftime",
+      "forwarder": ""
+    },
+    {
+      "va": "78002551",
+      "ordinal": 242,
+      "name": "_ftol",
+      "forwarder": ""
+    },
+    {
+      "va": "78016dbd",
+      "ordinal": 243,
+      "name": "_fullpath",
+      "forwarder": ""
+    },
+    {
+      "va": "78026b9c",
+      "ordinal": 244,
+      "name": "_futime",
+      "forwarder": ""
+    },
+    {
+      "va": "7801570e",
+      "ordinal": 245,
+      "name": "_gcvt",
+      "forwarder": ""
+    },
+    {
+      "va": "78012372",
+      "ordinal": 246,
+      "name": "_get_osfhandle",
+      "forwarder": ""
+    },
+    {
+      "va": "7800cecd",
+      "ordinal": 247,
+      "name": "_get_sbh_threshold",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b262",
+      "ordinal": 248,
+      "name": "_getch",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b27e",
+      "ordinal": 249,
+      "name": "_getche",
+      "forwarder": ""
+    },
+    {
+      "va": "78016e66",
+      "ordinal": 250,
+      "name": "_getcwd",
+      "forwarder": ""
+    },
+    {
+      "va": "78016e8d",
+      "ordinal": 251,
+      "name": "_getdcwd",
+      "forwarder": ""
+    },
+    {
+      "va": "78016829",
+      "ordinal": 252,
+      "name": "_getdiskfree",
+      "forwarder": ""
+    },
+    {
+      "va": "78018c61",
+      "ordinal": 253,
+      "name": "_getdllprocaddr",
+      "forwarder": ""
+    },
+    {
+      "va": "78016cc8",
+      "ordinal": 254,
+      "name": "_getdrive",
+      "forwarder": ""
+    },
+    {
+      "va": "7801687c",
+      "ordinal": 255,
+      "name": "_getdrives",
+      "forwarder": ""
+    },
+    {
+      "va": "78020d46",
+      "ordinal": 256,
+      "name": "_getmaxstdio",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e6fc",
+      "ordinal": 257,
+      "name": "_getmbcp",
+      "forwarder": ""
+    },
+    {
+      "va": "78016fc6",
+      "ordinal": 258,
+      "name": "_getpid",
+      "forwarder": ""
+    },
+    {
+      "va": "78026cd7",
+      "ordinal": 259,
+      "name": "_getsystime",
+      "forwarder": ""
+    },
+    {
+      "va": "78020d4c",
+      "ordinal": 260,
+      "name": "_getw",
+      "forwarder": ""
+    },
+    {
+      "va": "78020d9a",
+      "ordinal": 261,
+      "name": "_getws",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ee15",
+      "ordinal": 262,
+      "name": "_global_unwind2",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a241",
+      "ordinal": 263,
+      "name": "_heapadd",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a298",
+      "ordinal": 264,
+      "name": "_heapchk",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a33a",
+      "ordinal": 265,
+      "name": "_heapmin",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a298",
+      "ordinal": 266,
+      "name": "_heapset",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a3f7",
+      "ordinal": 267,
+      "name": "_heapused",
+      "forwarder": ""
+    },
+    {
+      "va": "7801a405",
+      "ordinal": 268,
+      "name": "_heapwalk",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a122",
+      "ordinal": 269,
+      "name": "_hypot",
+      "forwarder": ""
+    },
+    {
+      "va": "7801161a",
+      "ordinal": 270,
+      "name": "_i64toa",
+      "forwarder": ""
+    },
+    {
+      "va": "7801583e",
+      "ordinal": 271,
+      "name": "_i64tow",
+      "forwarder": ""
+    },
+    {
+      "va": "780014f8",
+      "ordinal": 272,
+      "name": "_initterm",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b57c",
+      "ordinal": 273,
+      "name": "_inp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b58d",
+      "ordinal": 274,
+      "name": "_inpd",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b585",
+      "ordinal": 275,
+      "name": "_inpw",
+      "forwarder": ""
+    },
+    {
+      "va": "78037c48",
+      "ordinal": 276,
+      "name": "_iob",
+      "forwarder": ""
+    },
+    {
+      "va": "78011f73",
+      "ordinal": 277,
+      "name": "_isatty",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c897",
+      "ordinal": 278,
+      "name": "_isctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c5e7",
+      "ordinal": 279,
+      "name": "_ismbbalnum",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c5fb",
+      "ordinal": 280,
+      "name": "_ismbbalpha",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c60f",
+      "ordinal": 281,
+      "name": "_ismbbgraph",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c5b4",
+      "ordinal": 282,
+      "name": "_ismbbkalnum",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c66a",
+      "ordinal": 283,
+      "name": "_ismbbkana",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c5c5",
+      "ordinal": 284,
+      "name": "_ismbbkprint",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c5d6",
+      "ordinal": 285,
+      "name": "_ismbbkpunct",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c648",
+      "ordinal": 286,
+      "name": "_ismbblead",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c623",
+      "ordinal": 287,
+      "name": "_ismbbprint",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c637",
+      "ordinal": 288,
+      "name": "_ismbbpunct",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c659",
+      "ordinal": 289,
+      "name": "_ismbbtrail",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c6c2",
+      "ordinal": 290,
+      "name": "_ismbcalnum",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c749",
+      "ordinal": 291,
+      "name": "_ismbcalpha",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c7d0",
+      "ordinal": 292,
+      "name": "_ismbcdigit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c85f",
+      "ordinal": 293,
+      "name": "_ismbcgraph",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c8e6",
+      "ordinal": 294,
+      "name": "_ismbchira",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c90d",
+      "ordinal": 295,
+      "name": "_ismbckata",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c965",
+      "ordinal": 296,
+      "name": "_ismbcl0",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c990",
+      "ordinal": 297,
+      "name": "_ismbcl1",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c9c5",
+      "ordinal": 298,
+      "name": "_ismbcl2",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c9fa",
+      "ordinal": 299,
+      "name": "_ismbclegal",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ca22",
+      "ordinal": 300,
+      "name": "_ismbclower",
+      "forwarder": ""
+    },
+    {
+      "va": "7801caa0",
+      "ordinal": 301,
+      "name": "_ismbcprint",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cb27",
+      "ordinal": 302,
+      "name": "_ismbcpunct",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cbaa",
+      "ordinal": 303,
+      "name": "_ismbcspace",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c939",
+      "ordinal": 304,
+      "name": "_ismbcsymbol",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cc39",
+      "ordinal": 305,
+      "name": "_ismbcupper",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ccb7",
+      "ordinal": 306,
+      "name": "_ismbslead",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cd15",
+      "ordinal": 307,
+      "name": "_ismbstrail",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a7fa",
+      "ordinal": 308,
+      "name": "_isnan",
+      "forwarder": ""
+    },
+    {
+      "va": "7800350b",
+      "ordinal": 309,
+      "name": "_itoa",
+      "forwarder": ""
+    },
+    {
+      "va": "780157a8",
+      "ordinal": 310,
+      "name": "_itow",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b2c7",
+      "ordinal": 311,
+      "name": "_j0",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b42b",
+      "ordinal": 312,
+      "name": "_j1",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b7bb",
+      "ordinal": 313,
+      "name": "_jn",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b3a3",
+      "ordinal": 314,
+      "name": "_kbhit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e3dc",
+      "ordinal": 315,
+      "name": "_lfind",
+      "forwarder": ""
+    },
+    {
+      "va": "78018c90",
+      "ordinal": 316,
+      "name": "_loaddll",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ee57",
+      "ordinal": 317,
+      "name": "_local_unwind2",
+      "forwarder": ""
+    },
+    {
+      "va": "78001055",
+      "ordinal": 318,
+      "name": "_lock",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b594",
+      "ordinal": 319,
+      "name": "_locking",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a443",
+      "ordinal": 320,
+      "name": "_logb",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e40e",
+      "ordinal": 321,
+      "name": "_longjmpex",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e47f",
+      "ordinal": 322,
+      "name": "_lrotl",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e4b8",
+      "ordinal": 323,
+      "name": "_lrotr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e4f1",
+      "ordinal": 324,
+      "name": "_lsearch",
+      "forwarder": ""
+    },
+    {
+      "va": "7801207c",
+      "ordinal": 325,
+      "name": "_lseek",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b6b8",
+      "ordinal": 326,
+      "name": "_lseeki64",
+      "forwarder": ""
+    },
+    {
+      "va": "780115d5",
+      "ordinal": 327,
+      "name": "_ltoa",
+      "forwarder": ""
+    },
+    {
+      "va": "780157da",
+      "ordinal": 328,
+      "name": "_ltow",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e530",
+      "ordinal": 329,
+      "name": "_makepath",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cd71",
+      "ordinal": 330,
+      "name": "_mbbtombc",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ce5f",
+      "ordinal": 331,
+      "name": "_mbbtype",
+      "forwarder": ""
+    },
+    {
+      "va": "78037b00",
+      "ordinal": 332,
+      "name": "_mbcasemap",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cea3",
+      "ordinal": 333,
+      "name": "_mbccpy",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cec2",
+      "ordinal": 334,
+      "name": "_mbcjistojms",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cf2a",
+      "ordinal": 335,
+      "name": "_mbcjmstojis",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cfc5",
+      "ordinal": 336,
+      "name": "_mbclen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cfdb",
+      "ordinal": 337,
+      "name": "_mbctohira",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d00d",
+      "ordinal": 338,
+      "name": "_mbctokata",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d030",
+      "ordinal": 339,
+      "name": "_mbctolower",
+      "forwarder": ""
+    },
+    {
+      "va": "7801cddf",
+      "ordinal": 340,
+      "name": "_mbctombb",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d0ab",
+      "ordinal": 341,
+      "name": "_mbctoupper",
+      "forwarder": ""
+    },
+    {
+      "va": "780379e0",
+      "ordinal": 342,
+      "name": "_mbctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d126",
+      "ordinal": 343,
+      "name": "_mbsbtype",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d1dd",
+      "ordinal": 344,
+      "name": "_mbscat",
+      "forwarder": ""
+    },
+    {
+      "va": "7801509c",
+      "ordinal": 345,
+      "name": "_mbschr",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e83b",
+      "ordinal": 346,
+      "name": "_mbscmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d270",
+      "ordinal": 347,
+      "name": "_mbscoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d171",
+      "ordinal": 348,
+      "name": "_mbscpy",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d2a0",
+      "ordinal": 349,
+      "name": "_mbscspn",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e8e8",
+      "ordinal": 350,
+      "name": "_mbsdec",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d32d",
+      "ordinal": 351,
+      "name": "_mbsdup",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e955",
+      "ordinal": 352,
+      "name": "_mbsicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d358",
+      "ordinal": 353,
+      "name": "_mbsicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d388",
+      "ordinal": 354,
+      "name": "_mbsinc",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d39f",
+      "ordinal": 355,
+      "name": "_mbslen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d3ea",
+      "ordinal": 356,
+      "name": "_mbslwr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d474",
+      "ordinal": 357,
+      "name": "_mbsnbcat",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d539",
+      "ordinal": 358,
+      "name": "_mbsnbcmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d628",
+      "ordinal": 359,
+      "name": "_mbsnbcnt",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d66c",
+      "ordinal": 360,
+      "name": "_mbsnbcoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e7a1",
+      "ordinal": 361,
+      "name": "_mbsnbcpy",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d6ab",
+      "ordinal": 362,
+      "name": "_mbsnbicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801505d",
+      "ordinal": 363,
+      "name": "_mbsnbicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d84f",
+      "ordinal": 364,
+      "name": "_mbsnbset",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d8c6",
+      "ordinal": 365,
+      "name": "_mbsncat",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d97c",
+      "ordinal": 366,
+      "name": "_mbsnccnt",
+      "forwarder": ""
+    },
+    {
+      "va": "7801d9ca",
+      "ordinal": 367,
+      "name": "_mbsncmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801da92",
+      "ordinal": 368,
+      "name": "_mbsncoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7801dae7",
+      "ordinal": 369,
+      "name": "_mbsncpy",
+      "forwarder": ""
+    },
+    {
+      "va": "7801db77",
+      "ordinal": 370,
+      "name": "_mbsnextc",
+      "forwarder": ""
+    },
+    {
+      "va": "7801db96",
+      "ordinal": 371,
+      "name": "_mbsnicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801dd23",
+      "ordinal": 372,
+      "name": "_mbsnicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7801dd78",
+      "ordinal": 373,
+      "name": "_mbsninc",
+      "forwarder": ""
+    },
+    {
+      "va": "7801dd96",
+      "ordinal": 374,
+      "name": "_mbsnset",
+      "forwarder": ""
+    },
+    {
+      "va": "7800e70c",
+      "ordinal": 375,
+      "name": "_mbspbrk",
+      "forwarder": ""
+    },
+    {
+      "va": "7801de78",
+      "ordinal": 376,
+      "name": "_mbsrchr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801deea",
+      "ordinal": 377,
+      "name": "_mbsrev",
+      "forwarder": ""
+    },
+    {
+      "va": "7801df54",
+      "ordinal": 378,
+      "name": "_mbsset",
+      "forwarder": ""
+    },
+    {
+      "va": "7801dfa5",
+      "ordinal": 379,
+      "name": "_mbsspn",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e032",
+      "ordinal": 380,
+      "name": "_mbsspnp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e0d2",
+      "ordinal": 381,
+      "name": "_mbsstr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e148",
+      "ordinal": 382,
+      "name": "_mbstok",
+      "forwarder": ""
+    },
+    {
+      "va": "780158a8",
+      "ordinal": 383,
+      "name": "_mbstrlen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e1f1",
+      "ordinal": 384,
+      "name": "_mbsupr",
+      "forwarder": ""
+    },
+    {
+      "va": "7802578b",
+      "ordinal": 385,
+      "name": "_memccpy",
+      "forwarder": ""
+    },
+    {
+      "va": "780257de",
+      "ordinal": 386,
+      "name": "_memicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "78016fcc",
+      "ordinal": 387,
+      "name": "_mkdir",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b7ae",
+      "ordinal": 388,
+      "name": "_mktemp",
+      "forwarder": ""
+    },
+    {
+      "va": "7800151d",
+      "ordinal": 389,
+      "name": "_msize",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a52a",
+      "ordinal": 390,
+      "name": "_nextafter",
+      "forwarder": ""
+    },
+    {
+      "va": "78004a36",
+      "ordinal": 391,
+      "name": "_onexit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b878",
+      "ordinal": 392,
+      "name": "_open",
+      "forwarder": ""
+    },
+    {
+      "va": "780123b4",
+      "ordinal": 393,
+      "name": "_open_osfhandle",
+      "forwarder": ""
+    },
+    {
+      "va": "78037158",
+      "ordinal": 394,
+      "name": "_osver",
+      "forwarder": ""
+    },
+    {
+      "va": "7801bbd6",
+      "ordinal": 395,
+      "name": "_outp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801bbf0",
+      "ordinal": 396,
+      "name": "_outpd",
+      "forwarder": ""
+    },
+    {
+      "va": "7801bbe3",
+      "ordinal": 397,
+      "name": "_outpw",
+      "forwarder": ""
+    },
+    {
+      "va": "780211ab",
+      "ordinal": 398,
+      "name": "_pclose",
+      "forwarder": ""
+    },
+    {
+      "va": "780371a8",
+      "ordinal": 399,
+      "name": "_pctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7803b3e0",
+      "ordinal": 400,
+      "name": "_pgmptr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801bbfb",
+      "ordinal": 401,
+      "name": "_pipe",
+      "forwarder": ""
+    },
+    {
+      "va": "78020df2",
+      "ordinal": 402,
+      "name": "_popen",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ee0c",
+      "ordinal": 403,
+      "name": "_purecall",
+      "forwarder": ""
+    },
+    {
+      "va": "7801bdc0",
+      "ordinal": 404,
+      "name": "_putch",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e5c1",
+      "ordinal": 405,
+      "name": "_putenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7802126d",
+      "ordinal": 406,
+      "name": "_putw",
+      "forwarder": ""
+    },
+    {
+      "va": "780212bd",
+      "ordinal": 407,
+      "name": "_putws",
+      "forwarder": ""
+    },
+    {
+      "va": "780373b0",
+      "ordinal": 408,
+      "name": "_pwctype",
+      "forwarder": ""
+    },
+    {
+      "va": "7801be25",
+      "ordinal": 409,
+      "name": "_read",
+      "forwarder": ""
+    },
+    {
+      "va": "78016ff8",
+      "ordinal": 410,
+      "name": "_rmdir",
+      "forwarder": ""
+    },
+    {
+      "va": "7800570a",
+      "ordinal": 411,
+      "name": "_rmtmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e48f",
+      "ordinal": 412,
+      "name": "_rotl",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e4c8",
+      "ordinal": 413,
+      "name": "_rotr",
+      "forwarder": ""
+    },
+    {
+      "va": "78029b73",
+      "ordinal": 414,
+      "name": "_safe_fdiv",
+      "forwarder": ""
+    },
+    {
+      "va": "78029b88",
+      "ordinal": 415,
+      "name": "_safe_fdivr",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a110",
+      "ordinal": 416,
+      "name": "_safe_fprem",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a116",
+      "ordinal": 417,
+      "name": "_safe_fprem1",
+      "forwarder": ""
+    },
+    {
+      "va": "7802a42d",
+      "ordinal": 418,
+      "name": "_scalb",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e66e",
+      "ordinal": 419,
+      "name": "_searchenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7800efc0",
+      "ordinal": 420,
+      "name": "_seh_longjmp_unwind",
+      "forwarder": ""
+    },
+    {
+      "va": "7800b367",
+      "ordinal": 421,
+      "name": "_set_error_mode",
+      "forwarder": ""
+    },
+    {
+      "va": "7800ceec",
+      "ordinal": 422,
+      "name": "_set_sbh_threshold",
+      "forwarder": ""
+    },
+    {
+      "va": "78016882",
+      "ordinal": 423,
+      "name": "_seterrormode",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e778",
+      "ordinal": 424,
+      "name": "_setjmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e7b0",
+      "ordinal": 425,
+      "name": "_setjmp3",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c6b",
+      "ordinal": 426,
+      "name": "_setmaxstdio",
+      "forwarder": ""
+    },
+    {
+      "va": "78003ddb",
+      "ordinal": 427,
+      "name": "_setmbcp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c063",
+      "ordinal": 428,
+      "name": "_setmode",
+      "forwarder": ""
+    },
+    {
+      "va": "78026d32",
+      "ordinal": 429,
+      "name": "_setsystime",
+      "forwarder": ""
+    },
+    {
+      "va": "78016414",
+      "ordinal": 430,
+      "name": "_sleep",
+      "forwarder": ""
+    },
+    {
+      "va": "78021338",
+      "ordinal": 431,
+      "name": "_snprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78021389",
+      "ordinal": 432,
+      "name": "_snwprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b88f",
+      "ordinal": 433,
+      "name": "_sopen",
+      "forwarder": ""
+    },
+    {
+      "va": "78018cb2",
+      "ordinal": 434,
+      "name": "_spawnl",
+      "forwarder": ""
+    },
+    {
+      "va": "78018cca",
+      "ordinal": 435,
+      "name": "_spawnle",
+      "forwarder": ""
+    },
+    {
+      "va": "78018cf5",
+      "ordinal": 436,
+      "name": "_spawnlp",
+      "forwarder": ""
+    },
+    {
+      "va": "78018d0b",
+      "ordinal": 437,
+      "name": "_spawnlpe",
+      "forwarder": ""
+    },
+    {
+      "va": "78018d36",
+      "ordinal": 438,
+      "name": "_spawnv",
+      "forwarder": ""
+    },
+    {
+      "va": "78018d4d",
+      "ordinal": 439,
+      "name": "_spawnve",
+      "forwarder": ""
+    },
+    {
+      "va": "78018eeb",
+      "ordinal": 440,
+      "name": "_spawnvp",
+      "forwarder": ""
+    },
+    {
+      "va": "78018f02",
+      "ordinal": 441,
+      "name": "_spawnvpe",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e82b",
+      "ordinal": 442,
+      "name": "_splitpath",
+      "forwarder": ""
+    },
+    {
+      "va": "780170da",
+      "ordinal": 443,
+      "name": "_stat",
+      "forwarder": ""
+    },
+    {
+      "va": "78017417",
+      "ordinal": 444,
+      "name": "_stati64",
+      "forwarder": ""
+    },
+    {
+      "va": "78011249",
+      "ordinal": 445,
+      "name": "_statusfp",
+      "forwarder": ""
+    },
+    {
+      "va": "78010d13",
+      "ordinal": 446,
+      "name": "_strcmpi",
+      "forwarder": ""
+    },
+    {
+      "va": "78026d9b",
+      "ordinal": 447,
+      "name": "_strdate",
+      "forwarder": ""
+    },
+    {
+      "va": "78010a6d",
+      "ordinal": 448,
+      "name": "_strdup",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e9a6",
+      "ordinal": 449,
+      "name": "_strerror",
+      "forwarder": ""
+    },
+    {
+      "va": "78010d13",
+      "ordinal": 450,
+      "name": "_stricmp",
+      "forwarder": ""
+    },
+    {
+      "va": "780258c4",
+      "ordinal": 451,
+      "name": "_stricoll",
+      "forwarder": ""
+    },
+    {
+      "va": "78025993",
+      "ordinal": 452,
+      "name": "_strlwr",
+      "forwarder": ""
+    },
+    {
+      "va": "78025abf",
+      "ordinal": 453,
+      "name": "_strncoll",
+      "forwarder": ""
+    },
+    {
+      "va": "780139f6",
+      "ordinal": 454,
+      "name": "_strnicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "78025ba3",
+      "ordinal": 455,
+      "name": "_strnicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "78025c7a",
+      "ordinal": 456,
+      "name": "_strnset",
+      "forwarder": ""
+    },
+    {
+      "va": "78025ca3",
+      "ordinal": 457,
+      "name": "_strrev",
+      "forwarder": ""
+    },
+    {
+      "va": "78025cd3",
+      "ordinal": 458,
+      "name": "_strset",
+      "forwarder": ""
+    },
+    {
+      "va": "78026e1f",
+      "ordinal": 459,
+      "name": "_strtime",
+      "forwarder": ""
+    },
+    {
+      "va": "78025cf3",
+      "ordinal": 460,
+      "name": "_strupr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801596b",
+      "ordinal": 461,
+      "name": "_swab",
+      "forwarder": ""
+    },
+    {
+      "va": "7803a428",
+      "ordinal": 462,
+      "name": "_sys_errlist",
+      "forwarder": ""
+    },
+    {
+      "va": "7803a4d8",
+      "ordinal": 463,
+      "name": "_sys_nerr",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c11d",
+      "ordinal": 464,
+      "name": "_tell",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c12e",
+      "ordinal": 465,
+      "name": "_telli64",
+      "forwarder": ""
+    },
+    {
+      "va": "780213f9",
+      "ordinal": 466,
+      "name": "_tempnam",
+      "forwarder": ""
+    },
+    {
+      "va": "78039554",
+      "ordinal": 467,
+      "name": "_timezone",
+      "forwarder": ""
+    },
+    {
+      "va": "78011788",
+      "ordinal": 468,
+      "name": "_tolower",
+      "forwarder": ""
+    },
+    {
+      "va": "780118c5",
+      "ordinal": 469,
+      "name": "_toupper",
+      "forwarder": ""
+    },
+    {
+      "va": "780395e0",
+      "ordinal": 470,
+      "name": "_tzname",
+      "forwarder": ""
+    },
+    {
+      "va": "7801472f",
+      "ordinal": 471,
+      "name": "_tzset",
+      "forwarder": ""
+    },
+    {
+      "va": "780116d1",
+      "ordinal": 472,
+      "name": "_ui64toa",
+      "forwarder": ""
+    },
+    {
+      "va": "78015873",
+      "ordinal": 473,
+      "name": "_ui64tow",
+      "forwarder": ""
+    },
+    {
+      "va": "780115ff",
+      "ordinal": 474,
+      "name": "_ultoa",
+      "forwarder": ""
+    },
+    {
+      "va": "7801580c",
+      "ordinal": 475,
+      "name": "_ultow",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ea34",
+      "ordinal": 476,
+      "name": "_umask",
+      "forwarder": ""
+    },
+    {
+      "va": "7801b47d",
+      "ordinal": 477,
+      "name": "_ungetch",
+      "forwarder": ""
+    },
+    {
+      "va": "78017796",
+      "ordinal": 478,
+      "name": "_unlink",
+      "forwarder": ""
+    },
+    {
+      "va": "78018c9b",
+      "ordinal": 479,
+      "name": "_unloaddll",
+      "forwarder": ""
+    },
+    {
+      "va": "7800129e",
+      "ordinal": 480,
+      "name": "_unlock",
+      "forwarder": ""
+    },
+    {
+      "va": "78026b65",
+      "ordinal": 481,
+      "name": "_utime",
+      "forwarder": ""
+    },
+    {
+      "va": "7802161a",
+      "ordinal": 482,
+      "name": "_vsnprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7802166a",
+      "ordinal": 483,
+      "name": "_vsnwprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "780177a1",
+      "ordinal": 484,
+      "name": "_waccess",
+      "forwarder": ""
+    },
+    {
+      "va": "78026e98",
+      "ordinal": 485,
+      "name": "_wasctime",
+      "forwarder": ""
+    },
+    {
+      "va": "780177e7",
+      "ordinal": 486,
+      "name": "_wchdir",
+      "forwarder": ""
+    },
+    {
+      "va": "78017875",
+      "ordinal": 487,
+      "name": "_wchmod",
+      "forwarder": ""
+    },
+    {
+      "va": "78037170",
+      "ordinal": 488,
+      "name": "_wcmdln",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c141",
+      "ordinal": 489,
+      "name": "_wcreat",
+      "forwarder": ""
+    },
+    {
+      "va": "780045f3",
+      "ordinal": 490,
+      "name": "_wcsdup",
+      "forwarder": ""
+    },
+    {
+      "va": "78001d4f",
+      "ordinal": 491,
+      "name": "_wcsicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "78025e1f",
+      "ordinal": 492,
+      "name": "_wcsicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "78025eee",
+      "ordinal": 493,
+      "name": "_wcslwr",
+      "forwarder": ""
+    },
+    {
+      "va": "78026023",
+      "ordinal": 494,
+      "name": "_wcsncoll",
+      "forwarder": ""
+    },
+    {
+      "va": "780049c2",
+      "ordinal": 495,
+      "name": "_wcsnicmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7800498e",
+      "ordinal": 496,
+      "name": "_wcsnicoll",
+      "forwarder": ""
+    },
+    {
+      "va": "78026107",
+      "ordinal": 497,
+      "name": "_wcsnset",
+      "forwarder": ""
+    },
+    {
+      "va": "7802612d",
+      "ordinal": 498,
+      "name": "_wcsrev",
+      "forwarder": ""
+    },
+    {
+      "va": "7802615f",
+      "ordinal": 499,
+      "name": "_wcsset",
+      "forwarder": ""
+    },
+    {
+      "va": "78026178",
+      "ordinal": 500,
+      "name": "_wcsupr",
+      "forwarder": ""
+    },
+    {
+      "va": "78026fa9",
+      "ordinal": 501,
+      "name": "_wctime",
+      "forwarder": ""
+    },
+    {
+      "va": "78038efc",
+      "ordinal": 502,
+      "name": "_wenviron",
+      "forwarder": ""
+    },
+    {
+      "va": "7801906e",
+      "ordinal": 503,
+      "name": "_wexecl",
+      "forwarder": ""
+    },
+    {
+      "va": "78019082",
+      "ordinal": 504,
+      "name": "_wexecle",
+      "forwarder": ""
+    },
+    {
+      "va": "780190aa",
+      "ordinal": 505,
+      "name": "_wexeclp",
+      "forwarder": ""
+    },
+    {
+      "va": "780190bb",
+      "ordinal": 506,
+      "name": "_wexeclpe",
+      "forwarder": ""
+    },
+    {
+      "va": "780190e3",
+      "ordinal": 507,
+      "name": "_wexecv",
+      "forwarder": ""
+    },
+    {
+      "va": "780190f6",
+      "ordinal": 508,
+      "name": "_wexecve",
+      "forwarder": ""
+    },
+    {
+      "va": "7801928a",
+      "ordinal": 509,
+      "name": "_wexecvp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801929d",
+      "ordinal": 510,
+      "name": "_wexecvpe",
+      "forwarder": ""
+    },
+    {
+      "va": "780216d9",
+      "ordinal": 511,
+      "name": "_wfdopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801688d",
+      "ordinal": 512,
+      "name": "_wfindfirst",
+      "forwarder": ""
+    },
+    {
+      "va": "78016a25",
+      "ordinal": 513,
+      "name": "_wfindfirsti64",
+      "forwarder": ""
+    },
+    {
+      "va": "7801695d",
+      "ordinal": 514,
+      "name": "_wfindnext",
+      "forwarder": ""
+    },
+    {
+      "va": "78016b13",
+      "ordinal": 515,
+      "name": "_wfindnexti64",
+      "forwarder": ""
+    },
+    {
+      "va": "780217fe",
+      "ordinal": 516,
+      "name": "_wfopen",
+      "forwarder": ""
+    },
+    {
+      "va": "78021811",
+      "ordinal": 517,
+      "name": "_wfreopen",
+      "forwarder": ""
+    },
+    {
+      "va": "780217cd",
+      "ordinal": 518,
+      "name": "_wfsopen",
+      "forwarder": ""
+    },
+    {
+      "va": "780178b4",
+      "ordinal": 519,
+      "name": "_wfullpath",
+      "forwarder": ""
+    },
+    {
+      "va": "78017961",
+      "ordinal": 520,
+      "name": "_wgetcwd",
+      "forwarder": ""
+    },
+    {
+      "va": "78017988",
+      "ordinal": 521,
+      "name": "_wgetdcwd",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ea4a",
+      "ordinal": 522,
+      "name": "_wgetenv",
+      "forwarder": ""
+    },
+    {
+      "va": "78037160",
+      "ordinal": 523,
+      "name": "_winmajor",
+      "forwarder": ""
+    },
+    {
+      "va": "78037164",
+      "ordinal": 524,
+      "name": "_winminor",
+      "forwarder": ""
+    },
+    {
+      "va": "7803715c",
+      "ordinal": 525,
+      "name": "_winver",
+      "forwarder": ""
+    },
+    {
+      "va": "7801eae0",
+      "ordinal": 526,
+      "name": "_wmakepath",
+      "forwarder": ""
+    },
+    {
+      "va": "78017a91",
+      "ordinal": 527,
+      "name": "_wmkdir",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c157",
+      "ordinal": 528,
+      "name": "_wmktemp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c207",
+      "ordinal": 529,
+      "name": "_wopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801eb96",
+      "ordinal": 530,
+      "name": "_wperror",
+      "forwarder": ""
+    },
+    {
+      "va": "78038f00",
+      "ordinal": 531,
+      "name": "_wpgmptr",
+      "forwarder": ""
+    },
+    {
+      "va": "78021858",
+      "ordinal": 532,
+      "name": "_wpopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ec5a",
+      "ordinal": 533,
+      "name": "_wputenv",
+      "forwarder": ""
+    },
+    {
+      "va": "78017abd",
+      "ordinal": 534,
+      "name": "_wremove",
+      "forwarder": ""
+    },
+    {
+      "va": "78017af2",
+      "ordinal": 535,
+      "name": "_wrename",
+      "forwarder": ""
+    },
+    {
+      "va": "78011d80",
+      "ordinal": 536,
+      "name": "_write",
+      "forwarder": ""
+    },
+    {
+      "va": "78017b20",
+      "ordinal": 537,
+      "name": "_wrmdir",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ed0e",
+      "ordinal": 538,
+      "name": "_wsearchenv",
+      "forwarder": ""
+    },
+    {
+      "va": "7801ee31",
+      "ordinal": 539,
+      "name": "_wsetlocale",
+      "forwarder": ""
+    },
+    {
+      "va": "7801c21e",
+      "ordinal": 540,
+      "name": "_wsopen",
+      "forwarder": ""
+    },
+    {
+      "va": "780193f4",
+      "ordinal": 541,
+      "name": "_wspawnl",
+      "forwarder": ""
+    },
+    {
+      "va": "7801940c",
+      "ordinal": 542,
+      "name": "_wspawnle",
+      "forwarder": ""
+    },
+    {
+      "va": "78019437",
+      "ordinal": 543,
+      "name": "_wspawnlp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801944d",
+      "ordinal": 544,
+      "name": "_wspawnlpe",
+      "forwarder": ""
+    },
+    {
+      "va": "78019478",
+      "ordinal": 545,
+      "name": "_wspawnv",
+      "forwarder": ""
+    },
+    {
+      "va": "7801948f",
+      "ordinal": 546,
+      "name": "_wspawnve",
+      "forwarder": ""
+    },
+    {
+      "va": "7801962a",
+      "ordinal": 547,
+      "name": "_wspawnvp",
+      "forwarder": ""
+    },
+    {
+      "va": "78019641",
+      "ordinal": 548,
+      "name": "_wspawnvpe",
+      "forwarder": ""
+    },
+    {
+      "va": "7801eee1",
+      "ordinal": 549,
+      "name": "_wsplitpath",
+      "forwarder": ""
+    },
+    {
+      "va": "78017c08",
+      "ordinal": 550,
+      "name": "_wstat",
+      "forwarder": ""
+    },
+    {
+      "va": "78017f64",
+      "ordinal": 551,
+      "name": "_wstati64",
+      "forwarder": ""
+    },
+    {
+      "va": "78026fc2",
+      "ordinal": 552,
+      "name": "_wstrdate",
+      "forwarder": ""
+    },
+    {
+      "va": "78027052",
+      "ordinal": 553,
+      "name": "_wstrtime",
+      "forwarder": ""
+    },
+    {
+      "va": "78019782",
+      "ordinal": 554,
+      "name": "_wsystem",
+      "forwarder": ""
+    },
+    {
+      "va": "78021c79",
+      "ordinal": 555,
+      "name": "_wtempnam",
+      "forwarder": ""
+    },
+    {
+      "va": "78021e99",
+      "ordinal": 556,
+      "name": "_wtmpnam",
+      "forwarder": ""
+    },
+    {
+      "va": "780159be",
+      "ordinal": 557,
+      "name": "_wtoi",
+      "forwarder": ""
+    },
+    {
+      "va": "780159e7",
+      "ordinal": 558,
+      "name": "_wtoi64",
+      "forwarder": ""
+    },
+    {
+      "va": "78015995",
+      "ordinal": 559,
+      "name": "_wtol",
+      "forwarder": ""
+    },
+    {
+      "va": "78017ae7",
+      "ordinal": 560,
+      "name": "_wunlink",
+      "forwarder": ""
+    },
+    {
+      "va": "780270d7",
+      "ordinal": 561,
+      "name": "_wutime",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b541",
+      "ordinal": 562,
+      "name": "_y0",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b678",
+      "ordinal": 563,
+      "name": "_y1",
+      "forwarder": ""
+    },
+    {
+      "va": "7802b949",
+      "ordinal": 564,
+      "name": "_yn",
+      "forwarder": ""
+    },
+    {
+      "va": "7800aaed",
+      "ordinal": 565,
+      "name": "abort",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f0a7",
+      "ordinal": 566,
+      "name": "abs",
+      "forwarder": ""
+    },
+    {
+      "va": "78028919",
+      "ordinal": 567,
+      "name": "acos",
+      "forwarder": ""
+    },
+    {
+      "va": "7802710e",
+      "ordinal": 568,
+      "name": "asctime",
+      "forwarder": ""
+    },
+    {
+      "va": "78028a14",
+      "ordinal": 569,
+      "name": "asin",
+      "forwarder": ""
+    },
+    {
+      "va": "78028ae3",
+      "ordinal": 570,
+      "name": "atan",
+      "forwarder": ""
+    },
+    {
+      "va": "78028b67",
+      "ordinal": 571,
+      "name": "atan2",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e2c0",
+      "ordinal": 572,
+      "name": "atexit",
+      "forwarder": ""
+    },
+    {
+      "va": "78015a10",
+      "ordinal": 573,
+      "name": "atof",
+      "forwarder": ""
+    },
+    {
+      "va": "7800c7d2",
+      "ordinal": 574,
+      "name": "atoi",
+      "forwarder": ""
+    },
+    {
+      "va": "7800348b",
+      "ordinal": 575,
+      "name": "atol",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f0b2",
+      "ordinal": 576,
+      "name": "bsearch",
+      "forwarder": ""
+    },
+    {
+      "va": "780018f9",
+      "ordinal": 577,
+      "name": "calloc",
+      "forwarder": ""
+    },
+    {
+      "va": "7802ba6c",
+      "ordinal": 578,
+      "name": "ceil",
+      "forwarder": ""
+    },
+    {
+      "va": "78021fcd",
+      "ordinal": 579,
+      "name": "clearerr",
+      "forwarder": ""
+    },
+    {
+      "va": "78027200",
+      "ordinal": 580,
+      "name": "clock",
+      "forwarder": ""
+    },
+    {
+      "va": "78028c00",
+      "ordinal": 581,
+      "name": "cos",
+      "forwarder": ""
+    },
+    {
+      "va": "78028cd2",
+      "ordinal": 582,
+      "name": "cosh",
+      "forwarder": ""
+    },
+    {
+      "va": "78027243",
+      "ordinal": 583,
+      "name": "ctime",
+      "forwarder": ""
+    },
+    {
+      "va": "7802725c",
+      "ordinal": 584,
+      "name": "difftime",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f13e",
+      "ordinal": 585,
+      "name": "div",
+      "forwarder": ""
+    },
+    {
+      "va": "78005504",
+      "ordinal": 586,
+      "name": "exit",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d2c",
+      "ordinal": 587,
+      "name": "exp",
+      "forwarder": ""
+    },
+    {
+      "va": "7802bb3b",
+      "ordinal": 588,
+      "name": "fabs",
+      "forwarder": ""
+    },
+    {
+      "va": "7801050e",
+      "ordinal": 589,
+      "name": "fclose",
+      "forwarder": ""
+    },
+    {
+      "va": "7802200e",
+      "ordinal": 590,
+      "name": "feof",
+      "forwarder": ""
+    },
+    {
+      "va": "78022019",
+      "ordinal": 591,
+      "name": "ferror",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f9ce",
+      "ordinal": 592,
+      "name": "fflush",
+      "forwarder": ""
+    },
+    {
+      "va": "78022024",
+      "ordinal": 593,
+      "name": "fgetc",
+      "forwarder": ""
+    },
+    {
+      "va": "78022060",
+      "ordinal": 594,
+      "name": "fgetpos",
+      "forwarder": ""
+    },
+    {
+      "va": "78022082",
+      "ordinal": 595,
+      "name": "fgets",
+      "forwarder": ""
+    },
+    {
+      "va": "780220e2",
+      "ordinal": 596,
+      "name": "fgetwc",
+      "forwarder": ""
+    },
+    {
+      "va": "78022204",
+      "ordinal": 597,
+      "name": "fgetws",
+      "forwarder": ""
+    },
+    {
+      "va": "7802bbf0",
+      "ordinal": 598,
+      "name": "floor",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d3d",
+      "ordinal": 599,
+      "name": "fmod",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c58",
+      "ordinal": 600,
+      "name": "fopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7800fa84",
+      "ordinal": 601,
+      "name": "fprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7802225f",
+      "ordinal": 602,
+      "name": "fputc",
+      "forwarder": ""
+    },
+    {
+      "va": "780222aa",
+      "ordinal": 603,
+      "name": "fputs",
+      "forwarder": ""
+    },
+    {
+      "va": "780222f8",
+      "ordinal": 604,
+      "name": "fputwc",
+      "forwarder": ""
+    },
+    {
+      "va": "7802240c",
+      "ordinal": 605,
+      "name": "fputws",
+      "forwarder": ""
+    },
+    {
+      "va": "78022459",
+      "ordinal": 606,
+      "name": "fread",
+      "forwarder": ""
+    },
+    {
+      "va": "78001390",
+      "ordinal": 607,
+      "name": "free",
+      "forwarder": ""
+    },
+    {
+      "va": "7802256c",
+      "ordinal": 608,
+      "name": "freopen",
+      "forwarder": ""
+    },
+    {
+      "va": "7802bcbf",
+      "ordinal": 609,
+      "name": "frexp",
+      "forwarder": ""
+    },
+    {
+      "va": "780225b3",
+      "ordinal": 610,
+      "name": "fscanf",
+      "forwarder": ""
+    },
+    {
+      "va": "780225e0",
+      "ordinal": 611,
+      "name": "fseek",
+      "forwarder": ""
+    },
+    {
+      "va": "78022699",
+      "ordinal": 612,
+      "name": "fsetpos",
+      "forwarder": ""
+    },
+    {
+      "va": "780226b1",
+      "ordinal": 613,
+      "name": "ftell",
+      "forwarder": ""
+    },
+    {
+      "va": "78022824",
+      "ordinal": 614,
+      "name": "fwprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78022860",
+      "ordinal": 615,
+      "name": "fwrite",
+      "forwarder": ""
+    },
+    {
+      "va": "7802299a",
+      "ordinal": 616,
+      "name": "fwscanf",
+      "forwarder": ""
+    },
+    {
+      "va": "78022055",
+      "ordinal": 617,
+      "name": "getc",
+      "forwarder": ""
+    },
+    {
+      "va": "78020af4",
+      "ordinal": 618,
+      "name": "getchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78014d09",
+      "ordinal": 619,
+      "name": "getenv",
+      "forwarder": ""
+    },
+    {
+      "va": "780229c7",
+      "ordinal": 620,
+      "name": "gets",
+      "forwarder": ""
+    },
+    {
+      "va": "780221f9",
+      "ordinal": 621,
+      "name": "getwc",
+      "forwarder": ""
+    },
+    {
+      "va": "78020b00",
+      "ordinal": 622,
+      "name": "getwchar",
+      "forwarder": ""
+    },
+    {
+      "va": "7802726d",
+      "ordinal": 623,
+      "name": "gmtime",
+      "forwarder": ""
+    },
+    {
+      "va": "78011a2b",
+      "ordinal": 624,
+      "name": "is_wctype",
+      "forwarder": ""
+    },
+    {
+      "va": "78015500",
+      "ordinal": 625,
+      "name": "isalnum",
+      "forwarder": ""
+    },
+    {
+      "va": "780153dd",
+      "ordinal": 626,
+      "name": "isalpha",
+      "forwarder": ""
+    },
+    {
+      "va": "7801558a",
+      "ordinal": 627,
+      "name": "iscntrl",
+      "forwarder": ""
+    },
+    {
+      "va": "7801545b",
+      "ordinal": 628,
+      "name": "isdigit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801555c",
+      "ordinal": 629,
+      "name": "isgraph",
+      "forwarder": ""
+    },
+    {
+      "va": "78015a67",
+      "ordinal": 630,
+      "name": "isleadbyte",
+      "forwarder": ""
+    },
+    {
+      "va": "78015433",
+      "ordinal": 631,
+      "name": "islower",
+      "forwarder": ""
+    },
+    {
+      "va": "7801552e",
+      "ordinal": 632,
+      "name": "isprint",
+      "forwarder": ""
+    },
+    {
+      "va": "780154d8",
+      "ordinal": 633,
+      "name": "ispunct",
+      "forwarder": ""
+    },
+    {
+      "va": "780154b0",
+      "ordinal": 634,
+      "name": "isspace",
+      "forwarder": ""
+    },
+    {
+      "va": "7801540b",
+      "ordinal": 635,
+      "name": "isupper",
+      "forwarder": ""
+    },
+    {
+      "va": "78015ae4",
+      "ordinal": 636,
+      "name": "iswalnum",
+      "forwarder": ""
+    },
+    {
+      "va": "78015a7c",
+      "ordinal": 637,
+      "name": "iswalpha",
+      "forwarder": ""
+    },
+    {
+      "va": "78015b25",
+      "ordinal": 638,
+      "name": "iswascii",
+      "forwarder": ""
+    },
+    {
+      "va": "78015b17",
+      "ordinal": 639,
+      "name": "iswcntrl",
+      "forwarder": ""
+    },
+    {
+      "va": "780017c8",
+      "ordinal": 640,
+      "name": "iswctype",
+      "forwarder": ""
+    },
+    {
+      "va": "78015aa9",
+      "ordinal": 641,
+      "name": "iswdigit",
+      "forwarder": ""
+    },
+    {
+      "va": "78015b06",
+      "ordinal": 642,
+      "name": "iswgraph",
+      "forwarder": ""
+    },
+    {
+      "va": "78015a9b",
+      "ordinal": 643,
+      "name": "iswlower",
+      "forwarder": ""
+    },
+    {
+      "va": "78015af5",
+      "ordinal": 644,
+      "name": "iswprint",
+      "forwarder": ""
+    },
+    {
+      "va": "78015ad6",
+      "ordinal": 645,
+      "name": "iswpunct",
+      "forwarder": ""
+    },
+    {
+      "va": "78015ac8",
+      "ordinal": 646,
+      "name": "iswspace",
+      "forwarder": ""
+    },
+    {
+      "va": "78015a8d",
+      "ordinal": 647,
+      "name": "iswupper",
+      "forwarder": ""
+    },
+    {
+      "va": "78015ab7",
+      "ordinal": 648,
+      "name": "iswxdigit",
+      "forwarder": ""
+    },
+    {
+      "va": "78015483",
+      "ordinal": 649,
+      "name": "isxdigit",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f163",
+      "ordinal": 650,
+      "name": "labs",
+      "forwarder": ""
+    },
+    {
+      "va": "7802bd6f",
+      "ordinal": 651,
+      "name": "ldexp",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f16e",
+      "ordinal": 652,
+      "name": "ldiv",
+      "forwarder": ""
+    },
+    {
+      "va": "780138bb",
+      "ordinal": 653,
+      "name": "localeconv",
+      "forwarder": ""
+    },
+    {
+      "va": "78027377",
+      "ordinal": 654,
+      "name": "localtime",
+      "forwarder": ""
+    },
+    {
+      "va": "78028d83",
+      "ordinal": 655,
+      "name": "log",
+      "forwarder": ""
+    },
+    {
+      "va": "78028e4f",
+      "ordinal": 656,
+      "name": "log10",
+      "forwarder": ""
+    },
+    {
+      "va": "7801e40e",
+      "ordinal": 657,
+      "name": "longjmp",
+      "forwarder": ""
+    },
+    {
+      "va": "780012b3",
+      "ordinal": 658,
+      "name": "malloc",
+      "forwarder": ""
+    },
+    {
+      "va": "78015b31",
+      "ordinal": 659,
+      "name": "mblen",
+      "forwarder": ""
+    },
+    {
+      "va": "78015ba8",
+      "ordinal": 660,
+      "name": "mbstowcs",
+      "forwarder": ""
+    },
+    {
+      "va": "78002ad5",
+      "ordinal": 661,
+      "name": "mbtowc",
+      "forwarder": ""
+    },
+    {
+      "va": "780262ad",
+      "ordinal": 662,
+      "name": "memchr",
+      "forwarder": ""
+    },
+    {
+      "va": "78001738",
+      "ordinal": 663,
+      "name": "memcmp",
+      "forwarder": ""
+    },
+    {
+      "va": "7800160e",
+      "ordinal": 664,
+      "name": "memcpy",
+      "forwarder": ""
+    },
+    {
+      "va": "78002d75",
+      "ordinal": 665,
+      "name": "memmove",
+      "forwarder": ""
+    },
+    {
+      "va": "78001000",
+      "ordinal": 666,
+      "name": "memset",
+      "forwarder": ""
+    },
+    {
+      "va": "780274d3",
+      "ordinal": 667,
+      "name": "mktime",
+      "forwarder": ""
+    },
+    {
+      "va": "7802bf52",
+      "ordinal": 668,
+      "name": "modf",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f1a5",
+      "ordinal": 669,
+      "name": "perror",
+      "forwarder": ""
+    },
+    {
+      "va": "78028f20",
+      "ordinal": 670,
+      "name": "pow",
+      "forwarder": ""
+    },
+    {
+      "va": "78022a28",
+      "ordinal": 671,
+      "name": "printf",
+      "forwarder": ""
+    },
+    {
+      "va": "7802229a",
+      "ordinal": 672,
+      "name": "putc",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c00",
+      "ordinal": 673,
+      "name": "putchar",
+      "forwarder": ""
+    },
+    {
+      "va": "78022a69",
+      "ordinal": 674,
+      "name": "puts",
+      "forwarder": ""
+    },
+    {
+      "va": "780223fc",
+      "ordinal": 675,
+      "name": "putwc",
+      "forwarder": ""
+    },
+    {
+      "va": "78020c1c",
+      "ordinal": 676,
+      "name": "putwchar",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f230",
+      "ordinal": 677,
+      "name": "qsort",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f5e7",
+      "ordinal": 678,
+      "name": "raise",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f40b",
+      "ordinal": 679,
+      "name": "rand",
+      "forwarder": ""
+    },
+    {
+      "va": "780019f1",
+      "ordinal": 680,
+      "name": "realloc",
+      "forwarder": ""
+    },
+    {
+      "va": "7801776c",
+      "ordinal": 681,
+      "name": "remove",
+      "forwarder": ""
+    },
+    {
+      "va": "780182d8",
+      "ordinal": 682,
+      "name": "rename",
+      "forwarder": ""
+    },
+    {
+      "va": "78022ae1",
+      "ordinal": 683,
+      "name": "rewind",
+      "forwarder": ""
+    },
+    {
+      "va": "78022b45",
+      "ordinal": 684,
+      "name": "scanf",
+      "forwarder": ""
+    },
+    {
+      "va": "78022b75",
+      "ordinal": 685,
+      "name": "setbuf",
+      "forwarder": ""
+    },
+    {
+      "va": "7800306f",
+      "ordinal": 686,
+      "name": "setlocale",
+      "forwarder": ""
+    },
+    {
+      "va": "7800fac0",
+      "ordinal": 687,
+      "name": "setvbuf",
+      "forwarder": ""
+    },
+    {
+      "va": "7800f40b",
+      "ordinal": 688,
+      "name": "signal",
+      "forwarder": ""
+    },
+    {
+      "va": "78029193",
+      "ordinal": 689,
+      "name": "sin",
+      "forwarder": ""
+    },
+    {
+      "va": "78028c9a",
+      "ordinal": 690,
+      "name": "sinh",
+      "forwarder": ""
+    },
+    {
+      "va": "78022b9a",
+      "ordinal": 691,
+      "name": "sprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78029241",
+      "ordinal": 692,
+      "name": "sqrt",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f3fe",
+      "ordinal": 693,
+      "name": "srand",
+      "forwarder": ""
+    },
+    {
+      "va": "78022bec",
+      "ordinal": 694,
+      "name": "sscanf",
+      "forwarder": ""
+    },
+    {
+      "va": "78003602",
+      "ordinal": 695,
+      "name": "strcat",
+      "forwarder": ""
+    },
+    {
+      "va": "78010b52",
+      "ordinal": 696,
+      "name": "strchr",
+      "forwarder": ""
+    },
+    {
+      "va": "78003277",
+      "ordinal": 697,
+      "name": "strcmp",
+      "forwarder": ""
+    },
+    {
+      "va": "780263da",
+      "ordinal": 698,
+      "name": "strcoll",
+      "forwarder": ""
+    },
+    {
+      "va": "78002fab",
+      "ordinal": 699,
+      "name": "strcpy",
+      "forwarder": ""
+    },
+    {
+      "va": "780139b8",
+      "ordinal": 700,
+      "name": "strcspn",
+      "forwarder": ""
+    },
+    {
+      "va": "7801f42d",
+      "ordinal": 701,
+      "name": "strerror",
+      "forwarder": ""
+    },
+    {
+      "va": "78013e48",
+      "ordinal": 702,
+      "name": "strftime",
+      "forwarder": ""
+    },
+    {
+      "va": "78002f32",
+      "ordinal": 703,
+      "name": "strlen",
+      "forwarder": ""
+    },
+    {
+      "va": "78010de3",
+      "ordinal": 704,
+      "name": "strncat",
+      "forwarder": ""
+    },
+    {
+      "va": "78010c8e",
+      "ordinal": 705,
+      "name": "strncmp",
+      "forwarder": ""
+    },
+    {
+      "va": "78004e20",
+      "ordinal": 706,
+      "name": "strncpy",
+      "forwarder": ""
+    },
+    {
+      "va": "78010cd9",
+      "ordinal": 707,
+      "name": "strpbrk",
+      "forwarder": ""
+    },
+    {
+      "va": "780264a9",
+      "ordinal": 708,
+      "name": "strrchr",
+      "forwarder": ""
+    },
+    {
+      "va": "780264d0",
+      "ordinal": 709,
+      "name": "strspn",
+      "forwarder": ""
+    },
+    {
+      "va": "78010c0e",
+      "ordinal": 710,
+      "name": "strstr",
+      "forwarder": ""
+    },
+    {
+      "va": "78015da4",
+      "ordinal": 711,
+      "name": "strtod",
+      "forwarder": ""
+    },
+    {
+      "va": "7802650e",
+      "ordinal": 712,
+      "name": "strtok",
+      "forwarder": ""
+    },
+    {
+      "va": "78011353",
+      "ordinal": 713,
+      "name": "strtol",
+      "forwarder": ""
+    },
+    {
+      "va": "7801159f",
+      "ordinal": 714,
+      "name": "strtoul",
+      "forwarder": ""
+    },
+    {
+      "va": "780265b2",
+      "ordinal": 715,
+      "name": "strxfrm",
+      "forwarder": ""
+    },
+    {
+      "va": "78002746",
+      "ordinal": 716,
+      "name": "swprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78022c44",
+      "ordinal": 717,
+      "name": "swscanf",
+      "forwarder": ""
+    },
+    {
+      "va": "78019824",
+      "ordinal": 718,
+      "name": "system",
+      "forwarder": ""
+    },
+    {
+      "va": "780292fb",
+      "ordinal": 719,
+      "name": "tan",
+      "forwarder": ""
+    },
+    {
+      "va": "78028cd9",
+      "ordinal": 720,
+      "name": "tanh",
+      "forwarder": ""
+    },
+    {
+      "va": "78027702",
+      "ordinal": 721,
+      "name": "time",
+      "forwarder": ""
+    },
+    {
+      "va": "78022cf8",
+      "ordinal": 722,
+      "name": "tmpfile",
+      "forwarder": ""
+    },
+    {
+      "va": "78022c7a",
+      "ordinal": 723,
+      "name": "tmpnam",
+      "forwarder": ""
+    },
+    {
+      "va": "78011790",
+      "ordinal": 724,
+      "name": "tolower",
+      "forwarder": ""
+    },
+    {
+      "va": "780118cd",
+      "ordinal": 725,
+      "name": "toupper",
+      "forwarder": ""
+    },
+    {
+      "va": "78001c7f",
+      "ordinal": 726,
+      "name": "towlower",
+      "forwarder": ""
+    },
+    {
+      "va": "78015e4e",
+      "ordinal": 727,
+      "name": "towupper",
+      "forwarder": ""
+    },
+    {
+      "va": "78022e7d",
+      "ordinal": 728,
+      "name": "ungetc",
+      "forwarder": ""
+    },
+    {
+      "va": "78022f14",
+      "ordinal": 729,
+      "name": "ungetwc",
+      "forwarder": ""
+    },
+    {
+      "va": "7802302b",
+      "ordinal": 730,
+      "name": "vfprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78023066",
+      "ordinal": 731,
+      "name": "vfwprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "780230a1",
+      "ordinal": 732,
+      "name": "vprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "780230dd",
+      "ordinal": 733,
+      "name": "vsprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7802312e",
+      "ordinal": 734,
+      "name": "vswprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "7802319c",
+      "ordinal": 735,
+      "name": "vwprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78001d17",
+      "ordinal": 736,
+      "name": "wcscat",
+      "forwarder": ""
+    },
+    {
+      "va": "780015e5",
+      "ordinal": 737,
+      "name": "wcschr",
+      "forwarder": ""
+    },
+    {
+      "va": "78001791",
+      "ordinal": 738,
+      "name": "wcscmp",
+      "forwarder": ""
+    },
+    {
+      "va": "780266a9",
+      "ordinal": 739,
+      "name": "wcscoll",
+      "forwarder": ""
+    },
+    {
+      "va": "7800304a",
+      "ordinal": 740,
+      "name": "wcscpy",
+      "forwarder": ""
+    },
+    {
+      "va": "78026778",
+      "ordinal": 741,
+      "name": "wcscspn",
+      "forwarder": ""
+    },
+    {
+      "va": "780277de",
+      "ordinal": 742,
+      "name": "wcsftime",
+      "forwarder": ""
+    },
+    {
+      "va": "780015c8",
+      "ordinal": 743,
+      "name": "wcslen",
+      "forwarder": ""
+    },
+    {
+      "va": "780267b9",
+      "ordinal": 744,
+      "name": "wcsncat",
+      "forwarder": ""
+    },
+    {
+      "va": "780267f9",
+      "ordinal": 745,
+      "name": "wcsncmp",
+      "forwarder": ""
+    },
+    {
+      "va": "78010a98",
+      "ordinal": 746,
+      "name": "wcsncpy",
+      "forwarder": ""
+    },
+    {
+      "va": "78001cd9",
+      "ordinal": 747,
+      "name": "wcspbrk",
+      "forwarder": ""
+    },
+    {
+      "va": "780045b3",
+      "ordinal": 748,
+      "name": "wcsrchr",
+      "forwarder": ""
+    },
+    {
+      "va": "78026831",
+      "ordinal": 749,
+      "name": "wcsspn",
+      "forwarder": ""
+    },
+    {
+      "va": "78026873",
+      "ordinal": 750,
+      "name": "wcsstr",
+      "forwarder": ""
+    },
+    {
+      "va": "78001dd0",
+      "ordinal": 751,
+      "name": "wcstod",
+      "forwarder": ""
+    },
+    {
+      "va": "780268b4",
+      "ordinal": 752,
+      "name": "wcstok",
+      "forwarder": ""
+    },
+    {
+      "va": "78015f7e",
+      "ordinal": 753,
+      "name": "wcstol",
+      "forwarder": ""
+    },
+    {
+      "va": "7801615d",
+      "ordinal": 754,
+      "name": "wcstombs",
+      "forwarder": ""
+    },
+    {
+      "va": "78016146",
+      "ordinal": 755,
+      "name": "wcstoul",
+      "forwarder": ""
+    },
+    {
+      "va": "7802695b",
+      "ordinal": 756,
+      "name": "wcsxfrm",
+      "forwarder": ""
+    },
+    {
+      "va": "78001e97",
+      "ordinal": 757,
+      "name": "wctomb",
+      "forwarder": ""
+    },
+    {
+      "va": "780231d8",
+      "ordinal": 758,
+      "name": "wprintf",
+      "forwarder": ""
+    },
+    {
+      "va": "78023219",
+      "ordinal": 759,
+      "name": "wscanf",
+      "forwarder": ""
+    }
+  ]
+}

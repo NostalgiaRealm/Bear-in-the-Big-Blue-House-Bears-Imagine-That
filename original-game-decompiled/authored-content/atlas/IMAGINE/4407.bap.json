@@ -1,0 +1,627 @@
+{
+  "file": "atlas/IMAGINE/4407.bap",
+  "size": 1096,
+  "sha256": "01e8880b1383199562cf3df60f263af9cf88d17631b7067e85b87b9c754a45e6",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "BalloonIndex",
+    "MAXSIZE",
+    "INDEX",
+    "TEMPLATE",
+    "SKILL",
+    "SCOPE_AND_SEQUENCE",
+    "DICT",
+    "FORMS",
+    "L1R1",
+    "dCsL1R1",
+    "L1R2",
+    "dCsL1R2",
+    "L1R3",
+    "dCsL1R3",
+    "L1R4",
+    "dCsL1R4",
+    "L1R5",
+    "dCsL1R5",
+    "L1R6",
+    "dCsL1R6",
+    "L2R1",
+    "dCsL2R1",
+    "L2R2",
+    "dCsL2R2",
+    "L2R3",
+    "dCsL2R3",
+    "L2R4",
+    "dCsL2R4",
+    "L2R5",
+    "dCsL2R5",
+    "L2R6",
+    "dCsL2R6",
+    "L3R1",
+    "dCsL3R1",
+    "L3R2",
+    "dCsL3R2",
+    "L3R3",
+    "dCsL3R3",
+    "L3R4",
+    "dCsL3R4",
+    "L3R5",
+    "dCsL3R5",
+    "L3R6",
+    "dCsL3R6",
+    "L4R1",
+    "dCsL4R1",
+    "L4R2",
+    "dCsL4R2",
+    "L4R3",
+    "dCsL4R3",
+    "L4R4",
+    "dCsL4R4",
+    "L4R5",
+    "dCsL4R5",
+    "L4R6",
+    "dCsL4R6",
+    "L5R1",
+    "dCsL5R1",
+    "L5R2",
+    "dCsL5R2",
+    "L5R3",
+    "dCsL5R3",
+    "L5R4",
+    "dCsL5R4",
+    "L5R5",
+    "dCsL5R5",
+    "L5R6",
+    "dCsL5R6",
+    "END"
+  ],
+  "strings": [
+    "",
+    "something"
+  ],
+  "tokens": [
+    {
+      "offset": 664,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 668,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "BalloonIndex"
+    },
+    {
+      "offset": 676,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 40,
+      "value": 40
+    },
+    {
+      "offset": 684,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "BalloonIndex"
+    },
+    {
+      "offset": 692,
+      "op": "SET",
+      "name": "INDEX",
+      "name_id": 6,
+      "type": 1,
+      "raw": 0,
+      "value": 0
+    },
+    {
+      "offset": 700,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 7,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "value": [
+        "SKILL",
+        "SCOPE_AND_SEQUENCE",
+        "DICT"
+      ]
+    },
+    {
+      "offset": 720,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 11,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          23
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          27
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          29
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          39
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          2,
+          44
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          2,
+          46
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          47
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          49
+        ],
+        [
+          2,
+          50
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          51
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          53
+        ],
+        [
+          2,
+          54
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          2,
+          56
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          59
+        ],
+        [
+          2,
+          60
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          61
+        ],
+        [
+          2,
+          62
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          63
+        ],
+        [
+          2,
+          64
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          65
+        ],
+        [
+          2,
+          66
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          67
+        ],
+        [
+          2,
+          68
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          69
+        ],
+        [
+          2,
+          70
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          71
+        ]
+      ],
+      "value": [
+        "L1R1",
+        "something",
+        "dCsL1R1",
+        "L1R2",
+        "something",
+        "dCsL1R2",
+        "L1R3",
+        "something",
+        "dCsL1R3",
+        "L1R4",
+        "something",
+        "dCsL1R4",
+        "L1R5",
+        "something",
+        "dCsL1R5",
+        "L1R6",
+        "something",
+        "dCsL1R6",
+        "L2R1",
+        "something",
+        "dCsL2R1",
+        "L2R2",
+        "something",
+        "dCsL2R2",
+        "L2R3",
+        "something",
+        "dCsL2R3",
+        "L2R4",
+        "something",
+        "dCsL2R4",
+        "L2R5",
+        "something",
+        "dCsL2R5",
+        "L2R6",
+        "something",
+        "dCsL2R6",
+        "L3R1",
+        "something",
+        "dCsL3R1",
+        "L3R2",
+        "something",
+        "dCsL3R2",
+        "L3R3",
+        "something",
+        "dCsL3R3",
+        "L3R4",
+        "something",
+        "dCsL3R4",
+        "L3R5",
+        "something",
+        "dCsL3R5",
+        "L3R6",
+        "something",
+        "dCsL3R6",
+        "L4R1",
+        "something",
+        "dCsL4R1",
+        "L4R2",
+        "something",
+        "dCsL4R2",
+        "L4R3",
+        "something",
+        "dCsL4R3",
+        "L4R4",
+        "something",
+        "dCsL4R4",
+        "L4R5",
+        "something",
+        "dCsL4R5",
+        "L4R6",
+        "something",
+        "dCsL4R6",
+        "L5R1",
+        "something",
+        "dCsL5R1",
+        "L5R2",
+        "something",
+        "dCsL5R2",
+        "L5R3",
+        "something",
+        "dCsL5R3",
+        "L5R4",
+        "something",
+        "dCsL5R4",
+        "L5R5",
+        "something",
+        "dCsL5R5",
+        "L5R6",
+        "something",
+        "dCsL5R6"
+      ]
+    },
+    {
+      "offset": 1088,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 1092,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

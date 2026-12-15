@@ -1,0 +1,1030 @@
+{
+  "paths": [
+    "disc/SUPPORT/W32/Bear2/SMACKW32.DLL"
+  ],
+  "sha256": "843667438d5d155db2050ded46a1fb2b93284e77d5b27a286ebc4fdbc86851de",
+  "base": "10000000",
+  "entry": "1000e445",
+  "image_bytes": 139264,
+  "sections": [
+    {
+      "name": ".text",
+      "va": "10001000",
+      "file_offset": 1024,
+      "raw_size": 77312,
+      "virtual_size": 77184,
+      "flags": "60000020"
+    },
+    {
+      "name": "_UNSTEXT",
+      "va": "10014000",
+      "file_offset": 78336,
+      "raw_size": 24576,
+      "virtual_size": 24576,
+      "flags": "60000020"
+    },
+    {
+      "name": ".rdata",
+      "va": "1001a000",
+      "file_offset": 102912,
+      "raw_size": 6656,
+      "virtual_size": 6467,
+      "flags": "40000040"
+    },
+    {
+      "name": ".data",
+      "va": "1001c000",
+      "file_offset": 109568,
+      "raw_size": 8704,
+      "virtual_size": 11480,
+      "flags": "c0000040"
+    },
+    {
+      "name": ".rsrc",
+      "va": "1001f000",
+      "file_offset": 118272,
+      "raw_size": 2560,
+      "virtual_size": 2104,
+      "flags": "40000040"
+    },
+    {
+      "name": ".reloc",
+      "va": "10020000",
+      "file_offset": 120832,
+      "raw_size": 8192,
+      "virtual_size": 7978,
+      "flags": "42000040"
+    }
+  ],
+  "imports": [
+    {
+      "iat": "1001a114",
+      "dll": "USER32.DLL",
+      "name": "GetFocus"
+    },
+    {
+      "iat": "1001a118",
+      "dll": "USER32.DLL",
+      "name": "GetForegroundWindow"
+    },
+    {
+      "iat": "1001a11c",
+      "dll": "USER32.DLL",
+      "name": "IsChild"
+    },
+    {
+      "iat": "1001a120",
+      "dll": "USER32.DLL",
+      "name": "SystemParametersInfoA"
+    },
+    {
+      "iat": "1001a124",
+      "dll": "USER32.DLL",
+      "name": "ClientToScreen"
+    },
+    {
+      "iat": "1001a128",
+      "dll": "USER32.DLL",
+      "name": "SendMessageA"
+    },
+    {
+      "iat": "1001a12c",
+      "dll": "USER32.DLL",
+      "name": "GetParent"
+    },
+    {
+      "iat": "1001a130",
+      "dll": "USER32.DLL",
+      "name": "GetClassInfoA"
+    },
+    {
+      "iat": "1001a134",
+      "dll": "USER32.DLL",
+      "name": "GetDC"
+    },
+    {
+      "iat": "1001a138",
+      "dll": "USER32.DLL",
+      "name": "ReleaseDC"
+    },
+    {
+      "iat": "1001a13c",
+      "dll": "USER32.DLL",
+      "name": "GetWindowLongA"
+    },
+    {
+      "iat": "1001a140",
+      "dll": "USER32.DLL",
+      "name": "CreateWindowExA"
+    },
+    {
+      "iat": "1001a144",
+      "dll": "USER32.DLL",
+      "name": "GetClassLongA"
+    },
+    {
+      "iat": "1001a148",
+      "dll": "USER32.DLL",
+      "name": "LoadCursorA"
+    },
+    {
+      "iat": "1001a14c",
+      "dll": "USER32.DLL",
+      "name": "SetWindowLongA"
+    },
+    {
+      "iat": "1001a150",
+      "dll": "USER32.DLL",
+      "name": "ShowWindow"
+    },
+    {
+      "iat": "1001a154",
+      "dll": "USER32.DLL",
+      "name": "GetSystemMetrics"
+    },
+    {
+      "iat": "1001a158",
+      "dll": "USER32.DLL",
+      "name": "SetWindowPos"
+    },
+    {
+      "iat": "1001a15c",
+      "dll": "USER32.DLL",
+      "name": "SetFocus"
+    },
+    {
+      "iat": "1001a160",
+      "dll": "USER32.DLL",
+      "name": "CallWindowProcA"
+    },
+    {
+      "iat": "1001a164",
+      "dll": "USER32.DLL",
+      "name": "GetWindowRect"
+    },
+    {
+      "iat": "1001a168",
+      "dll": "USER32.DLL",
+      "name": "GetTopWindow"
+    },
+    {
+      "iat": "1001a16c",
+      "dll": "USER32.DLL",
+      "name": "GetWindowThreadProcessId"
+    },
+    {
+      "iat": "1001a170",
+      "dll": "USER32.DLL",
+      "name": "GetWindow"
+    },
+    {
+      "iat": "1001a174",
+      "dll": "USER32.DLL",
+      "name": "GetActiveWindow"
+    },
+    {
+      "iat": "1001a178",
+      "dll": "USER32.DLL",
+      "name": "LoadStringA"
+    },
+    {
+      "iat": "1001a17c",
+      "dll": "USER32.DLL",
+      "name": "MessageBoxA"
+    },
+    {
+      "iat": "1001a180",
+      "dll": "USER32.DLL",
+      "name": "RegisterClassA"
+    },
+    {
+      "iat": "1001a184",
+      "dll": "USER32.DLL",
+      "name": "GetCursorPos"
+    },
+    {
+      "iat": "1001a188",
+      "dll": "USER32.DLL",
+      "name": "PeekMessageA"
+    },
+    {
+      "iat": "1001a18c",
+      "dll": "USER32.DLL",
+      "name": "ScreenToClient"
+    },
+    {
+      "iat": "1001a190",
+      "dll": "USER32.DLL",
+      "name": "ShowCursor"
+    },
+    {
+      "iat": "1001a194",
+      "dll": "USER32.DLL",
+      "name": "SetCursor"
+    },
+    {
+      "iat": "1001a198",
+      "dll": "USER32.DLL",
+      "name": "DestroyWindow"
+    },
+    {
+      "iat": "1001a19c",
+      "dll": "USER32.DLL",
+      "name": "UnregisterClassA"
+    },
+    {
+      "iat": "1001a1a0",
+      "dll": "USER32.DLL",
+      "name": "DefWindowProcA"
+    },
+    {
+      "iat": "1001a1a4",
+      "dll": "USER32.DLL",
+      "name": "BeginPaint"
+    },
+    {
+      "iat": "1001a1a8",
+      "dll": "USER32.DLL",
+      "name": "EndPaint"
+    },
+    {
+      "iat": "1001a1ac",
+      "dll": "USER32.DLL",
+      "name": "IsWindow"
+    },
+    {
+      "iat": "1001a1b0",
+      "dll": "USER32.DLL",
+      "name": "InvalidateRect"
+    },
+    {
+      "iat": "1001a1b4",
+      "dll": "USER32.DLL",
+      "name": "IsWindowVisible"
+    },
+    {
+      "iat": "1001a1bc",
+      "dll": "WINMM.DLL",
+      "name": "waveOutUnprepareHeader"
+    },
+    {
+      "iat": "1001a1c0",
+      "dll": "WINMM.DLL",
+      "name": "timeKillEvent"
+    },
+    {
+      "iat": "1001a1c4",
+      "dll": "WINMM.DLL",
+      "name": "timeSetEvent"
+    },
+    {
+      "iat": "1001a1c8",
+      "dll": "WINMM.DLL",
+      "name": "waveOutGetID"
+    },
+    {
+      "iat": "1001a1cc",
+      "dll": "WINMM.DLL",
+      "name": "waveOutSetVolume"
+    },
+    {
+      "iat": "1001a1d0",
+      "dll": "WINMM.DLL",
+      "name": "waveOutReset"
+    },
+    {
+      "iat": "1001a1d4",
+      "dll": "WINMM.DLL",
+      "name": "waveOutClose"
+    },
+    {
+      "iat": "1001a1d8",
+      "dll": "WINMM.DLL",
+      "name": "waveOutOpen"
+    },
+    {
+      "iat": "1001a1dc",
+      "dll": "WINMM.DLL",
+      "name": "waveOutPrepareHeader"
+    },
+    {
+      "iat": "1001a1e0",
+      "dll": "WINMM.DLL",
+      "name": "waveOutWrite"
+    },
+    {
+      "iat": "1001a1e4",
+      "dll": "WINMM.DLL",
+      "name": "timeGetTime"
+    },
+    {
+      "iat": "1001a050",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "iat": "1001a054",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "iat": "1001a058",
+      "dll": "KERNEL32.DLL",
+      "name": "OutputDebugStringA"
+    },
+    {
+      "iat": "1001a05c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStringsW"
+    },
+    {
+      "iat": "1001a060",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentStrings"
+    },
+    {
+      "iat": "1001a064",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "iat": "1001a068",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsW"
+    },
+    {
+      "iat": "1001a06c",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeEnvironmentStringsA"
+    },
+    {
+      "iat": "1001a070",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStartupInfoA"
+    },
+    {
+      "iat": "1001a074",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "iat": "1001a078",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "iat": "1001a07c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetHandleCount"
+    },
+    {
+      "iat": "1001a080",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "iat": "1001a084",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateProcess"
+    },
+    {
+      "iat": "1001a088",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "iat": "1001a08c",
+      "dll": "KERNEL32.DLL",
+      "name": "RaiseException"
+    },
+    {
+      "iat": "1001a090",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapReAlloc"
+    },
+    {
+      "iat": "1001a094",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "iat": "1001a098",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "iat": "1001a09c",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapCreate"
+    },
+    {
+      "iat": "1001a0a0",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapDestroy"
+    },
+    {
+      "iat": "1001a0a4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeW"
+    },
+    {
+      "iat": "1001a0a8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStringTypeA"
+    },
+    {
+      "iat": "1001a0ac",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "iat": "1001a0b0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetOEMCP"
+    },
+    {
+      "iat": "1001a0b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetACP"
+    },
+    {
+      "iat": "1001a0b8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "iat": "1001a0bc",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringW"
+    },
+    {
+      "iat": "1001a0c0",
+      "dll": "KERNEL32.DLL",
+      "name": "LCMapStringA"
+    },
+    {
+      "iat": "1001a0c4",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "iat": "1001a0c8",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "iat": "1001a0cc",
+      "dll": "KERNEL32.DLL",
+      "name": "DisableThreadLibraryCalls"
+    },
+    {
+      "iat": "1001a0d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "iat": "1001a0d4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "iat": "1001a0d8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "iat": "1001a0dc",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "iat": "1001a0e0",
+      "dll": "KERNEL32.DLL",
+      "name": "SetErrorMode"
+    },
+    {
+      "iat": "1001a0e4",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadModule"
+    },
+    {
+      "iat": "1001a0e8",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "iat": "1001a0ec",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcpyA"
+    },
+    {
+      "iat": "1001a0f0",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "iat": "1001a0f4",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "iat": "1001a0f8",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "iat": "1001a0fc",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapFree"
+    },
+    {
+      "iat": "1001a100",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "iat": "1001a104",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProfileIntA"
+    },
+    {
+      "iat": "1001a108",
+      "dll": "KERNEL32.DLL",
+      "name": "HeapAlloc"
+    },
+    {
+      "iat": "1001a10c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcessId"
+    },
+    {
+      "iat": "1001a000",
+      "dll": "GDI32.DLL",
+      "name": "StretchDIBits"
+    },
+    {
+      "iat": "1001a004",
+      "dll": "GDI32.DLL",
+      "name": "GetPixel"
+    },
+    {
+      "iat": "1001a008",
+      "dll": "GDI32.DLL",
+      "name": "SetPixel"
+    },
+    {
+      "iat": "1001a00c",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleBitmap"
+    },
+    {
+      "iat": "1001a010",
+      "dll": "GDI32.DLL",
+      "name": "GetDIBits"
+    },
+    {
+      "iat": "1001a014",
+      "dll": "GDI32.DLL",
+      "name": "BitBlt"
+    },
+    {
+      "iat": "1001a018",
+      "dll": "GDI32.DLL",
+      "name": "PatBlt"
+    },
+    {
+      "iat": "1001a01c",
+      "dll": "GDI32.DLL",
+      "name": "StretchBlt"
+    },
+    {
+      "iat": "1001a020",
+      "dll": "GDI32.DLL",
+      "name": "SetStretchBltMode"
+    },
+    {
+      "iat": "1001a024",
+      "dll": "GDI32.DLL",
+      "name": "DeleteDC"
+    },
+    {
+      "iat": "1001a028",
+      "dll": "GDI32.DLL",
+      "name": "GetDeviceCaps"
+    },
+    {
+      "iat": "1001a02c",
+      "dll": "GDI32.DLL",
+      "name": "CreatePalette"
+    },
+    {
+      "iat": "1001a030",
+      "dll": "GDI32.DLL",
+      "name": "SelectPalette"
+    },
+    {
+      "iat": "1001a034",
+      "dll": "GDI32.DLL",
+      "name": "RealizePalette"
+    },
+    {
+      "iat": "1001a038",
+      "dll": "GDI32.DLL",
+      "name": "DeleteObject"
+    },
+    {
+      "iat": "1001a03c",
+      "dll": "GDI32.DLL",
+      "name": "GetSystemPaletteUse"
+    },
+    {
+      "iat": "1001a040",
+      "dll": "GDI32.DLL",
+      "name": "GetSystemPaletteEntries"
+    },
+    {
+      "iat": "1001a044",
+      "dll": "GDI32.DLL",
+      "name": "CreateCompatibleDC"
+    },
+    {
+      "iat": "1001a048",
+      "dll": "GDI32.DLL",
+      "name": "SelectObject"
+    }
+  ],
+  "exports": [
+    {
+      "va": "10001070",
+      "ordinal": 1,
+      "name": "_CopyData@20",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a970",
+      "ordinal": 2,
+      "name": "_SmackBlit@44",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ad60",
+      "ordinal": 3,
+      "name": "_SmackBlitClear@32",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ae30",
+      "ordinal": 4,
+      "name": "_SmackBlitClose@4",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ac80",
+      "ordinal": 5,
+      "name": "_SmackBlitMask@52",
+      "forwarder": ""
+    },
+    {
+      "va": "1000acf0",
+      "ordinal": 6,
+      "name": "_SmackBlitMerge@52",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a270",
+      "ordinal": 7,
+      "name": "_SmackBlitOpen@4",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a760",
+      "ordinal": 8,
+      "name": "_SmackBlitSetFlags@8",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a590",
+      "ordinal": 9,
+      "name": "_SmackBlitSetPalette@12",
+      "forwarder": ""
+    },
+    {
+      "va": "1000a7c0",
+      "ordinal": 10,
+      "name": "_SmackBlitString@8",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ac10",
+      "ordinal": 11,
+      "name": "_SmackBlitTrans@48",
+      "forwarder": ""
+    },
+    {
+      "va": "10001f20",
+      "ordinal": 12,
+      "name": "_SmackBufferBlit@32",
+      "forwarder": ""
+    },
+    {
+      "va": "10003480",
+      "ordinal": 13,
+      "name": "_SmackBufferClear@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10002f10",
+      "ordinal": 14,
+      "name": "_SmackBufferClose@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10003320",
+      "ordinal": 15,
+      "name": "_SmackBufferCopyPalette@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10002ba0",
+      "ordinal": 16,
+      "name": "_SmackBufferEndMultipleBlits@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002bf0",
+      "ordinal": 17,
+      "name": "_SmackBufferFocused@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10003100",
+      "ordinal": 18,
+      "name": "_SmackBufferFromScreen@16",
+      "forwarder": ""
+    },
+    {
+      "va": "10002c40",
+      "ordinal": 19,
+      "name": "_SmackBufferNewPalette@12",
+      "forwarder": ""
+    },
+    {
+      "va": "100012f0",
+      "ordinal": 20,
+      "name": "_SmackBufferOpen@24",
+      "forwarder": ""
+    },
+    {
+      "va": "10003060",
+      "ordinal": 21,
+      "name": "_SmackBufferSetPalette@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10002b50",
+      "ordinal": 22,
+      "name": "_SmackBufferStartMultipleBlits@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100010b0",
+      "ordinal": 23,
+      "name": "_SmackBufferString@8",
+      "forwarder": ""
+    },
+    {
+      "va": "1000ae50",
+      "ordinal": 24,
+      "name": "_SmackBufferToBuffer@32",
+      "forwarder": ""
+    },
+    {
+      "va": "1000b040",
+      "ordinal": 25,
+      "name": "_SmackBufferToBufferMask@40",
+      "forwarder": ""
+    },
+    {
+      "va": "1000b160",
+      "ordinal": 26,
+      "name": "_SmackBufferToBufferMerge@40",
+      "forwarder": ""
+    },
+    {
+      "va": "1000af50",
+      "ordinal": 27,
+      "name": "_SmackBufferToBufferTrans@36",
+      "forwarder": ""
+    },
+    {
+      "va": "10003a40",
+      "ordinal": 28,
+      "name": "_SmackCheckCursor@20",
+      "forwarder": ""
+    },
+    {
+      "va": "100052a0",
+      "ordinal": 29,
+      "name": "_SmackClose@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100066f0",
+      "ordinal": 30,
+      "name": "_SmackColorRemapWithTrans@20",
+      "forwarder": ""
+    },
+    {
+      "va": "10006630",
+      "ordinal": 31,
+      "name": "_SmackColorTrans@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10003600",
+      "ordinal": 32,
+      "name": "_SmackDDSurfaceType@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10005420",
+      "ordinal": 33,
+      "name": "_SmackDoFrame@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10005040",
+      "ordinal": 34,
+      "name": "_SmackFrameRate@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100071f0",
+      "ordinal": 35,
+      "name": "_SmackGetKeyFrame@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10006950",
+      "ordinal": 36,
+      "name": "_SmackGetTrackData@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10006b30",
+      "ordinal": 37,
+      "name": "_SmackGoto@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10003710",
+      "ordinal": 38,
+      "name": "_SmackIsSoftwareCursor@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10005cc0",
+      "ordinal": 39,
+      "name": "_SmackNextFrame@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10003b20",
+      "ordinal": 40,
+      "name": "_SmackOpen@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10003af0",
+      "ordinal": 41,
+      "name": "_SmackRestoreCursor@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100034f0",
+      "ordinal": 42,
+      "name": "_SmackSetSystemRes@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10005030",
+      "ordinal": 43,
+      "name": "_SmackSimulate@4",
+      "forwarder": ""
+    },
+    {
+      "va": "100070c0",
+      "ordinal": 44,
+      "name": "_SmackSoundCheck@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10006fd0",
+      "ordinal": 45,
+      "name": "_SmackSoundInTrack@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10005070",
+      "ordinal": 46,
+      "name": "_SmackSoundOnOff@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10008760",
+      "ordinal": 47,
+      "name": "_SmackSoundSetDirectSoundHWND@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10007af0",
+      "ordinal": 48,
+      "name": "_SmackSoundUseDW@12",
+      "forwarder": ""
+    },
+    {
+      "va": "10008e30",
+      "ordinal": 49,
+      "name": "_SmackSoundUseDirectSound@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10007350",
+      "ordinal": 50,
+      "name": "_SmackSoundUseMSS@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10008130",
+      "ordinal": 51,
+      "name": "_SmackSoundUseWin@0",
+      "forwarder": ""
+    },
+    {
+      "va": "10005a90",
+      "ordinal": 52,
+      "name": "_SmackSummary@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10006360",
+      "ordinal": 53,
+      "name": "_SmackToBuffer@28",
+      "forwarder": ""
+    },
+    {
+      "va": "10006b70",
+      "ordinal": 54,
+      "name": "_SmackToBufferRect@8",
+      "forwarder": ""
+    },
+    {
+      "va": "10005d60",
+      "ordinal": 55,
+      "name": "_SmackToScreen@28",
+      "forwarder": ""
+    },
+    {
+      "va": "10007340",
+      "ordinal": 56,
+      "name": "_SmackUseMMX@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10007030",
+      "ordinal": 57,
+      "name": "_SmackVolumePan@16",
+      "forwarder": ""
+    },
+    {
+      "va": "100070d0",
+      "ordinal": 58,
+      "name": "_SmackWait@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10008820",
+      "ordinal": 59,
+      "name": "_TimerFunc@20",
+      "forwarder": ""
+    },
+    {
+      "va": "10008e20",
+      "ordinal": 60,
+      "name": "_ailcallback@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10001050",
+      "ordinal": 61,
+      "name": "_radfree@4",
+      "forwarder": ""
+    },
+    {
+      "va": "10001000",
+      "ordinal": 62,
+      "name": "_radmalloc@4",
+      "forwarder": ""
+    }
+  ]
+}

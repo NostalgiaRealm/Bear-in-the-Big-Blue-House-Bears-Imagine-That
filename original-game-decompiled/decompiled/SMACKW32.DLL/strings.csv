@@ -1,0 +1,404 @@
+address,length,type,value,referenced_from_functions
+1001a2ae,30,string,GAIsProcessorFeaturePresent,
+1001a2cc,9,string,KERNEL32,1000f035
+1001a2d8,6,string,e+000,1000f15c
+1001a324,8,string,floor,
+1001a3ef,17,string,@runtime error ,
+1001a404,16,string,"TLOSS error
+",
+1001a414,16,string,"SING error
+",
+1001a424,16,string,"DOMAIN error
+",
+1001a434,40,string,"R6028
+- unable to initialize heap
+",
+1001a45c,56,string,"R6027
+- not enough space for lowio initialization
+",
+1001a494,56,string,"R6026
+- not enough space for stdio initialization
+",
+1001a4cc,40,string,"R6025
+- pure virtual function call
+",
+1001a4f4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1001a52c,44,string,"R6019
+- unable to open console device
+",
+1001a558,36,string,"R6018
+- unexpected heap error
+",
+1001a57c,48,string,"R6017
+- unexpected multithread lock error
+",
+1001a5ac,44,string,"R6016
+- not enough space for thread data
+",
+1001a5d8,36,string,"
+abnormal program termination
+",
+1001a5fc,44,string,"R6009
+- not enough space for environment
+",10010a40;1001d90c
+1001a628,44,string,"R6008
+- not enough space for arguments
+",
+1001a654,40,string,"R6002
+- floating point not loaded
+",
+1001a67c,37,string,Microsoft Visual C++ Runtime Library,10010a40
+1001a6a8,26,string,"Runtime Error!
+
+Program: ",10010a40
+1001a6c8,23,string,<program name unknown>,10010a40
+1001a700,19,string,GetLastActivePopup,10012d35
+1001a714,16,string,GetActiveWindow,10012d35
+1001a724,12,string,MessageBoxA,10012d35
+1001a730,11,string,user32.dll,10012d35
+1001a74c,7,string,1#QNAN,1001384b
+1001a754,6,string,1#INF,1001384b
+1001a75c,6,string,1#IND,1001384b
+1001a764,7,string,1#SNAN,1001384b
+1001a9be,13,TerminatedCString,SendMessageA,
+1001a9ce,16,TerminatedCString,CallWindowProcA,
+1001a9e0,9,TerminatedCString,SetFocus,
+1001a9ec,13,TerminatedCString,SetWindowPos,
+1001a9fc,17,TerminatedCString,GetSystemMetrics,
+1001aa10,11,TerminatedCString,ShowWindow,
+1001aa1e,15,TerminatedCString,SetWindowLongA,
+1001aa30,12,TerminatedCString,LoadCursorA,
+1001aa3e,14,TerminatedCString,GetClassLongA,
+1001aa4e,16,TerminatedCString,CreateWindowExA,
+1001aa60,15,TerminatedCString,GetWindowLongA,
+1001aa72,10,TerminatedCString,ReleaseDC,
+1001aa7e,6,TerminatedCString,GetDC,
+1001aa86,14,TerminatedCString,GetClassInfoA,
+1001aa96,10,TerminatedCString,GetParent,
+1001aaa2,14,TerminatedCString,GetWindowRect,
+1001aab2,22,TerminatedCString,SystemParametersInfoA,
+1001aaca,8,TerminatedCString,IsChild,
+1001aad4,20,TerminatedCString,GetForegroundWindow,
+1001aaea,16,TerminatedCString,IsWindowVisible,
+1001aafc,15,TerminatedCString,ClientToScreen,
+1001ab0e,9,TerminatedCString,GetFocus,
+1001ab1a,15,TerminatedCString,InvalidateRect,
+1001ab2c,9,TerminatedCString,IsWindow,
+1001ab38,9,TerminatedCString,EndPaint,
+1001ab44,11,TerminatedCString,BeginPaint,
+1001ab52,15,TerminatedCString,DefWindowProcA,
+1001ab64,17,TerminatedCString,UnregisterClassA,
+1001ab78,14,TerminatedCString,DestroyWindow,
+1001ab88,10,TerminatedCString,SetCursor,
+1001ab94,11,TerminatedCString,ShowCursor,
+1001aba2,15,TerminatedCString,ScreenToClient,
+1001abb4,13,TerminatedCString,PeekMessageA,
+1001abc4,13,TerminatedCString,GetCursorPos,
+1001abd4,15,TerminatedCString,RegisterClassA,
+1001abe6,12,TerminatedCString,MessageBoxA,
+1001abf4,12,TerminatedCString,LoadStringA,
+1001ac02,16,TerminatedCString,GetActiveWindow,
+1001ac14,10,TerminatedCString,GetWindow,
+1001ac20,25,TerminatedCString,GetWindowThreadProcessId,
+1001ac3c,13,TerminatedCString,GetTopWindow,
+1001ac4a,11,TerminatedCString,USER32.dll,
+1001ac58,12,TerminatedCString,timeGetTime,
+1001ac66,13,TerminatedCString,waveOutWrite,
+1001ac76,21,TerminatedCString,waveOutPrepareHeader,
+1001ac8e,12,TerminatedCString,waveOutOpen,
+1001ac9c,13,TerminatedCString,waveOutClose,
+1001acac,23,TerminatedCString,waveOutUnprepareHeader,
+1001acc6,13,TerminatedCString,waveOutReset,
+1001acd6,17,TerminatedCString,waveOutSetVolume,
+1001acea,13,TerminatedCString,waveOutGetID,
+1001acfa,13,TerminatedCString,timeSetEvent,
+1001ad0a,14,TerminatedCString,timeKillEvent,
+1001ad18,10,TerminatedCString,WINMM.dll,
+1001ad24,11,TerminatedCString,GetVersion,
+1001ad32,15,TerminatedCString,GetProcAddress,
+1001ad44,17,TerminatedCString,GetModuleHandleA,
+1001ad58,13,TerminatedCString,LoadLibraryA,
+1001ad68,13,TerminatedCString,SetErrorMode,
+1001ad78,11,TerminatedCString,LoadModule,
+1001ad86,12,TerminatedCString,FreeLibrary,
+1001ad94,19,TerminatedCString,GetModuleFileNameA,
+1001adaa,9,TerminatedCString,ReadFile,
+1001adb6,12,TerminatedCString,CloseHandle,
+1001adc4,12,TerminatedCString,CreateFileA,
+1001add2,15,TerminatedCString,SetFilePointer,
+1001ade4,19,TerminatedCString,OutputDebugStringA,
+1001adfa,15,TerminatedCString,GetProfileIntA,
+1001ae0c,9,TerminatedCString,lstrcpyA,
+1001ae18,20,TerminatedCString,GetCurrentProcessId,
+1001ae2c,13,TerminatedCString,KERNEL32.dll,
+1001ae3c,9,TerminatedCString,DeleteDC,
+1001ae48,13,TerminatedCString,SelectObject,
+1001ae58,19,TerminatedCString,CreateCompatibleDC,
+1001ae6e,24,TerminatedCString,GetSystemPaletteEntries,
+1001ae88,20,TerminatedCString,GetSystemPaletteUse,
+1001ae9e,13,TerminatedCString,DeleteObject,
+1001aeae,15,TerminatedCString,RealizePalette,
+1001aec0,14,TerminatedCString,SelectPalette,
+1001aed0,14,TerminatedCString,CreatePalette,
+1001aee0,14,TerminatedCString,GetDeviceCaps,
+1001aef0,14,TerminatedCString,StretchDIBits,
+1001af00,18,TerminatedCString,SetStretchBltMode,
+1001af14,11,TerminatedCString,StretchBlt,
+1001af22,7,TerminatedCString,PatBlt,
+1001af2c,7,TerminatedCString,BitBlt,
+1001af36,10,TerminatedCString,GetDIBits,
+1001af42,23,TerminatedCString,CreateCompatibleBitmap,
+1001af5c,9,TerminatedCString,SetPixel,
+1001af68,9,TerminatedCString,GetPixel,
+1001af72,10,TerminatedCString,GDI32.dll,
+1001af7e,10,TerminatedCString,HeapAlloc,
+1001af8a,9,TerminatedCString,HeapFree,
+1001af96,16,TerminatedCString,GetCommandLineA,
+1001afa8,12,TerminatedCString,HeapDestroy,
+1001afb6,11,TerminatedCString,HeapCreate,
+1001afc4,12,TerminatedCString,VirtualFree,
+1001afd2,13,TerminatedCString,VirtualAlloc,
+1001afe2,12,TerminatedCString,HeapReAlloc,
+1001aff0,15,TerminatedCString,RaiseException,
+1001b002,12,TerminatedCString,ExitProcess,
+1001b010,17,TerminatedCString,TerminateProcess,
+1001b024,18,TerminatedCString,GetCurrentProcess,
+1001b038,15,TerminatedCString,SetHandleCount,
+1001b04a,13,TerminatedCString,GetStdHandle,
+1001b05a,12,TerminatedCString,GetFileType,
+1001b068,16,TerminatedCString,GetStartupInfoA,
+1001b07a,24,TerminatedCString,FreeEnvironmentStringsA,
+1001b094,24,TerminatedCString,FreeEnvironmentStringsW,
+1001b0ae,20,TerminatedCString,WideCharToMultiByte,
+1001b0c4,22,TerminatedCString,GetEnvironmentStrings,
+1001b0dc,23,TerminatedCString,GetEnvironmentStringsW,
+1001b0f6,26,TerminatedCString,DisableThreadLibraryCalls,
+1001b112,10,TerminatedCString,WriteFile,
+1001b11e,20,TerminatedCString,MultiByteToWideChar,
+1001b134,13,TerminatedCString,LCMapStringA,
+1001b144,13,TerminatedCString,LCMapStringW,
+1001b154,10,TerminatedCString,GetCPInfo,
+1001b160,7,TerminatedCString,GetACP,
+1001b16a,9,TerminatedCString,GetOEMCP,
+1001b176,10,TerminatedCString,RtlUnwind,
+1001b182,15,TerminatedCString,GetStringTypeA,
+1001b194,15,TerminatedCString,GetStringTypeW,
+1001b444,13,TerminatedCString,smackw32.dll,1001b1bc
+1001b451,13,TerminatedCString,_CopyData@20,1001b2d0
+1001b45e,14,TerminatedCString,_SmackBlit@44,1001b2d4
+1001b46c,19,TerminatedCString,_SmackBlitClear@32,1001b2d8
+1001b47f,18,TerminatedCString,_SmackBlitClose@4,1001b2dc
+1001b491,18,TerminatedCString,_SmackBlitMask@52,1001b2e0
+1001b4a3,19,TerminatedCString,_SmackBlitMerge@52,1001b2e4
+1001b4b6,17,TerminatedCString,_SmackBlitOpen@4,1001b2e8
+1001b4c7,21,TerminatedCString,_SmackBlitSetFlags@8,1001b2ec
+1001b4dc,24,TerminatedCString,_SmackBlitSetPalette@12,1001b2f0
+1001b4f4,19,TerminatedCString,_SmackBlitString@8,1001b2f4
+1001b507,19,TerminatedCString,_SmackBlitTrans@48,1001b2f8
+1001b51a,20,TerminatedCString,_SmackBufferBlit@32,1001b2fc
+1001b52e,20,TerminatedCString,_SmackBufferClear@8,1001b300
+1001b542,20,TerminatedCString,_SmackBufferClose@4,1001b304
+1001b556,27,TerminatedCString,_SmackBufferCopyPalette@12,1001b308
+1001b571,31,TerminatedCString,_SmackBufferEndMultipleBlits@4,1001b30c
+1001b590,22,TerminatedCString,_SmackBufferFocused@4,1001b310
+1001b5a6,26,TerminatedCString,_SmackBufferFromScreen@16,1001b314
+1001b5c0,26,TerminatedCString,_SmackBufferNewPalette@12,1001b318
+1001b5da,20,TerminatedCString,_SmackBufferOpen@24,1001b31c
+1001b5ee,25,TerminatedCString,_SmackBufferSetPalette@4,1001b320
+1001b607,33,TerminatedCString,_SmackBufferStartMultipleBlits@4,1001b324
+1001b628,21,TerminatedCString,_SmackBufferString@8,1001b328
+1001b63d,24,TerminatedCString,_SmackBufferToBuffer@32,1001b32c
+1001b655,28,TerminatedCString,_SmackBufferToBufferMask@40,1001b330
+1001b671,29,TerminatedCString,_SmackBufferToBufferMerge@40,1001b334
+1001b68e,29,TerminatedCString,_SmackBufferToBufferTrans@36,1001b338
+1001b6ab,21,TerminatedCString,_SmackCheckCursor@20,1001b33c
+1001b6c0,14,TerminatedCString,_SmackClose@4,1001b340
+1001b6ce,29,TerminatedCString,_SmackColorRemapWithTrans@20,1001b344
+1001b6eb,19,TerminatedCString,_SmackColorTrans@8,1001b348
+1001b6fe,22,TerminatedCString,_SmackDDSurfaceType@4,1001b34c
+1001b714,16,TerminatedCString,_SmackDoFrame@4,1001b350
+1001b724,18,TerminatedCString,_SmackFrameRate@4,1001b354
+1001b736,21,TerminatedCString,_SmackGetKeyFrame@12,1001b358
+1001b74b,22,TerminatedCString,_SmackGetTrackData@12,1001b35c
+1001b761,13,TerminatedCString,_SmackGoto@8,1001b360
+1001b76e,25,TerminatedCString,_SmackIsSoftwareCursor@8,1001b364
+1001b787,18,TerminatedCString,_SmackNextFrame@4,1001b368
+1001b799,14,TerminatedCString,_SmackOpen@12,1001b36c
+1001b7a7,22,TerminatedCString,_SmackRestoreCursor@4,1001b370
+1001b7bd,21,TerminatedCString,_SmackSetSystemRes@4,1001b374
+1001b7d2,17,TerminatedCString,_SmackSimulate@4,1001b378
+1001b7e3,19,TerminatedCString,_SmackSoundCheck@0,1001b37c
+1001b7f6,21,TerminatedCString,_SmackSoundInTrack@8,1001b380
+1001b80b,19,TerminatedCString,_SmackSoundOnOff@8,1001b384
+1001b81e,32,TerminatedCString,_SmackSoundSetDirectSoundHWND@4,1001b388
+1001b83e,20,TerminatedCString,_SmackSoundUseDW@12,1001b38c
+1001b852,28,TerminatedCString,_SmackSoundUseDirectSound@4,1001b390
+1001b86e,20,TerminatedCString,_SmackSoundUseMSS@4,1001b394
+1001b882,20,TerminatedCString,_SmackSoundUseWin@0,1001b398
+1001b896,16,TerminatedCString,_SmackSummary@8,1001b39c
+1001b8a6,18,TerminatedCString,_SmackToBuffer@28,1001b3a0
+1001b8b8,21,TerminatedCString,_SmackToBufferRect@8,1001b3a4
+1001b8cd,18,TerminatedCString,_SmackToScreen@28,1001b3a8
+1001b8df,15,TerminatedCString,_SmackUseMMX@4,1001b3ac
+1001b8ee,19,TerminatedCString,_SmackVolumePan@16,1001b3b0
+1001b901,13,TerminatedCString,_SmackWait@4,1001b3b4
+1001b90e,14,TerminatedCString,_TimerFunc@20,1001b3b8
+1001b91c,15,TerminatedCString,_ailcallback@4,1001b3bc
+1001b92b,11,TerminatedCString,_radfree@4,1001b3c0
+1001b936,13,TerminatedCString,_radmalloc@4,1001b3c4
+1001c05c,10,string,Automatic,1001c044
+1001c068,20,string,Full screen 320x240,1001c048
+1001c07c,20,string,Full screen 320x200,1001c04c
+1001c090,27,string,Full screen 320x200 direct,1001c050
+1001c0ac,22,string,Standard Windows DIBs,1001c054
+1001c0cc,12,string,DIBSection,100010b0
+1001c0d8,32,string, with accelerated blitting (,100010b0
+1001c0fc,17,string,DisplayDibWindow,100012f0
+1001c110,6,string,GDI32,10001d10
+1001c118,17,string,SetDIBColorTable,10001d10
+1001c12c,17,string,CreateDIBSection,10001d10
+1001c140,11,string,WING32.DLL,10001d70
+1001c14c,13,string,WinGCreateDC,10001d70
+1001c15c,17,string,WinGCreateBitmap,10001d70
+1001c170,11,string,WinGBitBlt,10001d70
+1001c17c,15,string,WinGStretchBlt,10001d70
+1001c18c,23,string,WinGRecommendDIBFormat,10001d70
+1001c1a4,21,string,WinGSetDIBColorTable,10001d70
+1001c1bc,10,string,DDRAW.DLL,10001e30
+1001c1c8,17,string,DirectDrawCreate,10001e30
+1001c1dc,12,string,DISPDIB.DLL,10001e80
+1001c1e8,17,string,DisplayDibWindow,10001e80
+1001c1fc,23,string,ChangeDisplaySettingsA,100034f0
+1001c214,11,string,user32.dll,100034f0
+1001c220,14,string,MouseTypeWind,10003710
+1001c230,14,string,MouseTypeWind,10003710
+1001c240,14,string,MouseTypeWind,10003710
+1001c250,32,string,*** Smacker Version: 4.0a***,
+1001c2b0,6,string,Debug,10003b20
+1001c2b8,8,string,Smacker,10003b20
+1001c2c0,26,string,SmackOpen - file handle: ,10003b20
+1001c2e0,19,string,SmackOpen - file: ,10003b20
+1001c2f8,33,string,"Couldn't open the Smacker file
+",10003b20
+1001c31c,36,string,"Couldn't allocate Smack structure
+",10003b20
+1001c340,24,string,"Wasn't a Smacker file
+",10003b20
+1001c358,32,string,"Couldn't allocate track table
+",10003b20
+1001c378,33,string,"Couldn't allocate input buffer
+",10003b20
+1001c39c,31,string,"Couldn't allocate I/O buffer
+",10003b20
+1001c3bc,21,string,SmackOpen returned: ,10003b20
+1001c3d8,13,string,SmackClose: ,100052a0
+1001c3ec,10,string,MSS32.DLL,10007350
+1001c3f8,6,string,3.50F,10007350
+1001c400,22,string,Smacker Version Error,10007350
+1001c418,69,string,Smacker needs at least version 3.50F of MSS - playing without sound.,10007350
+1001c460,35,string,_AIL_minimum_sample_buffer_size@12,10007350
+1001c484,30,string,_AIL_allocate_sample_handle@4,10007350
+1001c4a4,19,string,_AIL_init_sample@4,10007350
+1001c4b8,24,string,_AIL_set_sample_type@12,10007350
+1001c4d0,32,string,_AIL_set_sample_playback_rate@8,10007350
+1001c4f0,29,string,_AIL_set_sample_user_data@12,10007350
+1001c510,25,string,_AIL_set_sample_volume@8,10007350
+1001c52c,22,string,_AIL_set_sample_pan@8,10007350
+1001c544,13,string,_AIL_serve@0,10007350
+1001c554,27,string,_AIL_sample_buffer_ready@4,10007350
+1001c570,27,string,_AIL_load_sample_buffer@16,10007350
+1001c58c,18,string,_AIL_end_sample@4,10007350
+1001c5a0,29,string,_AIL_release_sample_handle@4,10007350
+1001c5c0,21,string,_AIL_sample_status@4,10007350
+1001c5d8,27,string,_AIL_sample_buffer_info@20,10007350
+1001c5f4,12,string,_AIL_lock@0,10007350
+1001c600,14,string,_AIL_unlock@0,10007350
+1001c610,22,string,_AIL_register_timer@4,10007350
+1001c628,27,string,_AIL_set_timer_frequency@8,10007350
+1001c644,19,string,_AIL_start_timer@4,10007350
+1001c658,28,string,_AIL_release_timer_handle@4,10007350
+1001c674,22,string,_AIL_mem_alloc_lock@4,10007350
+1001c68c,21,string,_AIL_mem_free_lock@4,10007350
+1001c6a4,22,string,_AIL_get_preference@4,10007350
+1001c6bc,28,string,"Using Miles Sound System
+",10007810
+1001c6d8,32,string,"Couldn't allocate MSS memory
+",10007810
+1001c6f8,36,string,"Couldn't allocate sample handle
+",10007810
+1001c71c,12,string,DWSW32S.DLL,10007af0
+1001c728,11,string,DWSW32.DLL,10007af0
+1001c734,10,string,dws_ErrNo,10007af0
+1001c740,13,string,dws_DGetInfo,10007af0
+1001c750,10,string,dws_DPlay,10007af0
+1001c75c,13,string,dws_DDiscard,10007af0
+1001c76c,11,string,dws_DPause,10007af0
+1001c778,13,string,dws_DUnPause,10007af0
+1001c788,9,string,dws_XDig,10007af0
+1001c794,19,string,dws_DetectHardWare,10007af0
+1001c7a8,9,string,dws_Init,10007af0
+1001c7b4,9,string,dws_Kill,10007af0
+1001c7c0,11,string,dws_DClear,10007af0
+1001c7cc,23,string,"DiamondWare Digitized
+",10007ed0
+1001c7e4,25,string,"Using standard waveOut
+",10008210
+1001c800,32,string,WaveOut open failed - error #: ,10008210
+1001c924,44,string,Unable to set cooperative level - Error #: ,10008760
+1001c954,25,string,DirectSound using HWND: ,10008760
+1001c974,11,string,DSOUND.DLL,10008e30
+1001c980,18,string,DirectSoundCreate,10008e30
+1001c994,29,string,"Using DirectSound under MSS
+",10008fb0
+1001c9b4,21,string,"Using DirectSound
+
+",10008fb0
+1001c9cc,13,string,Using lpDS: ,10008fb0
+1001c9e0,42,string,Unable to create sound buffer - Error #: ,10009120
+1001ca10,24,string,Created sound buffer #:,10009120
+1001ca2c,48,string,Unable to create DirectSound object - error #: ,100092e0
+1001d318,20,string,8-bit 2x Interlaced,1000a7c0
+1001d32c,20,string,8-bit 2x Smoothing,1000a7c0
+1001d358,24,string,16-bit 2x Interlaced,1000a7c0
+1001d370,20,string,16-bit 2x Smoothing,1000a7c0
+1001d384,12,string, using MMX,1000a7c0
+1001f492,30,TerminatedUnicode,StringFileInfo,
+1001f4b6,18,TerminatedUnicode,040904E4,
+1001f4ce,24,TerminatedUnicode,CompanyName,
+1001f4e8,42,TerminatedUnicode,"RAD Game Tools, Inc.",
+1001f51a,32,TerminatedUnicode,FileDescription,
+1001f53c,50,TerminatedUnicode,Smacker Video Technology,
+1001f576,24,TerminatedUnicode,FileVersion,
+1001f590,10,TerminatedUnicode,4.0a,
+1001f5a2,30,TerminatedUnicode,LegalCopyright,
+1001f5c0,86,TerminatedUnicode,"Copyright (C) 1994-99 RAD Game Tools, Inc.",
+1001f61e,32,TerminatedUnicode,LegalTrademarks,
+1001f640,94,TerminatedUnicode,"Smacker is a trademark of RAD Game Tools, Inc.",
+1001f6a6,24,TerminatedUnicode,ProductName,
+1001f6c0,16,TerminatedUnicode,Smacker,
+1001f6d6,30,TerminatedUnicode,ProductVersion,
+1001f6f4,10,TerminatedUnicode,4.0a,
+1001f706,18,TerminatedUnicode,Comments,
+1001f718,58,TerminatedUnicode,Thank you for using Smacker!,
+1001f75a,24,TerminatedUnicode,For Support,
+1001f774,64,TerminatedUnicode,"For support, call 425-893-4300!",
+1001f7b8,2,PascalUnicode,,
+1001f7ba,2,PascalUnicode,,
+1001f7bc,2,PascalUnicode,,
+1001f7be,2,PascalUnicode,,
+1001f7c0,2,PascalUnicode,,
+1001f7c2,2,PascalUnicode,,
+1001f7c4,2,PascalUnicode,,
+1001f7c6,2,PascalUnicode,,
+1001f7c8,2,PascalUnicode,,
+1001f7ca,2,PascalUnicode,,
+1001f7cc,10,PascalUnicode,4.0a,
+1001f7d6,86,PascalUnicode,"Copyright (C) 1994-99 RAD Game Tools, Inc.",
+1001f82c,2,PascalUnicode,,
+1001f82e,2,PascalUnicode,,
+1001f830,2,PascalUnicode,,
+1001f832,2,PascalUnicode,,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

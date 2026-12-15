@@ -1,0 +1,151 @@
+{
+  "file": "atlas/IMAGINE/0024.bap",
+  "size": 401,
+  "sha256": "0b16ab8485b7c86d0cb9692798493a34a0472ab92edb223d069e0303c57a924d",
+  "names": [
+    "",
+    "BEGIN",
+    "DATADICT",
+    "NAME",
+    "dBaCharBeach",
+    "MAXSIZE",
+    "TEMPLATE",
+    "SND",
+    "DCT",
+    "FORMS",
+    "SndBaBeachOjoStory",
+    "dPropBeachOjo",
+    "SndBaBeachPipStory",
+    "dPropBeachPip",
+    "SndBaBeachBearStory",
+    "dPropBeachBear",
+    "SndBaBeachTreeloStory",
+    "dPropBeachTreelo",
+    "SndBaBeachTutterStory",
+    "dPropBeachTutter",
+    "END"
+  ],
+  "strings": [
+    ""
+  ],
+  "tokens": [
+    {
+      "offset": 309,
+      "op": "BEGIN",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 313,
+      "op": "SET",
+      "name": "NAME",
+      "name_id": 3,
+      "type": 2,
+      "raw": 4,
+      "value": "dBaCharBeach"
+    },
+    {
+      "offset": 321,
+      "op": "SET",
+      "name": "MAXSIZE",
+      "name_id": 5,
+      "type": 1,
+      "raw": 10,
+      "value": 10
+    },
+    {
+      "offset": 329,
+      "op": "SET",
+      "name": "TEMPLATE",
+      "name_id": 6,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "value": [
+        "SND",
+        "DCT"
+      ]
+    },
+    {
+      "offset": 345,
+      "op": "SET",
+      "name": "FORMS",
+      "name_id": 9,
+      "type": 4,
+      "raw": [
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          2,
+          19
+        ]
+      ],
+      "value": [
+        "SndBaBeachOjoStory",
+        "dPropBeachOjo",
+        "SndBaBeachPipStory",
+        "dPropBeachPip",
+        "SndBaBeachBearStory",
+        "dPropBeachBear",
+        "SndBaBeachTreeloStory",
+        "dPropBeachTreelo",
+        "SndBaBeachTutterStory",
+        "dPropBeachTutter"
+      ]
+    },
+    {
+      "offset": 393,
+      "op": "END",
+      "name": "DATADICT",
+      "name_id": 2
+    },
+    {
+      "offset": 397,
+      "op": "EOF",
+      "name": "",
+      "name_id": 0
+    }
+  ]
+}

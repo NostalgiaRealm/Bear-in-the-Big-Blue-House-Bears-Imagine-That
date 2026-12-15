@@ -1,0 +1,16 @@
+0000fa  BEGIN DATADICT
+0000fe    NAME = dBaStoryBeach
+000106    MAXSIZE = 10
+00010e    PROPDICT = dBaPropBeach
+000116    BACKDICT = dBaBgBeach
+00011e    CHARDICT = dBaCharBeach
+000126    MUSIC = SndBaMusicBeach
+00012e    TEMPLATE = ["BACKG"]
+00013a    FORMS
+            row[0] {"BACKG": "AniBaBkgBeach4"}
+            row[1] {"BACKG": "null"}
+            row[2] {"BACKG": "null"}
+            row[3] {"BACKG": "null"}
+            row[4] {"BACKG": "AniBaBkgBeach7"}
+000156  END DATADICT
+00015a  EOF
