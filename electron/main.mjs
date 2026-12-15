@@ -6,6 +6,13 @@ import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mj
 import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
   isGameNavigation, launchURL, userDataPath } from './runtime.mjs';
 
+// Under Wine, DXVK can crash the GPU process repeatedly before the cover
+// appears. Match the tested software-rendering switch before Chromium starts.
+// These two variables are set by Wine itself, including on shortcut launches.
+if (process.platform === 'win32' && process.env.WINELOADER && process.env.WINECONFIGDIR) {
+  app.commandLine.appendSwitch('disable-gpu');
+}
+
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {
   standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true,
 } }]);

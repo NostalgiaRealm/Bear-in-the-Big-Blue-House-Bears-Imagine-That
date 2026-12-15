@@ -24,7 +24,7 @@ Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-
 | macOS 13 or later | `mac-arm64.zip` or `mac-x64.zip` | Choose arm64 for Apple silicon or x64 for Intel. Extract the ZIP and open the app. |
 | Browser | `browser.zip` | Extract the ZIP and start the Play launcher for your system. |
 
-Version 1.0.1 fixes taps during dialogue, placing pieces in Bear Crafts, Sketchpad print colors and restarting after quitting. The installer retains the fix for the original 1.0.0 upgrade warning under Wine.
+Version 1.0.1 fixes taps during dialogue, placing pieces in Bear Crafts, Sketchpad print colors and restarting after quitting. The installer retains the fix for the original 1.0.0 upgrade warning under Wine. On Wine the Windows app automatically uses software rendering to prevent a blank window at startup.
 
 The browser ZIP includes launchers for all four desktop architectures. Extract the entire folder and open the matching Play file. It starts a local server and opens the game in your browser. Close the launcher after playing. A current browser is required.
 
