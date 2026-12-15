@@ -881,12 +881,33 @@ export function installUser32(m, host) {
   // --- input -----------------------------------------------------------------------
   let lastClick = { time: -1e9, x: 0, y: 0, hwnd: 0, button: 0 };
   const mouseKeys = () => (keyState[1] & 0x80 ? 1 : 0) | (keyState[2] & 0x80 ? 2 : 0) | (keyState[0x10] & 0x80 ? 4 : 0) | (keyState[0x11] & 0x80 ? 8 : 0) | (keyState[4] & 0x80 ? 0x10 : 0);
+  // A tap moves and presses in the same poll. Bear Crafts' 1001a100
+  // checks the *last moved* piece on button-down. Let its 0x7543 event
+  // reach 1001c170 first, preserving the order of subsequent events.
+  let pendingPress = null;
+  function waitingForMove(e) {
+    if (e.type !== 'down' || !u32[0x5476e4 >> 2]) return false;
+    const bench = u32[0x547724 >> 2];
+    if (!bench || i32[(bench + 4) >> 2] !== 1) return false;
+    const held = i32[(bench + 0x438) >> 2];
+    if (held < 0 || held >= i32[(bench + 0x14) >> 2]) return false;
+    const item = bench + 0x20 + held * 0x34;
+    return i32[(item + 0x18) >> 2] !== e.x || i32[(item + 0x1c) >> 2] !== e.y;
+  }
   const pumpInput = () => {
     host.cutscene?.pump();
     host.pollControls?.();
-    const events = host.input.poll();
+    if (pendingPress && host.nowMs() < pendingPress.until) return;
+    const buffered = pendingPress;
+    pendingPress = null;
+    const events = buffered?.events ?? host.input.poll();
     if (!events) return;
-    for (const e of events) {
+    for (let index = 0; index < events.length; ++index) {
+      const e = events[index];
+      if ((!buffered || index) && waitingForMove(e)) {
+        pendingPress = {events:events.slice(index), until:host.nowMs() + 100};
+        return;
+      }
       const time = host.nowMs() >>> 0;
       if (e.type === 'move' || e.type === 'down' || e.type === 'up') {
         cursorX = Math.max(0, Math.min(SW - 1, e.x | 0));

@@ -67,3 +67,16 @@ __pycache__/
 !/large-files/*.part-*
 !/tools/checks/focus.mjs
 !/tools/checks/focus.json
+
+# This checkout also holds private CD captures and host-specific test tooling.
+# The portable input driver and recorded actions below work from public inputs.
+/tools/parity/*
+!/tools/parity/README.md
+!/tools/parity/play.mjs
+!/tools/parity/replay.py
+!/tools/parity/exits.sh
+!/tools/parity/wait-exits.py
+!/tools/parity/inputs/
+/tools/parity/inputs/*
+!/tools/parity/inputs/continuous.txt
+!/tools/parity/inputs/free-sundae.txt

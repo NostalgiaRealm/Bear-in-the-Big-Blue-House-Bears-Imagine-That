@@ -11,7 +11,7 @@
     "native:build": "node tools/native/build.mjs",
     "native:check": "node tools/native/check.mjs"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bear’s Imagine That! — English PC game recompiled for WebAssembly.",
   "main": "electron/main.mjs",
   "author": "NostalgiaRealm",

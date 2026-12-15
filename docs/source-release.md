@@ -57,14 +57,14 @@ The compiler writes its own script hashes into `public/game/imagine.meta.json`. 
 
 ## Make the standalone player and desktop apps
 
-Run the following commands after a successful source build. The web packaging step stages the runtime and a checksum list under `work/release/`. [The archive builder](../tools/browser-zip.py) checks those files and adds the standalone server.
+Run the following commands after a successful source build. The web packaging step stages the runtime and a checksum list under `work/release/`. [The archive builder](../tools/browser-zip.py) checks those files and uses Go 1.24 or newer to build the local launchers. It also includes the standalone Python server.
 
 ```sh
 python3 tools/package-web.py
 python3 tools/browser-zip.py
 ```
 
-Extract the resulting ZIP from `work/release/`. Run `python3 serve.py` from the directory containing the script and open the local address it prints.
+Extract the resulting ZIP from `work/release/`. Open the Play launcher for your platform. To run the standalone fallback manually, start `python3 serve.py` and open the printed address.
 
 The desktop packages use the same staged browser files and a sandboxed Electron wrapper. These commands target a Linux x86-64 build host with npm, Wine and a graphical session. Electron and electron-builder download platform tools on first use. macOS packaging uses a hash-checked copy of rcodesign 0.29.0. Allow space for both the unpacked applications and the compressed downloads.
 
@@ -73,8 +73,8 @@ python -m pip install Pillow==12.3.0 pefile
 npm ci
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.0/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.0/win-unpacked/bearsimaginethat.exe native-builds/1.0.0/*-win-x64.exe
+npm run native:check -- native-builds/1.0.1/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.1/win-unpacked/bearsimaginethat.exe native-builds/1.0.1/*-win-x64.exe
 ```
 
 For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Native macOS and Windows gameplay were not verified.

@@ -60,12 +60,91 @@ const skip=new CutsceneSkipInput(token=>{
   keep('skips',[performance.now(),token]);
 });
 function token(){return Atomics.load(ctrl,C.token)}
+// Only populated rows and the list controls are live when names exist.
+// An empty list remains a safe place to skip the spoken sign-in cue.
+const students=new Set();
+function trackStudent(path,data) {
+  if(!/STUDENTS[\\/]PLYR\d+$/i.test(path))return;
+  if(data)students.add(path);else students.delete(path);
+}
 const guest=()=>!!(entry||scene?.nameEntry);
 let showKeyboard=false;
+// While a room object responds, another object or doorway can still be used.
+// The bounds of the authored room masks reserve those taps for the guest.
+// Atlas still resolves the actual silhouette and any overlapping objects.
+// Keep the full area skippable for introductory clips and the radio song.
+const roomTargets={
+  FrontHall:[[204,170,469,388],[80,54,144,432],[484,56,544,421],[169,275,230,391],[237,122,346,192],[523,241,584,309]],
+  LivingRoom:[[0,0,36,480],[69,130,182,323],[350,265,403,310],[470,172,535,244],[143,218,368,295],[200,109,481,228],[529,115,574,143]],
+  Kitchen:[[604,0,640,480],[431,59,579,349],[411,199,512,247],[311,157,420,242],[114,0,239,185],[312,53,417,126],[29,262,410,445]],
+  OtterPond:[[0,0,36,480],[604,0,640,480],[337,138,370,173],[0,276,245,424],[462,248,640,325],[390,330,523,420]],
+  Upstairs:[[149,185,306,357],[366,356,614,425],[604,0,640,480],[0,0,44,386],[382,54,419,126],[474,194,535,282],[75,277,160,321]],
+  Bedroom:[[0,0,36,480],[514,175,635,278],[316,216,421,288],[366,100,447,175],[284,224,313,258],[523,391,596,444]],
+  Bathroom:[[604,0,640,480],[0,326,73,429],[535,399,640,480],[511,57,608,162],[177,222,374,410]],
+  Attic:[[604,0,640,480],[206,171,391,405],[0,285,117,478],[212,66,273,156],[545,194,640,258],[381,62,550,90]]
+};
+function roomTap(name,x,y){
+  if(/ SndHoRollover\/NoSketch1?$/.test(name))return y>=400;
+  if(/ AniHo\w+\/Anim\d*$/.test(name))return true;
+  const clip=/(?:VidHo|SndHo)(FrontHall|LivingRoom|Kitchen|OtterPond|Upstairs|Bedroom|Bathroom|Attic)(\w+)(?:\.smk|\/Play)$/.exec(name);
+  if(!clip||/^(?:First|Rtn|WelcomeBack|SketchFull|Song|Ending)$/.test(clip[2]))return false;
+  return roomTargets[clip[1]].some(([l,t,r,b])=>x>=l&&x<r&&y>=t&&y<b);
+}
+// Dialogue often continues after the workbench or the song sheet is live.
+// Let Atlas hit-test their controls, including the page text and movable pieces.
+function craftOrJamTap(name,x,y){
+  const back=x<72&&y<66;
+  if(/ SndPp(?:VOStory|Instruct|Icon|Roll)/i.test(name)){
+    return back||(x>=157&&x<493&&y<86)||(x>=125&&x<533&&y>=138&&y<291)
+      ||(x>=115&&x<535&&y>=403&&y<446)||(x>=158&&x<478&&y>=321&&y<451)
+      ||(x>=521&&x<629&&y>=306&&y<457);
+  }
+  if(/VidPp(?!LongIntro|ShortIntro|Exit).*\.smk$/i.test(name))return back;
+  if(/ SndBcInstruct\/BluePrint$/i.test(name))
+    return back||(x>=11&&x<355&&y>=166&&y<459)||(x>=397&&y<389);
+  if(/ SndBcInstruct\/PrintBox$/i.test(name))
+    return y>=205&&y<277&&((x>=211&&x<307)||(x>=352&&x<424));
+  if(/ SndBc(?:Id|Objects|Rollover|Reaction\/Good|Instruct\/(?!Complete\d))/i.test(name))
+    return y<=145||x<82||(y<=305&&(x<220||x>460))||(x>=156&&x<488&&y>=145)
+      ||(x>=512&&x<612&&y>=339&&y<443)||(x<488&&y>=383);
+  return false;
+}
 function interactiveTap({x,y}){
-  if(guest())return (x>=52&&x<=463&&y>=105&&y<=158)||(x>=535&&y>=160&&y<=320)||(x<120&&y>405);
   const name=scene?.name||'';
+  // The guest list, delete confirmation and room exits remain live during speech.
+  if(guest()||/ SndSi/i.test(name))
+    return (x>=52&&x<=463&&y>=105&&(y<=158||students.size>0&&y<=404))||(x>=535&&y>=160&&y<=320)||(x<120&&y>405);
+  if(/VidHoQuitConfirm(?:Loop)?[.]smk$/i.test(name))
+    return y>=92&&y<=178&&((x>=176&&x<269)||(x>=361&&x<456));
+  if(/ SndHoExit\//i.test(name))
+    return (x<180&&y>=245&&y<375)||(x>=437&&y>=173&&y<389)||(x>=282&&x<373&&y>=289&&y<430);
+  if(/ SndSketchInstruct\//i.test(name))
+    return (x<68&&y<68)||(x>=217&&x<332&&y>=401)||(x>=408&&x<=510&&y>=369&&y<448)||
+      (x>=208&&x<=423&&y>=195&&y<=278&&/PrintDlg/i.test(name));
+  if(craftOrJamTap(name,x,y))return true;
+  if(roomTap(name,x,y))return true;
   if(/sndMap\/HouseMapOjo/i.test(name))return y<430;
+  // Tutter still accepts direction and music changes during spoken lines.
+  if(/ SndPt/i.test(name)){
+    if(x<72&&y<72)return true;
+    if(/Instruct\/Fairy(?:Intro|Idle)/i.test(name))
+      return (x>=90&&x<255&&y>=28&&y<201)||(x>=320&&x<510&&y>=38&&y<173)||
+        (x>=140&&x<345&&y>=177&&y<354)||(x>=350&&x<545&&y>=180&&y<355);
+    return y>=393&&[159,325,494].some(center=>Math.abs(x-center)<=37);
+  }
+  // Keep the bookmark, rolls and sticker placement usable while Ojo talks.
+  if(/ SndBa/i.test(name)){
+    if(/Instruct\/ModeOjo/i.test(name))
+      return (x>=80&&x<515&&y>=55&&y<=342)||(x>=502&&x<560&&y>=66&&y<122)||
+        (x>=15&&x<72&&y>=98&&y<157);
+    if(/Instruct\/(?:SettingOjo|FreeOjo|TreeloSelectMode)/i.test(name))
+      return (x<73&&y<75)||(x>=96&&x<=469&&y>=42&&y<=348);
+    if(/TreeloTitle/i.test(name))return x<73&&y<75;
+    if(x<73&&y<236||x>=512&&y>=40&&y<=320||x<=506&&y>=390||
+       y>=333&&y<=379&&(x<=96||x>=445&&x<=521))return true;
+    if(/Instruct\/PrintOjo/i.test(name)&&x>=194&&x<=434&&y>=188&&y<=288)return true;
+    return x<508&&y<376&&/SndBa(?:Prop|Instruct\/(?:Char|Treelo|Stick|Scroll|IdleSticker))/i.test(name);
+  }
   if(/SndSbCatInstruct/i.test(name))return y>=300||x<70&&y<70;
   if(/(?:SndSbInstruct|SbV|Sbv)/i.test(name))return y>200||x>400||x<200;
   return false;
@@ -227,7 +306,7 @@ worker.onmessage=async({data:m})=>{
     case 'reset':audio.reset();break;
     case 'mic':record(m).catch(()=>signal(C.recording,-1));break;
     case 'persist':
-      try{await storage.write(m.path,m.data);keep('saves',[at,m.path,m.data?.length]);signal(C.saved,1)}
+      try{await storage.write(m.path,m.data);trackStudent(m.path,m.data);keep('saves',[at,m.path,m.data?.length]);signal(C.saved,1)}
       catch(e){signal(C.saved,-1);notice(e.message)}
       break;
     case 'settings':localStorage.setItem('bear2.settings',JSON.stringify(m.entries));break;
@@ -252,7 +331,8 @@ worker.onmessage=async({data:m})=>{
     case 'exit':case 'crash':
       recorder.release();audio.reset();running=false;worker.terminate();
       if(m.t==='crash'){stats.errors.push(m.stack);fail(m.message);console.error(m.stack)}
-      else{cover.hidden=false;status.hidden=true;play.hidden=false;play.onclick=()=>location.reload()}
+      // Prepare a fresh cover now so the next Play gesture also unlocks audio.
+      else location.reload();
       break;
   }
 };
@@ -266,5 +346,6 @@ if(debug)window.imagine={stats,display,audio,storage,recorder,ctrl,get scene(){r
     screen:[display.screen.width,display.screen.height],fullscreen:!!document.fullscreenElement,
     scene,entry:guest(),audio:audio.stats(),cursors:display.cursors,native:stats.snapshots.at(-1)?.[1],errors:stats.errors})};
 storage.files().then(saved=>{
+  for(const [path,data] of saved)trackStudent(path,data);
   worker.postMessage({...shared,debug,saved,benchmark:location.search.includes("check="),settings:JSON.parse(localStorage.getItem('bear2.settings')||'[]')});
 }).catch(e=>fail(e.message));

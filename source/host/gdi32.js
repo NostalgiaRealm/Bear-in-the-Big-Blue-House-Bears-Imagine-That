@@ -265,7 +265,7 @@ export function installGdi32(m, host) {
       case 26: return 0;
       case 28: return 0;
       case 30: return 0;
-      case 38: return print ? 0x0001 | 0x0008 | 0x0800 | 0x0200 | 0x2000 : 0x0001 | 0x0008 | 0x0200 | 0x0800 | 0x0080;  // RASTERCAPS: STRETCHDIB (printer), BITBLT, BITMAP64, RC_PALETTE (display), DI_BITMAP, STRETCHBLT, DIBTODEV
+      case 38: return print ? 0x0001 | 0x0008 | 0x0800 | 0x0200 | 0x2000 : 0x0001 | 0x0008 | 0x0200 | 0x0800 | 0x0080;  // RASTERCAPS: STRETCHDIB (printer), BITBLT, BITMAP64, DI_BITMAP, STRETCHBLT, DIBTODEV
       case 40: case 42: case 44: return 36;
       case 88: case 90: return print ? 300 : 96;  // LOGPIXELSX/Y
       case 104: return 0;           // SIZEPALETTE
@@ -628,16 +628,10 @@ export function installGdi32(m, host) {
     }
     return k;
   });
-  m.api(G + 'GetSystemPaletteEntries', 4, (hdc, start, n, p) => {
-    if (!p) return 256;
-    let k = 0;
-    for (; k < n && start + k < 256; k++) {
-      const c = sysPal[start + k];
-      const e = p + k * 4;
-      u8[e] = c >> 16; u8[e + 1] = (c >> 8) & 255; u8[e + 2] = c & 255; u8[e + 3] = 0;
-    }
-    return k;
-  });
+  // The display reports 16-bit color, SIZEPALETTE 0 and no RC_PALETTE.
+  // Leave the caller's initialized DIB table intact. In particular, Atlas
+  // initializes the Sketchpad print table to a 256-step grayscale ramp.
+  m.api(G + 'GetSystemPaletteEntries', 4, () => 0);
   m.api(G + 'SetSystemPaletteUse', 2, (hdc, use) => { const old = sysPalUse; sysPalUse = use; return old; });
   m.api(G + 'GetSystemPaletteUse', 1, (hdc) => DC(hdc) ? sysPalUse : 0);
 

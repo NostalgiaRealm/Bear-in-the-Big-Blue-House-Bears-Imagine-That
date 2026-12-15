@@ -290,7 +290,11 @@ export function installMedia(m) {
     }
     for(const v of voices.values()){
       if(v.status!==4||v.loops!==1||!v.label||v.skip)continue;
-      if(/(?:music|sfx|ambient|keyboard|rollover|loop|soundeffect|fx\d|(?:SndHoExit|SndPp)Roll\/|\/(?:Clear|Bell)Roll)/i.test(v.label))continue;
+      // Only a music sprite denotes a score. SndPtInstruct/InstructMusic
+      // is Tutter's spoken explanation of the three replay buttons.
+      // The empty sketchbook replies are spoken on click, despite being
+      // stored in the same sprite as the short hover sounds.
+      if(/(?:music(?=[^/]*\/)|sfx|ambient|keyboard|rollover(?!\/NoSketch1?$)|loop|soundeffect|fx\d|(?:SndHoExit|SndPp)Roll\/|\/(?:Clear|Bell)Roll)/i.test(v.label))continue;
       if(/^LAGRZ2\//i.test(v.label)&&!v.label.endsWith('/Enter'))continue;
       if(!best||v.token>best.token)best=v;
     }
