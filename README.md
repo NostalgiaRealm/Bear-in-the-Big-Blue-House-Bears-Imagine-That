@@ -24,6 +24,10 @@ Choose a file from the [release page](https://github.com/NostalgiaRealm/Bear-in-
 | macOS 13 or later | `mac-arm64.zip` or `mac-x64.zip` | Choose arm64 for Apple silicon or x64 for Intel. Extract the ZIP and open the app. |
 | Browser | `browser.zip` | Extract the ZIP and run `python3 serve.py` from the directory containing the script. Open the local address it prints and leave the server running. |
 
+**Windows installer revision 2** fixes a false “already running” warning under Wine. If you saw that warning, download the installer again. Setup checks the executable in the selected folder and lets you retry after closing a running game. The portable ZIP is unchanged.
+
+Both Windows editions passed sign-in, the Sundae Bar and a saved-guest restart under Wine 11.23 Staging. Native Windows gameplay remains unverified.
+
 The Windows downloads are unsigned. The macOS apps have ad hoc signatures and no Apple notarization. Your operating system may warn you or block startup. The browser ZIP uses a local server for the isolation headers and byte-range requests the game needs.
 
 ## Decompiled game source
