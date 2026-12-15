@@ -1,0 +1,150 @@
+//WinButtons.datadict
+// Default menu of buttons on the Windows side
+BEGIN DATADICT
+
+MAXSIZE 40
+NAME	WinButtonDict
+INDEX   0
+
+// This data is all read in LSMain.CPP
+// NOTE: all sprite are automatically instanced so that you don't have to worry about using the same one in 2 different locations
+
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//		General Notes
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// about x and y locations - if you put 0,0 then the art can be placed by the sprites properties or in the sprite (Movie Sprites)
+// Text Background color can only be changed at the text sprite level
+// do not preload anything that is going to be loaded by this dict unless you always want it on screen
+
+
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//	Keys used throughout this <menu>
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// ******************** SIGN IN KEYS ****************************
+// Do you want to run signin for this launcher?
+// <= 0 no, > 0 yes
+BOOT_SIGNIN	1
+
+// Application Name to use in FileIO structure
+// IMPORTANT -- DO NOT USE AN EXISTING ONE! CONSULT THE APP NAME LIST!
+APP_NAME	(Imagine)
+
+// Which button is the play button? The name of the button in the 
+// <PICTURE> column below
+PLAY_BTN	BtnSiPlay
+
+
+// ******************** SIGN IN KEYS ****************************
+
+// this is the background blob to load - this must be a blob even if you never change the background
+BACKGROUND 	LaBack
+
+// The error dialog sprites 
+// - these are displayed if Atlas says it can't find the app to fork to
+// - it is possible that Atlas will still try and fork, in which case it will
+//		provide dialogs for issues such as placing the cd in the drive
+// - this dialog will also be used for an attempt to add an already existing name
+//
+DIALOG_SPRITE 	AniSiErrorDialog
+DIALOG_TEXT 	null	//txtDialogBoxText
+DIALOG_OK		BtnSiOk
+
+// the exit button (in case you need to change it for palette reasons)
+EXIT_BUTTON 	BtnSiExit
+
+// Use this Sprite for the Cursor - make sure INTERACTIVE is false!
+//CURSOR_SPRITE	AniLaCursor
+
+// The FX name to use for rollover, highlights, etc.
+HIGHLIGHT_FX	rollover
+
+// Added by JH
+// Row (1..N rows total) of the internet link button
+INTER_LINK_BTN_ROW	0
+
+// oldsignin == 4 is TT10
+OLD_SIGNIN			0
+
+USE_HARDPATH		0
+
+VISITOR_NAME		()
+
+DUPLICATE_ERROR_STRING	(You've already entered this name.\nPlease choose another name.\n\nUpper and lower case letters are\nequivalent, so be sure to change a \nletter or number to a different one.)
+
+//STREAMING_BACK_SOUND	SndSiAmbient
+
+//NAME_LENGTH	#	// maximum name length in characters
+
+SHOW_BUTTONS_WITH_SIGNIN	0
+
+// changes OK functionality to launch Typing Tutor app
+OK_LAUNCHES	1
+LOAD_BAP 1
+
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//		The Forms Dict entries
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+// PICTURE is the name of the <button> sprite to go along with each option
+	// PIC_X is the x location where PICTURE should be placed on screen
+	// PIC_Y is the y ...
+	// The sprites for this should be interactive false since the hotspot below is what is really clicked on
+
+// HOTSPOT is the name of the hotspot that covers the button and it's text sprite if there is one (that is why the pictures and their text sprites are NOT interactive)
+	// HS_X is the x location where HOTSPOT should be placed on screen
+	// HS_Y is the y ...
+
+// TEXTSPRITE is the name of the text sprite that coincides with the PICTURE
+// if the name is put as NONE then no text sprite is loaded, and the following fields are ignored.
+// However, something must be put in them (0 is fine) so that the dict still has the right number of entries
+	// TEXT_X is the x location where TEXTSPRITE should be placed on screen
+	// TEXT_Y is the y ...
+	// TEXT_LABEL is the text to be placed within the text sprite (this will override whatever may be in the text sprite, so don't put anything in there)
+	// START_R START_G START_B are the non-highlighted RGB color values for the text sprite
+	// END_R END_G END_B are the  RGB color values to highlight the text sprite
+
+
+// LAUNCH_NAME is either the name of the app to launch, or use the key <NEW_MENU> if you want to load a new menu (datadict full of buttons), or use <POPUP> to launch a popup method.
+
+	// LAUNCH_INFO is either the dialog to display on an error if attempting to launch an application OR
+		// the name of the datadict containing the menu to branch to
+
+// The following key is only used on the windows side - it will be ignored on the mac side if it is present
+// COMMAND_LINE	is the name of the command line if any to use when launching the application.
+	// use <NONE> if there isn't one
+
+// POPUP
+
+// If this <button> is given a POPUP key, it will only appear
+// when another a button that LAUNCH_NAME calls this POPUP key
+// All popup sprites should have prop.sprite set to visible false
+// they will be loaded w/ each dict's main buttons
+// use "0" to indicate that this is a normal button.
+// use "PERM" to indicate permanent item -- these items cannot be manipulated!
+
+// QUITAPP
+// 0 false, 1 true
+// Let the launcher to know whether or not terminate and stealth launch next app (true)
+// or stay in the background running simultaneously (false)
+// On Windows, use FALSE for launching Internet Browser
+// On Macintosh, use TRUE for launching Internet Browser
+
+// PASS_DICT_TO_PM
+// () leave it blank or put string name of dictionary to load
+
+// ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+//	NOTE:  EACH ROW REPRESENTS A BUTTON.
+//	ONLY PUT IN THE ROWS YOU WANT - THE ONLY MANDATORY BUTTON IS THE EXIT BUTTON LISTED ABOVE
+
+TEMPLATE[
+	PICTURE		PIC_X 	PIC_Y 	HOTSPOT 		HS_X 	HS_Y 	TEXTSPRITE 	TEXT_X 	TEXT_Y 	TEXT_LABEL 			START_R START_G START_B END_R END_G END_B	LAUNCH_NAME 					LAUNCH_INFO		COMMAND_LINE	POPUP	QUITAPP]
+FORMS [
+// keep the internet button as the first in this list
+
+  	BtnSiPlay	0       0    	none	0	0	none	0	0	()	0	0	0	0	0	0	(Imagine.bap)		(Please run setup again.)	(NONE)	0	1
+]
+
+END DATADICT

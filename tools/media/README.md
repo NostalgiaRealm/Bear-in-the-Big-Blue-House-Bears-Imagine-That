@@ -4,13 +4,13 @@
 
 ## Build the decoder
 
-The [main build](../build.sh) compiles the media decoder separately from the game. To change or relink it without a CD, use Zig 0.17.1 and run the following command at the repository root. Set `ZIG` to an absolute executable path if needed.
+The [main build](../build.sh) compiles the media decoder separately from the game. To change or relink just the decoder, use Zig 0.17.1 and run the following command at the repository root. Set `ZIG` to an absolute executable path if needed.
 
 ```sh
 bash tools/media/build.sh --decoder-only
 ```
 
-The output is `public/media/decoder.wasm`. The player loads this file separately. The normal build also uses the supplied CD to regenerate `public/media/labels.json` with [the audio indexer](index.py). The frame decoder accepts one caller-owned Smacker packet at a time. This limits the memory needed for long clips.
+The output is `public/media/decoder.wasm`. The player loads this file separately. The normal build also reads the prepared Atlas resources from the checkout to regenerate `public/media/labels.json` with [the audio indexer](index.py). The frame decoder accepts one caller-owned Smacker packet at a time. This limits the memory needed for long clips.
 
 ## Native interface map
 

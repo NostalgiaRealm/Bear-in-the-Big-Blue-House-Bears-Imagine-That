@@ -34,13 +34,17 @@ The Windows downloads are unsigned. The macOS apps have ad hoc signatures and no
 
 Browse the [decompilation guide](original-game-decompiled/README.markdown), [native code](original-game-decompiled/decompiled/) and [authored programs](original-game-decompiled/authored-content/). The listings cover the Atlas player, game DLL and support modules. The decoded Atlas programs include Sundae Bar.
 
-The C listings are reconstructed pseudocode. The port translates the original machine code from CD to WebAssembly. You can read the listings without a CD.
+The C listings are reconstructed pseudocode. The browser build translates the original machine code included on `main` to WebAssembly. The standalone decompilation archive contains text only.
 
 The v1.0.0 downloads include `Bears-Imagine-That-1.0.0-original-game-decompiled.tar.gz`, a matching `.sha256` checksum and a per-file manifest. The manifest identifies the source commit added after the original release tag.
 
-## Build from your own CD
+## Build from main
 
-Follow the [source build guide](docs/source-release.md). The repository contains the browser and desktop hosts, compiler, address tables and media decoder. Supply your own matching English CD to compile the native modules and prepare the retail resources. No Windows installation is required. The game is catalogued as a 1999 PC title. This disc was mastered on 10 April 2000.
+**The `main` branch includes the game files needed to build and play.** The v1.0.0 source tag predates these inputs. The browser build requires no CD, ISO, Git LFS, 7-Zip or Windows installation.
+
+Follow the [source build guide](docs/source-release.md) to install the compiler dependencies. Then run `bash tools/build.sh` or `npm run build`. The build automatically prepares local copies from [original-game/disc](original-game/disc/) and the [split resource file](large-files/). Start the local player with `python3 tools/serve.py --port 47638` and open [the game](http://127.0.0.1:47638/).
+
+The guide also covers [optional manual preparation](docs/source-release.md#optional-manual-preparation) from the included files or a matching English CD. The game is catalogued as a 1999 PC title. The disc was mastered on 10 April 2000.
 
 See [how the game runs](docs/recompiler.md), [decoder sources and licenses](tools/media/README.md) and [maintenance notes](AGENTS.md). Testing focused on Sundae Bar. The other activities and ending are included and have not received complete playthroughs.
 

@@ -8,7 +8,7 @@ if [[ -f original-game-decompiled/manifest.json && -f tools/recovery/reconcile.p
     python3 tools/recovery/media.py --verify
     python3 tools/recovery/reconcile.py --verify
 else
-    python3 tools/prepare-source.py --verify
+    python3 -B tools/prepare-source.py
     python3 tools/recovery/atlas.py
 fi
 python3 tools/files.py

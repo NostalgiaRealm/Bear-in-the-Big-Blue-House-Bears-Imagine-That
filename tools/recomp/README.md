@@ -1,6 +1,6 @@
 # Imagine static recompiler
 
-Run from the project root. [The full build](../build.sh) verifies the disc and decompilation manifests, builds the browser assets and media decoder, then invokes this compiler. To run just the compiler and checks against the prepared CD, use the following commands.
+Run from the project root. [The full build](../build.sh) prepares the included game files, verifies the inputs, builds the browser assets and media decoder, then invokes this compiler. To run just the compiler and checks against the prepared files, use the following commands.
 
 ```sh
 mkdir -p work/native

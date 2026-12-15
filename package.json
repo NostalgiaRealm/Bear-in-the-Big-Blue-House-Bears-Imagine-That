@@ -5,6 +5,7 @@
   "scripts": {
     "build": "bash tools/build.sh",
     "start": "python3 tools/serve.py",
+    "check": "node tools/checks/focus.mjs 1 --no-captures",
     "probe": "node tools/probe.mjs",
     "desktop": "electron .",
     "native:build": "node tools/native/build.mjs",

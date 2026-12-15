@@ -1,0 +1,45 @@
+BEGIN DATADICT
+
+MAXSIZE 10
+NAME	xLauncherDict
+INDEX 	0
+
+// NOTE: if this datadict is NOT present, the app will just run to the main-menu
+
+// TYPE can be EXT_BMP, BLOB, SEQ_DICT or SPRITE (includes videos... and will go away on end anim if time_delay is set to -1)
+		// if using SEQ_DICT, end with a private message of either
+		// NEXT: to go to next item in this list or 
+		// NEW_MENU: to go to the Main Menu
+
+		// Use CVIDEO type for a centered video sprite
+
+// NAME is the name of the external bitmap (must be in parenthesis), the name of the blob, the name of the sprite, or the name of the sequence dict
+
+// INTERRUPTABLE - should input (click, pickup, or keyboard) move you to the next item in the list or be ignored
+// 0 is false, 1 is true, > 1 means to allow interruption after that many miliseconds
+
+// TIME_DELAY is in miliseconds.  -1 means that the item stays up till endanim if a sprite, or till the sequence dict calls next
+// OR, if it is interruptable, and gets interrupted
+
+// DELETE_ALL_AFTERWARDS - should all sprites loaded by the code that runs this datadict be deleted before running the main menu?
+// 0 is false, anything else is true
+
+// CUTTOBLACK - should the app cut to black after this item?
+// 0 is false, anything else is true
+
+// PLAY_EVERY_TIME - should this item play each time the launcher loads?
+// 0 is false, meaning if you run an app from launcher, it will not replay when the launcher restarts
+// 1 is true
+
+TEMPLATE [	TYPE	NAME	INTERRUPTABLE	TIME_DELAY 	DELETE_ALL_AFTERWARDS	CUTTOBLACK	PLAY_EVERY_TIME ]
+FORMS [	
+//EXT_BMP	(Title.bmp)	1	3000			1		1		1
+//SPRITE LaKAVideo	1	-1    			1		1		0
+//BLOB	bgDemoBG	1	3000			1		1		0
+
+SPRITE VidKASplash	1	-1    			1		1		0
+SPRITE VidHensonSplash	1	-1    			1		1		0
+
+]
+	 
+END DATADICT

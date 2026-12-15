@@ -4,15 +4,19 @@ Start with [the player guide](README.md) and [the source build](docs/source-rele
 
 ## Published decompilation
 
-The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Keep the published directories separate from the generated build inputs beside them. Leave the local research tree in place. The CD preparation step preserves the published files and refuses to replace existing build or research inputs.
+The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Preparation creates local working files beside the published directories. Preserve the published listings and any local research. Use a fresh checkout to try alternate inputs.
 
-Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the committed listings in `work/release/`. It writes a compressed archive, SHA-256 checksum and per-file manifest. The source commit can differ from the original application tag.
+Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the committed text listings in `work/release/`. This writes a compressed archive, SHA-256 checksum and per-file manifest. The archive excludes the game files in `original-game/` and `large-files/`. The source commit can differ from the original application tag.
 
 ## Build and run
 
-Prepare the owner’s media once in a new checkout. Run `bash tools/build.sh`, `node tools/probe.mjs` and `python3 tools/serve.py --port 47638`. The [local URL](http://127.0.0.1:47638/) must have cross-origin isolation for the worker and AudioWorklet. Append `?debug` for `imagine.snapshot()` and `imagine.stats`.
+On `main`, run `bash tools/build.sh` or `npm run build` after installing the [build dependencies](docs/source-release.md). Both prepare missing local inputs automatically. The 391 selected game files come from `original-game/disc/` and the three parts of `IMAGINE.RES` in `large-files/`. Each part is at most 48 MiB. Keep [the part checksums](large-files/SHA256SUMS) with them. The browser build needs no CD, Git LFS or 7-Zip.
 
-The complete research workspace also has a private `AGENTS-local.md` handoff, the recovery guide in `original-game-decompiled/README.md`, the full native analysis, reports in `evidence/` and additional checks. Keep that analysis intact. The build verifies those original inventories when present. A public checkout reads the compact [compiler inputs](tools/source-inputs/) instead. Never stage game files, local paths, private research results, application profiles, deployment tools, or generated binaries. Keep scratch files in `work/`.
+Preparation assembles a verified working copy in `original-game-decompiled/disc/` and reproduces the installed layout. For manual setup run `python3 tools/prepare-source.py`. The [optional CD workflow](docs/source-release.md#optional-manual-preparation) accepts `--iso` or `--disc-dir`.
+
+Run `node tools/probe.mjs` and `python3 tools/serve.py --port 47638`. The [local URL](http://127.0.0.1:47638/) must have cross-origin isolation for the worker and AudioWorklet. Append `?debug` for `imagine.snapshot()` and `imagine.stats`.
+
+The complete research workspace also has a private `AGENTS-local.md` handoff, the recovery guide in `original-game-decompiled/README.md`, the full native analysis, reports in `evidence/` and additional checks. Keep that analysis intact. The build verifies those original inventories when present. A public checkout reads the compact [compiler inputs](tools/source-inputs/) instead. Keep the original inputs in `original-game/disc/` and `large-files/` unchanged. Keep all other media, prepared copies, local paths, private research results, application profiles, deployment tools and generated binaries out of the Git index. Keep scratch files in `work/`.
 
 ## Code map
 

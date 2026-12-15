@@ -4,7 +4,7 @@
 
 ## From retail to the browser
 
-[Preparation](../tools/prepare-source.py) reproduces the Windows installation profile with a virtual CD on drive D and the application under `C:\KA\Bear2`. The player starts where the launcher would enter IMAGINE.EXE. The disc supplies the binary images, movies and authored Atlas programs.
+[Preparation](../tools/prepare-source.py) reproduces the Windows installation profile with a virtual CD on drive D and the application under `C:\KA\Bear2`. The player starts where the launcher would enter IMAGINE.EXE. The build prepares the binary images, movies and authored Atlas programs from the files included on `main`. The virtual drive reads that local copy.
 
 [The file mapper](../tools/files.py) maps CD and installed files. [The compiler](../tools/recomp/build.py) links nine PE32 images and emits 9,905 Wasm bodies plus 18 compiler helper substitutions. A single WebAssembly module permits calls through vtables, callbacks and shared globals with the original 32-bit pointers. It contains compiled basic blocks and data. Translation takes place at build time. The compiler emits `tools/recomp/out/address-map.csv` with Wasm function, table slot, relocated address, module, original address and RVA.
 

@@ -55,3 +55,15 @@ __pycache__/
 !/original-game-decompiled/inventory/
 !/original-game-decompiled/scripts/
 !/original-game-decompiled/docs/
+
+# The build copies only these curated inputs into the ignored working tree.
+!/original-game/
+/original-game/*
+!/original-game/disc/
+!/original-game/disc/**
+!/large-files/
+/large-files/*
+!/large-files/SHA256SUMS
+!/large-files/*.part-*
+!/tools/checks/focus.mjs
+!/tools/checks/focus.json
