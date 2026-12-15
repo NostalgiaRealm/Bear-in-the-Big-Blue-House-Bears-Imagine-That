@@ -1,0 +1,38 @@
+{
+  "IMAGINE.EXE": {
+    "sha256": "e477ca73f4f0ae9f80741f2977b9d6d5e924db243b3984251db36abb21a118c2",
+    "functions_sha256": "f9212317a2bc41b31822929f5b0dd12e7c1ed230ffe7e0ebdcf589d6e9780625"
+  },
+  "IMAGINE.DLL": {
+    "sha256": "00cb35884b854ba95f82f504e7caac585c85ed8f7568446162043fa970301121",
+    "functions_sha256": "8d3688cc94880ce3b3dd734a29fda6b66183635ccf98f34002175b6a08f55c3c"
+  },
+  "LASIGN32.DLL": {
+    "sha256": "bc1fa23f9a594ee60efd328938e6d8e5e7f24812212b5b043684fd09ec22211c",
+    "functions_sha256": "58e9c75c01f4bb0aedfbdf97eb03136c3cc0c84ad37552920c052aae1e70cd99"
+  },
+  "ATMSG32.DLL": {
+    "sha256": "5dfaa5e0c29233f82cd38cba1d56ffbc9a27c1c2ba9e943b63385a4483d6234d",
+    "functions_sha256": "a8c19b5ab98854460e4a9968b98a4e78e5a01f622d7054dfcd622d3d40d28e03"
+  },
+  "ATFIO32.DLL": {
+    "sha256": "74d191a22d6d79813d2c9a5ea5b2e33797b199b961fac4c20dae017094a0cfc1",
+    "functions_sha256": "3787e0d5bca5ba682d2bf228e4fd674bce77e741a29f5f1ba525fc961ec56ee0"
+  },
+  "ATMSS32.DLL": {
+    "sha256": "f88cbcf1745e37d91474d3af2417d09602447eaed3f4a8fa358c05edee9100cb",
+    "functions_sha256": "f5a7a493a87c3aa1a14504aa4f8452be93968eb6cc5f1766de6dd9923fd17831"
+  },
+  "KABLIT32.DLL": {
+    "sha256": "d36ca66bae20e20b5a9b7143e47a512392e61f0bcd08fdeb86579e5d4da70fda",
+    "functions_sha256": "b62b6c4ca4f375793fa3da371cdabdf097aeadb0a7cb033db515c0c666a9b182"
+  },
+  "KAZLIB32.DLL": {
+    "sha256": "cc059498c38f8965796cc49c9f504fef46818681cf34c2ba00b21e776438a119",
+    "functions_sha256": "0df14136575d622d216e2621d03b7510c54ab0067ed4a8246ef6441b7b1f9a11"
+  },
+  "ATRES32.DLL": {
+    "sha256": "1c27fdf1330abfa151e84bdc87ecc5a12c0b3e9dcbdd35dd6e279b7a8274d24b",
+    "functions_sha256": "db71e429fb6577cbfbdea8b4cf124243116bda4804646013a995843ce2276cf0"
+  }
+}

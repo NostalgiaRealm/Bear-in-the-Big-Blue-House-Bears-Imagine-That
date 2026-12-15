@@ -1,0 +1,116 @@
+{
+  "source": "Barbie Paardrijclub",
+  "revision": "99a40a79de4986781a8aab04643cc41c4d8e6399",
+  "license": "The source carries the original port notices. No standalone redistribution license was specified for these scripts.",
+  "upstream": {
+    "reference": "Maisy’s Playhouse and the earlier A2 compiler. See the individual source headers.",
+    "files": [
+      {
+        "file": "wasmgen.py",
+        "source": "Maisy's Playhouse (1999)/tools/recomp/wasmgen.py",
+        "source_sha256": "70d183a25393daeb63983c5d412cb26ee953d0f37648f1f6906689d408116e9e"
+      },
+      {
+        "file": "recompile.py",
+        "source": "Maisy's Playhouse (1999)/tools/recomp/recompile.py",
+        "source_sha256": "30e9740c702f6dc10303a2f292a8add86c775b6b0c65ebabf4b3b280379e36a6"
+      },
+      {
+        "file": "lift.py",
+        "source": "Maisy's Playhouse (1999)/tools/recomp/lift.py",
+        "source_sha256": "7ef44dc4c21b3cb776cb5bf4f0cbbb499b61bdaae88e86368df6c8d3ac016557"
+      },
+      {
+        "file": "replacements.py",
+        "source": "Maisy's Playhouse (1999)/tools/recomp/replacements.py",
+        "source_sha256": "419d68344f2aadfc131bee5da1de5f9fe62d348a42286273d045b2e2f59a13f7"
+      },
+      {
+        "file": "build.py",
+        "source": "Maisy's Playhouse (1999)/tools/recomp/build.py",
+        "source_sha256": "721dcf11852a1d59bca59940932c9eebd405094ce9ceba4e1feb5cf97c27128f"
+      }
+    ]
+  },
+  "files": [
+    {
+      "source": "tools/recomp/build.py",
+      "source_sha256": "d4e1695772ef60c24df711dbb36ec271cacb1a211d4296032b2a35e58e3dd565",
+      "local": "tools/recomp/build.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/lift.py",
+      "source_sha256": "1ca03f8ccd2fb8ececd13d1c1d3ae13631998a989b242a1633d9eb8bfe99d40f",
+      "local": "tools/recomp/lift.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/recompile.py",
+      "source_sha256": "8278967c8a30b76092c2a5bc2ae35e5af5e00c7b0b7a05b148722bbe4ac24e95",
+      "local": "tools/recomp/recompile.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/replacements.py",
+      "source_sha256": "438255976bb39208723d8d279abe806c7c16858b50a0f8a457bf00f3b7e55417",
+      "local": "tools/recomp/replacements.py",
+      "edited": false
+    },
+    {
+      "source": "tools/recomp/native_fpu.py",
+      "source_sha256": "4f493b0e6a6fd95f24901bf1d0b50a67243c5d8239bf71bdb699d0dec4eea4d8",
+      "local": "tools/recomp/native_fpu.py",
+      "edited": false
+    },
+    {
+      "source": "tools/recomp/native_simd.py",
+      "source_sha256": "ae2720a7e85a65091870e944c85770ca78d42ee98009bc4b8167d10f28ef61e5",
+      "local": "tools/recomp/native_simd.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/wasmgen.py",
+      "source_sha256": "70d183a25393daeb63983c5d412cb26ee953d0f37648f1f6906689d408116e9e",
+      "local": "tools/recomp/wasmgen.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/test_native_lowering.py",
+      "source_sha256": "ff2e6d8992c8af8d7edc463c7f02568436a925d7d7f1834bfc5aacd396d49627",
+      "local": "tools/recomp/test_native_lowering.py",
+      "edited": true
+    },
+    {
+      "source": "tools/recomp/test_native_lowering.mjs",
+      "source_sha256": "0f0ab4ac0054c11bec466239c4d3bc68bbc2160e82a40c3f3488faddb5f6ae49",
+      "local": "tools/recomp/test_native_lowering.mjs",
+      "edited": true
+    },
+    {
+      "source": "original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java",
+      "source_sha256": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "local": "tools/recovery/native/ConfigureAnalysis.java",
+      "edited": false
+    },
+    {
+      "source": "original-game-decompiled/scripts/ghidra/ExportModule.java",
+      "source_sha256": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "local": "tools/recovery/native/ExportModule.java",
+      "edited": false
+    },
+    {
+      "source": "original-game-decompiled/scripts/ghidra/RecoverGaps.java",
+      "source_sha256": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "local": "tools/recovery/native/RecoverGaps.java",
+      "edited": false
+    },
+    {
+      "source": "original-game-decompiled/scripts/ghidra/CompleteInstructionBodies.java",
+      "source_sha256": "6a553228c103a1da9bcc11b8ffec6db71fc81acdae975a46dc2efd3174fec63d",
+      "local": "tools/recovery/native/CompleteInstructionBodies.java",
+      "edited": false
+    }
+  ],
+  "changes": "See tools/recomp/README.md for the Atlas-specific recompiler changes. The Java scripts listed here were used during the local research pass and are not needed for a release build."
+}
