@@ -34,7 +34,17 @@ async function preload(url,method='arrayBuffer') {
 function fetchSync(url,off,len) {
   const x=new XMLHttpRequest();
   const page=slices&&off!=null;
-  x.open('GET',page?pageURL(url,off,len):url,false);
+  // A sparse HTTP cache entry can carry its old If-Range validator into
+  // a different read after a deployment. Give each byte interval its own
+  // cache key while still asking ordinary servers for a byte range.
+  let target=url;
+  if(page)target=pageURL(url,off,len);
+  else if(off!=null && /^https?:/.test(url)){
+    const block=new URL(url);
+    block.searchParams.set('block',off+'-'+len);
+    target=block.href;
+  }
+  x.open('GET',target,false);
   x.responseType='arraybuffer';
   if(!page&&off!=null)x.setRequestHeader('Range','bytes='+off+'-'+(off+len-1));
   const start=performance.now();

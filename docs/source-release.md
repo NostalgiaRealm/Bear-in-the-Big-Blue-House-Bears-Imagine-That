@@ -42,7 +42,7 @@ The ISO option needs 7-Zip. The English ISO is 594,819,072 bytes with SHA-256 `9
 
 ## Check the generated files
 
-These are the reference SHA-256 digests for 1.0.3. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
+These are the reference SHA-256 digests for 1.0.3 and 1.0.4. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
 
 | Path | SHA-256 |
 | --- | --- |
@@ -73,8 +73,8 @@ python -m pip install Pillow==12.3.0 pefile
 npm ci
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.3/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.3/win-unpacked/bearsimaginethat.exe native-builds/1.0.3/*-win-x64.exe
+npm run native:check -- native-builds/1.0.4/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.4/win-unpacked/bearsimaginethat.exe native-builds/1.0.4/*-win-x64.exe
 ```
 
 For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Native macOS and Windows gameplay were not verified.
