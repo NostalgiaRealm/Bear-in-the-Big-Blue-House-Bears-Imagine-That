@@ -49,7 +49,7 @@ function fetchSync(url,off,len) {
   if(debug)post('read',{url,off,len:data.length,ms:performance.now()-start});
   return !page && off!=null && x.status===200 ? data.subarray(off,off+len) : data;
 }
-async function mount(saved) {
+async function mount() {
   const manifest=await preload(asset('public/files.json'),'json');
   const files=await Promise.all(manifest.map(async ({path,url:resource,size,readOnly})=>{
     const url=asset(resource);
@@ -94,7 +94,6 @@ async function mount(saved) {
     }
     return {path,size,reader};
   }));
-  for (const [path,data] of saved)files.push({path,data,persist:true});
   return files;
 }
 async function start(init) {
@@ -112,7 +111,7 @@ async function start(init) {
   const microphone=new Int16Array(init.mic);
   const [wasm,meta,codeMap,files,decoder,labels]=await Promise.all([
     WebAssembly.compileStreaming(fetch(gameURL+'wasm').then(checked)),
-    preload(gameURL+'meta.json','json'),preload(gameURL+'codemap.bin'),mount(init.saved),
+    preload(gameURL+'meta.json','json'),preload(gameURL+'codemap.bin'),mount(),
     preload(mediaURL('decoder.wasm')),preload(mediaURL('labels.json'))
   ]);
   let startTime=performance.now(),paused=0,serial=0,slot=0,game,reported=0;
@@ -137,11 +136,22 @@ async function start(init) {
     paused+=performance.now()-t;
     return Atomics.load(ctrl,index);
   }
-  const settings=new Map(init.settings);
+  const settings=new Map();
   const output=new PCM(init.pcm);
+  const waitForSound=()=>{
+    const v=Atomics.load(ctrl,C.wake);
+    if(Atomics.load(ctrl,C.paused)||Atomics.load(ctrl,C.read)!==Atomics.load(ctrl,C.write))return false;
+    return Atomics.wait(ctrl,C.wake,v,6)==='timed-out';
+  };
   const audio=(samples,rate=22050,channels=1)=>{
     if(!samples.length)return;
-    if(output.ready&&rate===RATE&&channels===1)return output.write(samples);
+    if(output.ready&&rate===RATE&&channels===1){
+      // Discount device waits exactly once so the next native mix does
+      // not immediately reproduce the delay as another packet of audio.
+      paused+=output.pace(samples.length,waitForSound);
+      if(output.ready)return output.write(samples);
+    }
+    if(!output.ready)paused+=output.paceScheduled(waitForSound);
     const pcm=new Int16Array(samples);
     post('audio',{pcm,rate,channels,sent:performance.timeOrigin+performance.now()},[pcm.buffer]);
   };
@@ -222,6 +232,7 @@ async function start(init) {
       if(ok<0)throw Error('Saving failed for '+path);
     },
     messageBox:(message,caption,type)=>block(C.answer,()=>post('message',{message,caption,type})),
+    recordingInterrupted:()=>Atomics.exchange(ctrl,C.interrupted,0)!==0,
     recording({op,rate=22050,channels=1}){
       const request=op=>block(C.recording,()=>post('mic',{op,rate,channels}));
       let result=request(op);
@@ -262,10 +273,22 @@ async function start(init) {
   game=await createGame({wasm,meta,codeMap,files,platform,options:{debug,traceMedia:debug}});
   if(debug){self.game=game;game.m.onTrace=trace}
   post('ready',{unbound:game.host.unbound});
+  // Covers may stay open for hours. Start with the save snapshot taken
+  // under the session lock, even if Play arrived during compilation.
+  const session=await player;
+  player=providePlayer=null;
+  for(const [path,data] of session.saved)game.vfs.add(path,data,{persist:true});
+  for(const [k,v] of session.settings)settings.set(k,v);
+  session.saved=session.settings=null;
   checkPause();
   startTime=performance.now()-100;paused=networkWait=0;
   post('running');
   for(const url of firstReads)post('ahead',{url,delay:0});
   post('exit',{code:game.run()});
 }
-self.onmessage=({data})=>start(data).catch(e=>post('crash',{message:e.message,stack:e.stack}));
+let providePlayer;
+let player=new Promise(resolve=>{providePlayer=resolve});
+self.onmessage=({data})=>{
+  if(data.t==='play')providePlayer(data);
+  else start(data).catch(e=>post('crash',{message:e.message,stack:e.stack}));
+};

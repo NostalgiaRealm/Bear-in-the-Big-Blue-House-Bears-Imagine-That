@@ -22,6 +22,22 @@ The worker starts [runtime.js](../source/host/runtime.js). It initializes librar
 | KAZLIB32.DLL | 00650000 | original compressed data and movie mask expansion |
 | ATRES32.DLL | 00660000 | shared PE resources and initialization |
 
+## When the ending is saved
+
+The English CD checks the completed Sketchpad in IMAGINE.DLL at 10011810. When the player returns to the front hall with an earned ending, code at 1001F7F4–1001F805 originally wrote REWARDDONE before opening the full-book movie. Closing the game then permanently lost the showing.
+
+The compiler's `defer_reward` step moves those seven decoded instructions to the branch at 100233DD that handles the end of VidHoAtticEnding. It changes the indirect name lookup from ESI to EBX because the two callers hold the same DaNameGet import in different registers. The input hashes, instruction bytes and both import loads are checked before translation. The CD images, saved file format, eligibility tests and existing completed guests are unchanged. Normal completion and intentional skipping both use the guest's END event. An interrupted showing can now be watched on the next visit.
+
+Each dynamic DLL also starts from its original relocated data when a new LoadLibrary follows its final FreeLibrary. The sign-in module can therefore load again through Luna without inheriting the last guest's detached window state. The browser prepares game resources at the cover and reads guest files only when Play acquires the session. IndexedDB transactions protect hosts without the Web Locks API against stale writes.
+
+## Refrigerator magnet order
+
+The original fridge in IMAGINE.DLL restores XLOC and YLOC for each sticker but gives every placed item the same depth of 30. The construction loop reads the stickers in dictionary order. This loses the last placed piece at intersections on the next visit.
+
+[The build](../tools/recomp/build.py) verifies the instruction bytes at four locations before inserting a call to [the magnet handler](../source/host/magnets.js). The handler uses the existing PM integer accessors at 1000E780 and 1000E7C0 with Atlas’s ZDEPTH key. At 100228B4 the constructor has already read all 16 pieces and their positions. The handler restores any saved ranks using the original depth setter at 100094C0. Both placement paths, 10022B2D and 10022CED, promote the dropped item. Moved pieces occupy distinct depths 29 through 14. Untouched pieces keep depth 30 and a held piece keeps depth 0. Atlas continues to draw and hit-test the actual sprites. After the coordinate loop at 100229F7, the player stores changed ranks in the existing PM file. The temporary list is discarded when the room closes.
+
+Old files have no ranks. They retain their saved coordinates and the original tie order until the player moves something. Test that compatibility with [the website upgrade check](../tools/native/check-upgrade.mjs) and its `--overlap --reverse` options.
+
 ## Services supplied instead of the original OS and device libraries
 
 An unused binding does not establish that the call works for arbitrary flags. Missing calls throw with the DLL and symbol. An unmapped native target traps. Browser crashes appear on the title screen and in the console. For diagnostics use the local URL with `?debug`, then `imagine.snapshot()` and `imagine.stats` in the page. Only the diagnostic worker exposes its game instance. The input drivers are in tools, separate from the page.

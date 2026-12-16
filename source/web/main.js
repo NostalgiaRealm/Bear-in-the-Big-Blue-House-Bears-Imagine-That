@@ -2,6 +2,7 @@ import {buffers,C,K,RING,STRIDE} from './protocol.js';
 import {CutsceneSkipInput} from './skip-input.js';
 import {createDisplay,localPoint} from './display.js';
 import {Output,Narration} from './audio.js';
+import {roomTap} from './room-targets.js';
 import {GameStorage} from './storage.js';
 
 const $=id=>document.getElementById(id);
@@ -20,7 +21,7 @@ if(!crossOriginIsolated||!window.SharedArrayBuffer){
 const shared=buffers(),ctrl=new Int32Array(shared.ctrl),events=new Int32Array(shared.events);
 const display=createDisplay(ctrl,shared.frames),stage=display.stage;
 const audio=new Output(shared.pcm),recorder=new Narration(),storage=new GameStorage();
-let playing=false,running=false,entry=false,scene=null,holding=null,noticeTimer,clip,offset;
+let closed=false,playing=false,running=false,entry=false,scene=null,holding=null,noticeTimer,clip,offset;
 const stats={started:performance.now(),frames:[],snapshots:[],reads:[],scenes:[],events:[],errors:[],saves:[],logs:[],skips:[],results:[],observations:[]};
 function keep(key,row){
   if(!debug)return;
@@ -69,27 +70,6 @@ function trackStudent(path,data) {
 }
 const guest=()=>!!(entry||scene?.nameEntry);
 let showKeyboard=false;
-// While a room object responds, another object or doorway can still be used.
-// The bounds of the authored room masks reserve those taps for the guest.
-// Atlas still resolves the actual silhouette and any overlapping objects.
-// Keep the full area skippable for introductory clips and the radio song.
-const roomTargets={
-  FrontHall:[[204,170,469,388],[80,54,144,432],[484,56,544,421],[169,275,230,391],[237,122,346,192],[523,241,584,309]],
-  LivingRoom:[[0,0,36,480],[69,130,182,323],[350,265,403,310],[470,172,535,244],[143,218,368,295],[200,109,481,228],[529,115,574,143]],
-  Kitchen:[[604,0,640,480],[431,59,579,349],[411,199,512,247],[311,157,420,242],[114,0,239,185],[312,53,417,126],[29,262,410,445]],
-  OtterPond:[[0,0,36,480],[604,0,640,480],[337,138,370,173],[0,276,245,424],[462,248,640,325],[390,330,523,420]],
-  Upstairs:[[149,185,306,357],[366,356,614,425],[604,0,640,480],[0,0,44,386],[382,54,419,126],[474,194,535,282],[75,277,160,321]],
-  Bedroom:[[0,0,36,480],[514,175,635,278],[316,216,421,288],[366,100,447,175],[284,224,313,258],[523,391,596,444]],
-  Bathroom:[[604,0,640,480],[0,326,73,429],[535,399,640,480],[511,57,608,162],[177,222,374,410]],
-  Attic:[[604,0,640,480],[206,171,391,405],[0,285,117,478],[212,66,273,156],[545,194,640,258],[381,62,550,90]]
-};
-function roomTap(name,x,y){
-  if(/ SndHoRollover\/NoSketch1?$/.test(name))return y>=400;
-  if(/ AniHo\w+\/Anim\d*$/.test(name))return true;
-  const clip=/(?:VidHo|SndHo)(FrontHall|LivingRoom|Kitchen|OtterPond|Upstairs|Bedroom|Bathroom|Attic)(\w+)(?:\.smk|\/Play)$/.exec(name);
-  if(!clip||/^(?:First|Rtn|WelcomeBack|SketchFull|Song|Ending)$/.test(clip[2]))return false;
-  return roomTargets[clip[1]].some(([l,t,r,b])=>x>=l&&x<r&&y>=t&&y<b);
-}
 // Dialogue often continues after the workbench or the song sheet is live.
 // Let Atlas hit-test their controls, including the page text and movable pieces.
 function craftOrJamTap(name,x,y){
@@ -135,7 +115,7 @@ function interactiveTap({x,y}){
   // Keep the bookmark, rolls and sticker placement usable while Ojo talks.
   if(/ SndBa/i.test(name)){
     if(/Instruct\/ModeOjo/i.test(name))
-      return (x>=80&&x<515&&y>=55&&y<=342)||(x>=502&&x<560&&y>=66&&y<122)||
+      return (x<73&&y<75)||(x>=80&&x<515&&y>=55&&y<=342)||(x>=502&&x<560&&y>=66&&y<122)||
         (x>=15&&x<72&&y>=98&&y<157);
     if(/Instruct\/(?:SettingOjo|FreeOjo|TreeloSelectMode)/i.test(name))
       return (x<73&&y<75)||(x>=96&&x<=469&&y>=42&&y<=348);
@@ -143,7 +123,9 @@ function interactiveTap({x,y}){
     if(x<73&&y<236||x>=512&&y>=40&&y<=320||x<=506&&y>=390||
        y>=333&&y<=379&&(x<=96||x>=445&&x<=521))return true;
     if(/Instruct\/PrintOjo/i.test(name)&&x>=194&&x<=434&&y>=188&&y<=288)return true;
-    return x<508&&y<376&&/SndBa(?:Prop|Instruct\/(?:Char|Treelo|Stick|Scroll|IdleSticker))/i.test(name);
+    // Background, sticker and page instructions can outlast the transition
+    // to a live page. A tap can already be placing or picking up a sticker.
+    return x<508&&y<376&&/SndBa(?:Prop|Instruct\/(?:Char|Treelo|Stick|Scroll|IdleSticker|BgPage|Idea|ContNext|NextPage|StartStory|LastStory|ModeLastPage))/i.test(name);
   }
   if(/SndSbCatInstruct/i.test(name))return y>=300||x<70&&y<70;
   if(/(?:SndSbInstruct|SbV|Sbv)/i.test(name))return y>200||x>400||x<200;
@@ -155,7 +137,7 @@ function pointer(e,drag){
   return pt;
 }
 stage.addEventListener('pointerdown',e=>{
-  if(!running||!cover.hidden||holding!=null||!e.isPrimary)return;
+  if(!running||!cover.hidden||holding!=null||!e.isPrimary||Atomics.load(ctrl,C.paused))return;
   const p=pointer(e,false);if(!p)return;
   e.preventDefault();
   audio.unlock().catch(()=>{});
@@ -187,13 +169,15 @@ for(const type of ['click','dblclick','contextmenu','dragstart'])stage.addEventL
 });
 const special={Backspace:8,Tab:9,Enter:13,Shift:16,Control:17,Alt:18,Escape:27,ArrowLeft:37,ArrowUp:38,ArrowRight:39,ArrowDown:40,Delete:46,F1:112};
 function key(e){
+  // A modifier or a focus change can intervene between E down and E up.
+  if(e.type==='keyup'&&e.key?.toUpperCase()==='E'&&skip.update('key',false,0))return;
   if(!running||modal.open||!paper.hidden||e.ctrlKey||e.metaKey||e.altKey||e.target===typing)return;
   if(e.target instanceof HTMLButtonElement&&['Enter',' '].includes(e.key))return;
   const down=e.type==='keydown',ch=e.key.length===1?e.key.charCodeAt(0):0;
   const vk=special[e.key]||(ch&&e.key.toUpperCase().charCodeAt(0));
   if(!vk||vk>255)return;
   e.preventDefault();
-  if(vk===69&&skip.update('key',down,guest()?0:token(),e.repeat))return;
+  if(vk===69&&down&&skip.update('key',true,guest()?0:token(),e.repeat))return;
   if(down&&!e.repeat)audio.unlock().catch(()=>{});
   queue(down?K.keydown:K.keyup,vk,down?ch:0);
 }
@@ -204,15 +188,18 @@ typing.addEventListener('beforeinput',e=>{
 });
 typing.addEventListener('input',e=>{
   if(e.isComposing)return;
-  for(const ch of typing.value)if(ch.charCodeAt(0)<256)sendChar(ch.toUpperCase().charCodeAt(0),ch.charCodeAt(0));
+  for(const ch of typing.value.slice(0,64))if(ch.charCodeAt(0)<256)sendChar(ch.toUpperCase().charCodeAt(0),ch.charCodeAt(0));
   typing.value='';
 });
 typing.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();typing.blur()}});
 window.addEventListener('blur',()=>{skip.blur();holding=null;queue(K.cancel)});
-document.addEventListener('visibilitychange',()=>{pause();if(document.hidden)recorder.release()});
-window.addEventListener('pagehide',e=>{recorder.release();if(!e.persisted){storage.close();worker.terminate()}});
+recorder.oninterrupt=()=>{signal(C.interrupted,1);wake()};
+document.addEventListener('visibilitychange',()=>{pause();if(document.hidden)recorder.interrupt()});
+window.addEventListener('pagehide',e=>{if(e.persisted)recorder.interrupt();else shutdown()});
 $('sound').onclick=()=>{
-  audio.unlock().catch(()=>{});audio.mute(!audio.muted);
+  const retry=playing&&audio.ctx?.state!=='running';
+  audio.unlock().catch(()=>notice('Audio is unavailable. Try again when the device is ready.'));
+  audio.mute(retry?false:!audio.muted);
   const s=$('sound');s.classList.toggle('muted',audio.muted);
   s.setAttribute('aria-label',s.title=audio.muted?'Unmute':'Mute');s.blur();
 };
@@ -230,7 +217,7 @@ function draw(){
   if(running) {
     const pads=navigator.getGamepads?.();
     const down=pads&&Array.from(pads).some(p=>p?.buttons[2]?.pressed);
-    skip.update('pad',!!down,down?token():0);
+    skip.update('pad',!!down,down&&!Atomics.load(ctrl,C.paused)&&document.hasFocus()?token():0);
     if(display.present()){
       const time=performance.now();
       if(!stats.firstFrame)stats.firstFrame=time;
@@ -241,7 +228,7 @@ function draw(){
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);
-function dialog(title,content,buttons,respond){
+function dialog(title,content,buttons,respond,dismiss=buttons.at(-1)[1]){
   modal.querySelector('h2').textContent=title;
   modal.querySelector('p').textContent=content;
   const footer=modal.querySelector('footer');
@@ -251,12 +238,39 @@ function dialog(title,content,buttons,respond){
     button.onclick=()=>modal.close(String(code));footer.append(button);
   }
   modal.returnValue='';
-  modal.onclose=()=>{respond(Number(modal.returnValue)||buttons.at(-1)[1]);pause()};
+  modal.onclose=()=>{
+    const choice=modal.returnValue;
+    respond(choice===''?dismiss:Number(choice));pause();
+  };
   modal.showModal();pause();
+}
+async function persist(m,at){
+  // The worker is synchronously waiting on this one file. Keep its bytes
+  // available for a retry if the browser reports a transient storage error.
+  for(;;){
+    try{
+      await storage.write(m.path,m.data);
+      trackStudent(m.path,m.data);
+      keep('saves',[at,m.path,m.data?.length]);
+      signal(C.saved,1);
+      return;
+    }catch(error){
+      if(closed)return;
+      if(error.name==='SaveConflict'){
+        shutdown();fail(error.message);return;
+      }
+      const choice=await new Promise(resolve=>dialog('Could not save your game',
+        'Check the available storage and try again. Leaving now will lose the unsaved changes.',
+        [['Try again',1],['Leave game',2]],resolve,1)); // Escape must not discard pending data.
+      if(choice!==1){shutdown();fail('Could not save the latest changes.');return}
+    }
+  }
 }
 const printStyle=document.createElement('style');
 function printPage(m) {
-  if(paper.hidden||m.n===1){
+  // Story Maker starts a new native document for every page. Never
+  // discard a preview if another page arrived before Atlas paused.
+  if(paper.hidden){
     paper.querySelector('div').replaceChildren();
     printStyle.textContent='@page{size:letter '+(m.w>m.h?'landscape':'portrait')+'}';
     document.head.append(printStyle);
@@ -270,7 +284,8 @@ $('print').onclick=()=>window.print();
 $('done').onclick=()=>{paper.hidden=true;paper.querySelector('div').replaceChildren();pause()};
 async function record(m){
   if(m.op==='start'){
-    const permitted=await recorder.start(m.rate,m.channels);
+    signal(C.interrupted,0);
+    const permitted=!document.hidden&&await recorder.start(m.rate,m.channels);
     signal(C.recording,permitted?1:-1);
     if(!permitted)notice('Microphone unavailable. You can keep editing your story.');
     return;
@@ -283,7 +298,11 @@ async function record(m){
   if(offset>=clip.length)clip=null;
 }
 const worker=new Worker(new URL('worker.js',import.meta.url),{type:'module'});
-worker.onerror=e=>{stats.errors.push(e.message);fail(e.message||'The game worker could not start.')};
+function shutdown(){
+  closed=true;running=playing=false;
+  worker.terminate();storage.close();recorder.release();audio.reset();
+}
+worker.onerror=e=>{shutdown();stats.errors.push(e.message);fail(e.message||'The game worker could not start.')};
 worker.onmessage=async({data:m})=>{
   const at=performance.now();
   switch(m.t){
@@ -305,18 +324,23 @@ worker.onmessage=async({data:m})=>{
     case 'audio':audio.push(m);break;
     case 'reset':audio.reset();break;
     case 'mic':record(m).catch(()=>signal(C.recording,-1));break;
-    case 'persist':
-      try{await storage.write(m.path,m.data);trackStudent(m.path,m.data);keep('saves',[at,m.path,m.data?.length]);signal(C.saved,1)}
-      catch(e){signal(C.saved,-1);notice(e.message)}
+    case 'persist':await persist(m,at);break;
+    case 'settings':
+      try{localStorage.setItem('bear2.settings',JSON.stringify(m.entries))}
+      catch{notice('Settings could not be saved. Guest saves use separate storage.')}
       break;
-    case 'settings':localStorage.setItem('bear2.settings',JSON.stringify(m.entries));break;
     case 'message':{
       const buttons=[[['OK',1]],[['OK',1],['Cancel',2]],[['Abort',3],['Retry',4],['Ignore',5]],[['Yes',6],['No',7],['Cancel',2]],[['Yes',6],['No',7]],[['Retry',4],['Cancel',2]]];
       dialog(m.caption,m.message,buttons[m.type&15]||buttons[0],value=>signal(C.answer,value));break;
     }
     case 'help':{
-      const r=await fetch('./original-game-decompiled/disc/help/Text/Game.txt');
-      dialog('Bear’s Imagine That!',new TextDecoder('windows-1252').decode(await r.arrayBuffer()),[['Close',1]],()=>{});break;
+      try{
+        const r=await fetch('./original-game-decompiled/disc/help/Text/Game.txt');
+        if(!r.ok)throw Error();
+        const text=new TextDecoder('windows-1252').decode(await r.arrayBuffer());
+        if(!closed&&!modal.open&&paper.hidden)dialog('Bear’s Imagine That!',text,[['Close',1]],()=>{});
+      }catch{notice('Help could not be loaded. Please try again.')}
+      break;
     }
     case 'dialog':
       if(m.close){modal.close();break}
@@ -329,23 +353,44 @@ worker.onmessage=async({data:m})=>{
     case 'read':keep('reads',[at,m.url,m.off,m.len,m.ms]);break;
     case 'stats':keep('snapshots',[at,m]);break;
     case 'exit':case 'crash':
-      recorder.release();audio.reset();running=false;worker.terminate();
+      shutdown();
       if(m.t==='crash'){stats.errors.push(m.stack);fail(m.message);console.error(m.stack)}
       // Prepare a fresh cover now so the next Play gesture also unlocks audio.
       else location.reload();
       break;
   }
 };
+function readSettings(){
+  try{
+    const pairs=JSON.parse(localStorage.getItem('bear2.settings')||'[]');
+    return pairs.filter(pair=>Array.isArray(pair)&&pair.length===2&&pair.every(s=>typeof s==='string'));
+  }catch{
+    notice('Using default settings. Your guest files are kept separately.');
+    return [];
+  }
+}
 play.onclick=async()=>{
+  clearTimeout(noticeTimer);$('notice').hidden=true;
   stats.play=performance.now();play.hidden=true;status.textContent='Loading…';status.hidden=false;
-  await audio.unlock().catch(()=>notice('Click the sound button to enable audio.'));
-  playing=true;pause();
+  // Start audio in the user gesture. An unavailable device must not keep
+  // the cover up forever. A later button press can resume audio.
+  const sound=audio.unlock().catch(()=>{if(!closed)notice('Click the sound button to enable audio.')});
+  try{
+    if(!await storage.claim()){
+      play.hidden=false;status.hidden=true;
+      notice('The game is open in another window. Close it, then press Play here.');
+      return;
+    }
+    const saved=await storage.loadPlayer();
+    await sound;
+    if(closed){storage.close();return}
+    for(const [path,data] of saved)trackStudent(path,data);
+    worker.postMessage({t:'play',saved,settings:readSettings()});
+    playing=true;pause();
+  }catch(e){shutdown();fail(e.message)}
 };
 if(debug)window.imagine={stats,display,audio,storage,recorder,ctrl,get scene(){return scene},get token(){return token()},get entry(){return guest()},
   snapshot:()=>({time:performance.now(),bounds:display.bounds,dpr:devicePixelRatio,w:innerWidth,h:innerHeight,
     screen:[display.screen.width,display.screen.height],fullscreen:!!document.fullscreenElement,
     scene,entry:guest(),audio:audio.stats(),cursors:display.cursors,native:stats.snapshots.at(-1)?.[1],errors:stats.errors})};
-storage.files().then(saved=>{
-  for(const [path,data] of saved)trackStudent(path,data);
-  worker.postMessage({...shared,debug,saved,benchmark:location.search.includes("check="),settings:JSON.parse(localStorage.getItem('bear2.settings')||'[]')});
-}).catch(e=>fail(e.message));
+worker.postMessage({...shared,debug,benchmark:location.search.includes("check=")});

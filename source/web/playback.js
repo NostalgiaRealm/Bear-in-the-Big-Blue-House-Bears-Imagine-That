@@ -20,18 +20,19 @@ class Playback extends AudioWorkletProcessor {
     const r=Atomics.load(c,Q.read),count=(Atomics.load(c,Q.write)-r)>>>0;
     if(count>Atomics.load(c,Q.maxLead))Atomics.store(c,Q.maxLead,count);
     if(!this.active){
-      if(this.gap&&count){
-        // Longer gaps include intentional silence between native voices.
-        if(this.gap<RATE/4){
-          Atomics.add(c,Q.late,1);
-          if(this.gap>Atomics.load(c,Q.worst))Atomics.store(c,Q.worst,this.gap);
-        }
-        this.gap=0;
-      }
+      // Classify starvation at the first new PCM. Longer pauses can be
+      // deliberate gaps between voices. Short ones include refill silence
+      // until the first callback that actually plays a sample.
+      if(count&&!this.prebuffer&&this.gap>=RATE/4)this.gap=0;
       if(count)this.prebuffer+=out.length;
       if(count<this.startup&&this.prebuffer<this.startup){
         if(this.gap)this.gap+=out.length;
         return true;
+      }
+      if(this.gap){
+        Atomics.add(c,Q.late,1);
+        if(this.gap>Atomics.load(c,Q.worst))Atomics.store(c,Q.worst,this.gap);
+        this.gap=0;
       }
       this.active=true;this.prebuffer=0;
     }

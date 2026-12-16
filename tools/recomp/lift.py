@@ -1922,6 +1922,9 @@ class FnLifter:
                     c.op(I32_ADD)
                     c.set(L_ESP)
                 continue
+            if i.addr in getattr(self.rec, 'magnet_hooks', {}):
+                event, fridge, _ = self.rec.magnet_hooks[i.addr]
+                c.i32(event); c.get(L_ESP); c.get(fridge); c.call(self.ctx.magnet_order)
             if i.addr in getattr(self.rec,'trace_insn_set',set()):
                 for li,gi in G_OF_LOCAL.items():c.get(li);c.gset(gi)
                 c.i32(i.addr);c.get(L_ESP);c.get(L_EAX);c.get(L_ECX);c.get(L_EDX);c.call(self.ctx.trace_imp)

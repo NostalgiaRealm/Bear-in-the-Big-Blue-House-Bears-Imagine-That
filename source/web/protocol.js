@@ -1,6 +1,6 @@
 import {BYTES as PCM_BYTES} from './pcm.js';
 // The game is synchronous. Input, presentation and modal return values must survive blocked worker loops.
-export const C={wake:0,write:1,read:2,paused:3,frame:4,presented:5,answer:6,saved:7,error:8,recording:9,token:10,active:11,stats:12};
+export const C={wake:0,write:1,read:2,paused:3,frame:4,presented:5,answer:6,saved:7,error:8,recording:9,token:10,active:11,stats:12,interrupted:13};
 export const K={move:1,down:2,up:3,keydown:4,keyup:5,cancel:6,close:7,command:8,skip:9};
 export const WIDTH=640,HEIGHT=480,BYTES=WIDTH*HEIGHT*2,RING=512,STRIDE=5;
 export function buffers() {

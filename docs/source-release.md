@@ -42,11 +42,11 @@ The ISO option needs 7-Zip. The English ISO is 594,819,072 bytes with SHA-256 `9
 
 ## Check the generated files
 
-These are the reference SHA-256 digests. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
+These are the reference SHA-256 digests for 1.0.3. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
 
 | Path | SHA-256 |
 | --- | --- |
-| `public/game/imagine.wasm` | `c4ac920710022a4bd0dfbe4be7ef332cfc993195a425c9a1eb0b1fa47127484f` |
+| `public/game/imagine.wasm` | `e4c89c46c20b409b684f8c4f0beaad8dd490d6dae0026af03338ed74ade07326` |
 | `public/game/imagine.codemap.bin` | `a23faaf81489da62ec9ab5dda6634daef550db18caab4ba2a3e039f90e2acd71` |
 | `public/media/decoder.wasm` | `74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5` |
 | `public/media/labels.json` | `2360c86cbb94fc77da3d5548bfc8824f0e04260f0f230973dd409358d5c197a3` |
@@ -73,8 +73,8 @@ python -m pip install Pillow==12.3.0 pefile
 npm ci
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.2/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.2/win-unpacked/bearsimaginethat.exe native-builds/1.0.2/*-win-x64.exe
+npm run native:check -- native-builds/1.0.3/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.3/win-unpacked/bearsimaginethat.exe native-builds/1.0.3/*-win-x64.exe
 ```
 
 For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Native macOS and Windows gameplay were not verified.

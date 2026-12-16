@@ -364,6 +364,39 @@ def infer_native_return_pop(rec, address):
     return next(iter(pops)),evidence
 
 
+def defer_reward(rec):
+    """Move IMAGINE.DLL's own REWARDDONE assignment to the attic movie's END.
+
+    The retail hall marks the finale as watched before starting the first
+    clip. A quit/reload at either clip then loses the reward permanently.
+    Keep the page test, transient playback state, profile service and END
+    dispatch native. Both normal completion and an intentional skip send END.
+    Only the decoded instruction lists change. Never edit the original images.
+    """
+    hall = rec.funcs[0x51f740].blocks[0x51f7f4].insns
+    attic = rec.funcs[0x523370].blocks[0x5233dd].insns
+    # The pinned PE has the following seven instructions on the true edge of
+    # CMP [0x547750],1. Reject a changed layout rather than moving other work.
+    write = hall[:7]
+    assert b''.join(i.bytes for i in write) == bytes.fromhex(
+        '6a00 6a01 682c1c5400 ffd6 50 b978655400 e8b6effeff')
+    assert hall[7].addr == 0x51f80a
+    assert image_bytes(rec, 0x5233d0, 13) == bytes.fromhex('68fc355400 ffd3 663bf8 5f 752f')
+    assert attic[0].addr == 0x5233dd and attic[1].bytes == b'\xff\xd3'
+    # Both registers hold the same DaNameGet import. At END, EBX holds
+    # the lookup function and ESI holds the native event being handled.
+    assert image_bytes(rec, 0x51f768, 6) == bytes.fromhex('8b3514d05300')
+    assert image_bytes(rec, 0x5233c5, 6) == bytes.fromhex('8b1d14d05300')
+    write[3] = R.Insn(next(rec.md.disasm(attic[1].bytes, write[3].addr, 1)))
+    del hall[:len(write)]
+    attic[:0] = write
+
+
+def image_bytes(rec, address, length):
+    offset = address - rec.img.base
+    return bytes(rec.img.mem[offset:offset+length])
+
+
 def compile_build(args):
     if not __debug__:
         raise SystemExit('Run the compiler with Python assertions enabled')
@@ -426,6 +459,7 @@ def compile_build(args):
     rec.scan_entries()
     print('entries', len(rec.real_entries), 'address-taken', len(rec.address_taken), '%.1fs' % (time.time() - t0))
     rec.discover()
+    defer_reward(rec)
     print('functions', len(rec.funcs), 'instructions', sum(f.insn_count for f in rec.funcs.values()), '%.1fs' % (time.time() - t0))
     # Functions that own a try block run under a host guard (source/host/eh.js): a C++ throw is a
     # JavaScript exception that unwinds the wasm frames up to the guard of the catching function.
@@ -475,6 +509,18 @@ def compile_build(args):
     mod = ctx.mod
     host_imp = mod.add_import('env', 'host', [I32, I32, I32, I32, I32], [I32])
     ctx.trace_imp = mod.add_import('env', 'trace', [I32, I32, I32, I32, I32], [])
+    # Keep the native fridge's equal-depth draw order across room and guest
+    # changes. Constructor, both placement handlers, then end of the PM loop.
+    ctx.magnet_order = mod.add_import('env', 'magnetOrder', [I32, I32, I32], [])
+    rec.magnet_hooks = {
+        0x5228b4: (0, L.L_EBP, '5f5e6a00c78534020000ffffffff'),
+        0x522b2d: (1, L.L_EDI, 'e88e69feff'),
+        0x522ced: (1, L.L_EDI, 'e8ce67feff'),
+        0x5229f7: (2, L.L_EBP, '5f5e8bcd'),
+    }
+    for pc, (_, _, code) in rec.magnet_hooks.items():
+        assert image_bytes(rec, pc, len(code) // 2).hex() == code
+    assert image_bytes(rec, 0x541928, 7) == b'ZDEPTH\0'
     rec.trace_set = set(int(x, 16) for x in args.trace.split(',')) if args.trace else set()
     rec.trace_insn_set = set(int(x,16) for x in args.trace_insns.split(',')) if args.trace_insns else set()
     for name, p, r in MATH_IMPORTS:

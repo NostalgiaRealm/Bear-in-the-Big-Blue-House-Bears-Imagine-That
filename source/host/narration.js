@@ -57,7 +57,7 @@ export function installNarration(m,host,files,format,valid,notify) {
   m.api(W+'waveInGetErrorTextA',3,(err,p,n)=>{m.writeCStr(p,'Recording unavailable ('+err+')',n);return 0});
   m.api(W+'mciGetErrorStringA',3,(err,p,n)=>{m.writeCStr(p,'MCI unavailable ('+err+')',n);return 1});
   host.addAsyncSource({
-    poll(){for(const d of inputs.values())if(d.until<=host.nowMs())complete(d)},
+    poll(){for(const d of inputs.values())if(d.active&&(d.until<=host.nowMs()||m.platform.recordingInterrupted?.()))complete(d)},
     nextDue(){let t=Infinity;for(const d of inputs.values())t=Math.min(d.until,t);return t}
   });
   host.closeInputs=()=>{for(const d of inputs.values())if(d.active)complete(d);inputs.clear()};

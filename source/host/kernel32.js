@@ -668,6 +668,11 @@ export function installKernel32(m, host) {
     if (x) {
       x.refs++;
       if (!x.loaded) {
+        // A DLL loaded after its final FreeLibrary gets a fresh mapped
+        // image. Re-running DllMain on a detached sign-in module leaves
+        // state from the previous guest in its writable sections.
+        if (x.initialImage) m.u8.set(x.initialImage, x.base);
+        else x.initialImage = m.u8.slice(x.base, x.base + x.size);
         x.loaded = true;
         host.log('LoadLibrary ' + full + ' -> ' + x.name + ' at ' + x.base.toString(16));
         if (x.entry && !m.withNativeContext(()=>m.call(x.entry, [x.base, 1, 0]))) {   // DllMain(DLL_PROCESS_ATTACH)

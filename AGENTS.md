@@ -14,6 +14,44 @@ Record the tested build and a feature-by-feature matrix in [docs/functional-pari
 
 Exercise Story Maker, Bear Crafts, Pip & Pop Jam, Puppet Theatre, Sundae Bar, Sketchpad, Magnets, Clay, Easel, Blocks and every other room and hotspot. Check guided and free play, branching, editing, unlocks, recording with synthetic input and denied access, playback, printable results, guest saves, Luna’s exit, credits and return.
 
+## Fix original and port bugs
+
+Fix every discovered bug, including defects inherited from the original, even when the intended outcome differs from the native game. Preserve deliberate rules, difficulty, valid failures, 2D artwork, controls and original files. Review known issues and earlier comparisons for defects that were accepted as matching. Check graphics, sound, synchronization, input during speech, activity transitions, guest saves, recording and playback, printing, unlocks, endings, restart, visible startup, crashes, deadlocks, softlocks and progression. Test interruptions, repeated actions, lost focus, cancel, retry and reload. Recover affected saves where possible without discarding progress or granting unearned rewards.
+
+In docs/functional-parity.md, record the affected version, scene, actions, original symptom, reproduction steps, intended behavior, cause, fix and evidence from the rebuilt game. A reproduced original defect remains open until the corrected outcome passes a regression check. Replay affected paths with normal input through the next milestone and completion where applicable. Distinguish intentional corrections, reference evidence, diagnostics and precise blockers. Continue all other runnable tests.
+
+## Publish completed updates
+
+Finish all work for the current update and verify the affected gameplay, saves and builds before committing or uploading it. Keep unfinished fixes and failed checks local while resolving them. When the update is complete, proceed directly through publication without waiting for another request. Use the next unused version, commit only the reviewed project changes, push to GitHub and GitLab and publish matching annotated tags, releases, notes, seven builds, checksums and a release manifest. Both tagged source archives must include the decompilation and build inputs. Then update only this game’s website route, retaining the previous deployment for rollback. Check both public downloads and source archives, then verify the website files, headers, byte ranges, version, startup and gameplay. Preserve other games, previously published releases and player storage. Report any remaining blocker with the precise stage reached. Each game follows its own completion schedule.
+
+## Preserve website saves on every upgrade
+
+Keep the same HTTPS origin and game route at https://games.nostalgiarealm.com/bearsimaginethat/. Releases 1.0.0 through 1.0.3 use IndexedDB database `imagine.bear2.files.v1`, schema version 1, object store `files`, the native saved paths and file formats, and localStorage key `bear2.settings`. Preserve these independently of the app version. Keep the two Bear games separate. A future format change needs a tested migration that preserves old files and supports retry without overwriting progress. Never clear browser storage as an upgrade step. Prevent stale sessions from overwriting newer files, including sessions started before Web Locks were added.
+
+Before a release, run `node tools/native/check-upgrade.mjs OLD_RUNTIME NEW_RUNTIME` for every earlier website runtime. Also pass all earlier runtime directories in order followed by the new runtime to exercise consecutive upgrades. Use packaged directories containing index.html, public and source. Repeat with `--overlap` for layered magnets. Test both hit orders with `--overlap --reverse` using one older build and the new build. Chrome uses a fresh persistent profile per invocation and restarts it for each build. Local interception supplies the archived files under the website address. Test a new guest, continued progress, a second change and another restart. Check stored bytes, restored artwork and updated data. Preserve previous evidence and record results in docs/functional-parity.md. Keep all real browser profiles and player files untouched.
+
+## 3D controls apply only to real-time 3D gameplay
+
+Imagine That! presents authored 2D bitmaps and Smacker movies on a 640 × 480 RGB565 stage using Canvas 2D. Keep its original artwork, aspect ratio, touch targets and controls. Do not add a graphics cogwheel, render scale, MSAA or F9 action to this 2D game.
+
+If a future edition actually renders a 3D scene, group all applicable added gameplay and graphics settings behind one accessible in-game cogwheel on web and desktop. F9 toggles visibility once per press. Consume both edges, ignore auto-repeat, preserve existing actions, provide touch and controller access including restoration, and leave no hidden hit area. Retain the original menus, localize and save choices, and return focus without losing progress. Include Auto/native and preset resolution, a 20-stop scale slider from 0.25× through 5× in 0.25× steps including 0.75×, default 1×, and independent MSAA Off, 2×, 4× and 8×. Use DPR once for Auto, current aspect for fixed heights, scale both scene dimensions and downsample above native. Check actual buffers, resolve, color and depth sample support, limits and allocation failures. Show effective values and preserve the last working setup on failure. Verify every stop and supported combination, unavailable options, relaunch, fullscreen, resizing, portrait rotation, ultrawide and HUD and pointer alignment. Keep 2D overlays and movies independent of scene scale.
+
+## Regression checks for 1.0.3
+
+After building, run these checks from the repository root. Regenerating the room masks requires Pillow. The last three commands require a running local server at the indicated port, the npm dependencies and desktop Chrome. They use isolated browser contexts.
+
+```bash
+python3 -B tools/room-targets.py --check
+node tools/check-room-targets.mjs
+node tools/native/check-playback.mjs
+node tools/native/check-recording.mjs
+node tools/native/check-session.mjs http://127.0.0.1:47638/
+node tools/native/check-startup.mjs http://127.0.0.1:47638/
+node tools/native/check-guests.mjs http://127.0.0.1:47638/
+```
+
+[Compiler corrections](docs/recompiler.md#when-the-ending-is-saved) explain the delayed finale write. For interrupted finales, guest changes, multi-page printing and interrupted narration, use the additional drivers and earned test guest described in the research workspace at `tools/parity/bugreview/README.md`. These checks supplement the full progression route.
+
 ## Published decompilation
 
 The [recovery guide](original-game-decompiled/README.markdown) indexes the reviewed text listings under `original-game-decompiled/`. Preparation creates local working files beside the published directories. Preserve the published listings and any local research. Use a fresh checkout to try alternate inputs.
@@ -41,7 +79,7 @@ The complete research workspace also has a private `AGENTS-local.md` handoff, th
 
 Use a fresh browser profile. Saves live in IndexedDB database `imagine.bear2.files.v1`, store `files`, under the virtual drive path `C:\KA\BEAR2\SaveData`. Preferences use localStorage key `bear2.settings`. Keep the same origin when checking reloads. Preserve existing player profiles.
 
-Use sign-in, the kitchen toolbar, the map and Sundae Bar as the performance route and first regression checks. Check both pointer and touch controls, skip behavior, sound, game saves and repeated visits. Report observed play separately from estimates of memory use for heavier scenes and the ending. See the [v1.0.2 release guide](docs/releases/1.0.2.md) for packaging and Wine checks and the [v1.0.1 comparison](docs/releases/1.0.1.md) for branch coverage and remaining limits.
+Use sign-in, the kitchen toolbar, the map and Sundae Bar as the performance route and first regression checks. Check both pointer and touch controls, skip behavior, sound, game saves and repeated visits. Report observed play separately from estimates of memory use for heavier scenes and the ending. See the [v1.0.3 release guide](docs/releases/1.0.3.md) for save and playback checks, the [v1.0.2 release guide](docs/releases/1.0.2.md) for packaging and Wine checks and the [v1.0.1 comparison](docs/releases/1.0.1.md) for branch coverage and remaining limits.
 
 Test the actual Windows installer and portable ZIP offline in separate fresh Wine prefixes. Before any click, keypress, focus change or resize, capture timestamped desktop screenshots of the first frame and usable cover on multiple cold starts and returning-guest launches. Record package hashes, Wine version, display settings, launch times and GPU errors. Check gameplay, sound, exit and save restoration. Open setup over the running installed game, sample the exposed cover through the directory page and genuine warning, then quit the game, choose Retry and verify the guest again. Repeat with rebuilt files after any fix. Keep Wine-only rendering changes separate from the NSIS upgrade check. Preserve sandboxing and the native renderers.
 

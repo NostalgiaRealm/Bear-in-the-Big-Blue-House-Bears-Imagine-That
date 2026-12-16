@@ -1,6 +1,8 @@
 // Recompiled Atlas instance: memory views, host thunks and original
 // native calls. Module addresses and provenance are documented in docs/recompiler.md.
 
+import {preserveMagnetOrder} from './magnets.js';
+
 const MATH = {
   sin: Math.sin, cos: Math.cos, tan: Math.tan, atan2: Math.atan2, log2: Math.log2,
   pow2m1: (x) => Math.expm1(x * Math.LN2), pow2: (x) => Math.pow(2, x),
@@ -42,6 +44,10 @@ export class Machine {
     this.codeMap = codeMap;
     const env = {
       ...MATH,
+      magnetOrder: (event, esp, fridge) => this.withNativeContext(() => {
+        this.esp = esp;
+        preserveMagnetOrder(this, event, fridge);
+      }),
       trace: (addr, esp, eax, ecx, edx) => {
         if (this.onTrace) this.onTrace(addr >>> 0, esp >>> 0, eax >>> 0, ecx >>> 0, edx >>> 0);
       },
