@@ -1,5 +1,13 @@
 # Bear in the Big Blue House – Bear’s Imagine That!
 
+**Full functional parity testing has been run on the English CD, with the corrections retested for version 1.0.3. The port is not 100% checked.** The results are recorded per activity, without one overall pass count.
+
+- **Tested:** fresh guests reached the ending in both the original and the port. All 60 guided stories, 108 puppet shows, 20 crafts, 135 song word choices and 20 sundaes were played in both.
+- **Found and fixed:** an ending that was lost when the game closed early, guests overwritten from a second tab, a second guest who could not sign in after the ending, misplaced craft pieces, the order of magnets, print colors, lost recordings, blocked controls during speech and loading that hung without a sound device.
+- **Still open:** short sound gaps can occur on a heavily loaded device, only four of the 108 puppet replays were also played back in the original, and free combinations were sampled. Native Windows and macOS, physical phones, microphones and printers are untested.
+
+See [the comparison](docs/releases/1.0.1.md#game-comparisons) and [the later fixes](docs/releases/1.0.3.md).
+
 [Play in your browser](https://games.nostalgiarealm.com/bearsimaginethat/) · [Download version 1.0.4 on GitHub](https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/releases/tag/v1.0.4) · [GitLab mirror](https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That/-/releases/v1.0.4)
 
 Create a puppet show, record your own story or build a sundae with Ojo. This port runs the English Windows CD in a modern browser or an offline desktop app. The original Atlas player and eight companion modules are compiled to WebAssembly. They read the original scripts, movies, artwork and audio as you explore the house.
