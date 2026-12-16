@@ -1,0 +1,26 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Bear in the Big Blue House: Bear's Imagine That!",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": {
+    "revision": "1.0",
+    "sha1": "97f55bc01c872a34c3de80beb26be76901e73f17",
+    "files": [
+      { "name": "IMAGINE.DLL", "sha1": "eecc012e47a3546265f082d5d3570a8c0c93c1ed" },
+      { "name": "LASIGN32.DLL", "sha1": "06b7498c15f5e53a5a9947c6b5efce90edd1a1ce" },
+      { "name": "ATMSG32.DLL", "sha1": "ee3576ba081dd6cf1299e4f4297f38534cfc4290" },
+      { "name": "ATFIO32.DLL", "sha1": "b321ec2a56f091da8f77264428081f640d972eb9" },
+      { "name": "ATMSS32.DLL", "sha1": "e3353266cc7617ba7054c269a100cc2667d034ec" },
+      { "name": "KABLIT32.DLL", "sha1": "8dc435673c3dc13772712f6b86a318920439f9a5" },
+      { "name": "KAZLIB32.DLL", "sha1": "91dc35b599570d803d35c19a7a0ff9d19b9da7c8" },
+      { "name": "ATRES32.DLL", "sha1": "a83557d55426f6be88d1e7a94d38587d2fc09318" }
+    ]
+  },
+  "status": "released",
+  "targets": ["Browser", "Windows", "Linux", "macOS"],
+  "approach": "IMAGINE.EXE (the Atlas player) and its eight game and support DLLs statically recompiled from x86 to WebAssembly at build time; Windows, Miles and Smacker services supplied by a browser worker host; Electron for the desktop builds",
+  "maintainers": [{ "name": "NostalgiaRealm", "link": "https://github.com/NostalgiaRealm" }],
+  "mirrors": ["https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That"],
+  "notes": "The English Windows CD, catalogued as a 1999 title, disc mastered 2000-04-10; revision is the product version in its BEAR2.INI. sha1 is that of IMAGINE.EXE, the program the recompiler is bound to; files lists the eight modules compiled with it. The whole game plays: the original and the port both reached the ending from new guests, and all five activities, the side activities and the rooms were compared with the original running under Wine. Two original bugs are fixed: the ending was lost when the game closed during its movie, and refrigerator magnets lost their stacking order. The repository also holds a decompilation of the original modules and decoded Atlas programs (Ghidra output, not rebuildable source)."
+}
