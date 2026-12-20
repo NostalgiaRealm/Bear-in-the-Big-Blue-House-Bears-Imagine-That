@@ -1,6 +1,6 @@
 # Bear in the Big Blue House – Bear’s Imagine That!
 
-**Full functional parity testing has been run on the English CD, with the corrections retested for version 1.0.3. The port is not 100% checked.** The results are recorded per activity, without one overall pass count.
+Tested on the English CD: the original and the port were compared activity by activity for version 1.0.1, and the corrections were retested for 1.0.3. Free combinations were sampled; the port is not 100% checked.
 
 - **Tested:** fresh guests reached the ending in both the original and the port. All 60 guided stories, 108 puppet shows, 20 crafts, 135 song word choices and 20 sundaes were played in both.
 - **Found and fixed:** an ending that was lost when the game closed early, guests overwritten from a second tab, a second guest who could not sign in after the ending, misplaced craft pieces, the order of magnets, print colors, lost recordings, blocked controls during speech and loading that hung without a sound device.
