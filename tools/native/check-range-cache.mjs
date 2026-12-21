@@ -224,7 +224,13 @@ try {
     assert.equal(target.status, mode === 'reproduce' ? 200 : 206);
     assert.equal(target.bytes, mode === 'reproduce' ? fs.statSync(game(1, rel)).size : 262144);
     if (mode === 'reproduce') assert(target.ifRange && target.ifRange !== target.etag);
-    if (mode === 'stable') assert.equal(target.ifRange, target.etag);
+    if (mode === 'stable') {
+      // The old unkeyed worker sends If-Range from a previous interval.
+      // With separate block URLs, this can be the first read of this URL.
+      if (!target.search || target.ifRange) assert.equal(target.ifRange, target.etag);
+      const keyed = ranges.some(r => !r.revision && r.rel === rel && r.search);
+      if (keyed) assert.equal(target.search, '?block=' + offset + '-262144');
+    }
   }
   if (mode === 'reproduce') {
     assert(oversized.length >= 2);

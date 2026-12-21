@@ -17,10 +17,10 @@ delete globalThis.registerProcessor;
 
 // Each render quantum is 128 frames. A short packet arriving after starvation
 // waits for three more quanta while this processor rebuilds a 512-frame buffer.
-function worklet() {
+function worklet(prebuffer=512) {
   const memory = new SharedArrayBuffer(BYTES);
   const pcm = new PCM(memory);
-  const device = new Playback({processorOptions: {memory, prebuffer: 512}});
+  const device = new Playback({processorOptions: {memory, prebuffer}});
   function render() {
     const out = new Float32Array(128);
     assert.equal(device.process([], [[out]]), true);
@@ -56,6 +56,17 @@ test('classify starvation before refilling, excluding deliberate longer pauses',
     assert.equal(pcm.stats().underruns, short ? 1 : 0);
     assert.equal(pcm.stats().longestGap, short ? (empty+3)*128/RATE : 0);
   }
+});
+
+test('Android refill waits at most four callbacks even with a long startup buffer',()=>{
+  const {pcm,render,write}=worklet(2048);
+  write(2048);
+  for(let i=0;i<16;i++)assert.equal(render(),128);
+  assert.equal(render(),0);
+  write(128);
+  for(let i=0;i<3;i++)assert.equal(render(),0);
+  assert.equal(render(),128);
+  assert.equal(pcm.stats().longestGap,512/RATE);
 });
 
 test('startup and queue reset during refill do not count as an underrun', () => {
@@ -216,8 +227,8 @@ test('scheduled output reports the real gap and survives failing start and stop'
   output.ctx.currentTime=output.next+.31;
   push();
   assert.equal(output.stats().underruns,1);
-  assert.ok(Math.abs(output.stats().longestGap-.267)<1e-8);
-  assert.equal(Math.round(output.stats().gaps[0].gapMs),267);
+  assert.ok(Math.abs(output.stats().longestGap-.223)<1e-8);
+  assert.equal(Math.round(output.stats().gaps[0].gapMs),223);
   hooks.stop=fail;
   assert.doesNotThrow(()=>output.reset());
   hooks.start=fail;

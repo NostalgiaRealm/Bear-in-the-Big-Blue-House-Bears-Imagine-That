@@ -1,3 +1,4 @@
+import {Downloads,checkedRange} from './downloads.js';
 import {PCM,RATE} from './pcm.js';
 // Device bridge for the recompiled Atlas player. Based on Barbie Paardrijclub 99a40a79.
 // This thread spends its lifetime inside the native message pump.
@@ -18,21 +19,21 @@ const bootBlocks={
 };
 const pageURL=(url,off,len)=>url+'?slice='+off+'-'+len;
 // The launch document can be hosted at any URL prefix.
-const rootURL=new URL('../../',import.meta.url);
+let rootURL, downloads;
 const asset=path=>new URL(path.replace(/^\/+/,''),rootURL).href;
-const gameURL=asset('public/game/imagine.');
+
 const mediaURL=path=>asset('public/media/')+path.replace(/^\/?(public\/)?media\//,'').replace(/^\//,'');
-const checked=r=>{if(!r.ok)throw Error(r.url+' returned HTTP '+r.status);return r;};
-async function preload(url,method='arrayBuffer') {
-  const r=checked(await fetch(url));
-  if(url===asset('public/files.json'))slices=r.headers.get('X-Atlas-Chunks')==='1';
-  const result=await r[method]();
-  requested++; bytes+=result.byteLength??Number(r.headers.get('content-length'));
-  if(debug)post('read',{url,len:result.byteLength});
-  return method==='arrayBuffer'?new Uint8Array(result):result;
+async function preload(url,method='arrayBuffer',size) {
+  return downloads.get(url,async r=>{
+    if(url===asset('public/files.json'))slices=r.headers.get('X-Atlas-Chunks')==='1';
+    const result=await r[method]();
+    if(size!=null&&result.byteLength!==size)throw Error('Incorrect file size');
+    requested++; bytes+=result.byteLength??Number(r.headers.get('content-length'));
+    if(debug)post('read',{url,len:result.byteLength});
+    return method==='arrayBuffer'?new Uint8Array(result):result;
+  });
 }
-function fetchSync(url,off,len) {
-  const x=new XMLHttpRequest();
+function fetchSync(url,off,len,size) {
   const page=slices&&off!=null;
   // A sparse HTTP cache entry can carry its old If-Range validator into
   // a different read after a deployment. Give each byte interval its own
@@ -44,32 +45,44 @@ function fetchSync(url,off,len) {
     block.searchParams.set('block',off+'-'+len);
     target=block.href;
   }
-  x.open('GET',target,false);
-  x.responseType='arraybuffer';
-  if(!page&&off!=null)x.setRequestHeader('Range','bytes='+off+'-'+(off+len-1));
   const start=performance.now();
-  x.send();
-  if(x.status!==200 && x.status!==206)throw Error(url+' returned HTTP '+x.status);
-  // HTTP stalls have no equivalent in a local CD read. Keep these out
-  // of the virtual device clock so the mixer won't emit a burst of stale PCM.
-  const elapsed=performance.now()-start;
-  if(elapsed>40)networkWait+=elapsed;
-  const data=new Uint8Array(x.response);
-  requested++; bytes+=data.length;
-  if(debug)post('read',{url,off,len:data.length,ms:performance.now()-start});
-  return !page && off!=null && x.status===200 ? data.subarray(off,off+len) : data;
+  for(let attempt=0;;) {
+    downloads.readySync();
+    const x=new XMLHttpRequest();
+    try {
+      x.open('GET',target,false);
+      x.responseType='arraybuffer';
+      if(!page&&off!=null)x.setRequestHeader('Range','bytes='+off+'-'+(off+len-1));
+      if(attempt)x.setRequestHeader('Cache-Control','no-cache');
+      x.send();
+      if(x.status!==200 && x.status!==206)throw Error('Server unavailable');
+      const data=new Uint8Array(x.response);
+      if(off==null && x.status!==200)throw Error('Incomplete file');
+      const result=off==null ? data :
+        checkedRange(data,x.status,x.getResponseHeader('Content-Range'),off,len,size,page);
+      // A server pause must not make the game or mixer catch up in a burst.
+      const elapsed=performance.now()-start;
+      if(elapsed>40)networkWait+=elapsed;
+      requested++; bytes+=data.length;
+      if(debug)post('read',{url,off,len:data.length,ms:elapsed});
+      return result;
+    } catch(e) {
+      attempt=downloads.refuse(url,x.status,x.getResponseHeader('Retry-After'),attempt,e.message)
+        ? attempt+1 : 0;
+    }
+  }
 }
 async function mount() {
   const manifest=await preload(asset('public/files.json'),'json');
   const files=await Promise.all(manifest.map(async ({path,url:resource,size,readOnly})=>{
     const url=asset(resource);
     if(!readOnly||/\\(?:lagrz2\.(?:res|bap)|mixkamov\.smk|fztexx02\.smk)$/i.test(path)||/^C:.*\\(?:xintro|winbuttons)\.dct$/i.test(path)) {
-      return {path,data:await preload(url),readOnly,persist:!readOnly};
+      return {path,data:await preload(url,'arrayBuffer',size),readOnly,persist:!readOnly};
     }
     const movie=/\.smk$/i.test(path);
     const block=movie?131072:65536;
     const reader=new RangeReader(size,(off,len)=>{
-      const data=fetchSync(url,off,len);
+      const data=fetchSync(url,off,len,size);
       // A small first Smacker read allows an immediate skip. Read the next
       // page asynchronously into Chrome's HTTP cache during real playback.
       if(movie&&slices&&off+len<size)post('ahead',{url:pageURL(url,off+len,Math.min(size-off-len,4*block)),delay:off?0:380});
@@ -108,6 +121,9 @@ async function mount() {
 }
 async function start(init) {
   debug=init.debug;
+  rootURL=new URL('../../',init.base);
+  const gameURL=asset('public/game/imagine.');
+  downloads=new Downloads(init.network,info=>post('network',info));
   if(init.benchmark&&debug){
     let test=1;
     for(let i=0;i<5_000_000;i++)test=Math.imul(test+3,1664525)|0;
@@ -120,7 +136,7 @@ async function start(init) {
   const pixels=new Uint8Array(BYTES);
   const microphone=new Int16Array(init.mic);
   const [wasm,meta,codeMap,files,decoder,labels]=await Promise.all([
-    WebAssembly.compileStreaming(fetch(gameURL+'wasm').then(checked)),
+    downloads.get(gameURL+'wasm',r=>WebAssembly.compileStreaming(r)),
     preload(gameURL+'meta.json','json'),preload(gameURL+'codemap.bin'),mount(),
     preload(mediaURL('decoder.wasm')),preload(mediaURL('labels.json'))
   ]);

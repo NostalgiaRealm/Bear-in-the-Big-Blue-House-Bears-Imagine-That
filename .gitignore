@@ -27,6 +27,7 @@ __pycache__/
 # Only explicit public documentation and checks belong in the repository.
 /docs/*
 !/docs/source-release.md
+!/docs/hosting.md
 !/docs/runtime.md
 !/docs/releases/
 /tools/recovery/*

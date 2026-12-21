@@ -25,7 +25,10 @@ class Playback extends AudioWorkletProcessor {
       // until the first callback that actually plays a sample.
       if(count&&!this.prebuffer&&this.gap>=RATE/4)this.gap=0;
       if(count)this.prebuffer+=out.length;
-      if(count<this.startup&&this.prebuffer<this.startup){
+      // If the device has already fallen behind, cap the extra wait for
+      // new audio at four callbacks. A reset still gets the full lead.
+      const target=this.gap?Math.min(this.startup,512):this.startup;
+      if(count<target&&this.prebuffer<target){
         if(this.gap)this.gap+=out.length;
         return true;
       }

@@ -1,0 +1,1888 @@
+{
+  "version": "1.0.5",
+  "edition": "English Windows CD",
+  "runtime_manifest": "4b47cd3914c32104f878093f4fa8490cde7a42c4cd54ce13238c75189169bed7",
+  "files": 420,
+  "representative": true,
+  "browsers": [
+    {
+      "engine": "chrome",
+      "gameVersion": "1.0.5",
+      "browser": "159.0.8154.112",
+      "requests": 255,
+      "partial": 162,
+      "revalidated": 0,
+      "bytes": 105260906,
+      "audio": [
+        2678202,
+        202880
+      ],
+      "files": 6,
+      "sundae": {
+        "hits": 4,
+        "misses": 1,
+        "shots": 5,
+        "key": 4250,
+        "incorrect": true,
+        "corrected": true
+      },
+      "fullscreen": "entered and exited",
+      "refills": [
+        3,
+        0
+      ],
+      "worst_ms": [
+        123.0,
+        0
+      ]
+    },
+    {
+      "engine": "chromium",
+      "gameVersion": "1.0.5",
+      "browser": "158.0.8127.18",
+      "requests": 252,
+      "partial": 164,
+      "revalidated": 0,
+      "bytes": 105295172,
+      "audio": [
+        2598586,
+        202624
+      ],
+      "files": 6,
+      "sundae": {
+        "hits": 4,
+        "misses": 1,
+        "shots": 5,
+        "key": 4248,
+        "incorrect": true,
+        "corrected": true
+      },
+      "fullscreen": "entered and exited",
+      "refills": [
+        0,
+        0
+      ],
+      "worst_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "engine": "firefox",
+      "gameVersion": "1.0.5",
+      "browser": "159.0",
+      "requests": 251,
+      "partial": 162,
+      "revalidated": 0,
+      "bytes": 65363136,
+      "audio": [
+        2640317,
+        199680
+      ],
+      "files": 6,
+      "sundae": {
+        "hits": 4,
+        "misses": 1,
+        "shots": 5,
+        "key": 4248,
+        "incorrect": true,
+        "corrected": true
+      },
+      "fullscreen": "entered and exited",
+      "refills": [
+        0,
+        0
+      ],
+      "worst_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "engine": "system-firefox",
+      "gameVersion": "1.0.5",
+      "browser": "162.0",
+      "requests": 251,
+      "partial": 162,
+      "revalidated": 0,
+      "bytes": 65363136,
+      "audio": [
+        2608854,
+        201600
+      ],
+      "files": 6,
+      "sundae": {
+        "hits": 4,
+        "misses": 1,
+        "shots": 5,
+        "key": 4250,
+        "incorrect": true,
+        "corrected": true
+      },
+      "fullscreen": "entered and exited",
+      "refills": [
+        1,
+        0
+      ],
+      "worst_ms": [
+        138.3,
+        0
+      ]
+    },
+    {
+      "engine": "webkit",
+      "gameVersion": "1.0.5",
+      "browser": "27.2",
+      "requests": 250,
+      "partial": 125,
+      "revalidated": 37,
+      "bytes": 54793480,
+      "audio": [
+        2650359,
+        202496
+      ],
+      "files": 6,
+      "sundae": {
+        "hits": 4,
+        "misses": 1,
+        "shots": 5,
+        "key": 4248,
+        "incorrect": true,
+        "corrected": true
+      },
+      "fullscreen": "entered and exited",
+      "refills": [
+        2,
+        0
+      ],
+      "worst_ms": [
+        145.0,
+        0
+      ]
+    }
+  ],
+  "simulated_limits": {
+    "control": {
+      "previous": "no refusals",
+      "current": "no refusals",
+      "refused": 0,
+      "compared": {
+        "bodies": 77,
+        "bytes": 32648740
+      },
+      "waits_ms": []
+    },
+    "quota": {
+      "previous": "reproduced failure",
+      "current": "recovered",
+      "refused": 14,
+      "compared": {
+        "bodies": 77,
+        "bytes": 32648740
+      },
+      "waits_ms": [
+        1032,
+        1043,
+        2049,
+        2050,
+        2026,
+        2027,
+        2028,
+        2028,
+        2023,
+        2042,
+        4036,
+        4044,
+        4040,
+        4028
+      ]
+    },
+    "seconds": {
+      "previous": "reproduced failure",
+      "current": "recovered",
+      "refused": 1,
+      "compared": {
+        "bodies": 78,
+        "bytes": 33565868
+      },
+      "waits_ms": [
+        2044
+      ]
+    },
+    "date": {
+      "previous": "reproduced failure",
+      "current": "recovered",
+      "refused": 1,
+      "compared": {
+        "bodies": 77,
+        "bytes": 32648740
+      },
+      "waits_ms": [
+        2517
+      ]
+    },
+    "background": {
+      "previous": "ignored failed hint, read on demand",
+      "current": "recovered",
+      "refused": 1,
+      "compared": {
+        "bodies": 94,
+        "bytes": 36225411
+      },
+      "waits_ms": [
+        13214
+      ]
+    },
+    "permanent": {
+      "previous": "reproduced failure",
+      "current": "recovered",
+      "refused": 7,
+      "compared": {
+        "bodies": 77,
+        "bytes": 32648740
+      },
+      "waits_ms": [
+        1011,
+        1007,
+        1012,
+        1008,
+        1007,
+        1009,
+        1610
+      ]
+    },
+    "bad-range": {
+      "previous": "accepted incorrect Content-Range",
+      "current": "recovered",
+      "refused": 0,
+      "compared": {
+        "bodies": 78,
+        "bytes": 32910884
+      },
+      "waits_ms": [
+        1006
+      ]
+    }
+  },
+  "requests": {
+    "1.0.4": {
+      "cover": {
+        "requests": 42,
+        "bytes": 13354919,
+        "sync": 0
+      },
+      "playable": {
+        "requests": 43,
+        "bytes": 13356812,
+        "sync": 0
+      },
+      "hall": {
+        "requests": 82,
+        "bytes": 26766407,
+        "sync": 39
+      },
+      "kitchen": {
+        "requests": 88,
+        "bytes": 28956039,
+        "sync": 45
+      },
+      "map": {
+        "requests": 94,
+        "bytes": 29934087,
+        "sync": 51
+      },
+      "sundae": {
+        "requests": 104,
+        "bytes": 33188707,
+        "sync": 61
+      }
+    },
+    "1.0.5": {
+      "cover": {
+        "requests": 23,
+        "bytes": 13344826,
+        "sync": 0
+      },
+      "playable": {
+        "requests": 23,
+        "bytes": 13344826,
+        "sync": 0
+      },
+      "hall": {
+        "requests": 62,
+        "bytes": 26885493,
+        "sync": 39
+      },
+      "kitchen": {
+        "requests": 68,
+        "bytes": 29075125,
+        "sync": 45
+      },
+      "map": {
+        "requests": 74,
+        "bytes": 30053173,
+        "sync": 51
+      },
+      "sundae": {
+        "requests": 84,
+        "bytes": 33307793,
+        "sync": 61
+      }
+    }
+  },
+  "saves": {
+    "direct": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.5"
+    ],
+    "overlap": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.5"
+    ],
+    "reverse": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.5",
+      "1.0.5",
+      "1.0.5"
+    ]
+  },
+  "cache": {
+    "stable": {
+      "versions": [
+        "1.0.4",
+        "1.0.5"
+      ],
+      "ranges": 164,
+      "full": 0
+    },
+    "rotate": {
+      "versions": [
+        "1.0.5",
+        "1.0.5"
+      ],
+      "ranges": 160,
+      "full": 0
+    },
+    "legacy": {
+      "versions": [
+        "1.0.3",
+        "1.0.5"
+      ],
+      "ranges": 160,
+      "full": 0
+    }
+  },
+  "wine": {
+    "finalLaunches": 18,
+    "preInputFrames": 354,
+    "preExitCover": 167,
+    "preExitSamples": 167,
+    "firstCoverRange": [
+      3.017,
+      4.394
+    ],
+    "build": "wine-11.23 (Staging)"
+  },
+  "archives": [
+    {
+      "file": "Bears-Imagine-That-1.0.5-linux-x64.tar.gz",
+      "filesChecked": 492,
+      "runtimeFiles": 420,
+      "signedBinariesChecked": 0,
+      "status": "passed"
+    },
+    {
+      "file": "Bears-Imagine-That-1.0.5-mac-arm64.zip",
+      "filesChecked": 688,
+      "runtimeFiles": 420,
+      "signedBinariesChecked": 14,
+      "status": "passed"
+    },
+    {
+      "file": "Bears-Imagine-That-1.0.5-mac-x64.zip",
+      "filesChecked": 688,
+      "runtimeFiles": 420,
+      "signedBinariesChecked": 14,
+      "status": "passed"
+    },
+    {
+      "file": "Bears-Imagine-That-1.0.5-win-x64.zip",
+      "filesChecked": 492,
+      "runtimeFiles": 420,
+      "signedBinariesChecked": 0,
+      "status": "passed"
+    }
+  ],
+  "android": {
+    "chrome": "113.0.5672.136",
+    "os": 14,
+    "emulated": true,
+    "order": {
+      "hits": 4,
+      "misses": 2,
+      "aimed": 6,
+      "key": 4251
+    },
+    "output": {
+      "backend": "AudioWorklet",
+      "frames": 2167094,
+      "peak": 32768,
+      "played": 2110034,
+      "underruns": 19,
+      "longestGap": 0.10852607709750567,
+      "maxLead": 0.21324263038548752,
+      "queued": 2200,
+      "dropped": 0,
+      "pacedMs": 4850,
+      "resets": 22,
+      "scheduled": 1,
+      "device": "running"
+    }
+  },
+  "replay": {
+    "liveBytes": [
+      5416672,
+      5112160,
+      5299712,
+      5418464,
+      5113120,
+      5300256,
+      5418784,
+      5113344,
+      5300512
+    ],
+    "used": [
+      10324000,
+      10019872,
+      10207648,
+      10326576,
+      10021296,
+      10208480,
+      10327040,
+      10021648,
+      10208848
+    ],
+    "peak": [
+      13307200,
+      13307200,
+      13307200,
+      13307200,
+      13307200,
+      13307200,
+      13307200,
+      13307200,
+      13307200
+    ],
+    "largest": [
+      499872912,
+      499872912,
+      499872912,
+      499872912,
+      499872912,
+      499872912,
+      499872912,
+      499872912,
+      499872912
+    ],
+    "decoderBytes": [
+      23003136,
+      23003136,
+      23068672,
+      23068672,
+      23068672,
+      23068672,
+      23068672,
+      23068672,
+      23068672
+    ],
+    "voiceBytes": [
+      334776,
+      258048,
+      216348,
+      334776,
+      258048,
+      216348,
+      334776,
+      258048,
+      216348
+    ],
+    "handles": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "runtime_only_zip": [
+    {
+      "level": 0,
+      "bytes": 588329496,
+      "seconds": 0.2474231609958224,
+      "process_cpu": 0.24515857200000002,
+      "process_peak_kib": 19556,
+      "verified": 420
+    },
+    {
+      "level": 2,
+      "bytes": 533992720,
+      "seconds": 0.8936818439979106,
+      "process_cpu": 0.8763897759999999,
+      "process_peak_kib": 20820,
+      "verified": 420
+    },
+    {
+      "level": 6,
+      "bytes": 532025203,
+      "seconds": 0.7796968800248578,
+      "process_cpu": 0.7737356389999999,
+      "process_peak_kib": 20892,
+      "verified": 420
+    }
+  ],
+  "interrupted_synthetic_samples": 23936,
+  "smoke": [
+    "rooms",
+    "Clay",
+    "Easel",
+    "Magnets",
+    "Blocks",
+    "Jam",
+    "Puppet Theatre",
+    "Story Maker",
+    "Sketchpad"
+  ],
+  "desktop_load": {
+    "01-gzip-104": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 20.66,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 20.66
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 426.94,
+          "requests": 46,
+          "bytes": 4848985,
+          "ranges": 0,
+          "cache304": 3,
+          "cpuMs": 800,
+          "rss": 1050959872,
+          "heap": 2925256,
+          "pageTaskMs": 125.08,
+          "pageScriptMs": 57.41
+        },
+        "signIn": {
+          "ms": 2441.66,
+          "requests": 47,
+          "bytes": 4848985,
+          "ranges": 0,
+          "cache304": 4,
+          "cpuMs": 1680,
+          "rss": 1092648960,
+          "heap": 3039684,
+          "pageTaskMs": 281.71,
+          "pageScriptMs": 89.72
+        },
+        "moved": {
+          "ms": 16142.08,
+          "requests": 110,
+          "bytes": 25581420,
+          "ranges": 63,
+          "cache304": 4,
+          "cpuMs": 5880,
+          "rss": 1150660608,
+          "heap": 4631244,
+          "pageTaskMs": 1624.33,
+          "pageScriptMs": 344
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 354.73,
+          "requests": 35,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 35,
+          "cpuMs": 690,
+          "rss": 1053700096,
+          "heap": 2993084,
+          "pageTaskMs": 168.14,
+          "pageScriptMs": 77.31
+        },
+        "signIn": {
+          "ms": 3021.32,
+          "requests": 36,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 36,
+          "cpuMs": 1690,
+          "rss": 1100099584,
+          "heap": 3170052,
+          "pageTaskMs": 372.88,
+          "pageScriptMs": 111.67
+        },
+        "moved": {
+          "ms": 15618.28,
+          "requests": 38,
+          "bytes": 786432,
+          "ranges": 2,
+          "cache304": 36,
+          "cpuMs": 5310,
+          "rss": 1142620160,
+          "heap": 4472960,
+          "pageTaskMs": 1549.94,
+          "pageScriptMs": 330.65
+        }
+      }
+    },
+    "01-gzip-105": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 22.67,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 20.48
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 409.09,
+          "requests": 23,
+          "bytes": 4834542,
+          "ranges": 0,
+          "cache304": 0,
+          "cpuMs": 800,
+          "rss": 1064579072,
+          "heap": 3179264,
+          "pageTaskMs": 129.39,
+          "pageScriptMs": 60.01
+        },
+        "signIn": {
+          "ms": 2424.71,
+          "requests": 24,
+          "bytes": 4834542,
+          "ranges": 0,
+          "cache304": 1,
+          "cpuMs": 1610,
+          "rss": 1092771840,
+          "heap": 3179264,
+          "pageTaskMs": 279.74,
+          "pageScriptMs": 85.58
+        },
+        "moved": {
+          "ms": 16137.02,
+          "requests": 87,
+          "bytes": 25566977,
+          "ranges": 63,
+          "cache304": 1,
+          "cpuMs": 6110,
+          "rss": 1150889984,
+          "heap": 4621812,
+          "pageTaskMs": 1881.79,
+          "pageScriptMs": 430.3
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 277.78,
+          "requests": 12,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 12,
+          "cpuMs": 780,
+          "rss": 1048178688,
+          "heap": 2326896,
+          "pageTaskMs": 167.06,
+          "pageScriptMs": 75.87
+        },
+        "signIn": {
+          "ms": 2934.89,
+          "requests": 13,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 13,
+          "cpuMs": 1480,
+          "rss": 1101303808,
+          "heap": 3207056,
+          "pageTaskMs": 303.16,
+          "pageScriptMs": 93.94
+        },
+        "moved": {
+          "ms": 15501.64,
+          "requests": 16,
+          "bytes": 1048576,
+          "ranges": 3,
+          "cache304": 13,
+          "cpuMs": 5030,
+          "rss": 1143816192,
+          "heap": 4529700,
+          "pageTaskMs": 1456.2,
+          "pageScriptMs": 330.14
+        }
+      }
+    },
+    "02-identity-104": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 0,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 18.82
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 436.86,
+          "requests": 46,
+          "bytes": 13356812,
+          "ranges": 0,
+          "cache304": 3,
+          "cpuMs": 770,
+          "rss": 1057841152,
+          "heap": 2925004,
+          "pageTaskMs": 134.67,
+          "pageScriptMs": 57.17
+        },
+        "signIn": {
+          "ms": 2444.36,
+          "requests": 47,
+          "bytes": 13356812,
+          "ranges": 0,
+          "cache304": 4,
+          "cpuMs": 1660,
+          "rss": 1094127616,
+          "heap": 3041532,
+          "pageTaskMs": 265.65,
+          "pageScriptMs": 80.74
+        },
+        "moved": {
+          "ms": 16556.8,
+          "requests": 110,
+          "bytes": 34089247,
+          "ranges": 63,
+          "cache304": 4,
+          "cpuMs": 5870,
+          "rss": 1153855488,
+          "heap": 4681372,
+          "pageTaskMs": 1560.75,
+          "pageScriptMs": 331.24
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 349.88,
+          "requests": 35,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 35,
+          "cpuMs": 710,
+          "rss": 1061031936,
+          "heap": 2998652,
+          "pageTaskMs": 179.34,
+          "pageScriptMs": 83.54
+        },
+        "signIn": {
+          "ms": 3032.44,
+          "requests": 36,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 36,
+          "cpuMs": 1650,
+          "rss": 1102585856,
+          "heap": 3197844,
+          "pageTaskMs": 382.13,
+          "pageScriptMs": 119.09
+        },
+        "moved": {
+          "ms": 16045.03,
+          "requests": 38,
+          "bytes": 786432,
+          "ranges": 2,
+          "cache304": 36,
+          "cpuMs": 5720,
+          "rss": 1149181952,
+          "heap": 4548916,
+          "pageTaskMs": 1816.82,
+          "pageScriptMs": 377.02
+        }
+      }
+    },
+    "02-identity-105": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 0,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 27.02
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 413.14,
+          "requests": 23,
+          "bytes": 13344826,
+          "ranges": 0,
+          "cache304": 0,
+          "cpuMs": 800,
+          "rss": 1057431552,
+          "heap": 2940380,
+          "pageTaskMs": 129.06,
+          "pageScriptMs": 57.12
+        },
+        "signIn": {
+          "ms": 2435.1,
+          "requests": 24,
+          "bytes": 13344826,
+          "ranges": 0,
+          "cache304": 1,
+          "cpuMs": 1650,
+          "rss": 1093955584,
+          "heap": 3650788,
+          "pageTaskMs": 278.7,
+          "pageScriptMs": 85.53
+        },
+        "moved": {
+          "ms": 16114.2,
+          "requests": 87,
+          "bytes": 34077261,
+          "ranges": 63,
+          "cache304": 1,
+          "cpuMs": 6060,
+          "rss": 1152774144,
+          "heap": 4629492,
+          "pageTaskMs": 1817.96,
+          "pageScriptMs": 407.41
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 268.55,
+          "requests": 12,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 12,
+          "cpuMs": 820,
+          "rss": 1049378816,
+          "heap": 2315508,
+          "pageTaskMs": 158.99,
+          "pageScriptMs": 68.84
+        },
+        "signIn": {
+          "ms": 2934.94,
+          "requests": 13,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 13,
+          "cpuMs": 1500,
+          "rss": 1104474112,
+          "heap": 3215096,
+          "pageTaskMs": 297.38,
+          "pageScriptMs": 84.49
+        },
+        "moved": {
+          "ms": 16072.19,
+          "requests": 16,
+          "bytes": 1048576,
+          "ranges": 3,
+          "cache304": 13,
+          "cpuMs": 5540,
+          "rss": 1150902272,
+          "heap": 4588484,
+          "pageTaskMs": 1843.31,
+          "pageScriptMs": 391.93
+        }
+      }
+    },
+    "03-offline-104": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 0,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 22.02
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 594.09,
+          "requests": 46,
+          "bytes": 13356812,
+          "ranges": 0,
+          "cache304": 3,
+          "cpuMs": 950,
+          "rss": 1047764992,
+          "heap": 2924700,
+          "pageTaskMs": 224.56,
+          "pageScriptMs": 79.95
+        },
+        "signIn": {
+          "ms": 2617.5,
+          "requests": 47,
+          "bytes": 13356812,
+          "ranges": 0,
+          "cache304": 4,
+          "cpuMs": 1670,
+          "rss": 1086730240,
+          "heap": 3055864,
+          "pageTaskMs": 383.29,
+          "pageScriptMs": 109.21
+        },
+        "moved": {
+          "ms": 16341.72,
+          "requests": 110,
+          "bytes": 34089247,
+          "ranges": 63,
+          "cache304": 4,
+          "cpuMs": 5760,
+          "rss": 1146630144,
+          "heap": 4656148,
+          "pageTaskMs": 1637.5,
+          "pageScriptMs": 360.5
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 335.96,
+          "requests": 45,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 45,
+          "cpuMs": 880,
+          "rss": 1059053568,
+          "heap": 3001212,
+          "pageTaskMs": 171.51,
+          "pageScriptMs": 70.96
+        },
+        "signIn": {
+          "ms": 2982.55,
+          "requests": 46,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 46,
+          "cpuMs": 1670,
+          "rss": 1099005952,
+          "heap": 3129904,
+          "pageTaskMs": 329.4,
+          "pageScriptMs": 96.78
+        },
+        "moved": {
+          "ms": 15983.16,
+          "requests": 97,
+          "bytes": 786432,
+          "ranges": 51,
+          "cache304": 95,
+          "cpuMs": 5400,
+          "rss": 1139580928,
+          "heap": 4759568,
+          "pageTaskMs": 1540.63,
+          "pageScriptMs": 329.12
+        }
+      }
+    },
+    "03-offline-105": {
+      "browser": "159.0.8154.112",
+      "gzipReferenceCpuMs": 0,
+      "movie": {
+        "clip": "D:\\Smacker\\VidHoKitchenFirst.smk",
+        "frames": 81,
+        "bytes": 486812,
+        "decoderMemory": 17956864,
+        "wasm": "74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5",
+        "lastFrame": "7143bfd29062ce0ed04d71620f01f954d5ce7351ac9a20cea89ac1399d2e8914",
+        "cpuMs": 20.36
+      },
+      "cold": {
+        "firstFrame": {
+          "ms": 440.54,
+          "requests": 23,
+          "bytes": 13344826,
+          "ranges": 0,
+          "cache304": 0,
+          "cpuMs": 780,
+          "rss": 1051996160,
+          "heap": 2940600,
+          "pageTaskMs": 128.48,
+          "pageScriptMs": 48.87
+        },
+        "signIn": {
+          "ms": 2455.7,
+          "requests": 24,
+          "bytes": 13344826,
+          "ranges": 0,
+          "cache304": 1,
+          "cpuMs": 1620,
+          "rss": 1092050944,
+          "heap": 3051080,
+          "pageTaskMs": 274.8,
+          "pageScriptMs": 79.46
+        },
+        "moved": {
+          "ms": 16151.62,
+          "requests": 87,
+          "bytes": 34077261,
+          "ranges": 63,
+          "cache304": 1,
+          "cpuMs": 5750,
+          "rss": 1151393792,
+          "heap": 4621452,
+          "pageTaskMs": 1576.38,
+          "pageScriptMs": 335.02
+        }
+      },
+      "warm": {
+        "firstFrame": {
+          "ms": 269.69,
+          "requests": 22,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 22,
+          "cpuMs": 800,
+          "rss": 1051807744,
+          "heap": 2744132,
+          "pageTaskMs": 163.25,
+          "pageScriptMs": 70.86
+        },
+        "signIn": {
+          "ms": 2914.95,
+          "requests": 23,
+          "bytes": 0,
+          "ranges": 0,
+          "cache304": 23,
+          "cpuMs": 1500,
+          "rss": 1101332480,
+          "heap": 3239596,
+          "pageTaskMs": 294.95,
+          "pageScriptMs": 84.78
+        },
+        "moved": {
+          "ms": 15999.45,
+          "requests": 74,
+          "bytes": 1048576,
+          "ranges": 51,
+          "cache304": 71,
+          "cpuMs": 5200,
+          "rss": 1145749504,
+          "heap": 4584424,
+          "pageTaskMs": 1489.91,
+          "pageScriptMs": 317.92
+        }
+      }
+    }
+  },
+  "rendering": {
+    "quiet01": {
+      "mouse": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "mouse",
+          "rate": 8,
+          "actions": 575,
+          "moves": 318,
+          "duration": 9.52619500002265,
+          "frames": 338,
+          "fps": 35.481112868169966,
+          "p50": 25.410000026226044,
+          "p95": 39.14000001549721,
+          "p99": 83.81999999284744,
+          "worst": 100.23999997973442,
+          "over50": 11,
+          "blits": 1109
+        },
+        "meanOtherCpuCores": 17.7,
+        "maxOtherCpuCores": 19.5
+      },
+      "touch": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "touch",
+          "rate": 8,
+          "actions": 561,
+          "moves": 287,
+          "duration": 9.544640000015498,
+          "frames": 358,
+          "fps": 37.507962584174855,
+          "p50": 21.479999989271164,
+          "p95": 50.894999980926514,
+          "p99": 71.34999999403954,
+          "worst": 112.28499999642372,
+          "over50": 21,
+          "blits": 1110
+        },
+        "meanOtherCpuCores": 15.2,
+        "maxOtherCpuCores": 19.0
+      }
+    },
+    "quiet02": {
+      "mouse": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "mouse",
+          "rate": 8,
+          "actions": 571,
+          "moves": 350,
+          "duration": 9.522560000002384,
+          "frames": 379,
+          "fps": 39.800221789088766,
+          "p50": 22.405000001192093,
+          "p95": 43.16500002145767,
+          "p99": 66.04499998688698,
+          "worst": 102.67500001192093,
+          "over50": 11,
+          "blits": 960
+        },
+        "meanOtherCpuCores": 16.9,
+        "maxOtherCpuCores": 23.6
+      },
+      "touch": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "touch",
+          "rate": 8,
+          "actions": 544,
+          "moves": 286,
+          "duration": 9.555395000010728,
+          "frames": 350,
+          "fps": 36.62852242106235,
+          "p50": 24.584999978542328,
+          "p95": 48.21000000834465,
+          "p99": 63.939999997615814,
+          "worst": 112.66499999165535,
+          "over50": 17,
+          "blits": 957
+        },
+        "meanOtherCpuCores": 20.2,
+        "maxOtherCpuCores": 23.6
+      }
+    },
+    "quiet03": {
+      "mouse": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "mouse",
+          "rate": 8,
+          "actions": 582,
+          "moves": 416,
+          "duration": 9.529360000014305,
+          "frames": 460,
+          "fps": 48.27186715574912,
+          "p50": 18.390000015497208,
+          "p95": 33.689999997615814,
+          "p99": 55.729999989271164,
+          "worst": 117.22999998927116,
+          "over50": 8,
+          "blits": 1115
+        },
+        "meanOtherCpuCores": 1.3,
+        "maxOtherCpuCores": 2.0
+      },
+      "touch": {
+        "version": "1.0.5",
+        "measured": {
+          "input": "touch",
+          "rate": 8,
+          "actions": 583,
+          "moves": 345,
+          "duration": 9.544159999996424,
+          "frames": 441,
+          "fps": 46.20626644986727,
+          "p50": 17.984999984502792,
+          "p95": 45.19499999284744,
+          "p99": 65.14499998092651,
+          "worst": 101.00999999046326,
+          "over50": 9,
+          "blits": 1260
+        },
+        "meanOtherCpuCores": 1.2,
+        "maxOtherCpuCores": 1.9
+      }
+    },
+    "quietOld": {
+      "mouse": {
+        "version": "1.0.4",
+        "measured": {
+          "input": "mouse",
+          "rate": 8,
+          "actions": 583,
+          "moves": 419,
+          "duration": 9.516224999994039,
+          "frames": 468,
+          "fps": 49.179165057603534,
+          "p50": 18.030000001192093,
+          "p95": 33.35999998450279,
+          "p99": 62.5,
+          "worst": 116.34000000357628,
+          "over50": 7,
+          "blits": 1232
+        },
+        "meanOtherCpuCores": 1.8,
+        "maxOtherCpuCores": 3.4
+      },
+      "touch": {
+        "version": "1.0.4",
+        "measured": {
+          "input": "touch",
+          "rate": 8,
+          "actions": 581,
+          "moves": 334,
+          "duration": 9.534625,
+          "frames": 424,
+          "fps": 44.46949932482924,
+          "p50": 17.910000026226044,
+          "p95": 46.980000019073486,
+          "p99": 65.45500001311302,
+          "worst": 100.2000000178814,
+          "over50": 10,
+          "blits": 1077
+        },
+        "meanOtherCpuCores": 1.1,
+        "maxOtherCpuCores": 3.2
+      }
+    }
+  },
+  "mobile_load": {
+    "gzip-cold": {
+      "firstDragUpdateMs": 74816.89,
+      "updates": 8,
+      "skips": 13,
+      "bench_ms": 892.5,
+      "network": {
+        "emulatorRunFraction": 0.4,
+        "bytesPerSecond": 1000000,
+        "latencyMs": 100
+      },
+      "gzip": 11,
+      "rss_KiB": 1002280,
+      "audio": {
+        "backend": "AudioWorklet",
+        "frames": 385996,
+        "peak": 32767,
+        "played": 340036,
+        "underruns": 8,
+        "longestGap": 0.2629931972789116,
+        "maxLead": 0.2677551020408163,
+        "queued": 2320,
+        "dropped": 0,
+        "pacedMs": 2056,
+        "resets": 18,
+        "scheduled": 1,
+        "device": "running"
+      },
+      "marks": {
+        "firstFrame": {
+          "at": 13071.045000000006,
+          "bytes": 4834542,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.198748,
+            "TaskDuration": 3.681801,
+            "JSHeapUsedSize": 2606336,
+            "JSHeapTotalSize": 4354048
+          }
+        },
+        "menu": {
+          "at": 19518.14,
+          "bytes": 4834542,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.786576,
+            "TaskDuration": 7.034062,
+            "JSHeapUsedSize": 3038088,
+            "JSHeapTotalSize": 4091904
+          }
+        },
+        "signIn": {
+          "at": 22756.535000000003,
+          "bytes": 4834542,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.965562,
+            "TaskDuration": 7.747049,
+            "JSHeapUsedSize": 3335404,
+            "JSHeapTotalSize": 4091904
+          }
+        },
+        "hall": {
+          "at": 55782.5,
+          "bytes": 18768425,
+          "requests": 68,
+          "metrics": {
+            "ScriptDuration": 5.232336,
+            "TaskDuration": 15.742436,
+            "JSHeapUsedSize": 3799564,
+            "JSHeapTotalSize": 4497408
+          }
+        },
+        "kitchen": {
+          "at": 61276.78,
+          "bytes": 20958057,
+          "requests": 74,
+          "metrics": {
+            "ScriptDuration": 5.474441,
+            "TaskDuration": 17.199503,
+            "JSHeapUsedSize": 3808912,
+            "JSHeapTotalSize": 4497408
+          }
+        },
+        "startActivity": {
+          "at": 63693.3,
+          "bytes": 21220201,
+          "requests": 77,
+          "metrics": {
+            "ScriptDuration": 5.628403,
+            "TaskDuration": 18.679204,
+            "JSHeapUsedSize": 3241008,
+            "JSHeapTotalSize": 4497408
+          }
+        },
+        "choice": {
+          "at": 70469.98000000001,
+          "bytes": 24474821,
+          "requests": 87,
+          "metrics": {
+            "ScriptDuration": 5.846581,
+            "TaskDuration": 20.126422,
+            "JSHeapUsedSize": 3615820,
+            "JSHeapTotalSize": 4759552
+          }
+        },
+        "active": {
+          "at": 74111.13500000001,
+          "bytes": 25960193,
+          "requests": 92,
+          "metrics": {
+            "ScriptDuration": 6.079365,
+            "TaskDuration": 21.032061,
+            "JSHeapUsedSize": 3302532,
+            "JSHeapTotalSize": 4759552
+          }
+        },
+        "moved": {
+          "at": 76552.49500000001,
+          "bytes": 25960193,
+          "requests": 92,
+          "metrics": {
+            "ScriptDuration": 6.463202,
+            "TaskDuration": 22.122905,
+            "JSHeapUsedSize": 3388532,
+            "JSHeapTotalSize": 4759552
+          }
+        }
+      },
+      "networkWait": 33135.8150000001,
+      "wireMs": 73445
+    },
+    "gzip-warm": {
+      "firstDragUpdateMs": 22495.27500000001,
+      "updates": 8,
+      "skips": 8,
+      "bench_ms": 181.1,
+      "network": {
+        "emulatorRunFraction": 0.4,
+        "bytesPerSecond": 1000000,
+        "latencyMs": 100
+      },
+      "gzip": 1,
+      "rss_KiB": 1006784,
+      "audio": {
+        "backend": "AudioWorklet",
+        "frames": 341067,
+        "peak": 24795,
+        "played": 314828,
+        "underruns": 1,
+        "longestGap": 0.012018140589569161,
+        "maxLead": 0.20761904761904762,
+        "queued": 3075,
+        "dropped": 0,
+        "pacedMs": 1783,
+        "resets": 11,
+        "scheduled": 1,
+        "device": "running"
+      },
+      "marks": {
+        "firstFrame": {
+          "at": 2301.00499999999,
+          "bytes": 944,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.158926,
+            "TaskDuration": 1.212654,
+            "JSHeapUsedSize": 4106588,
+            "JSHeapTotalSize": 5021696
+          }
+        },
+        "menu": {
+          "at": 3836.729999999996,
+          "bytes": 944,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.220781,
+            "TaskDuration": 1.790783,
+            "JSHeapUsedSize": 4017124,
+            "JSHeapTotalSize": 6332416
+          }
+        },
+        "signIn": {
+          "at": 6781.814999999988,
+          "bytes": 944,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.331669,
+            "TaskDuration": 2.343525,
+            "JSHeapUsedSize": 4324604,
+            "JSHeapTotalSize": 6332416
+          }
+        },
+        "hall": {
+          "at": 12976.784999999989,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 0.496087,
+            "TaskDuration": 3.16274,
+            "JSHeapUsedSize": 4450724,
+            "JSHeapTotalSize": 5545984
+          }
+        },
+        "kitchen": {
+          "at": 14729.430000000008,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 0.586882,
+            "TaskDuration": 3.854571,
+            "JSHeapUsedSize": 4717724,
+            "JSHeapTotalSize": 5545984
+          }
+        },
+        "startActivity": {
+          "at": 17216.925000000003,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 0.860233,
+            "TaskDuration": 5.489904,
+            "JSHeapUsedSize": 4067864,
+            "JSHeapTotalSize": 6594560
+          }
+        },
+        "choice": {
+          "at": 19827.289999999994,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 1.058606,
+            "TaskDuration": 6.886804,
+            "JSHeapUsedSize": 4652704,
+            "JSHeapTotalSize": 6594560
+          }
+        },
+        "active": {
+          "at": 21829.960000000006,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 1.243861,
+            "TaskDuration": 7.64734,
+            "JSHeapUsedSize": 4897660,
+            "JSHeapTotalSize": 6594560
+          }
+        },
+        "moved": {
+          "at": 24058.34999999999,
+          "bytes": 2491312,
+          "requests": 19,
+          "metrics": {
+            "ScriptDuration": 1.370956,
+            "TaskDuration": 8.260324,
+            "JSHeapUsedSize": 4985840,
+            "JSHeapTotalSize": 6594560
+          }
+        }
+      },
+      "networkWait": 3917.7249999999767,
+      "wireMs": 12192
+    },
+    "identity-cold": {
+      "firstDragUpdateMs": 82099.895,
+      "updates": 8,
+      "skips": 12,
+      "bench_ms": 2221.1,
+      "network": {
+        "emulatorRunFraction": 0.4,
+        "bytesPerSecond": 1000000,
+        "latencyMs": 100
+      },
+      "gzip": 0,
+      "rss_KiB": 1011452,
+      "audio": {
+        "backend": "AudioWorklet",
+        "frames": 414688,
+        "peak": 29177,
+        "played": 375657,
+        "underruns": 10,
+        "longestGap": 0.20045351473922904,
+        "maxLead": 0.19047619047619047,
+        "queued": 1491,
+        "dropped": 0,
+        "pacedMs": 1860,
+        "resets": 17,
+        "scheduled": 1,
+        "device": "running"
+      },
+      "marks": {
+        "firstFrame": {
+          "at": 22417.559999999998,
+          "bytes": 13344826,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.294954,
+            "TaskDuration": 5.265779,
+            "JSHeapUsedSize": 2571632,
+            "JSHeapTotalSize": 4878336
+          }
+        },
+        "menu": {
+          "at": 26426.395000000004,
+          "bytes": 13344826,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.484615,
+            "TaskDuration": 7.061483,
+            "JSHeapUsedSize": 3310320,
+            "JSHeapTotalSize": 4878336
+          }
+        },
+        "signIn": {
+          "at": 32813.884999999995,
+          "bytes": 13344826,
+          "requests": 23,
+          "metrics": {
+            "ScriptDuration": 1.728634,
+            "TaskDuration": 8.052766,
+            "JSHeapUsedSize": 2924648,
+            "JSHeapTotalSize": 5021696
+          }
+        },
+        "hall": {
+          "at": 59389.17,
+          "bytes": 27278709,
+          "requests": 67,
+          "metrics": {
+            "ScriptDuration": 2.530598,
+            "TaskDuration": 11.137541,
+            "JSHeapUsedSize": 3520524,
+            "JSHeapTotalSize": 4497408
+          }
+        },
+        "kitchen": {
+          "at": 64152.45,
+          "bytes": 29468341,
+          "requests": 73,
+          "metrics": {
+            "ScriptDuration": 2.725499,
+            "TaskDuration": 12.10359,
+            "JSHeapUsedSize": 3412472,
+            "JSHeapTotalSize": 4759552
+          }
+        },
+        "startActivity": {
+          "at": 70525.13,
+          "bytes": 29730485,
+          "requests": 76,
+          "metrics": {
+            "ScriptDuration": 3.087486,
+            "TaskDuration": 15.299456,
+            "JSHeapUsedSize": 2846780,
+            "JSHeapTotalSize": 4235264
+          }
+        },
+        "choice": {
+          "at": 76981.385,
+          "bytes": 33066273,
+          "requests": 87,
+          "metrics": {
+            "ScriptDuration": 3.21363,
+            "TaskDuration": 16.191212,
+            "JSHeapUsedSize": 2757088,
+            "JSHeapTotalSize": 3973120
+          }
+        },
+        "active": {
+          "at": 81433.70999999999,
+          "bytes": 34551645,
+          "requests": 92,
+          "metrics": {
+            "ScriptDuration": 3.424206,
+            "TaskDuration": 17.51419,
+            "JSHeapUsedSize": 3419712,
+            "JSHeapTotalSize": 3973120
+          }
+        },
+        "moved": {
+          "at": 83604.81,
+          "bytes": 34551645,
+          "requests": 92,
+          "metrics": {
+            "ScriptDuration": 3.598893,
+            "TaskDuration": 18.135944,
+            "JSHeapUsedSize": 2551576,
+            "JSHeapTotalSize": 3973120
+          }
+        }
+      },
+      "networkWait": 32354.325000000026,
+      "wireMs": 80586
+    },
+    "identity-warm": {
+      "firstDragUpdateMs": 26600.494999999995,
+      "updates": 8,
+      "skips": 8,
+      "bench_ms": 189.4,
+      "network": {
+        "emulatorRunFraction": 0.4,
+        "bytesPerSecond": 1000000,
+        "latencyMs": 100
+      },
+      "gzip": 0,
+      "rss_KiB": 1032396,
+      "audio": {
+        "backend": "AudioWorklet",
+        "frames": 428713,
+        "peak": 26924,
+        "played": 401627,
+        "underruns": 2,
+        "longestGap": 0.03501133786848073,
+        "maxLead": 0.1983673469387755,
+        "queued": 3614,
+        "dropped": 0,
+        "pacedMs": 1354,
+        "resets": 10,
+        "scheduled": 1,
+        "device": "running"
+      },
+      "marks": {
+        "firstFrame": {
+          "at": 1721.5199999999895,
+          "bytes": 2116,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.084125,
+            "TaskDuration": 0.748509,
+            "JSHeapUsedSize": 4400672,
+            "JSHeapTotalSize": 5283840
+          }
+        },
+        "menu": {
+          "at": 3149.0800000000163,
+          "bytes": 2116,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.124611,
+            "TaskDuration": 1.343365,
+            "JSHeapUsedSize": 4679964,
+            "JSHeapTotalSize": 5283840
+          }
+        },
+        "signIn": {
+          "at": 7460.760000000009,
+          "bytes": 2116,
+          "requests": 12,
+          "metrics": {
+            "ScriptDuration": 0.219908,
+            "TaskDuration": 1.735051,
+            "JSHeapUsedSize": 4244320,
+            "JSHeapTotalSize": 5545984
+          }
+        },
+        "hall": {
+          "at": 15837.839999999997,
+          "bytes": 3082308,
+          "requests": 20,
+          "metrics": {
+            "ScriptDuration": 0.334383,
+            "TaskDuration": 2.781322,
+            "JSHeapUsedSize": 4951576,
+            "JSHeapTotalSize": 7118848
+          }
+        },
+        "kitchen": {
+          "at": 18668.320000000007,
+          "bytes": 3606596,
+          "requests": 21,
+          "metrics": {
+            "ScriptDuration": 0.603023,
+            "TaskDuration": 3.946677,
+            "JSHeapUsedSize": 4579716,
+            "JSHeapTotalSize": 6070272
+          }
+        },
+        "startActivity": {
+          "at": 20598.080000000016,
+          "bytes": 3606596,
+          "requests": 21,
+          "metrics": {
+            "ScriptDuration": 0.806156,
+            "TaskDuration": 5.259671,
+            "JSHeapUsedSize": 4739668,
+            "JSHeapTotalSize": 6070272
+          }
+        },
+        "choice": {
+          "at": 23269.095,
+          "bytes": 3606596,
+          "requests": 21,
+          "metrics": {
+            "ScriptDuration": 0.934458,
+            "TaskDuration": 6.605137,
+            "JSHeapUsedSize": 5040804,
+            "JSHeapTotalSize": 6070272
+          }
+        },
+        "active": {
+          "at": 25825.610000000015,
+          "bytes": 3606596,
+          "requests": 21,
+          "metrics": {
+            "ScriptDuration": 1.269595,
+            "TaskDuration": 8.143758,
+            "JSHeapUsedSize": 5285104,
+            "JSHeapTotalSize": 6070272
+          }
+        },
+        "moved": {
+          "at": 28700.434999999998,
+          "bytes": 3606596,
+          "requests": 21,
+          "metrics": {
+            "ScriptDuration": 1.657942,
+            "TaskDuration": 9.566975,
+            "JSHeapUsedSize": 4576832,
+            "JSHeapTotalSize": 6070272
+          }
+        }
+      },
+      "networkWait": 5557.059999999969,
+      "wireMs": 17145
+    }
+  },
+  "mobile_environment": {
+    "system": "Android 14",
+    "profile": "sdk_gphone64_x86_64",
+    "browser": "Chrome 113.0.5672.136",
+    "cpu": "40% duty cycle on the full emulator process",
+    "transfer": "100 ms response delay, 1,000,000 bytes per second shared"
+  },
+  "print": {
+    "installed": [
+      {
+        "pages": 1,
+        "bytes": 276768,
+        "meanError": 3.096
+      }
+    ],
+    "portable": [
+      {
+        "pages": 1,
+        "bytes": 276768,
+        "meanError": 3.096
+      }
+    ],
+    "appimage-sketch": [
+      {
+        "pages": 1,
+        "bytes": 159795,
+        "meanError": 5.003
+      }
+    ],
+    "linux-puppet": [
+      {
+        "pages": 1,
+        "bytes": 115225,
+        "meanError": 2.636
+      }
+    ],
+    "linux-story": [
+      {
+        "pages": 1,
+        "bytes": 248738,
+        "meanError": 2.377
+      },
+      {
+        "pages": 1,
+        "bytes": 213890,
+        "meanError": 2.238
+      }
+    ],
+    "appimage-craft": [
+      {
+        "pages": 1,
+        "bytes": 49224,
+        "meanError": 1.732
+      }
+    ],
+    "web-story": [
+      {
+        "pages": 1,
+        "bytes": 248825,
+        "meanError": 2.534
+      },
+      {
+        "pages": 1,
+        "bytes": 213977,
+        "meanError": 2.478
+      }
+    ],
+    "web-craft": [
+      {
+        "pages": 1,
+        "bytes": 49311,
+        "meanError": 1.276
+      }
+    ],
+    "web-puppet": [
+      {
+        "pages": 1,
+        "bytes": 115312,
+        "meanError": 4.403
+      }
+    ],
+    "web-sketch": [
+      {
+        "pages": 1,
+        "bytes": 159881,
+        "meanError": 3.784
+      }
+    ]
+  },
+  "macOS": {
+    "verified": "Two architectures, ad hoc signatures, print resources",
+    "launched": false,
+    "systemPrint": false
+  }
+}

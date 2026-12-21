@@ -1,6 +1,20 @@
-# Build Bear’s Imagine That! from main
+# Build Bear’s Imagine That! from public source
 
-A fresh checkout of `main` includes the game inputs. You can build and play without a CD, ISO, Git LFS, 7-Zip or Windows installation. The v1.0.0 source tag predates this workflow.
+The public repositories include the game inputs and the decompiled programs. You can build and play without a CD, ISO, Git LFS, 7-Zip or Windows installation. The v1.0.0 source tag predates this workflow.
+
+## Get the release
+
+Clone one of the two equivalent repositories. Use a fresh directory, even if you have the full research tree elsewhere.
+
+```sh
+git clone --branch v1.0.5 --single-branch --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git imagine
+cd imagine
+git rev-parse HEAD
+(cd large-files && sha256sum --strict -c SHA256SUMS)
+python3 -B original-game-decompiled/scripts/verify.py
+```
+
+For the mirror use `https://gitlab.com/Nostalgia_Realm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git` in the same command. You can also unpack either host’s tagged source archive, enter its top directory and start with the checksum check. Use a case-sensitive filesystem. No private service or release credentials are required.
 
 ## Build and run
 
@@ -10,6 +24,7 @@ Start at the repository root on Linux. Use Bash, Python 3.11 or later, Node.js 2
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install capstone==5.0.7
+npm ci
 bash tools/build.sh
 npm run check
 python3 tools/serve.py --port 47638
@@ -42,7 +57,7 @@ The ISO option needs 7-Zip. The English ISO is 594,819,072 bytes with SHA-256 `9
 
 ## Check the generated files
 
-These are the reference SHA-256 digests for 1.0.3 and 1.0.4. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
+These are the reference SHA-256 digests for 1.0.3 through 1.0.5. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
 
 | Path | SHA-256 |
 | --- | --- |
@@ -55,7 +70,9 @@ These are the reference SHA-256 digests for 1.0.3 and 1.0.4. The [ending and ref
 
 The compiler writes its own script hashes into `public/game/imagine.meta.json`. The source release adds support for compact function tables in `build.py` and `lookup.py`. Their two provenance hashes differ from the original full-analysis build.
 
-## Make the standalone player and desktop apps
+## Make the website and standalone browser player
+
+The development server above reads from the checkout. For an independent website run `python3 tools/package-web.py` and upload the entire **`work/release/runtime/`** directory as described in the [hosting guide](hosting.md). The packager uses the locked esbuild dependency to bundle browser modules and the worker. Keep the adjacent `runtime.sha256` for local checks. The ZIP step below is for offline use.
 
 Run the following commands after a successful source build. The web packaging step stages the runtime and a checksum list under `work/release/`. [The archive builder](../tools/browser-zip.py) checks those files and uses Go 1.24 or newer to build the local launchers. It also includes the standalone Python server.
 
@@ -66,15 +83,49 @@ python3 tools/browser-zip.py
 
 Extract the resulting ZIP from `work/release/`. Open the Play launcher for your platform. To run the standalone fallback manually, start `python3 serve.py` and open the printed address.
 
+## Make personal desktop packages
+
 The desktop packages use the same staged browser files and a sandboxed Electron wrapper. These commands target a Linux x86-64 build host with npm, Wine and a graphical session. Electron and electron-builder download platform tools on first use. macOS packaging uses a hash-checked copy of rcodesign 0.29.0. Allow space for both the unpacked applications and the compressed downloads.
 
 ```sh
 python -m pip install Pillow==12.3.0 pefile
-npm ci
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.4/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.4/win-unpacked/bearsimaginethat.exe native-builds/1.0.4/*-win-x64.exe
+npm run native:check -- native-builds/1.0.5/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.5/win-unpacked/bearsimaginethat.exe native-builds/1.0.5/*-win-x64.exe
 ```
 
-For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Native macOS and Windows gameplay were not verified.
+For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Desktop packages are in `native-builds/1.0.5/`. The Linux x64 build produces an AppImage and a tar.gz containing `bearsimaginethat`. Windows x64 produces an NSIS installer and a ZIP containing `bearsimaginethat.exe`. The two macOS ZIPs contain `Bear’s Imagine That!.app` for Intel x64 or Apple silicon arm64. Extract the complete archive before launching. The standalone browser ZIP is `work/release/Bears-Imagine-That-1.0.5-browser.zip`. Windows packages are unsigned. macOS packages use local ad hoc signatures without Apple notarization. Neither personal builds nor the release packaging commands upload anything.
+
+## Verify the staged game
+
+Install OpenSSL and the browsers and system libraries needed by Playwright. Each command below uses a new isolated profile. Set `FIREFOX_BIN` if system Firefox is outside `/usr/bin/firefox`. Run desktop and browser builds sequentially while keeping the staged files unchanged.
+
+```sh
+npx playwright install chromium firefox webkit
+node tools/native/verify-package.mjs --source
+node tools/native/check-downloads.mjs
+node tools/native/check-playback.mjs
+node tools/native/check-recording.mjs
+node tools/native/check-browsers.mjs chrome work/release/runtime --sundae --display
+node tools/native/check-browsers.mjs system-firefox work/release/runtime --display
+node tools/native/check-browsers.mjs chromium work/release/runtime --display
+node tools/native/check-browsers.mjs firefox work/release/runtime --display
+node tools/native/check-browsers.mjs webkit work/release/runtime --display
+```
+
+See the [1.0.5 results](releases/1.0.5.md) for the build and platform coverage, limits and upgrade checks.
+
+### Simulate request limits
+
+Use loopback only. Keep the 1.0.4 export from a separate checkout at the path in `previous`. Run each case in a fresh output directory with Google Chrome installed. The baseline checks expect the earlier failure. The candidate must recover, reach Sundae Bar and save the guest with the expected magnet position.
+
+```sh
+previous=../imagine-104/work/release/runtime
+current=work/release/runtime
+for case_name in control quota seconds date background permanent bad-range; do
+  node tools/native/check-request-limits.mjs "$previous" "$case_name" "work/limits/old/$case_name" --baseline
+  node tools/native/check-request-limits.mjs "$current" "$case_name" "work/limits/new/$case_name"
+done
+node tools/native/check-request-limits.mjs summary work/limits/old work/limits/new
+```

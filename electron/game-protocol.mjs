@@ -93,8 +93,11 @@ export async function createGameProtocolHandler({ root }) {
 }
 
 export async function assertGameRuntime({ root }) {
-  const required = ['index.html', 'source/web/main.js', 'source/web/worker.js', 'source/web/audio.js',
-    'source/host/runtime.js', 'source/web/storage.js', 'public/game/imagine.wasm', 'public/game/imagine.meta.json',
+  // The host and audio modules ship inside worker.js and main.js. The
+  // sandbox loads the two worklets as separate local scripts.
+  const required = ['index.html', 'public/BEARBG.BMP', 'source/web/style.css',
+    'source/web/main.js', 'source/web/worker.js', 'source/web/recorder.js',
+    'source/web/playback.js', 'source/web/storage.js', 'public/game/imagine.wasm', 'public/game/imagine.meta.json',
     'public/game/imagine.codemap.bin', 'public/media/decoder.wasm', 'public/media/labels.json', 'public/files.json'];
   for (const name of required) {
     if (!(await stat(path.join(root, name))).isFile()) throw new Error('Missing game file ' + name);

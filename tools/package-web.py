@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 
 root = Path(__file__).resolve().parents[1]
 output = root / 'work/release/runtime'
@@ -23,9 +24,8 @@ def copy(path, target=None):
 
 
 copy('index.html')
-for folder in ['web','host']:
-    for path in (root / 'source' / folder).glob('*.js'):
-        copy(path.relative_to(root))
+copy('source/web/storage.js')
+subprocess.run(['node', 'tools/bundle.mjs'], cwd=root, check=True)
 copy('source/web/style.css')
 for name in ['game/imagine.wasm', 'game/imagine.meta.json', 'game/imagine.codemap.bin',
              'media/decoder.wasm', 'media/labels.json']:

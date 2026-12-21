@@ -1,3 +1,4 @@
+import {Downloads} from './downloads.js';
 import {buffers,C,K,RING,STRIDE} from './protocol.js';
 import {CutsceneSkipInput} from './skip-input.js';
 import {createDisplay,localPoint} from './display.js';
@@ -297,21 +298,87 @@ async function record(m){
   signal(C.recording,clip.length+1);
   if(offset>=clip.length)clip=null;
 }
-const worker=new Worker(new URL('worker.js',import.meta.url),{type:'module'});
+const network=$('network'),retry=$('network-retry'),message=$('network-status');
+shared.network=new SharedArrayBuffer(16);
+const downloads=new Downloads(shared.network,showNetwork);
+let waitTimer;
+function showNetwork({file,reason,manual}){
+  if(closed||manual!==downloads.blocked)return;
+  clearTimeout(waitTimer);
+  network.hidden=false;retry.hidden=!manual;
+  if(manual){
+    message.textContent='Could not load '+file+' ('+reason+'). Your game is still here.';
+    retry.focus({preventScroll:true});
+  }else{
+    message.textContent='Waiting for the server… '+file+' ('+reason+')';
+    function refresh(){
+      if(downloads.blocked)return;
+      const ms=downloads.delay();
+      if(ms)waitTimer=setTimeout(refresh,ms);
+      else network.hidden=true;
+    }
+    refresh();
+  }
+}
+retry.onclick=()=>{
+  retry.hidden=true;network.hidden=true;
+  downloads.resume();
+  if(downloads.delay())showNetwork({file:'Retrying',reason:'server wait',manual:false});
+};
+const image=cover.querySelector('img');
+downloads.get(image.dataset.src,async r=>{
+  const url=URL.createObjectURL(await r.blob());
+  try{image.src=url;await image.decode()}
+  finally{URL.revokeObjectURL(url)}
+});
+const base=new URL('worker.js',import.meta.url);
+let worker,workerURL;
+function releaseWorkerURL(){
+  if(workerURL)URL.revokeObjectURL(workerURL);
+  workerURL=null;
+}
+async function boot(){
+  let script=base;
+  if(typeof __BEAR_BUNDLE__!=='undefined'&&/^https?:/.test(base.protocol)){
+    script=await downloads.get(base,async r=>{
+      if(!/^(application|text)\/javascript\b/i.test(r.headers.get('content-type')))
+        throw Error('Expected JavaScript');
+      return URL.createObjectURL(await r.blob());
+    });
+  }
+  // Some Android browsers resolve module worker URLs asynchronously.
+  // Keep the blob alive until the worker has actually started.
+  if(script!==base)workerURL=script;
+  if(closed)return releaseWorkerURL();
+  worker=new Worker(script,{type:'module'});
+  worker.onerror=workerError;
+  worker.addEventListener('message',releaseWorkerURL,{once:true});
+  worker.onmessage=workerMessage;
+  worker.postMessage({...shared,base:base.href,debug,benchmark:location.search.includes("check=")});
+}
 function shutdown(){
   closed=true;running=playing=false;
-  worker.terminate();storage.close();recorder.release();audio.reset();
+  clearTimeout(waitTimer);network.hidden=true;
+  worker?.terminate();releaseWorkerURL();storage.close();recorder.release();audio.reset();
 }
-worker.onerror=e=>{shutdown();stats.errors.push(e.message);fail(e.message||'The game worker could not start.')};
-worker.onmessage=async({data:m})=>{
+function workerError(e){shutdown();stats.errors.push(e.message);fail(e.message||'The game worker could not start.')};
+let ahead=Promise.resolve();
+async function workerMessage({data:m}){
   const at=performance.now();
   switch(m.t){
+    case 'network':showNetwork(m);break;
     case 'ready':stats.ready=at;break;
     case 'ahead':{
       const count=skipCount;
       setTimeout(()=>{
         if(m.delay&&skipCount!==count)return;
-        fetch(m.url).then(r=>r.arrayBuffer()).catch(()=>{});
+        ahead=ahead.then(()=>{
+          if(closed||(m.delay&&skipCount!==count))return;
+          return downloads.get(m.url,async r=>{
+            const bytes=await r.arrayBuffer();
+            if(bytes.byteLength!==Number(m.url.split('-').at(-1)))throw Error('Short preview');
+          },true);
+        });
       },m.delay);
       break;
     }
@@ -335,9 +402,8 @@ worker.onmessage=async({data:m})=>{
     }
     case 'help':{
       try{
-        const r=await fetch('./original-game-decompiled/disc/help/Text/Game.txt');
-        if(!r.ok)throw Error();
-        const text=new TextDecoder('windows-1252').decode(await r.arrayBuffer());
+        const bytes=await downloads.get('./original-game-decompiled/disc/help/Text/Game.txt',r=>r.arrayBuffer());
+        const text=new TextDecoder('windows-1252').decode(bytes);
         if(!closed&&!modal.open&&paper.hidden)dialog('Bear’s Imagine That!',text,[['Close',1]],()=>{});
       }catch{notice('Help could not be loaded. Please try again.')}
       break;
@@ -382,7 +448,7 @@ play.onclick=async()=>{
       return;
     }
     const saved=await storage.loadPlayer();
-    await sound;
+    await Promise.all([sound,started]);
     if(closed){storage.close();return}
     for(const [path,data] of saved)trackStudent(path,data);
     worker.postMessage({t:'play',saved,settings:readSettings()});
@@ -393,4 +459,4 @@ if(debug)window.imagine={stats,display,audio,storage,recorder,ctrl,get scene(){r
   snapshot:()=>({time:performance.now(),bounds:display.bounds,dpr:devicePixelRatio,w:innerWidth,h:innerHeight,
     screen:[display.screen.width,display.screen.height],fullscreen:!!document.fullscreenElement,
     scene,entry:guest(),audio:audio.stats(),cursors:display.cursors,native:stats.snapshots.at(-1)?.[1],errors:stats.errors})};
-worker.postMessage({...shared,debug,benchmark:location.search.includes("check=")});
+const started=boot().catch(e=>{shutdown();fail(e.message)});

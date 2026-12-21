@@ -1,5 +1,13 @@
 import {PCM,Q,RATE} from './pcm.js';
 
+async function loadWorklet(ctx, name) {
+  if(typeof __BEAR_WORKLETS__==='undefined'||!/^https?:/.test(import.meta.url))
+    return ctx.audioWorklet.addModule(new URL(name,import.meta.url));
+  const module=URL.createObjectURL(new Blob([__BEAR_WORKLETS__[name]],{type:'text/javascript'}));
+  try {await ctx.audioWorklet.addModule(module)}
+  finally {URL.revokeObjectURL(module)}
+}
+
 // A blocked device must not pin the game to an unresolved Web Audio promise.
 async function bounded(operation) {
   let timer;
@@ -63,7 +71,7 @@ export class Output {
   async worklet(ctx){
     let node;
     try{
-      await bounded(ctx.audioWorklet.addModule(new URL('playback.js',import.meta.url)));
+      await bounded(loadWorklet(ctx,'playback.js'));
       // Let any buffers already scheduled during startup finish in order.
       if(this.ctx!==ctx||ctx.state!=='running'||this.sources.size)return;
       node=new AudioWorkletNode(ctx,'bear-playback',{numberOfInputs:0,numberOfOutputs:1,outputChannelCount:[1],
@@ -140,7 +148,10 @@ export class Output {
         this.dispose();
         return;
       }
-      const start=this.next<now?now+.067:this.next;
+      // A late packet is already overdue. Allow one short scheduling margin
+      // instead of adding the entire cold-start buffer to the interruption.
+      const lead=this.next>0&&now-this.next<.25 ? .023 : .067;
+      const start=this.next<now?now+lead:this.next;
       source.start(start);
       if(this.next>0&&this.next<now){
         const starvation=now-this.next,gap=start-this.next;
@@ -205,7 +216,7 @@ export class Narration {
     const ctx=this.ctx=new AudioContext({sampleRate:rate});
     await ctx.resume();
     if(this.take!==take)return;
-    await ctx.audioWorklet.addModule(new URL('recorder.js',import.meta.url));
+    await loadWorklet(ctx,'recorder.js');
     if(this.take!==take)return;
     const node=this.node=new AudioWorkletNode(ctx,'bear-recorder',{numberOfInputs:1,numberOfOutputs:1,outputChannelCount:[1]});
     this.channels=channels;

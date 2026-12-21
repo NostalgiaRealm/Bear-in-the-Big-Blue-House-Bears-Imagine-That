@@ -234,7 +234,7 @@ export function installMedia(m) {
   // Device position must be integral across arbitrary timer boundaries. Rounding
   // a fresh relative time delta every tick can drop one sample and repeat another.
   const rate=22050,deviceFrame=time=>Math.floor(time*rate/1000);
-  let mixedThrough=deviceFrame(now()),totalSamples=0,totalNonzero=0;
+  let mixedThrough=deviceFrame(now()),totalSamples=0,totalNonzero=0,tail=0;
   function mix(time){
     const end=deviceFrame(time),n=Math.min(4410,end-mixedThrough);
     if(n<110)return;
@@ -272,7 +272,11 @@ export function installMedia(m) {
       }
       v.index=index;
     }
-    if(!audible)return;
+    // Keep the output clock moving across short rests between clips. Otherwise
+    // the device runs empty and has to buffer the next syllable from scratch.
+    // Stop supplying silence after a quarter second, and immediately on Skip.
+    if(audible)tail=end+rate/4;
+    else if(start>=tail)return;
     const dst=new Int16Array(n);
     for(let i=0;i<n;i++){
       dst[i]=Math.max(-32768,Math.min(32767,Math.round(sum[i]*master/127)));
@@ -328,6 +332,7 @@ export function installMedia(m) {
       // The next ATMSS32 status poll performs the normal end-of-sample path.
       target.status=2;target.pos=target.length;
     }
+    tail=0;
     platform.audio?.reset?.();
     publish();
     return true;

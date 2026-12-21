@@ -5,6 +5,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { extractFile, listPackage } from '@electron/asar';
+import { assertGameRuntime } from '../../electron/game-protocol.mjs';
 import { project, release, manifestPath, runtimeRoot, entries } from './release-config.mjs';
 
 export { project };
@@ -29,6 +30,8 @@ export async function files(root, prefix = '') {
 }
 
 export async function verifyRuntime(root) {
+  // A consistent checksum list can still omit a file expected at launch.
+  await assertGameRuntime({root});
   assert.equal(await hash(manifestPath), release.manifestSha256, 'Frozen runtime manifest changed');
   assert.equal(entries.length, release.runtimeFiles, 'Frozen runtime file count changed');
   assert.deepEqual(await files(root), entries.map(file => file.path).sort(), 'Runtime file list differs from the frozen release');
