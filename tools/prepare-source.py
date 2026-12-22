@@ -88,7 +88,7 @@ def inventory(base, bundled):
 
 
 # Only the published text recovery may already exist in a clean checkout.
-PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs'}
+PUBLISHED = {'README.markdown', 'decompiled', 'authored-content', 'inventory', 'scripts', 'docs', 'editions'}
 
 
 def check_destination(target):

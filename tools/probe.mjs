@@ -3,13 +3,9 @@ import {testMicrophone} from './checks/mic-fixture.mjs';
 import {orderDriver} from './checks/orders.mjs';
 import fs from 'node:fs';
 import {createGame} from '../source/host/runtime.js';
+import {gameFiles} from './game-files.mjs';
 const get=f=>fs.readFileSync(f), json=f=>JSON.parse(get(f)), log=console.log;
-const path='public/game/imagine.', files=json('public/files.json').map(f=>{
- const path=f.url.slice(1);
- if(!f.readOnly)return {...f,data:get(path)};
- let buf;
- return {...f,reader:{read(pos,n){return (buf??=get(path)).subarray(pos,pos+n)}}};
-});
+const {files,game:path,labels}=gameFiles();
 let clock=100,limit=+process.env.UNTIL||4000,steps=0, pcm=0,frames=0,token=null,dirty=false;
 const pixels=new Uint8Array(640*480*2);
 function snap(name='last'){fs.writeFileSync('work/'+name+'.565',pixels)}
@@ -30,7 +26,7 @@ const platform={log,nowMs:()=>clock,wallClockMs:()=>1800000000000+clock,sleep:n=
    else for(const type of ['move','down','up'])events.push({type,x,y,button:0});
  }
  return events;
- }},settings:new Map(),audio:s=>{if(pcmFile!=null){pcmTrace.push([clock,pcm,s.length]);fs.writeSync(pcmFile,s)}pcm+=s.length},media:p=>get('public/media/'+p),saveSettings:noop,persistFile:(path,s)=>log('save',path,s?.length),
+ }},settings:new Map(),audio:s=>{if(pcmFile!=null){pcmTrace.push([clock,pcm,s.length]);fs.writeSync(pcmFile,s)}pcm+=s.length},media:p=>get(p==='labels.json'?labels:'public/media/'+p),saveSettings:noop,persistFile:(path,s)=>log('save',path,s?.length),
  text:{metrics:()=>({height:18,ascent:14,descent:4,aveWidth:8,maxWidth:16}),width:(f,s)=>s.length*8,raster:(f,s)=>({w:s.length*8,h:18,alpha:new Uint8Array(s.length*144),data:new Uint8Array(s.length*144)})},
  messageBox:(msg,title)=>{throw Error(title+' '+msg)},beep:noop,canPrint:()=>false,cursorChanged:noop,cutsceneChanged:x=>{if(x){note('cue',{name:x.name});driver?.(clock,x.name)}token=x?.token},recording:()=>false};
 const game=await createGame({wasm:get(path+'wasm'),meta:json(path+'meta.json'),codeMap:get(path+'codemap.bin'),platform,files});
@@ -50,12 +46,13 @@ function checkpoint(label){
  const heap=h.heap,{decoderBytes,movieBytes,voiceBytes,totalSamples,totalNonzero,movies,sounds}=m.mediaState();
  note(label,{palettes:{...h.paletteStats},lowBump:m.lowBump,thunks:m.nextThunk,liveBytes:heap.bytesInUse,used:heap.limit-heap.base-heap.freeBytes,peak:heap.peakBytes,largest:heap.largestFreeSpan,windows:h.windows.size,readFiles:h.vfs.files?.size,traceCounts:{...tracers},gdi:h.gdi.size,handles:h.handles.size,decoderBytes,movieBytes,voiceBytes,totalSamples,totalNonzero,movies:movies.map(x=>x.name),sounds:sounds.map(x=>x.name)});
 }
+const at=m.addresses;
 m.onTrace=(addr,esp,eax,ecx,edx)=>{
  const key=addr.toString(16);tracers[key]=(tracers[key]||0)+1;
- if(addr===0x52c340){dish=ecx;note('reset',{dish});aimAt=0;collisions=0}
- if(addr===0x52c170){dish=ecx;aimAt=clock+100;note('fire',bowl())}
- if(addr===0x52c4a0){dish=ecx;collisions++;note('impact',{...bowl(),scoop:m.u16[(esp+4)>>1],fallX:read(esp+8)});applied=clock+120}
- if(addr===0x508da0 && (read(esp+8)&65535)===m.u16[0x5478a4>>1] && m.u16[0x5478a4>>1])note('sound',{fx:read(esp+12)&65535});
+ if(addr===at.dishReset){dish=ecx;note('reset',{dish});aimAt=0;collisions=0}
+ if(addr===at.dishFire){dish=ecx;aimAt=clock+100;note('fire',bowl())}
+ if(addr===at.dishImpact){dish=ecx;collisions++;note('impact',{...bowl(),scoop:m.u16[(esp+4)>>1],fallX:read(esp+8)});applied=clock+120}
+ if(addr===at.playSound && (read(esp+8)&65535)===m.u16[at.impactSound>>1] && m.u16[at.impactSound>>1])note('sound',{fx:read(esp+12)&65535});
 };
 function follow(events){
  if(!dish)return;

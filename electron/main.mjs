@@ -5,6 +5,7 @@ import { mkdirSync } from 'node:fs';
 import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mjs';
 import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, RENDERER_PREFERENCES, gamePaths,
   isGameNavigation, launchURL, userDataPath } from './runtime.mjs';
+import { menuTemplate, pageText } from './text.mjs';
 
 // On Wine, disable-gpu alone can still initialize DXVK through Chromium's
 // fallback renderer. On a 0 Hz display this can crash the GPU process and
@@ -34,10 +35,10 @@ async function allow(contents, permission, details) {
       details.mediaTypes?.length !== 1 || details.mediaTypes[0] !== 'audio' || asking) return false;
   asking = true;
   try {
+    const text = await pageText(contents);
     const { response } = await dialog.showMessageBox(window, {
-      type: 'question', title: APP_NAME, message: 'Allow Story Maker to record your voice?',
-      detail: 'Your recording stays on this device. You can play without a microphone.',
-      buttons: ['Cancel', 'Allow recording'], defaultId: 0, cancelId: 0, noLink: true,
+      type: 'question', title: contents.getTitle(), message: text.ask, detail: text.detail,
+      buttons: [text.cancel, text.allow], defaultId: 0, cancelId: 0, noLink: true,
     });
     if (response !== 1 || !local(contents)) return false;
     return !mac || await systemPreferences.askForMediaAccess('microphone');
@@ -49,14 +50,24 @@ function createWindow(paths) {
     width: 1100, height: 780, minWidth: 640, minHeight: 480, backgroundColor: '#091d37', show: false,
     webPreferences: { ...RENDERER_PREFERENCES } });
   window.once('ready-to-show', () => window.show());
+  // The page sets its title after a language is chosen. Rebuild only the menu.
+  window.on('page-title-updated', async () => {
+    const text = await pageText(window.webContents);
+    if (window) Menu.setApplicationMenu(Menu.buildFromTemplate(menuTemplate(text, mac)));
+  });
   if (wine) {
-    // Wine can lose the first frame when DXVK restarts. Replay the paint
-    // request during startup without synthesizing input or reloading a guest.
+    // Wine can lose the first frame when DXVK restarts. It can also hold back
+    // the last frame after a click on a still screen, such as the languages.
+    // Repaint after loading and input without synthesizing input or reloading.
     const view = window.webContents;
-    view.once('did-finish-load', () => {
-      for (const delay of [1000, 2500, 5000, 10000, 15000]) {
+    const repaint = delays => {
+      for (const delay of delays) {
         setTimeout(() => { if (!view.isDestroyed()) view.invalidate(); }, delay).unref();
       }
+    };
+    view.on('did-finish-load', () => repaint([1000, 2500, 5000, 10000, 15000]));
+    view.on('input-event', (_event, input) => {
+      if (input.type === 'mouseUp' || input.type === 'keyUp') repaint([120, 400, 1000, 2000]);
     });
   }
   window.on('closed', () => { session.defaultSession.flushStorageData(); window = null; });
@@ -95,11 +106,7 @@ if (!app.requestSingleInstanceLock()) {
       (_details, callback) => callback({ cancel: true }));
     s.on('will-download', event => event.preventDefault());
     app.setAboutPanelOptions({ applicationName: APP_NAME, applicationVersion: app.getVersion(), iconPath: paths.icon });
-    Menu.setApplicationMenu(Menu.buildFromTemplate([
-      mac ? { role: 'appMenu' } : { label: 'Game', submenu: [{ role: 'about' }, { type: 'separator' }, { role: 'quit' }] },
-      { role: 'editMenu' }, { label: 'View', submenu: [{ role: 'togglefullscreen' }] },
-      ...(mac ? [{ role: 'windowMenu' }] : []),
-    ]));
+    Menu.setApplicationMenu(Menu.buildFromTemplate(menuTemplate(undefined, mac)));
     createWindow(paths);
     app.on('activate', () => { if (!window) createWindow(paths); });
   }).catch(fail);

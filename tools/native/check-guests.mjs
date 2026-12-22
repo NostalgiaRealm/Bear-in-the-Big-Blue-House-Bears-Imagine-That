@@ -2,6 +2,7 @@
 // The --baseline case demonstrates the save collision in v1.0.2.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import {openCover} from './languages.mjs';
 const origin = process.argv[2] || 'http://127.0.0.1:47638/';
 const baseline = process.argv.includes('--baseline');
 assert.equal(new URL(origin).hostname, '127.0.0.1');
@@ -13,7 +14,7 @@ try {
     const page = await context.newPage();
     page.on('pageerror', err => errors.push(err.message));
     await page.goto(origin+'?debug');
-    await page.waitForFunction(()=>window.imagine?.stats.ready || document.querySelector('#play').textContent==='Retry');
+    await openCover(page);
     return page;
   };
   const names = page => page.evaluate(async () => {
@@ -66,7 +67,7 @@ try {
       await page.keyboard.press('Escape');
       await page.waitForFunction(()=>window.failedAttempts===2&&document.querySelector('#modal').open,null,{timeout:3500});
       assert.deepEqual(await names(page),['Cora','Nina']);
-      await page.getByRole('button',{name:'Try again'}).click();
+      await page.getByRole('button',{name:/^(Try again|Réessayer|Erneut versuchen)$/}).click();
       console.log('Resumed interrupted save after retry');
     }
     await page.waitForFunction(()=>imagine.stats.saves.some(s=>s[1].includes('STUDENTS')),null,{timeout:4000}).catch(async e=>{
@@ -92,14 +93,14 @@ try {
   await b.close();
   const c=await cover();
   assert.deepEqual(await names(c),baseline?['Cora']:['Cora','Nina']);
-  await c.evaluate(()=>localStorage.setItem('bear2.settings','{broken'));
+  await c.evaluate(()=>localStorage.setItem('bear2.settings'+(imagine.language==='en'?'':'.'+imagine.language),'{broken'));
   await c.reload();
-  await c.waitForFunction(()=>window.imagine?.stats.ready || document.querySelector('#play').textContent==='Retry');
+  await openCover(c);
   console.log('After malformed preferences',await c.locator('#play').textContent());
   if(!baseline){
     await enter(c,'Delta');
     assert.deepEqual(await names(c),['Cora','Delta','Nina']);
     assert.deepEqual(errors,[]);
-  }else assert.equal(await c.locator('#play').textContent(),'Retry');
+  }else assert.match(await c.locator('#play').textContent(),/^(Retry|Réessayer|Nochmal)$/);
   console.log(baseline?'Reproduced v1.0.2 failures':'Passed saved guests, stale cover, concurrent tab and damaged preferences');
 }finally{await browser.close()}

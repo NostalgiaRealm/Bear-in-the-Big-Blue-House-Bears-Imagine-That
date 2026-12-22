@@ -8,7 +8,8 @@ key=sys.argv[1]
 assert re.fullmatch('[a-zA-Z0-9_-]+',key)
 base=root/key
 base.mkdir(parents=True)
-code=['public/game/imagine.wasm','source/host/user32.js','source/host/gdi32.js','source/host/media.js','source/web/main.js','tools/parity/play.mjs']
+language=os.environ.get('GAME_LANGUAGE','en')
+code=['public/game/imagine.wasm' if language=='en' else f'public/editions/{language}/game/imagine.wasm','source/host/user32.js','source/host/gdi32.js','source/host/media.js','source/web/main.js','tools/parity/play.mjs']
 (base/'build.sha256').write_text(''.join(f'{hashlib.sha256(Path(p).read_bytes()).hexdigest()}  {p}\n' for p in code))
 actions=Path('tools/parity/inputs/continuous.txt').read_text().split('551,217 +2400 skip')[0]
 actions+='551,217 +2400 skip +1200 @skipcredits 89,316 +2400 @leaving 409,135 +1500 @no 89,316 +2200 @quit 224,135 +14000 @bye\n'

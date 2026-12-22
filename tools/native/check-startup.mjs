@@ -2,6 +2,7 @@
 // then restore the real constructor and require audible game samples.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import {openCover} from './languages.mjs';
 const origin=new URL(process.argv[2]||'http://127.0.0.1:47638/');
 assert.equal(origin.hostname,'127.0.0.1');
 origin.searchParams.set('debug','');
@@ -13,7 +14,7 @@ try {
     const errors=[];
     page.on('pageerror',err=>errors.push(err.message));
     await page.goto(origin.href);
-    await page.waitForFunction(()=>window.imagine?.stats.ready);
+    await openCover(page);
     await page.evaluate(mode=>{
       const Context=window.AudioContext;
       window.restore=()=>window.AudioContext=Context;
@@ -35,7 +36,7 @@ try {
     }else{
       await page.waitForFunction(()=>imagine.stats.firstFrame,null,{timeout:5500});
       const hint=await page.locator('#notice').textContent();
-      assert.match(hint,/sound/);
+      assert.match(hint,/sound|le son|Ton/);
       await page.evaluate(()=>window.restore());
       await page.locator('#sound').click();
       await page.waitForFunction(()=>imagine.audio.stats().peak>0&&imagine.audio.stats().device==='running',null,{timeout:5500});

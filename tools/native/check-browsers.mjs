@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import https from 'node:https';
 import path from 'node:path';
 import { chromium, firefox, webkit } from 'playwright';
+import {language, openCover, playLabel, returned, suffix} from './languages.mjs';
 
 const argv = process.argv.slice(2);
 const sundae = argv.includes('--sundae');
@@ -31,9 +32,9 @@ const gameVersion = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
 assert(gameVersion, 'Missing game version');
 const results = process.env.BEAR_BROWSER_RESULTS || 'work/checks/browsers';
 fs.mkdirSync(results, {recursive: true});
-const out = fs.mkdtempSync(path.join(results, engine + '-')) + '/';
+const out = fs.mkdtempSync(path.join(results, engine + '-' + language + '-')) + '/';
 console.log(out);
-const report = { engine, gameVersion, sundae, display, manifestSha256: sha(manifest),
+const report = { engine, language, gameVersion, sundae, display, manifestSha256: sha(manifest),
   errors: [], visits: [], wire: [], passed: false };
 const files = new Map();
 
@@ -114,9 +115,9 @@ const server = https.createServer({key, cert}, (req, res) => {
 // Independent read-only inspection after Luna's exit and before the next
 // Play gesture. Opening a missing database is an error, never a migration.
 async function saved(page) {
-  return page.evaluate(async () => {
+  return page.evaluate(async suffix => {
     const db = await new Promise((ok, fail) => {
-      const r = indexedDB.open('imagine.bear2.files.v1');
+      const r = indexedDB.open('imagine.bear2.files.v1' + suffix);
       r.onsuccess = () => ok(r.result);
       r.onupgradeneeded = () => r.transaction.abort();
       r.onerror = () => fail(r.error);
@@ -139,9 +140,9 @@ async function saved(page) {
         const pm = file.endsWith('\\PM') ? new TextDecoder().decode(bytes) : '';
         files.push({file, sha256, guest: pm.includes('Nina'), page: pm.includes('SKETCH8')});
       }
-      return {files, schema: db.version, settings: localStorage.getItem('bear2.settings')};
+      return {files, schema: db.version, settings: localStorage.getItem('bear2.settings' + suffix)};
     } finally { db.close(); }
-  });
+  }, suffix);
 }
 
 async function visit(i) {
@@ -254,10 +255,12 @@ async function visit(i) {
           const x = result.shots++ && options.length ? clamp(options[0].x) : target > 300 ? 2 : 638;
           await page.mouse.move(...await point(x, 405), {steps: 6});
         } else if (row.event === 'sound') {
-          if (row.fx === 4210) result.misses++;
-          if (row.fx === 4212) result.hits++;
         }
       }
+      Object.assign(result, await page.evaluate(() => {
+        const heard = name => imagine.stats.logs.filter(([, s]) => s.includes('SndSbCatSfx/' + name + ' ')).length;
+        return {misses: heard('Miss'), hits: heard('Catch')};
+      }));
       await wait(115);
     }
     assert(result.misses && result.hits === 4, 'Expected one miss and four catches');
@@ -265,13 +268,14 @@ async function visit(i) {
     await skip(); await wait(950);
     await click(472, 93, 1250);
     const recipe = await seek(/SbV(?:HoneyBees|BerryNutty|CherryNutty|SuperSweetBanana)Ojo/i);
-    result.key = Number(recipe.cue.match(/IMAGINE\/(\d+)/)[1]);
+    // Resource numbers differ between the CDs. The names do not.
+    result.key = recipe.cue.match(/SbV(\w+)Ojo/)[1];
     const choices = {
-      4248: [[545,363],[466,334],[267,231]], 4249: [[595,345],[63,118],[267,231]],
-      4250: [[595,345],[545,363],[38,322]], 4251: [[317,228],[377,234],[545,363]],
+      CherryNutty: [[545,363],[466,334],[267,231]], BerryNutty: [[595,345],[63,118],[267,231]],
+      HoneyBees: [[595,345],[545,363],[38,322]], SuperSweetBanana: [[317,228],[377,234],[545,363]],
     };
     assert(Object.hasOwn(choices, result.key));
-    await page.waitForFunction(() => imagine.stats.logs.filter(([, s]) => /IMAGINE\/41\d\d SbV.*Ojo/i.test(s)).length >= 3);
+    await page.waitForFunction(() => imagine.stats.logs.filter(([, s]) => /SbV(?!HoneyBees|BerryNutty|CherryNutty|SuperSweetBanana)\w*Ojo/i.test(s)).length >= 3);
     await wait(2200);
     await click(90, 383, 750); await click(262, 367, 2350); await click(50, 445);
     await page.waitForFunction(() => imagine.stats.logs.some(([, s]) => /SndSbInstruct\/Incorrect/i.test(s)), null, {timeout: 8000});
@@ -301,8 +305,8 @@ async function visit(i) {
     step.userAgent = await page.evaluate(() => navigator.userAgent);
     step.browser = context.browser()?.version();
     assert(await page.evaluate(() => crossOriginIsolated && typeof SharedArrayBuffer === 'function'));
-    await page.waitForFunction(() => window.imagine?.stats.ready || document.querySelector('#play').textContent === 'Retry');
-    assert.equal(await page.locator('#play').textContent(), 'Play');
+    await openCover(page);
+    assert.equal(await page.locator('#play').textContent(), playLabel);
     assert.equal(await page.locator('meta[name=application-version]').getAttribute('content'), gameVersion);
     if (i) {
       step.before = await saved(page);
@@ -349,8 +353,9 @@ async function visit(i) {
     assert((audio.played ?? audio.frames) > 10000 && audio.peak > 0, 'No non-silent audio');
     mark('exit');
     await click(219, 132, 1800);
-    await page.locator('#play').waitFor({state: 'visible', timeout: 24000});
-    assert.equal(await page.locator('#play').textContent(), 'Play');
+    await returned(page);
+    await openCover(page);
+    assert.equal(await page.locator('#play').textContent(), playLabel);
     step.after = await saved(page);
     assert.equal(step.after.files.length, 6);
     assert(step.after.files.some(f => f.guest && f.page), 'Missing guest or SKETCH8 reward');
@@ -377,11 +382,11 @@ try {
   assert.deepEqual(report.errors, []);
   const worker = [...files.keys()].find(name => /\/worker(?:[.-][^/]+)?\.js$/.test(name));
   assert(worker, 'Missing game worker in export');
-  for (const name of ['index.html', worker, 'public/game/imagine.wasm', 'public/media/decoder.wasm']) {
+  for (const name of ['index.html', worker, language === 'en' ? 'public/game/imagine.wasm' : `public/editions/${language}/game/imagine.wasm`, 'public/media/decoder.wasm']) {
     assert(report.wire.some(r => r.name === name && r.status === 200 && r.bytes === r.size), 'Missing ' + name);
   }
   const ranges = report.wire.filter(r => r.range);
-  assert(ranges.length && ranges.some(r => r.name === 'public/data/1.bin' && r.status === 206));
+  assert(ranges.length && ranges.some(r => /^public\/(?:editions\/..\/)?data\/1\.bin$/.test(r.name) && r.status === 206));
   for (const r of ranges) {
     if (r.status === 304) { assert.equal(r.bytes, 0); continue; }
     assert.equal(r.status, 206, r.name);
@@ -389,7 +394,7 @@ try {
     assert.equal(r.contentRange, 'bytes ' + start + '-' + end + '/' + r.size);
     assert.equal(r.bytes, +end - +start + 1);
   }
-  report.summary = {engine, gameVersion, site: report.site, browser: report.visits[0].browser,
+  report.summary = {engine, language, gameVersion, site: report.site, browser: report.visits[0].browser,
     requests: report.wire.length, partial: ranges.filter(r => r.status === 206).length,
     revalidated: ranges.filter(r => r.status === 304).length, bytes: report.wire.reduce((n, r) => n + r.bytes, 0),
     audio: report.visits.map(s => s.media.audio.played ?? s.media.audio.frames),

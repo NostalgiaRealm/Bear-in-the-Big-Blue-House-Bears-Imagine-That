@@ -4,13 +4,14 @@ import {PCM,RATE} from './pcm.js';
 // This thread spends its lifetime inside the native message pump.
 import {createGame} from '../host/runtime.js';
 import {RangeCache,RangeReader} from '../host/vfs.js';
+import {SpliceReader,joinSplice} from '../host/splice.js';
 import {text} from './text.js';
 import {C,RING,STRIDE,BYTES,eventAt} from './protocol.js';
 
 const post=(t,data={},transfer=[])=>self.postMessage({t,...data},transfer);
 const cache=new RangeCache(24*1024*1024);
 let networkWait=0, requested=0, bytes=0, debug=false, slices=false;
-// RES directory/initial title block reads measured at sign-in on this pressing.
+// RES directory/initial title block reads measured at sign-in on the English CD.
 // These are only cache hints. Atlas chooses all opens, records and seeks itself.
 const firstReads=[];
 const bootBlocks={
@@ -19,13 +20,13 @@ const bootBlocks={
 };
 const pageURL=(url,off,len)=>url+'?slice='+off+'-'+len;
 // The launch document can be hosted at any URL prefix.
-let rootURL, downloads;
+let rootURL, downloads, edition;
 const asset=path=>new URL(path.replace(/^\/+/,''),rootURL).href;
 
 const mediaURL=path=>asset('public/media/')+path.replace(/^\/?(public\/)?media\//,'').replace(/^\//,'');
 async function preload(url,method='arrayBuffer',size) {
   return downloads.get(url,async r=>{
-    if(url===asset('public/files.json'))slices=r.headers.get('X-Atlas-Chunks')==='1';
+    if(url===asset(edition+'files.json'))slices=r.headers.get('X-Atlas-Chunks')==='1';
     const result=await r[method]();
     if(size!=null&&result.byteLength!==size)throw Error('Incorrect file size');
     requested++; bytes+=result.byteLength??Number(r.headers.get('content-length'));
@@ -72,38 +73,46 @@ function fetchSync(url,off,len,size) {
     }
   }
 }
+// Pages of one stored file, with the read sizes chosen for its type.
+function pages(url,path,size) {
+  const movie=/\.smk$/i.test(path);
+  const block=movie?131072:65536;
+  const reader=new RangeReader(size,(off,len)=>{
+    const data=fetchSync(url,off,len,size);
+    // A small first Smacker read allows an immediate skip. Read the next
+    // page asynchronously into Chrome's HTTP cache during real playback.
+    if(movie&&slices&&off+len<size)post('ahead',{url:pageURL(url,off+len,Math.min(size-off-len,4*block)),delay:off?0:380});
+    return data;
+  },block,cache);
+  if(movie){
+    const read=reader.block.bind(reader);
+    reader.block=k=>{reader.readAhead=k===0?3:4;return read(k)};
+  }
+  if(/\.res$/i.test(path)){
+    const read=reader.read.bind(reader);
+    reader.read=(off,len,dst,dstOff)=>{
+      // Combine sequential guest reads for an entire bitmap or stream.
+      // Keep small random lookup pages at 256 KiB and cap any one page at 1 MiB.
+      reader.readAhead=Math.min(16,Math.max(4,Math.ceil((off%block+len)/block)));
+      return read(off,len,dst,dstOff);
+    };
+  }
+  return reader;
+}
 async function mount() {
-  const manifest=await preload(asset('public/files.json'),'json');
-  const files=await Promise.all(manifest.map(async ({path,url:resource,size,readOnly})=>{
+  const manifest=await preload(asset(edition+'files.json'),'json');
+  const files=await Promise.all(manifest.map(async ({path,url:resource,size,readOnly,stored,base,baseSize})=>{
     const url=asset(resource);
     if(!readOnly||/\\(?:lagrz2\.(?:res|bap)|mixkamov\.smk|fztexx02\.smk)$/i.test(path)||/^C:.*\\(?:xintro|winbuttons)\.dct$/i.test(path)) {
-      return {path,data:await preload(url,'arrayBuffer',size),readOnly,persist:!readOnly};
+      const [data,english]=await Promise.all([
+        preload(url,'arrayBuffer',stored??size),base&&preload(asset(base),'arrayBuffer',baseSize)]);
+      return {path,data:base?joinSplice(size,data,english):data,readOnly,persist:!readOnly};
     }
-    const movie=/\.smk$/i.test(path);
-    const block=movie?131072:65536;
-    const reader=new RangeReader(size,(off,len)=>{
-      const data=fetchSync(url,off,len,size);
-      // A small first Smacker read allows an immediate skip. Read the next
-      // page asynchronously into Chrome's HTTP cache during real playback.
-      if(movie&&slices&&off+len<size)post('ahead',{url:pageURL(url,off+len,Math.min(size-off-len,4*block)),delay:off?0:380});
-      return data;
-    },block,cache);
-    if(movie){
-      const read=reader.block.bind(reader);
-      reader.block=k=>{reader.readAhead=k===0?3:4;return read(k)};
-    }
-    if(/\.res$/i.test(path)){
-      const read=reader.read.bind(reader);
-      reader.read=(off,len,dst,dstOff)=>{
-        // Combine sequential guest reads for an entire bitmap or stream.
-        // Keep small random lookup pages at 256 KiB and cap any one page at 1 MiB.
-        reader.readAhead=Math.min(16,Math.max(4,Math.ceil((off%block+len)/block)));
-        return read(off,len,dst,dstOff);
-      };
-    }
-    const ahead=bootBlocks[path.toUpperCase()];
+    // A localized file is the English one plus its own dialogue and pictures.
+    const reader=base?new SpliceReader(size,pages(url,path,stored),pages(asset(base),path,baseSize)):pages(url,path,size);
+    const ahead=edition==='public/'?bootBlocks[path.toUpperCase()]:null;
     if(slices&&ahead){
-      for(const off of ahead)firstReads.push(pageURL(url,off,Math.min(size-off,4*block)));
+      for(const off of ahead)firstReads.push(pageURL(url,off,Math.min(size-off,262144)));
       // Opening the house map walks backwards through the gap between
       // the title pages. Prime those three exact cache keys (69 kB on wire).
       if(path.toUpperCase()==='D:\\RESOURCE\\IMAGINE.RES'){
@@ -112,8 +121,8 @@ async function mount() {
       }
     }
     if(slices&&/\\imagine2?\.bap$/i.test(path)&&!/^D:.*IMAGINE2/i.test(path)){
-      for(let off=0;off<size;off+=4*block)
-        firstReads.push(pageURL(url,off,Math.min(size-off,4*block)));
+      for(let off=0;off<size;off+=262144)
+        firstReads.push(pageURL(url,off,Math.min(size-off,262144)));
     }
     return {path,size,reader};
   }));
@@ -122,7 +131,9 @@ async function mount() {
 async function start(init) {
   debug=init.debug;
   rootURL=new URL('../../',init.base);
-  const gameURL=asset('public/game/imagine.');
+  if(!['en','fr','de'].includes(init.language))throw Error('Missing language');
+  edition=init.language==='en'?'public/':'public/editions/'+init.language+'/';
+  const gameURL=asset(edition+'game/imagine.');
   downloads=new Downloads(init.network,info=>post('network',info));
   if(init.benchmark&&debug){
     let test=1;
@@ -138,7 +149,7 @@ async function start(init) {
   const [wasm,meta,codeMap,files,decoder,labels]=await Promise.all([
     downloads.get(gameURL+'wasm',r=>WebAssembly.compileStreaming(r)),
     preload(gameURL+'meta.json','json'),preload(gameURL+'codemap.bin'),mount(),
-    preload(mediaURL('decoder.wasm')),preload(mediaURL('labels.json'))
+    preload(mediaURL('decoder.wasm')),preload(init.language==='en'?mediaURL('labels.json'):asset(edition+'labels.json'))
   ]);
   let startTime=performance.now(),paused=0,serial=0,slot=0,game,reported=0;
   const nowMs=()=>performance.now()-startTime-paused-networkWait;
@@ -184,14 +195,14 @@ async function start(init) {
   audio.reset=()=>output.ready?output.reset():post('reset');
   let pending=0,pendingAt=0,dish=0,lastX=-1;
   function trace(addr,esp,eax,ecx) {
-    const m=game.m;
-    if(addr===0x52c340){dish=ecx;pending=0;post('observation',{event:'reset',dish})}
-    if(addr===0x52c170){pending=dish=ecx;pendingAt=nowMs()+100}
-    if(addr===0x52c4a0){
+    const m=game.m,at=m.addresses;
+    if(addr===at.dishReset){dish=ecx;pending=0;post('observation',{event:'reset',dish})}
+    if(addr===at.dishFire){pending=dish=ecx;pendingAt=nowMs()+100}
+    if(addr===at.dishImpact){
       dish=ecx;
       post('observation',{event:'impact',x:m.i32[(dish+4)>>2],scoop:m.u16[(esp+4)>>1],fallX:m.i32[(esp+8)>>2],slots:[...m.u16.subarray((dish+24)>>1,(dish+32)>>1)]});
     }
-    if(addr===0x508da0 && (m.i32[(esp+8)>>2]&65535)===m.u16[0x5478a4>>1] && m.u16[0x5478a4>>1])post('observation',{event:'sound',fx:m.i32[(esp+12)>>2]&65535});
+    if(addr===at.playSound && (m.i32[(esp+8)>>2]&65535)===m.u16[at.impactSound>>1] && m.u16[at.impactSound>>1])post('observation',{event:'sound',fx:m.i32[(esp+12)>>2]&65535});
   }
   function report() {
     if(debug&&dish){

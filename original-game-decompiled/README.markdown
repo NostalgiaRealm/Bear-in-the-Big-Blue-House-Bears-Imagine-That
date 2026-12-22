@@ -1,6 +1,6 @@
 # Bear’s Imagine That! · English Windows decompilation
 
-This tree contains the recovered native routines and Atlas programs for the English CD edition of *Bear in the Big Blue House*. The project uses the 1999 title date. The disc is dated April 10, 2000.
+This tree contains the recovered native routines and Atlas programs for the English CD edition of *Bear in the Big Blue House*. The two modules that differ on the French and German CDs are in [editions](editions/README.md). The project uses the 1999 title date. The disc is dated April 10, 2000.
 
 Start at [the startup and gameplay trace](docs/TRACE_GUIDE.md) to follow sign-in through the kitchen to Sundae Bar. To investigate a particular action, try [the catapult settings](authored-content/atlas/IMAGINE/4136.bap.txt) and look up the matching catch routine.
 

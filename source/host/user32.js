@@ -886,8 +886,8 @@ export function installUser32(m, host) {
   // reach 1001c170 first, preserving the order of subsequent events.
   let pendingPress = null;
   function waitingForMove(e) {
-    if (e.type !== 'down' || !u32[0x5476e4 >> 2]) return false;
-    const bench = u32[0x547724 >> 2];
+    if (e.type !== 'down' || !u32[m.addresses.craftsPiece >> 2]) return false;
+    const bench = u32[m.addresses.craftsBench >> 2];
     if (!bench || i32[(bench + 4) >> 2] !== 1) return false;
     const held = i32[(bench + 0x438) >> 2];
     if (held < 0 || held >= i32[(bench + 0x14) >> 2]) return false;

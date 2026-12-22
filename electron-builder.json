@@ -77,7 +77,7 @@
     "notarize": false,
     "hardenedRuntime": true,
     "extendInfo": {
-      "NSMicrophoneUsageDescription": "Record your voice for Story Maker. Your recordings stay on this device."
+      "NSMicrophoneUsageDescription": "Record your voice for Story Maker. Your recordings stay on this device. · Pour enregistrer ta voix. · Für deine Sprachaufnahmen."
     }
   },
   "compression": "normal"

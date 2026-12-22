@@ -24,7 +24,10 @@ targets = (
     ('darwin', 'arm64', 'Play-macOS-Apple-Silicon'),
 )
 readme = f"""Bear in the Big Blue House: Bear's Imagine That! (1999)
-Browser edition {version}
+Browser edition {version} · English · Français · Deutsch
+
+Choose your language on the first screen. Each language keeps its own guests.
+Français et Deutsch : see the end of this file / siehe Ende dieser Datei.
 
 Extract the entire folder before you start. You can play offline with
 an installed desktop browser. The launchers need no Python or Go.
@@ -54,6 +57,18 @@ The launchers also accept --no-browser to print the address only.
 Play online at https://games.nostalgiarealm.com/bearsimaginethat/
 Source and instructions
 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That
+
+FRANÇAIS · Tibère et la Maison Bleue – Imagine le monde
+Extrayez tout le dossier, puis ouvrez le fichier Play de votre système.
+Le jeu s'ouvre dans votre navigateur à l'adresse http://127.0.0.1:19771/.
+Choisissez Français. Laissez le lanceur ouvert pendant la partie.
+Aucune connexion Internet ni CD n'est nécessaire.
+
+DEUTSCH · Der Bär im großen blauen Haus – Spiel mit mir!
+Entpacken Sie den ganzen Ordner und öffnen Sie die Play-Datei für Ihr System.
+Das Spiel öffnet sich im Browser unter http://127.0.0.1:19771/.
+Wählen Sie Deutsch. Lassen Sie den Starter während des Spielens geöffnet.
+Eine Internetverbindung oder CD ist nicht nötig.
 """
 
 

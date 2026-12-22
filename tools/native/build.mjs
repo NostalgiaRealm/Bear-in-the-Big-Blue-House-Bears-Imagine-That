@@ -47,6 +47,10 @@ const env = {
   WINEDEBUG: '-all', WINEDLLOVERRIDES: 'mscoree,mshtml=',
 };
 await mkdir(env.WINEPREFIX, { recursive: true });
+// An interrupted build can leave a Wine session in this private prefix. The next
+// installer step would then wait in it until electron-builder gives up.
+if (platforms.includes('win') && process.platform !== 'win32')
+  await run('wineserver', ['-k'], env).catch(() => {});
 await run('python3', ['tools/native/icons.py'], env);
 const builder = path.join(project, 'node_modules/electron-builder/out/cli/cli.js');
 for (const platform of platforms) {

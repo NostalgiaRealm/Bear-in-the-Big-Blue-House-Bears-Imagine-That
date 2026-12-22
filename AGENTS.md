@@ -1,6 +1,6 @@
 # Bear’s Imagine That! maintenance guide
 
-Start with [the player guide](README.md) and [the source build](docs/source-release.md). This project targets the English Windows CD of Bear’s Imagine That! Keep the other Bear port separate. The two titles have different disc layouts, pixel formats and codec interfaces. Use separate ports, build trees, test profiles and temporary directories.
+Start with [the player guide](README.md) and [the source build](docs/source-release.md). This project contains the English, French and German Windows CDs of Bear’s Imagine That! as one game with a language choice on the first screen. Keep the other Bear port separate. The two titles have different disc layouts, pixel formats and codec interfaces. Use separate ports, build trees, test profiles and temporary directories.
 
 ## Public source builds and independent hosting
 
@@ -19,6 +19,15 @@ Keep the version in package.json, package-lock.json and index.html synchronized.
 Before starting or scheduling work, check for active or planned decompilation, porting and test runs on this host. Rick explicitly authorizes and directs you to coordinate scheduling with the other active game project chats, including each chat’s subagents. If runs overlap, agree who runs CPU-heavy work when, including parallel functional suites, builds and emulators. Reserve non-overlapping quiet benchmark windows with a date, start and end times and time zone. Wait for affected chats to confirm or reschedule before starting competing work. Protect uninterrupted live tests and continue lighter work while waiting. Leave other chats’ files and processes alone. Check actual resource contention before and during runs, release the slot promptly when finished and repeat measurements affected by overlap.
 
 For longer automated test jobs, follow the pause and resume rule in the local porting preferences. Provide a local executable `./parity-job` with `status`, `pause` or `stop`, `resume` or `start`, and `check`. Use dedicated user services. Stop all job processes on pause and preserve completed cases. Resume only missing cases and interrupted work. Test pause and resume. Record progress, failures, remaining cases and developer actions in a readable file. Leave user-paused jobs stopped. Keep this helper and its private logs untracked. Wait for completion notifications, then check the summary and any failures.
+
+## Languages
+
+All three languages ship in the website and in every download. Players never supply a CD or language pack. English stays the program from 1.0.5, byte for byte. French and German link their own IMAGINE.DLL, and German its own LASIGN32.DLL. Addresses come from [the edition table](tools/recomp/editions.json) and `meta.addresses`. Scene and resource **names** match across the CDs but their **numbers** differ, so identify cues by name in host code and tests. See [how the languages share data](docs/recompiler.md#three-languages).
+
+* Localized files are lossless differences from the English files in `original-game/editions/` and `large-files/fr/`. The build checks each restored file against its CD hash. `public/editions/fr/` and `public/editions/de/` are generated. The English `public/data/` stays the same 390 files, so its cache validators can be preserved.
+* Set `GAME_LANGUAGE=fr` or `GAME_LANGUAGE=de` for the browser, desktop and Android drivers. [The helper](tools/native/languages.mjs) passes the language screen and also accepts older releases without one.
+* Run `node tools/native/check-languages.mjs URL ENGINE` after changing the language screen, saves or text. It covers mouse, touch, keys, a gamepad with few buttons, accented names and separate guests. Look at the screen in Chrome 113 on Android too.
+* `node tools/native/check-movie-repair.mjs` checks the French song with its restored ending. The [release report](docs/releases/1.0.6.md#the-french-song) states what a player hears. Replace it if a complete French CD turns up.
 
 ## Testing scope
 
@@ -44,7 +53,7 @@ Finish all work for the current update and verify the affected gameplay, saves a
 
 ## Preserve website saves on every upgrade
 
-Keep the same HTTPS origin and game route at https://games.nostalgiarealm.com/bearsimaginethat/. Releases 1.0.0 through 1.0.5 use IndexedDB database `imagine.bear2.files.v1`, schema version 1, object store `files`, the native saved paths and file formats, and localStorage key `bear2.settings`. Preserve these independently of the app version. Keep the two Bear games separate. A future format change needs a tested migration that preserves old files and supports retry without overwriting progress. Never clear browser storage as an upgrade step. Prevent stale sessions from overwriting newer files, including sessions started before Web Locks were added.
+Keep the same HTTPS origin and game route at https://games.nostalgiarealm.com/bearsimaginethat/. Releases 1.0.0 through 1.0.6 use IndexedDB database `imagine.bear2.files.v1`, schema version 1, object store `files`, the native saved paths and file formats, and localStorage key `bear2.settings` for English. French and German, added in 1.0.6, use the same names with `.fr` and `.de` appended. `bear2.language` only remembers which choice to highlight. Never let one language open another’s files. Preserve these independently of the app version. Keep the two Bear games separate. A future format change needs a tested migration that preserves old files and supports retry without overwriting progress. Never clear browser storage as an upgrade step. Prevent stale sessions from overwriting newer files, including sessions started before Web Locks were added.
 
 Before a website release, run `node tools/native/check-upgrade.mjs OLD_RUNTIME NEW_RUNTIME` with the previous website runtime. Older runtimes and consecutive chains are optional. Use packaged directories containing index.html, public and source. Repeat with `--overlap` for layered magnets. Test both hit orders with `--overlap --reverse` using one older build and the new build. Chrome uses a fresh persistent profile per invocation and restarts it for each build. Local interception supplies the archived files under the website address. Test a new guest, continued progress, a second change and another restart. Check stored bytes, restored artwork and updated data. Preserve previous evidence and record results in docs/functional-parity.md. Keep all real browser profiles and player files untouched.
 
@@ -90,7 +99,7 @@ Run `node tools/package-decompilation.mjs` with Git, tar and gzip to package the
 
 ## Build and run
 
-On `main`, run `bash tools/build.sh` or `npm run build` after installing the [build dependencies](docs/source-release.md). Both prepare missing local inputs automatically. The 391 selected game files come from `original-game/disc/` and the three parts of `IMAGINE.RES` in `large-files/`. Each part is at most 48 MiB. Keep [the part checksums](large-files/SHA256SUMS) with them. The browser build needs no CD, Git LFS or 7-Zip.
+On `main`, run `bash tools/build.sh` or `npm run build` after installing the [build dependencies](docs/source-release.md). Both prepare missing local inputs automatically. The 391 selected English game files come from `original-game/disc/` and the three parts of `IMAGINE.RES` in `large-files/`. Each part is at most 48 MiB. Keep [the part checksums](large-files/SHA256SUMS) with them. The browser build needs no CD, Git LFS or 7-Zip.
 
 Preparation assembles a verified working copy in `original-game-decompiled/disc/` and reproduces the installed layout. For manual setup run `python3 tools/prepare-source.py`. The [optional CD workflow](docs/source-release.md#optional-manual-preparation) accepts `--iso` or `--disc-dir`.
 
@@ -107,7 +116,7 @@ The complete research workspace also has a private `AGENTS-local.md` handoff, th
 
 ## Verification
 
-Use a fresh browser profile. Saves live in IndexedDB database `imagine.bear2.files.v1`, store `files`, under the virtual drive path `C:\KA\BEAR2\SaveData`. Preferences use localStorage key `bear2.settings`. Keep the same origin when checking reloads. Preserve existing player profiles.
+Use a fresh browser profile. Saves live in IndexedDB database `imagine.bear2.files.v1`, store `files`, under the virtual drive path `C:\KA\BEAR2\SaveData`. Preferences use localStorage key `bear2.settings`. French and German append `.fr` and `.de` to both names. Keep the same origin when checking reloads. Preserve existing player profiles.
 
 Use sign-in, the kitchen toolbar, the map and Sundae Bar as the performance route and first regression checks. Check both pointer and touch controls, skip behavior, sound, game saves and repeated visits. Report observed play separately from estimates of memory use for heavier scenes and the ending. See the [v1.0.3 release guide](docs/releases/1.0.3.md) for save and playback checks, the [v1.0.2 release guide](docs/releases/1.0.2.md) for packaging and Wine checks and the [v1.0.1 comparison](docs/releases/1.0.1.md) for branch coverage and remaining limits.
 

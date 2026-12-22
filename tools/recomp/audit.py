@@ -12,7 +12,10 @@ def audit(root):
     meta=json.loads((root/'imagine.meta.json').read_text())
     sha=meta['wasmSha256']
     assert sha==hashlib.sha256(wasm).hexdigest()
-    report=json.loads((HERE/'out/report.json').read_text())
+    edition=meta.get('edition','en')
+    images=json.loads((HERE/'editions.json').read_text())[edition]['images']
+    suffix='' if edition=='en' else '-'+edition
+    report=json.loads((HERE/'out'/('report'+suffix+'.json')).read_text())
     subst=dict(report['crt_substitutions'])
     pc=set(v for o,v in struct.iter_unpack('<II',(HERE/'out'/('pc-'+sha+'.bin')).read_bytes()))
     byslot,bodies=index(wasm)
@@ -21,7 +24,7 @@ def audit(root):
     assert all(address in entries for address in meta['nativeIat'].values())
     rollup={}
     for m in meta['modules']:
-        d=PROJECT/'original-game-decompiled/native'/m['name']
+        d=PROJECT/'original-game-decompiled'/('editions' if m['name'] in images else 'native')/m['name']
         delta=m['base']-m['preferredBase']
         gh={int(f['address'],16)+delta:f for f in rows(d/'functions.csv')}
         insns={};owner=None
@@ -55,7 +58,7 @@ def audit(root):
             else:
                 section=next(s for s in pe['sections'] if int(s['va'],16)<=slot<int(s['va'],16)+s['raw_size'])
                 pos=slot+section['file_offset']-int(section['va'],16)
-                raw=(PROJECT/'original-game-decompiled'/pe['paths'][0]).read_bytes()
+                raw=(PROJECT/('' if m['name'] in images else 'original-game-decompiled')/pe['paths'][0]).read_bytes()
                 value=raw[pos:pos+4]
                 assert value[-1]==0 and all(32<=x<=126 for x in value[:3]),pointer
                 data_pointers[pointer['slot']]='text suffix '+value[:3].decode()
@@ -74,7 +77,7 @@ def audit(root):
         print('%s: %d recovered, %d missing, %d unmatched instructions, %d additional decodes'%(m['name'],len(gh),len(missing),len(remaining),len(rollup[m['name']]['new_decodes'])))
         assert all(e[2] in entries for e in m['exports'])
         assert m['entry'] in entries
-    (HERE/'out'/'audit.json').write_text(json.dumps({'wasmSha256':sha,'coverage':rollup},indent=2)+'\n')
+    (HERE/'out'/('audit'+suffix+'.json')).write_text(json.dumps({'wasmSha256':sha,'coverage':rollup},indent=2)+'\n')
     assert all(not m['missing_entries'] and not m['other_unmatched'] for m in rollup.values())
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)

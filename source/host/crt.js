@@ -11,7 +11,7 @@ export function installCrt(m,h){
  write(0x460224,iob);write(0x4602f4,command);
  const adjust=low(4);
  for(const name of ["_iob","_acmdln","_adjust_fdiv"])m.bound.add("MSVCRT.DLL!"+name);
- for(const p of [0x460304,0x594018,0x58b274,0x64601c,0x65705c])write(p,adjust);
+ for(const p of [0x460304,0x594018,m.addresses.adjustFdiv,0x64601c,0x65705c])write(p,adjust);
  const crt=(name,fn)=>m.bindRaw('MSVCRT.DLL!'+name,0,esp=>fn(read(esp+4),read(esp+8),read(esp+12),read(esp+16),esp+4));
  const zero=()=>0;
  for(const n of ['__set_app_type','__setusermatherr','?_query_new_mode@@YAHXZ','?_query_new_handler@@YAP6AHI@ZXZ','_XcptFilter','_except_handler3','_controlfp','_chdrive','setvbuf'])crt(n,zero);

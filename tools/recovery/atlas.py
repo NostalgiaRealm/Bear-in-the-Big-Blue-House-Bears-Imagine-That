@@ -124,7 +124,7 @@ def parse_bap(f):
     assert tokens[-1]['op']=='EOF' and bytes(check)==data
     counts['programs']+=1
     counts['bap_bytes']+=p
-    return dict(file=str(f.relative_to(root)),size=p,sha256=digest(data),names=tables[2],strings=tables[3],tokens=tokens)
+    return dict(file=str(f.relative_to(root)) if f.is_relative_to(root) else f.name,size=p,sha256=digest(data),names=tables[2],strings=tables[3],tokens=tokens)
 
 def signed(v):
     return v-65536 if v>=32768 else v

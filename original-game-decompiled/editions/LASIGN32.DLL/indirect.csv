@@ -1,0 +1,1219 @@
+owner,site,instruction,basis,targets
+10002766,1000276b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002781,10002786,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000279c,100027a1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100027b7,100027bc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100027d2,100027d7,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100027e8,10002806,CALL dword ptr [EBP + 0x14],runtime,
+10002821,10002826,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000283c,10002841,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002857,1000285c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002872,10002877,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000288d,10002892,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100028a8,100028ad,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100028c3,100028c8,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100028de,100028e3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100028f9,100028fe,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002914,10002919,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000292f,10002934,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000294a,1000294f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002965,1000296a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002980,10002985,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000299b,100029a0,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100029b6,100029bb,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100029d1,100029d6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100029ec,100029f1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a07,10002a0c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a22,10002a27,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a3d,10002a42,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a58,10002a5d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a73,10002a78,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002a8e,10002a93,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002aa9,10002aae,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002b75,10002b7a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002b90,10002b95,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002bab,10002bb0,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002bc6,10002bcb,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002be1,10002be6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002bfc,10002c01,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002c17,10002c1c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002ca8,10002cad,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002cc3,10002cc8,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002cd9,10002d02,CALL dword ptr [EAX],runtime,
+10002d97,10002d9c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002db2,10002db7,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002dcd,10002dd2,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002de8,10002ded,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e03,10002e08,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e1e,10002e23,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e39,10002e3e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e54,10002e59,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e6f,10002e74,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002e8a,10002e8f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002ea5,10002eaa,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002ec0,10002ec5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002edb,10002ee0,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002ef6,10002efb,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f11,10002f16,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f2c,10002f31,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f47,10002f4c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f62,10002f67,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f7d,10002f82,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002f98,10002f9d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002fb3,10002fb8,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002fce,10002fd3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10002fe9,10002fee,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003004,10003009,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000301f,10003024,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000303a,1000303f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003055,1000305a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003070,10003075,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000308b,10003090,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100030a6,100030ab,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100030c1,100030c6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100030dc,100030e1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100030f7,100030fc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003112,10003117,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000312d,10003132,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003148,1000314d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003163,10003168,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003203,10003215,CALL dword ptr [ESP + 0x18],runtime,
+100032d7,10003339,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100035d3,1000360c,JMP dword ptr [EDX*0x4 + 0x10003aea],indexed candidates,10003613 10003669 100036a8 100036ca 10003ac3 10003715 10003734 10003745 10003765 10003785 10003835 1000386d 100038a5 100038be 100038e3 1000397f 10003908 100039c0 100039f3 10003a0b 10003a23 10003a45 10003815 10003a6b 10003ab7 100037db 10003a7c 1000362d
+100035d3,10003974,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100035d3,10003992,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100035d3,100039b5,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100035d3,10003ac0,CALL EAX,runtime,
+10003dc4,10003de1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10003f07,10003f1f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100042b0,100042c6,CALL dword ptr [0x1002b214],IAT,MSVCRT.DLL!rand
+10004384,10004406,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004433,10004458,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10004433,10004475,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10004433,100044f7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004534,10004595,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100045b9,10004627,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004650,100046a5,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100046d2,10004735,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1000476b,100047ce,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100047f3,10004859,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100047f3,1000486e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004899,100048e7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004907,10004975,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1000499d,10004a20,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004a4d,10004a98,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004a4d,10004aee,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004b22,10004b6c,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004b8b,10004be4,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004b8b,10004bfe,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004c28,10004cb6,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004ce6,10004d4a,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004d6f,10004de8,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004e12,10004e78,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004e9e,10004eee,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004e9e,10004f81,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10004fc6,10005017,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10004fc6,100050a1,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100050ea,1000514a,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10005188,100051f4,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10005225,10005244,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005277,10005297,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005312,10005332,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+1000539a,100053ba,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+1000541f,1000543f,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+100054a7,100054c7,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005531,10005552,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+100055c4,100055e4,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+1000565d,100056ac,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100056cc,1000571b,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000573b,100057dd,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10005868,10005871,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10005868,10005889,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+10005868,1000589a,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+10005868,100058a0,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10005965,10005988,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005bff,10005c24,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005e31,10005e52,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10005e31,10005e6a,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+10005e31,10005e7b,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+10005e31,10005e81,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10005ebe,10005eef,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+10005ebe,10005f03,CALL EBX,local register candidate,MSVCRT.DLL!sprintf
+10005ebe,10005f1d,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+10005ebe,10005f26,CALL EBX,local register candidate,MSVCRT.DLL!sprintf
+10005fb3,10005fd1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10005fb3,10005fe4,CALL EDI,local register candidate,MSVCRT.DLL!rand
+10005fb3,1000600c,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10005fb3,10006084,CALL EDI,local register candidate,MSVCRT.DLL!rand
+100063a6,100063ab,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100063c1,100063c6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100063dc,100063e1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100063f7,100063fc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10006412,10006417,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000642d,10006432,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10006448,1000644d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10006463,10006468,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000647e,10006483,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10006499,1000649e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100064b4,100064b9,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100064ca,100064df,CALL dword ptr [0x1002b194],IAT,ATMSG32.DLL!_AtPortAttach@8
+100064ca,1000652b,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100065a4,100065dc,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100065a4,100065ee,CALL dword ptr [0x1002b1ac],IAT,ATMSG32.DLL!_AtPortDetach@8
+100066b5,100066d2,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100066b5,100066e3,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100066b5,100066f4,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100066b5,1000675c,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+100066b5,10006766,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100066b5,1000678d,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+100066b5,10006797,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100066b5,100067be,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+100066b5,100067c8,CALL ESI,local register candidate,MSVCRT.DLL!sprintf
+100068e8,1000690d,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+100068e8,1000691b,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+100068e8,10006929,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+10006975,1000698b,CALL dword ptr [EAX],runtime,
+100069af,10006a39,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+100069af,10006a3c,CALL dword ptr [0x1002b218],IAT,MSVCRT.DLL!atol
+100069af,10006a99,CALL EBX,runtime,
+10006b14,10006b63,CALL dword ptr [EAX + 0x14],runtime,
+10006b14,10006b7b,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006b91,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006b95,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10006b14,10006ba3,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+10006b14,10006c09,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+10006b14,10006c23,CALL EDI,local register candidate,MSVCRT.DLL!sprintf
+10006b14,10006c6c,CALL dword ptr [EAX + 0x20],runtime,
+10006b14,10006c83,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006c95,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006cb3,CALL dword ptr [EAX + 0x20],runtime,
+10006b14,10006cc9,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006ce3,CALL EDI,runtime,
+10006b14,10006cfe,CALL EDI,runtime,
+10006b14,10006d16,CALL dword ptr [EAX + 0x4],runtime,
+10006b14,10006d2b,CALL dword ptr [ECX + 0x18],runtime,
+10006b14,10006d70,CALL dword ptr [EAX + 0x20],runtime,
+10006b14,10006d86,CALL dword ptr [EAX + 0x1c],runtime,
+10006b14,10006d98,CALL dword ptr [EAX + 0x10],runtime,
+10006b14,10006dae,CALL EDI,runtime,
+10006b14,10006dc2,CALL dword ptr [EAX + 0x10],runtime,
+10006b14,10006dd8,CALL EDI,runtime,
+10006b14,10006dec,CALL dword ptr [EAX + 0x10],runtime,
+10006b14,10006dff,CALL dword ptr [EAX + 0x20],runtime,
+10006b14,10006e14,CALL dword ptr [EAX + 0x54],runtime,
+10006ee0,10006f23,CALL dword ptr [EAX + 0x14],runtime,
+10006f4c,10006f7f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10006f4c,10006f90,CALL dword ptr [EAX + 0x3c],runtime,
+10006f4c,10006f9e,CALL dword ptr [EAX + 0xc],runtime,
+10006f4c,10006fd1,CALL dword ptr [EAX + 0x24],runtime,
+10007019,1000703a,CALL dword ptr [ECX + 0x18],runtime,
+10007062,1000708d,CALL dword ptr [EAX + 0x1c],runtime,
+10007062,1000709e,CALL dword ptr [EAX + 0x1c],runtime,
+10007062,100070a4,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10007062,100070af,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+10007062,100070cf,CALL dword ptr [EAX + 0x2c],runtime,
+10007062,10007111,CALL dword ptr [EAX + 0x4],runtime,
+10007062,1000712c,CALL dword ptr [ECX + 0x18],runtime,
+10007062,10007150,CALL dword ptr [EAX + 0x30],runtime,
+10007062,10007166,CALL dword ptr [EAX + 0x2c],runtime,
+10007062,1000717b,CALL dword ptr [EAX + 0x30],runtime,
+100071d4,100071e7,CALL dword ptr [EAX + 0x38],runtime,
+100071d4,10007209,CALL dword ptr [EAX + 0x44],runtime,
+100071d4,10007215,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+100071d4,10007253,CALL dword ptr [EAX + 0x8],runtime,
+100071d4,1000725c,CALL dword ptr [EAX + 0x20],runtime,
+100071d4,1000726d,CALL dword ptr [EAX + 0x1c],runtime,
+100071d4,10007278,CALL dword ptr [EAX + 0x34],runtime,
+100071d4,10007289,CALL dword ptr [EAX + 0x18],runtime,
+100071d4,10007294,CALL dword ptr [EAX + 0x30],runtime,
+100071d4,100072a5,CALL dword ptr [EAX + 0x14],runtime,
+100071d4,100072b0,CALL dword ptr [EAX + 0x2c],runtime,
+100071d4,100072e5,CALL dword ptr [EAX + 0xc],runtime,
+100071d4,100072fd,CALL dword ptr [EAX + 0x24],runtime,
+100071d4,1000730e,CALL dword ptr [EAX + 0x10],runtime,
+100071d4,10007319,CALL dword ptr [EAX + 0x28],runtime,
+1000738d,100073b6,CALL dword ptr [EAX + 0x1c],runtime,
+1000738d,100073c8,CALL dword ptr [EAX + 0x1c],runtime,
+1000738d,100073d9,CALL dword ptr [EAX + 0x3c],runtime,
+1000738d,100073ed,CALL dword ptr [EAX + 0x14],runtime,
+1000738d,100073f3,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1000738d,100073fe,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+1000738d,1000741c,CALL dword ptr [EAX + 0xc],runtime,
+1000772b,10007795,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100079e9,100079ee,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a04,10007a09,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a1f,10007a24,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a3a,10007a3f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a55,10007a5a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a70,10007a75,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007a8b,10007a90,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007aa6,10007aab,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007ac1,10007ac6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007adc,10007ae1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007af7,10007afc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b12,10007b17,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b2d,10007b32,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b48,10007b4d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b63,10007b68,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b7e,10007b83,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007b99,10007b9e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007bb4,10007bb9,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007bcf,10007bd4,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007bea,10007bef,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c05,10007c0a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c20,10007c25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c3b,10007c40,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c56,10007c5b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c71,10007c76,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007c8c,10007c91,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007ca7,10007cac,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007cc2,10007cc7,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007cdd,10007ce2,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007cf8,10007cfd,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007dc4,10007dc9,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007ddf,10007de4,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007dfa,10007dff,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007e15,10007e1a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007e30,10007e35,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007e4b,10007e50,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007e66,10007e6b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007ef7,10007efc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fa6,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fb1,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fbc,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fc7,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fd2,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fdd,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007fe8,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007ff3,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10007f0d,10007ffe,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100080b7,100080cf,CALL dword ptr [EAX],runtime,
+100081c0,100081cc,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100081d9,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100081e6,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100081f3,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008200,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000820d,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000821a,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008227,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008234,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008241,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000824e,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000825b,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008268,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008275,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,10008282,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000828f,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,1000829c,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100082a9,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100082b6,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100082c3,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100081c0,100082d0,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10008320,10008335,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10008320,10008389,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10008320,100083b4,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10008320,100083f8,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10008320,10008435,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10008320,1000862f,CALL EDI,runtime,
+10008320,10008664,CALL EDI,runtime,
+10008320,10008697,CALL EDI,runtime,
+10008320,100086b5,CALL EDI,runtime,
+10008320,100086de,CALL EDI,runtime,
+10008320,10008707,CALL EDI,runtime,
+10008320,1000873b,CALL EDI,runtime,
+10008320,1000876a,CALL EDI,runtime,
+10008320,10008798,CALL EDI,runtime,
+10008320,100087ac,CALL EDI,runtime,
+10008320,100087d9,CALL EDI,runtime,
+10008320,1000880a,CALL EDI,runtime,
+10008320,10008822,CALL EDI,runtime,
+10008320,10008a38,CALL EDI,runtime,
+10008320,10008f04,CALL dword ptr [EAX],runtime,
+10008320,10008fa5,CALL EDI,runtime,
+10008320,10008fd1,CALL EDI,runtime,
+10008320,10008fff,CALL EDI,runtime,
+10008320,10009019,CALL EDI,runtime,
+10008320,10009030,CALL EDI,runtime,
+10008320,1000904a,CALL EDI,runtime,
+10008320,10009064,CALL EDI,runtime,
+10008320,1000907b,CALL EDI,runtime,
+10008320,10009092,CALL EDI,runtime,
+10008320,100090a9,CALL EDI,runtime,
+10008320,100090c3,CALL EDI,runtime,
+10008320,100090da,CALL EDI,runtime,
+10008320,100090f1,CALL EDI,runtime,
+10008320,10009108,CALL EDI,runtime,
+10008320,1000911f,CALL EDI,runtime,
+10008320,10009237,CALL EDI,runtime,
+10008320,10009292,CALL EDI,runtime,
+10008320,1000959d,CALL EDI,runtime,
+10009ac5,10009c18,CALL dword ptr [0x1002b224],IAT,MSVCRT.DLL!isalnum
+10009ac5,10009c55,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10009ac5,10009c82,CALL EBX,runtime,
+10009ac5,10009d27,CALL dword ptr [0x1002b220],IAT,MSVCRT.DLL!toupper
+10009ac5,10009e9f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10009ac5,1000a0ae,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10009ac5,1000a402,CALL EDI,runtime,
+10009ac5,1000a43f,CALL EDI,runtime,
+10009ac5,1000a462,CALL EDI,runtime,
+10009ac5,1000a485,CALL EDI,runtime,
+10009ac5,1000a4a6,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10009ac5,1000a675,CALL dword ptr [EAX],runtime,
+10009ac5,1000a72f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10009ac5,1000a8e6,CALL dword ptr [EAX],runtime,
+1000ac59,1000acd4,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000ad27,1000ad58,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000ad27,1000ad6e,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000aea4,1000af20,CALL dword ptr [0x1002b288],IAT,MSVCRT.DLL!_itoa
+1000b10f,1000b2b5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b330,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b349,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b373,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b399,CALL EBX,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1000b10f,1000b3ca,CALL EBX,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1000b10f,1000b3f6,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b422,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1000b10f,1000b48b,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000b10f,1000b4ab,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000b10f,1000b52c,CALL EDI,runtime,
+1000b10f,1000b541,CALL EDI,runtime,
+1000b10f,1000b599,CALL EDI,runtime,
+1000b10f,1000b5bb,CALL EDI,runtime,
+1000b10f,1000b5fe,CALL EDI,runtime,
+1000b10f,1000b641,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000b10f,1000b66f,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1000b10f,1000b693,CALL dword ptr [0x1002b228],IAT,MSVCRT.DLL!strncmp
+1000b9e0,1000ba55,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000ba7c,1000baf3,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000bb5f,1000bb95,CALL dword ptr [0x1002b228],IAT,MSVCRT.DLL!strncmp
+1000bb5f,1000bbba,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000bb5f,1000bbc8,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000bb5f,1000bbfe,CALL EDI,runtime,
+1000bb5f,1000bc34,CALL EDI,runtime,
+1000be8f,1000bed6,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bee1,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000beec,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bef7,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf02,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf0d,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf18,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf23,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf2e,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000be8f,1000bf39,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000bfb6,1000bfc4,CALL dword ptr [EAX],runtime,
+1000c04a,1000c0bd,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000c04a,1000c13c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000c04a,1000c37c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000c04a,1000c533,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000c739,1000c7c3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000ca18,1000ca3b,CALL dword ptr [EDI + 0x1c],runtime,
+1000ca18,1000ca4e,CALL dword ptr [EAX + 0x1c],runtime,
+1000ca18,1000ca61,CALL dword ptr [EAX + 0x1c],runtime,
+1000ca86,1000cadf,CALL dword ptr [EAX + 0x30],runtime,
+1000ca86,1000cafa,CALL dword ptr [EDI + 0x30],runtime,
+1000ca86,1000cb15,CALL dword ptr [EAX + 0x38],runtime,
+1000ca86,1000cb2e,CALL dword ptr [EAX + 0x4],runtime,
+1000ca86,1000cb42,CALL dword ptr [EDX + 0x8],runtime,
+1000ca86,1000cb57,CALL dword ptr [ECX + 0x18],runtime,
+1000ca86,1000cb77,CALL dword ptr [0x1002b28c],IAT,MSVCRT.DLL!_stricmp
+1000ca86,1000cc2f,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+1000ca86,1000cc47,CALL dword ptr [EAX + 0x2c],runtime,
+1000ca86,1000cc6f,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+1000ca86,1000cc87,CALL dword ptr [EAX + 0x2c],runtime,
+1000ca86,1000cca4,CALL dword ptr [ECX + 0x30],runtime,
+1000ca86,1000ccb8,CALL dword ptr [EAX + 0xc],runtime,
+1000cf01,1000cf1d,CALL dword ptr [EAX + 0x38],runtime,
+1000cf01,1000cf32,CALL dword ptr [EAX + 0x4],runtime,
+1000cf01,1000cf45,CALL dword ptr [EDX + 0x4],runtime,
+1000cf01,1000cf5a,CALL dword ptr [ECX + 0x18],runtime,
+1000cf01,1000cf6e,CALL dword ptr [ECX + 0x18],runtime,
+1000cf01,1000cf84,CALL dword ptr [EDX + 0x4],runtime,
+1000cfb3,1000cfdf,CALL dword ptr [EDI + 0x10],runtime,
+1000d009,1000d021,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d029,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d048,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d050,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d066,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d07d,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d085,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d0a1,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d0b4,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d009,1000d0c7,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d12b,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d14f,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d165,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d181,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d19d,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d10e,1000d1b0,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d2ac,1000d3da,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000d6e9,1000d719,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d6e9,1000d72f,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d6e9,1000d7ac,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d6e9,1000d7e8,CALL EBX,runtime,
+1000d84d,1000d8b3,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d84d,1000d8d3,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000d84d,1000d8de,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000d9c5,1000d9ff,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000d9c5,1000da23,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1000db3b,1000dc77,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000dd48,1000dd4d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000dd63,1000dd68,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000dd7e,1000dd83,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000dd99,1000dd9e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000ddb4,1000ddb9,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000ddcf,1000ddd4,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1000e344,1000e38c,CALL ESI,local register candidate,MSVCRT.DLL!tolower
+1000e344,1000e395,CALL ESI,local register candidate,MSVCRT.DLL!tolower
+1000f380,1000f44d,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1000f380,1000f45e,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+1000f380,1000f46e,CALL EBX,runtime,
+1000f380,1000f51d,CALL EBX,runtime,
+1000f380,1000f525,CALL EBX,runtime,
+1000f380,1000f53e,CALL EBX,runtime,
+1000fc86,1000fcb3,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fcd1,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fcf0,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fd0b,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fd23,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fd33,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1000fc86,1000fd5b,CALL ESI,runtime,
+1000fc86,1000fd7a,CALL ESI,runtime,
+1000fc86,1000fd92,CALL ESI,runtime,
+1000fc86,1000fda6,CALL ESI,runtime,
+1000fc86,1000fdc5,CALL ESI,runtime,
+1000fc86,1000fde6,CALL ESI,runtime,
+1000fc86,1000fe01,CALL ESI,runtime,
+1000fc86,1000fe15,CALL ESI,runtime,
+1000fc86,1000fe29,CALL ESI,runtime,
+1000fc86,1000fe55,CALL ESI,runtime,
+1000fc86,1000fe71,CALL ESI,runtime,
+1000fc86,1000fe8f,CALL ESI,runtime,
+1000fc86,1000fea3,CALL ESI,runtime,
+1000fc86,1000feb7,CALL ESI,runtime,
+1000fc86,1000fee5,CALL ESI,runtime,
+1000fc86,1000ff04,CALL ESI,runtime,
+1000fc86,1000ff28,CALL ESI,runtime,
+1000fc86,1000ff3c,CALL ESI,runtime,
+1000fc86,1000ff53,CALL ESI,runtime,
+1000fc86,1000ff67,CALL ESI,runtime,
+10010062,10010096,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10010062,100100b6,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10010062,100100f0,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10010062,10010110,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10010170,100101d3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001024e,10010253,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010269,1001026e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010284,10010289,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001029f,100102a4,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100102ba,100102bf,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100102d5,100102da,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100102f0,100102f5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001030b,10010310,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010326,1001032b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010341,10010346,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001035c,10010361,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010377,1001037c,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010392,10010397,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100103ad,100103b2,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100103c8,100103cd,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100103e3,100103e8,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100103fe,10010403,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10010419,1001041e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100105d0,10010609,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010671,100106be,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100106db,10010729,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100106db,10010769,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100107b3,10010841,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010888,100108ec,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010955,100109b8,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100109f5,10010aaa,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+100109f5,10010b35,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+10010ba8,10010c0a,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010c46,10010ca8,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010ce4,10010d0a,CALL dword ptr [EAX + 0xc],runtime,
+10010d2a,10010d50,CALL dword ptr [EAX + 0xc],runtime,
+10010d2a,10010d5f,CALL dword ptr [EAX + 0x20],runtime,
+10010dd9,10010e09,CALL dword ptr [ECX + 0x3c],runtime,
+10010dd9,10010e20,CALL dword ptr [ECX + 0x18],runtime,
+10010eda,10010f74,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10010fd9,10011052,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10011094,100110b0,CALL dword ptr [EAX + 0x40],runtime,
+100110db,1001115b,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+100110db,100111d0,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1001125f,10011289,CALL dword ptr [EAX + 0x4],runtime,
+1001125f,100112cc,CALL dword ptr [EAX + 0x4],runtime,
+1001125f,100112db,CALL dword ptr [EAX + 0x10],runtime,
+1001125f,10011344,CALL dword ptr [EDX + 0x4],runtime,
+1001125f,1001134b,CALL dword ptr [EAX + 0x8],runtime,
+100113cd,100113ed,CALL dword ptr [ECX + 0x10],runtime,
+100113cd,10011400,CALL dword ptr [ECX + 0x10],runtime,
+10011423,1001149c,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10011529,1001152e,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011544,10011549,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001155f,10011564,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001157a,1001157f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011595,1001159a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011621,1001164e,CALL dword ptr [0x1002b218],IAT,MSVCRT.DLL!atol
+10011621,10011663,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10011621,1001166a,CALL dword ptr [0x1002b218],IAT,MSVCRT.DLL!atol
+100116a6,100116f3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100116a6,100116fa,CALL dword ptr [0x1002b1ac],IAT,ATMSG32.DLL!_AtPortDetach@8
+100116a6,100117a8,CALL ESI,runtime,
+100116a6,10011803,CALL ESI,runtime,
+100116a6,1001181e,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100116a6,10011843,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100116a6,10011868,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100116a6,10011872,CALL dword ptr [0x1002b194],IAT,ATMSG32.DLL!_AtPortAttach@8
+100116a6,100118d7,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100116a6,100118fb,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100119ae,10011a23,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10011a4a,10011aa7,CALL dword ptr [EAX],runtime,
+10011a4a,10011aca,CALL dword ptr [EAX],runtime,
+10011af9,10011afe,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011b14,10011b19,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011b2f,10011b34,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011b4a,10011b4f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011b65,10011b6a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011b9f,10011c28,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011b9f,10011c32,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011d0a,10011d0f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011d25,10011d2a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011d40,10011d45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011d5b,10011d60,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011d76,10011d7b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011da6,10011dab,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011dc1,10011dc6,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011ddc,10011de1,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011df7,10011dfc,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011e12,10011e17,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011e54,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ea5,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011eb0,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ebb,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ec6,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ed1,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011edc,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ee7,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011e28,10011ef2,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10011f36,10011f41,CALL dword ptr [EAX],runtime,
+10011f47,10011f5b,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,100121a9,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+10011fc4,100121ba,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,100121c1,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+10011fc4,100121d2,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,100121d9,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+10011fc4,100121ea,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,100121f1,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+10011fc4,10012202,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,10012209,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+10011fc4,1001221a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10011fc4,10012221,CALL EDI,local register candidate,ATMSG32.DLL!_AtPortAttach@8
+100122cd,100122f1,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+100122cd,10012305,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100122cd,10012308,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+100122cd,10012316,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100122cd,10012319,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+100122cd,10012327,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100122cd,1001232a,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+100122cd,10012338,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100122cd,1001233b,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+100122cd,10012349,CALL EBX,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100122cd,1001234c,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortDetach@8
+10012381,100123d2,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100123f2,10012429,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012464,10012469,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001247a,1001249a,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001247a,100124a4,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100124bc,10012509,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012528,10012535,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012543,10012552,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012561,1001256c,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1001257a,10012587,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012595,100125a4,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100125b3,100125be,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100125cc,10012603,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001261d,10012655,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001266f,100126a4,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100126bd,1001270a,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012729,10012777,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012797,100127e2,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012801,10012838,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012852,1001288a,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100128a4,100128d9,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100128f2,1001292d,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012948,10012979,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10012948,10012a18,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012a58,10012a89,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10012a58,10012b57,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012ba3,10012bef,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012c0c,10012c5e,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012c0c,10012c77,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012c9e,10012ceb,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012d0a,10012d5a,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012d7a,10012df6,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012e21,10012e9e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10012ec9,10012f43,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10012f6e,10013017,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001304d,100130b4,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100130da,10013142,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013168,100131cd,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100131f2,1001325a,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013280,1001335c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001339f,1001341c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013447,100134da,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001353f,100135bc,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1001353f,10013632,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1001368c,100136f3,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013719,10013796,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100137c1,1001383f,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001386b,100138ff,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013930,100139ae,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100139da,10013a6d,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10013ae5,10013b8c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013bc2,10013c68,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10013c9e,10013d60,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014078,100140df,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014105,1001416d,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014193,10014218,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+10014193,100142a4,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+100142f1,1001435f,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+100142f1,100143ea,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+10014431,100144b4,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10014559,100145c7,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+10014559,10014650,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortPost@12
+10014696,10014726,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014756,100147a7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014815,1001487e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100148a4,1001490e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014935,1001499e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100149c4,10014a2d,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014a53,10014ad0,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014afb,10014b79,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014ba5,10014c0e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014c88,10014ce8,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014d0c,10014d75,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014d9b,10014e02,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014e28,10014e8f,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014eb5,10014f1c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014f42,10014f93,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10014fb3,10014fea,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015004,10015051,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015070,100150bd,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015141,10015190,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100151b0,1001522d,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10015258,100152bf,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100152e5,1001534b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015371,100153d7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100153fd,10015468,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001548e,1001553b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015585,100155cd,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10015585,10015608,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015635,1001569e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100156c4,1001572e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015755,100157a7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100157c8,1001582f,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015855,100158e8,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015919,100159ad,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100159de,10015a88,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015abf,10015b6b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015ba2,10015c1f,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015c4a,10015cc8,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015cf4,10015d5b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015d81,10015e15,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10015e46,10016001,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001607c,10016111,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016142,100161ed,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016224,100162ba,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100162ec,1001637f,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100163b0,10016418,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001643e,100164ae,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+1001643e,1001653b,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+10016583,100165f3,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+10016583,10016654,CALL ESI,local register candidate,ATMSG32.DLL!_AtPortSend@8
+10016691,100166e2,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016702,10016759,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016702,1001676f,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10016796,100167e7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016827,10016884,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10016827,100168aa,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100168d7,10016926,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10016984,10016a32,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016a6a,10016ab9,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10016ad9,10016b2b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016b65,10016bd0,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10016b65,10016be9,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016c2c,10016ca9,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016cd6,10016d80,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016db9,10016e7b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10016eb8,10016ede,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10016eb8,10016efb,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10016eb8,1001721e,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10016eb8,10017237,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001738e,1001764c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+100177e4,10017952,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10017b0f,10017b76,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017b9c,10017c04,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017c2a,10017c7b,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017c9b,10017cf0,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10017c9b,10017d09,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017d31,10017d81,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017d9f,10017e05,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017e2b,10017ea7,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017ed2,10017f4e,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10017f79,10017ff5,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10018020,10018109,CALL ESI,runtime,
+10018020,1001812c,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+10018352,100183bb,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1001845f,100184c8,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100189df,10018cb1,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10018df0,10018e55,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10018e9b,10018f00,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10019050,10019052,CALL dword ptr [0x1002b23c],IAT,MSVCRT.DLL!time
+10019050,10019059,CALL dword ptr [0x1002b280],IAT,MSVCRT.DLL!srand
+10019067,10019076,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,10019080,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,1001908b,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,10019096,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,100190a1,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,100190ac,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,100190b7,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,100190c2,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10019067,100190cd,CALL EDI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+100190f5,100190f5,CALL dword ptr [0x1002b214],IAT,MSVCRT.DLL!rand
+100191a7,100191b3,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+100191a7,100191df,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100191f9,10019216,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+100191f9,10019232,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001924c,1001927d,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10019504,10019509,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10019527,10019590,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100195b4,100195c8,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+100195e2,100195f6,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+1001964c,1001966e,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+10019694,100196a4,CALL dword ptr [0x1002b244],IAT,MSVCRT.DLL!vsprintf
+100196c2,100196c7,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100196e0,100196e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+100196f9,10019717,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+100196f9,10019788,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100197b5,1001981c,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1001983f,10019887,CALL dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+100198d0,1001992b,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+100199b5,10019a58,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGetString@4
+100199b5,10019a6c,CALL ESI,runtime,
+100199b5,10019a76,CALL EBP,runtime,
+100199b5,10019a97,CALL ESI,runtime,
+100199b5,10019aa1,CALL EBP,runtime,
+100199b5,10019ac2,CALL ESI,runtime,
+100199b5,10019ae7,CALL ESI,runtime,
+100199b5,10019b09,CALL ESI,runtime,
+100199b5,10019b19,CALL ESI,runtime,
+100199b5,10019b71,CALL ESI,runtime,
+100199b5,10019b7b,CALL EBP,runtime,
+100199b5,10019ba3,CALL ESI,runtime,
+100199b5,10019bad,CALL EBP,runtime,
+10019ca7,10019d1a,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10019d92,10019df8,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10019d92,10019e15,CALL dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+10019e7f,10019eeb,CALL dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+10019f6a,10019fd1,CALL dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001a39e,1001a3a3,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a3b9,1001a3be,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a3d4,1001a3d9,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a3ef,1001a3f4,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a40a,1001a40f,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a425,1001a42a,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001a985,1001a99d,CALL dword ptr [0x1002b290],IAT,MSVCRT.DLL!_ltoa
+1001a9db,1001a9f3,CALL dword ptr [0x1002b288],IAT,MSVCRT.DLL!_itoa
+1001ab5a,1001ab78,CALL dword ptr [0x1002b290],IAT,MSVCRT.DLL!_ltoa
+1001abd0,1001abee,CALL dword ptr [0x1002b288],IAT,MSVCRT.DLL!_itoa
+1001b12e,1001b131,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001b2d1,1001b2ea,CALL dword ptr [0x1002b244],IAT,MSVCRT.DLL!vsprintf
+1001b3a6,1001b3db,CALL dword ptr [0x1002b248],IAT,MSVCRT.DLL!strncpy
+1001b421,1001b427,CALL dword ptr [0x1002b24c],IAT,MSVCRT.DLL!_strrev
+1001b436,1001b43c,CALL dword ptr [0x1002b250],IAT,MSVCRT.DLL!_strlwr
+1001b44b,1001b451,CALL dword ptr [0x1002b254],IAT,MSVCRT.DLL!_strupr
+1001b460,1001b476,CALL dword ptr [0x1002b258],IAT,MSVCRT.DLL!strstr
+1001b5ea,1001b5ea,JMP dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001b5f0,1001b5f0,JMP dword ptr [0x1002b198],IAT,ATMSG32.DLL!_AtPortSend@8
+1001b5f6,1001b5f6,JMP dword ptr [0x1002b19c],IAT,ATMSG32.DLL!_AtPortPost@12
+1001b5fc,1001b5fc,JMP dword ptr [0x1002b1a0],IAT,ATMSG32.DLL!_PSGet@4
+1001b602,1001b602,JMP dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001b608,1001b608,JMP dword ptr [0x1002b194],IAT,ATMSG32.DLL!_AtPortAttach@8
+1001b60e,1001b60e,JMP dword ptr [0x1002b1ac],IAT,ATMSG32.DLL!_AtPortDetach@8
+1001c050,1001c0c2,JMP dword ptr [EAX*0x4 + 0x1001c42c],indexed candidates,1001c0c9 1001c124 1001c18f 1001c220 1001c2ec 1001c2ec 1001c2ec 1001c289 1001c124
+1001c050,1001c0e5,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c050,1001c158,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c050,1001c190,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c050,1001c1da,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c050,1001c24d,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c050,1001c2a5,CALL dword ptr [0x1002b1a4],IAT,ATMSG32.DLL!_DaNameGetString@4
+1001c4d0,1001c589,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c4d0,1001c5e2,JMP dword ptr [EBP*0x4 + 0x1001c798],indexed candidates,1001c5e9 1001c5f8 1001c653 1001c668 1001c699 1001c699 1001c699 1001c676
+1001c4d0,1001c654,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c880,1001c885,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c8a0,1001c8a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c8c0,1001c8c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c8e0,1001c8e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c900,1001c905,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c920,1001c925,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c940,1001c945,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c960,1001c965,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c980,1001c985,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c9a0,1001c9a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c9c0,1001c9c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001c9e0,1001c9e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ca00,1001ca05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ca20,1001ca25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ca40,1001ca45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ca60,1001ca65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ca80,1001ca85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001caa0,1001caa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cac0,1001cac5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cae0,1001cae5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cb00,1001cb05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cb20,1001cb25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cb40,1001cb45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cb60,1001cb65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cb80,1001cb85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cba0,1001cba5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cbc0,1001cbc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cbe0,1001cbe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cc00,1001cc05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cc20,1001cc25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cc40,1001cc45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cc60,1001cc65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cc80,1001cc85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cca0,1001cca5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ccc0,1001ccc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cce0,1001cce5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cd00,1001cd05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cd20,1001cd25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cd40,1001cd45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cd60,1001cd65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cd80,1001cd85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cda0,1001cda5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cdc0,1001cdc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cde0,1001cde5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ce00,1001ce05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ce20,1001ce25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ce40,1001ce45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ce60,1001ce65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ce80,1001ce85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cea0,1001cea5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cec0,1001cec5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cee0,1001cee5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cf00,1001cf05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cf20,1001cf25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cf40,1001cf45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cf60,1001cf65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cf80,1001cf85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cfa0,1001cfa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cfc0,1001cfc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001cfe0,1001cfe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d000,1001d005,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d020,1001d025,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d040,1001d045,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d060,1001d065,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d080,1001d085,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d0a0,1001d0a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d0c0,1001d0c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d0e0,1001d0e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d100,1001d105,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d120,1001d125,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d140,1001d145,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d160,1001d165,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d180,1001d185,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d1a0,1001d1a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d1c0,1001d1c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d1e0,1001d1e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d200,1001d205,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d220,1001d225,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d240,1001d245,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d260,1001d265,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d280,1001d285,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d2a0,1001d2a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d2c0,1001d2c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d2e0,1001d2e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d300,1001d305,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d320,1001d325,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d340,1001d345,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d360,1001d365,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d380,1001d385,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d3a0,1001d3a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d3c0,1001d3c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d3e0,1001d3e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d400,1001d405,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d420,1001d425,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d440,1001d445,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d460,1001d465,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d480,1001d485,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d4a0,1001d4a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d4c0,1001d4c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d4e0,1001d4e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d500,1001d505,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d520,1001d525,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d540,1001d545,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d560,1001d565,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d580,1001d585,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d5a0,1001d5a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d5c0,1001d5c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d5e0,1001d5e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d600,1001d605,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d620,1001d625,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d640,1001d645,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d660,1001d665,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d680,1001d685,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d6a0,1001d6a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d6c0,1001d6c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d6e0,1001d6e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d700,1001d705,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d720,1001d725,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d740,1001d745,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d760,1001d765,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d780,1001d785,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d7a0,1001d7a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d7c0,1001d7c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d7e0,1001d7e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d800,1001d805,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d820,1001d825,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d840,1001d845,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d860,1001d865,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d880,1001d885,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d8a0,1001d8a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d8c0,1001d8c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d8e0,1001d8e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d900,1001d905,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d920,1001d925,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d940,1001d945,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d960,1001d965,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d980,1001d985,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d9a0,1001d9a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d9c0,1001d9c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001d9e0,1001d9e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001da00,1001da05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001da20,1001da25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001da40,1001da45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001da60,1001da65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001da80,1001da85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001daa0,1001daa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dac0,1001dac5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dae0,1001dae5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001db00,1001db05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001db20,1001db25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001db40,1001db45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001db60,1001db65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001db80,1001db85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dba0,1001dba5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dbc0,1001dbc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dbe0,1001dbe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dc00,1001dc05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dc20,1001dc25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dc40,1001dc45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dc60,1001dc65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dc80,1001dc85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dca0,1001dca5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dcc0,1001dcc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dce0,1001dce5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dd00,1001dd05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dd20,1001dd25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dd40,1001dd45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dd60,1001dd65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dd80,1001dd85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dda0,1001dda5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ddc0,1001ddc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dde0,1001dde5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001de00,1001de05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001de20,1001de25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001de40,1001de45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001de60,1001de65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001de80,1001de85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dea0,1001dea5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dec0,1001dec5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dee0,1001dee5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001df00,1001df05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001df20,1001df25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001df40,1001df45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001df60,1001df65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001df80,1001df85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dfa0,1001dfa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dfc0,1001dfc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001dfe0,1001dfe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e000,1001e005,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e020,1001e025,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e040,1001e045,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e060,1001e065,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e080,1001e085,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e0a0,1001e0a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e0c0,1001e0c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e0e0,1001e0e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e100,1001e105,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e120,1001e125,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e140,1001e145,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e160,1001e165,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e180,1001e185,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e1a0,1001e1a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e1c0,1001e1c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e1e0,1001e1e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e200,1001e205,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e220,1001e225,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e240,1001e245,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e260,1001e265,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e280,1001e285,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e2a0,1001e2a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e2c0,1001e2c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e2e0,1001e2e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e300,1001e305,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e320,1001e325,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e340,1001e345,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e360,1001e365,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e380,1001e385,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e3a0,1001e3a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e3c0,1001e3c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e3e0,1001e3e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e400,1001e405,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e420,1001e425,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e440,1001e445,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e460,1001e465,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e480,1001e485,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e4a0,1001e4a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e4c0,1001e4c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e4e0,1001e4e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e500,1001e505,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e520,1001e525,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e540,1001e545,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e560,1001e565,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e580,1001e585,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e5a0,1001e5a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e5c0,1001e5c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e5e0,1001e5e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e600,1001e605,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e620,1001e625,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e640,1001e645,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e660,1001e665,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e680,1001e685,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e6a0,1001e6a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e6c0,1001e6c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e6e0,1001e6e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e700,1001e705,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e720,1001e725,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e740,1001e745,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e760,1001e765,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e780,1001e785,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e7a0,1001e7a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e7c0,1001e7c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e7e0,1001e7e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e800,1001e805,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e820,1001e825,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e840,1001e845,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e860,1001e865,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e880,1001e885,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e8a0,1001e8a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e8c0,1001e8c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e8e0,1001e8e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e900,1001e905,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e920,1001e925,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e940,1001e945,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e960,1001e965,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e980,1001e985,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e9a0,1001e9a5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e9c0,1001e9c5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001e9e0,1001e9e5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ea00,1001ea05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ea20,1001ea25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ea40,1001ea45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ea60,1001ea65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ea80,1001ea85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eaa0,1001eaa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eac0,1001eac5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eae0,1001eae5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eb00,1001eb05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eb20,1001eb25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eb40,1001eb45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eb60,1001eb65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eb80,1001eb85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eba0,1001eba5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ebc0,1001ebc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ebe0,1001ebe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ec00,1001ec05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ec20,1001ec25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ec40,1001ec45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ec60,1001ec65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ec80,1001ec85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eca0,1001eca5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ecc0,1001ecc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ece0,1001ece5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ed00,1001ed05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ed20,1001ed25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ed40,1001ed45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ed60,1001ed65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ed80,1001ed85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eda0,1001eda5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001edc0,1001edc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ede0,1001ede5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ee00,1001ee05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ee20,1001ee25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ee40,1001ee45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ee60,1001ee65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ee80,1001ee85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eea0,1001eea5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eec0,1001eec5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001eee0,1001eee5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ef00,1001ef05,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ef20,1001ef25,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ef40,1001ef45,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ef60,1001ef65,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001ef80,1001ef85,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001efa0,1001efa5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001efc0,1001efc5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001efe0,1001efe5,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001f000,1001f005,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001f020,1001f025,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1001f410,1001f428,JMP dword ptr [ECX*0x4 + 0x1001f4a0],indexed candidates,1001f42f 1001f42f 1001f463 1001f47b 1001f499
+1001fb00,1001fb22,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001fb00,1001fb47,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001fb00,1001fb64,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001fd40,1001fd62,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001fd40,1001fd87,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+1001fd40,1001fda4,CALL ESI,local register candidate,ATMSG32.DLL!_DaNameGet@4
+10020300,10020305,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10021250,10021255,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+10021270,10021275,CALL dword ptr [0x1002b1a8],IAT,ATMSG32.DLL!_DaNameGet@4
+1002128d,1002129a,CALL dword ptr [0x1002b274],IAT,MSVCRT.DLL!_onexit
+100212cc,100212cc,JMP dword ptr [0x1002b210],IAT,MSVCRT.DLL!??2@YAPAXI@Z
+100212d2,100212d2,JMP dword ptr [0x1002b214],IAT,MSVCRT.DLL!rand
+100212d8,100212d8,JMP dword ptr [0x1002b234],IAT,MSVCRT.DLL!strcpy
+100212de,100212de,JMP dword ptr [0x1002b238],IAT,MSVCRT.DLL!sprintf
+100212e4,100212e4,JMP dword ptr [0x1002b218],IAT,MSVCRT.DLL!atol
+100212ea,100212ea,JMP dword ptr [0x1002b21c],IAT,MSVCRT.DLL!strcmp
+100212f0,100212f0,JMP dword ptr [0x1002b220],IAT,MSVCRT.DLL!toupper
+100212f6,100212f6,JMP dword ptr [0x1002b224],IAT,MSVCRT.DLL!isalnum
+100212fc,100212fc,JMP dword ptr [0x1002b228],IAT,MSVCRT.DLL!strncmp
+10021302,10021302,JMP dword ptr [0x1002b22c],IAT,MSVCRT.DLL!tolower
+10021308,10021308,JMP dword ptr [0x1002b230],IAT,MSVCRT.DLL!strlen
+1002130e,1002130e,JMP dword ptr [0x1002b240],IAT,MSVCRT.DLL!strcat
+10021314,10021314,JMP dword ptr [0x1002b280],IAT,MSVCRT.DLL!srand
+1002131a,1002131a,JMP dword ptr [0x1002b23c],IAT,MSVCRT.DLL!time
+10021320,10021320,JMP dword ptr [0x1002b284],IAT,MSVCRT.DLL!_ftol
+10021326,10021326,JMP dword ptr [0x1002b244],IAT,MSVCRT.DLL!vsprintf
+1002132c,1002132c,JMP dword ptr [0x1002b248],IAT,MSVCRT.DLL!strncpy
+10021332,10021332,JMP dword ptr [0x1002b24c],IAT,MSVCRT.DLL!_strrev
+10021338,10021338,JMP dword ptr [0x1002b250],IAT,MSVCRT.DLL!_strlwr
+1002133e,1002133e,JMP dword ptr [0x1002b254],IAT,MSVCRT.DLL!_strupr
+10021344,10021344,JMP dword ptr [0x1002b258],IAT,MSVCRT.DLL!strstr
+1002134a,10021378,CALL dword ptr [0x1002b25c],IAT,MSVCRT.DLL!malloc
+1002134a,100213d3,CALL ECX,runtime,
+1002134a,100213e0,CALL dword ptr [0x1002b260],IAT,MSVCRT.DLL!free
+100213f5,10021427,CALL EAX,runtime,
+100213f5,10021483,CALL EAX,runtime,
+10021492,10021492,JMP dword ptr [0x1002b25c],IAT,MSVCRT.DLL!malloc
+10021498,10021498,JMP dword ptr [0x1002b260],IAT,MSVCRT.DLL!free
+1002149e,1002149e,JMP dword ptr [0x1002b264],IAT,MSVCRT.DLL!realloc
+100214a4,100214a4,JMP dword ptr [0x1002b268],IAT,MSVCRT.DLL!strtok
+100214aa,100214aa,JMP dword ptr [0x1002b26c],IAT,MSVCRT.DLL!_purecall
+100214b0,100214b0,JMP dword ptr [0x1002b270],IAT,MSVCRT.DLL!__dllonexit
+100214b6,100214b6,JMP dword ptr [0x1002b278],IAT,MSVCRT.DLL!_initterm
+100214bc,100214d0,CALL dword ptr [0x1002b1e0],IAT,KERNEL32.DLL!DisableThreadLibraryCalls
+100214e0,100214e0,JMP dword ptr [0x1002b1e0],IAT,KERNEL32.DLL!DisableThreadLibraryCalls
+100214e6,100214e6,JMP dword ptr [0x1002b288],IAT,MSVCRT.DLL!_itoa
+100214ec,100214ec,JMP dword ptr [0x1002b28c],IAT,MSVCRT.DLL!_stricmp
+100214f2,100214f2,JMP dword ptr [0x1002b290],IAT,MSVCRT.DLL!_ltoa

@@ -1,0 +1,187 @@
+{
+ "en": {
+  "images": {},
+  "addresses": {
+   "hallTail": "51f7f4",
+   "hallFunction": "51f740",
+   "hallName": "51f768",
+   "atticFunction": "523370",
+   "atticTail": "5233dd",
+   "atticName": "5233c5",
+   "atticEnd": "5233d0",
+   "magnetReady": "5228b4",
+   "magnetDrop": "522b2d",
+   "magnetPlace": "522ced",
+   "magnetSave": "5229f7",
+   "depthName": "541928",
+   "profileGet": "50e780",
+   "profileSet": "50e7c0",
+   "setDepth": "5094c0",
+   "sceneName": "546324",
+   "atlas": "545f40",
+   "depthKey": "5463b8",
+   "profile": "546578",
+   "craftsPiece": "5476e4",
+   "craftsBench": "547724",
+   "adjustFdiv": "58b274",
+   "dishReset": "52c340",
+   "dishFire": "52c170",
+   "dishImpact": "52c4a0",
+   "playSound": "508da0",
+   "impactSound": "5478a4"
+  },
+  "bytes": {
+   "hallTail": "6a006a01682c1c5400ffd650b978655400e8b6effeff",
+   "hallName": "8b3514d05300",
+   "atticEnd": "68fc355400ffd3663bf85f752f",
+   "atticName": "8b1d14d05300",
+   "magnetReady": "5f5e6a00c78534020000ffffffff",
+   "magnetDrop": "e88e69feff",
+   "magnetPlace": "e8ce67feff",
+   "magnetSave": "5f5e8bcd",
+   "depthName": "5a444550544800"
+  },
+  "trace": [
+   "40a530",
+   "50f1d0",
+   "52c340",
+   "52c3b0",
+   "52c170",
+   "52c4a0",
+   "52c630",
+   "52b7e0",
+   "508da0"
+  ]
+ },
+ "fr": {
+  "images": {
+   "IMAGINE.DLL": {
+    "path": "original-game/editions/fr/SUPPORT/W32/Bear2/IMAGINE.DLL",
+    "table": "IMAGINE.DLL-localized.csv",
+    "sha256": "5a6ac4ef917f46552fd9275cad1c6c7c69fff2640325e2c6810112870a915703",
+    "table_sha256": "16cb011751bf6772c018ecea760f3983cc7ff93fb357021e372c744a5b633659",
+    "functions_sha256": "ca769bd274525c963b60695b65172d43fd00cf38dc2bdae705df5719e82d7ae4"
+   }
+  },
+  "addresses": {
+   "hallTail": "51f944",
+   "hallFunction": "51f890",
+   "hallName": "51f8b8",
+   "atticFunction": "5234d0",
+   "atticTail": "52353d",
+   "atticName": "523525",
+   "atticEnd": "523530",
+   "magnetReady": "522a14",
+   "magnetDrop": "522c8d",
+   "magnetPlace": "522e4d",
+   "magnetSave": "522b57",
+   "depthName": "542928",
+   "profileGet": "50e840",
+   "profileSet": "50e880",
+   "setDepth": "5094c0",
+   "sceneName": "549364",
+   "atlas": "548f80",
+   "depthKey": "5493f8",
+   "profile": "5495b8",
+   "craftsPiece": "54a7a4",
+   "craftsBench": "54a7e4",
+   "adjustFdiv": "58b274",
+   "dishReset": "52c4a0",
+   "dishFire": "52c2d0",
+   "dishImpact": "52c600",
+   "playSound": "508da0",
+   "impactSound": "54a964"
+  },
+  "bytes": {
+   "hallTail": "6a006a01685c2c5400ffd650b9b8955400e826effeff",
+   "hallName": "8b3514e05300",
+   "atticEnd": "6828465400ffd3663bf85f752f",
+   "atticName": "8b1d14e05300",
+   "magnetReady": "5f5e6a00c78534020000ffffffff",
+   "magnetDrop": "e82e68feff",
+   "magnetPlace": "e86e66feff",
+   "magnetSave": "5f5e8bcd",
+   "depthName": "5a444550544800"
+  },
+  "trace": [
+   "40a530",
+   "50f2f0",
+   "52c4a0",
+   "52c510",
+   "52c2d0",
+   "52c600",
+   "52c790",
+   "52b940",
+   "508da0"
+  ]
+ },
+ "de": {
+  "images": {
+   "IMAGINE.DLL": {
+    "path": "original-game/editions/de/SUPPORT/W32/Bear2/IMAGINE.DLL",
+    "table": "IMAGINE.DLL-localized.csv",
+    "sha256": "47ff91acf41161e6eabec248e28af5d1ae59e9d4cbf99b19e93955c6d07aa49b",
+    "table_sha256": "16cb011751bf6772c018ecea760f3983cc7ff93fb357021e372c744a5b633659",
+    "functions_sha256": "ca769bd274525c963b60695b65172d43fd00cf38dc2bdae705df5719e82d7ae4"
+   },
+   "LASIGN32.DLL": {
+    "path": "original-game/editions/de/SUPPORT/W32/Bear2/LASIGN32.DLL",
+    "table": "LASIGN32.DLL-de.csv",
+    "sha256": "e880441151834486a009ab0331e03a2887923529e77cfe35afdc6a663a6b192b",
+    "table_sha256": "7d2f9f8e9f50ed38930db282bf41b2f8eb9506e8eeabb1aadc62989943dccba7",
+    "functions_sha256": "0964a853ff655d4a34c3cf47b0c5b9a0e593a4269f2b1cc520e011e6ae0776e2"
+   }
+  },
+  "addresses": {
+   "hallTail": "51f944",
+   "hallFunction": "51f890",
+   "hallName": "51f8b8",
+   "atticFunction": "5234d0",
+   "atticTail": "52353d",
+   "atticName": "523525",
+   "atticEnd": "523530",
+   "magnetReady": "522a14",
+   "magnetDrop": "522c8d",
+   "magnetPlace": "522e4d",
+   "magnetSave": "522b57",
+   "depthName": "542928",
+   "profileGet": "50e840",
+   "profileSet": "50e880",
+   "setDepth": "5094c0",
+   "sceneName": "549364",
+   "atlas": "548f80",
+   "depthKey": "5493f8",
+   "profile": "5495b8",
+   "craftsPiece": "54a7a4",
+   "craftsBench": "54a7e4",
+   "adjustFdiv": "58b27c",
+   "dishReset": "52c4a0",
+   "dishFire": "52c2d0",
+   "dishImpact": "52c600",
+   "playSound": "508da0",
+   "impactSound": "54a964"
+  },
+  "bytes": {
+   "hallTail": "6a006a01685c2c5400ffd650b9b8955400e826effeff",
+   "hallName": "8b3514e05300",
+   "atticEnd": "6828465400ffd3663bf85f752f",
+   "atticName": "8b1d14e05300",
+   "magnetReady": "5f5e6a00c78534020000ffffffff",
+   "magnetDrop": "e82e68feff",
+   "magnetPlace": "e86e66feff",
+   "magnetSave": "5f5e8bcd",
+   "depthName": "5a444550544800"
+  },
+  "trace": [
+   "40a530",
+   "50f2f0",
+   "52c4a0",
+   "52c510",
+   "52c2d0",
+   "52c600",
+   "52c790",
+   "52b940",
+   "508da0"
+  ]
+ }
+}

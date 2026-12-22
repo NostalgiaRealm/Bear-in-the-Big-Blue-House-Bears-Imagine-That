@@ -3,15 +3,16 @@
 // Keep a small ordered list of moves and serialize the ranks via the same
 // per-player PM integer service. Files without ZDEPTH retain retail order.
 export function preserveMagnetOrder(m,event,fridge) {
+  const at=m.addresses;
   const count=m.i32[(fridge+0x238)>>2];
   const sprite=i=>m.u16[((fridge+0x108)>>1)+i];
-  const key=m.u16[0x5463b8>>1]; // DaNameGet("ZDEPTH")
-  const profile=0x546578;
+  const key=m.u16[at.depthKey>>1]; // DaNameGet("ZDEPTH")
+  const profile=at.profile;
   if(event===0){
     const layers=[];
     for(let i=0;i<count;i++){
       const id=sprite(i);
-      const rank=m.call(0x50e780,[key,id],profile);
+      const rank=m.call(at.profileGet,[key,id],profile);
       if(rank>0&&rank<=count)layers.push({id,rank});
     }
     layers.sort((a,b)=>a.rank-b.rank);
@@ -19,8 +20,8 @@ export function preserveMagnetOrder(m,event,fridge) {
     // A depth change followed by a reset in one frame gets coalesced.
     // Leave moved pieces at distinct depths just in front of the default
     // layer. Atlas uses the same scene ordering for drawing and hit tests.
-    const scene=m.u16[0x546324>>1];
-    order.forEach((id,i)=>m.call(0x5094c0,[scene,id,29-i],0x545f40));
+    const scene=m.u16[at.sceneName>>1];
+    order.forEach((id,i)=>m.call(at.setDepth,[scene,id,29-i],at.atlas));
     m.fridge={fridge,order,changed:false};
     return;
   }
@@ -32,9 +33,9 @@ export function preserveMagnetOrder(m,event,fridge) {
     const id=sprite(i),previous=order.indexOf(id);
     if(previous!==-1){
       order.splice(previous,1);
-      const scene=m.u16[0x546324>>1];
+      const scene=m.u16[at.sceneName>>1];
       for(let j=previous;j<order.length;j++)
-        m.call(0x5094c0,[scene,order[j],29-j],0x545f40);
+        m.call(at.setDepth,[scene,order[j],29-j],at.atlas);
     }
     order.push(id);
     // Both drop paths are at the CALL, after pushing scene, id, depth.
@@ -42,6 +43,6 @@ export function preserveMagnetOrder(m,event,fridge) {
     m.fridge.changed=true;
   }else{
     m.fridge=null;
-    if(changed)order.forEach((id,i)=>m.call(0x50e7c0,[key,i+1,id],profile));
+    if(changed)order.forEach((id,i)=>m.call(at.profileSet,[key,i+1,id],profile));
   }
 }

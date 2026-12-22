@@ -99,9 +99,21 @@ export async function assertGameRuntime({ root }) {
     'source/web/main.js', 'source/web/worker.js', 'source/web/recorder.js',
     'source/web/playback.js', 'source/web/storage.js', 'public/game/imagine.wasm', 'public/game/imagine.meta.json',
     'public/game/imagine.codemap.bin', 'public/media/decoder.wasm', 'public/media/labels.json', 'public/files.json'];
-  for (const name of required) {
-    if (!(await stat(path.join(root, name))).isFile()) throw new Error('Missing game file ' + name);
+  const editions = ['fr', 'de'].map(code => `public/editions/${code}/`);
+  for (const folder of editions) required.push(...['game/imagine.wasm', 'game/imagine.meta.json', 'game/imagine.codemap.bin',
+    'labels.json', 'files.json', 'BEARBG.BMP', 'Game.txt'].map(name => folder + name));
+  const size = async name => {
+    const info = await stat(path.join(root, name)).catch(() => null);
+    if (!info?.isFile()) throw new Error('Missing game file ' + name);
+    return info.size;
+  };
+  for (const name of required) await size(name);
+  for (const folder of ['public/', ...editions]) {
+    const manifest = JSON.parse(await readFile(path.join(root, folder + 'files.json'), 'utf8'));
+    if (!Array.isArray(manifest) || !manifest.length) throw new Error('Invalid game file list.');
+    for (const file of manifest) {
+      if (await size(file.url) !== (file.stored ?? file.size) || (file.base && await size(file.base) !== file.baseSize))
+        throw new Error('Incomplete game file ' + file.url);
+    }
   }
-  const manifest = JSON.parse(await readFile(path.join(root, 'public/files.json'), 'utf8'));
-  if (!Array.isArray(manifest) || !manifest.length) throw new Error('Invalid game file list.');
 }

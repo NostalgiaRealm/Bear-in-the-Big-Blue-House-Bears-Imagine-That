@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#091d37">
-  <meta name="application-version" content="1.0.5">
+  <meta name="application-version" content="1.0.6">
   <title>Bear’s Imagine That!</title>
   <link rel="icon" href="./original-game-decompiled/disc/SUPPORT/Bear2.ico">
+  <meta name="game-languages" content="en fr de">
   <link rel="stylesheet" href="./source/web/style.css">
+  <link rel="stylesheet" href="./source/web/languages.css">
 </head>
 <body>
   <main id="player">
@@ -17,7 +19,8 @@
       <input id="typing" type="text" inputmode="text" enterkeyhint="done" aria-label="Guest name" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false">
       <div id="cover">
         <img data-src="./original-game-decompiled/disc/SUPPORT/AUTORUN/BEARBG.BMP" alt="Bear’s Imagine That!">
-        <button id="play" aria-label="Play Bear’s Imagine That!" type="button">Play</button>
+        <button id="play" aria-label="Play Bear’s Imagine That!" type="button" hidden>Play</button>
+        <button id="switch-language" type="button" hidden>Languages</button>
         <span id="status" role="status" hidden></span>
       </div>
     </div>

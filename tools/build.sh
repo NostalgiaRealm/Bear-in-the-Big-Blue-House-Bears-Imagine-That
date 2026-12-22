@@ -17,4 +17,11 @@ python="${ANALYSIS_PYTHON:-python3}"
 if [[ -z "${ANALYSIS_PYTHON:-}" && -z "${VIRTUAL_ENV:-}" && -x "$HOME/.local/share/reverse-engineering/python-analysis/bin/python" ]]; then
     python="$HOME/.local/share/reverse-engineering/python-analysis/bin/python"
 fi
-"$python" -Bu tools/recomp/build.py --trace 40a530,50f1d0,52c340,52c3b0,52c170,52c4a0,52c630,52b7e0,508da0
+python3 -B tools/editions.py
+# Each language has its own build of the game's program. Compile them side by side.
+builds=()
+for language in en fr de; do
+    "$python" -Bu tools/recomp/build.py --edition "$language" &
+    builds+=($!)
+done
+for build in "${builds[@]}"; do wait "$build"; done

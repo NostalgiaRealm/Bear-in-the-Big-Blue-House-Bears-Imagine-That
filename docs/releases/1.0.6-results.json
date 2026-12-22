@@ -1,0 +1,692 @@
+{
+ "version": "1.0.6",
+ "languages": [
+  "en",
+  "fr",
+  "de"
+ ],
+ "runtime_manifest": "7c3739b808c1de3bcd7c01702fc0b3a7084a6c167f07c3a94bc3d35ebddf794d",
+ "files": 971,
+ "representative": true,
+ "browsers_first_candidate": [
+  {
+   "engine": "chrome",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 259,
+   "partial": 166,
+   "revalidated": 0,
+   "bytes": 105324017,
+   "audio": [
+    2632034,
+    205440
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "system-firefox",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "162.0",
+   "requests": 254,
+   "partial": 165,
+   "revalidated": 0,
+   "bytes": 65448363,
+   "audio": [
+    2653797,
+    200960
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chromium",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "158.0.8127.18",
+   "requests": 252,
+   "partial": 164,
+   "revalidated": 0,
+   "bytes": 105227211,
+   "audio": [
+    2612872,
+    207232
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "firefox",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "159.0",
+   "requests": 256,
+   "partial": 167,
+   "revalidated": 0,
+   "bytes": 65186219,
+   "audio": [
+    2610005,
+    203008
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "webkit",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "27.2",
+   "requests": 255,
+   "partial": 132,
+   "revalidated": 35,
+   "bytes": 55855410,
+   "audio": [
+    2666348,
+    200576
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chrome",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 305,
+   "partial": 204,
+   "revalidated": 0,
+   "bytes": 122367013,
+   "audio": [
+    2671887,
+    205824
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "system-firefox",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "162.0",
+   "requests": 301,
+   "partial": 204,
+   "revalidated": 0,
+   "bytes": 76097676,
+   "audio": [
+    2651691,
+    202112
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "SuperSweetBanana",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chromium",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "158.0.8127.18",
+   "requests": 299,
+   "partial": 203,
+   "revalidated": 0,
+   "bytes": 122401279,
+   "audio": [
+    2657078,
+    206464
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "BerryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "firefox",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "159.0",
+   "requests": 301,
+   "partial": 204,
+   "revalidated": 0,
+   "bytes": 76097676,
+   "audio": [
+    2687499,
+    203136
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "BerryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "webkit",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "27.2",
+   "requests": 301,
+   "partial": 162,
+   "revalidated": 43,
+   "bytes": 64862930,
+   "audio": [
+    2806858,
+    202112
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 2,
+    "shots": 6,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chrome",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 298,
+   "partial": 197,
+   "revalidated": 0,
+   "bytes": 121255086,
+   "audio": [
+    2647244,
+    205312
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "system-firefox",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "162.0",
+   "requests": 294,
+   "partial": 197,
+   "revalidated": 0,
+   "bytes": 75279722,
+   "audio": [
+    2672927,
+    200832
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chromium",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "158.0.8127.18",
+   "requests": 292,
+   "partial": 196,
+   "revalidated": 0,
+   "bytes": 121485960,
+   "audio": [
+    2830767,
+    207104
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 3,
+    "shots": 7,
+    "key": "SuperSweetBanana",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "firefox",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "159.0",
+   "requests": 293,
+   "partial": 196,
+   "revalidated": 0,
+   "bytes": 75410794,
+   "audio": [
+    2868459,
+    202752
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 3,
+    "shots": 7,
+    "key": "BerryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "webkit",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "27.2",
+   "requests": 291,
+   "partial": 151,
+   "revalidated": 44,
+   "bytes": 63666906,
+   "audio": [
+    2760524,
+    201728
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 2,
+    "shots": 6,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  }
+ ],
+ "browsers_final_files": [
+  {
+   "engine": "chrome",
+   "language": "en",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 257,
+   "partial": 164,
+   "revalidated": 0,
+   "bytes": 105259744,
+   "audio": [
+    2569073,
+    206976
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chrome",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 302,
+   "partial": 201,
+   "revalidated": 0,
+   "bytes": 122368276,
+   "audio": [
+    2616179,
+    205952
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "chrome",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "159.0.8154.112",
+   "requests": 295,
+   "partial": 194,
+   "revalidated": 0,
+   "bytes": 121518493,
+   "audio": [
+    2567699,
+    205568
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "CherryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "system-firefox",
+   "language": "fr",
+   "gameVersion": "1.0.6",
+   "browser": "162.0",
+   "requests": 300,
+   "partial": 203,
+   "revalidated": 0,
+   "bytes": 76098097,
+   "audio": [
+    2646580,
+    201728
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "HoneyBees",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  },
+  {
+   "engine": "webkit",
+   "language": "de",
+   "gameVersion": "1.0.6",
+   "browser": "27.2",
+   "requests": 294,
+   "partial": 154,
+   "revalidated": 44,
+   "bytes": 63732863,
+   "audio": [
+    2677766,
+    202112
+   ],
+   "files": 6,
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "shots": 5,
+    "key": "BerryNutty",
+    "incorrect": true,
+    "corrected": true
+   },
+   "fullscreen": "entered and exited"
+  }
+ ],
+ "android": [
+  {
+   "files": "first candidate",
+   "language": "en",
+   "chrome": "113.0.5672.136",
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "aimed": 5,
+    "key": "BerryNutty"
+   },
+   "errors": 0,
+   "short_refills": 3,
+   "longest_ms": 4.1,
+   "dropped": 0
+  },
+  {
+   "files": "first candidate",
+   "language": "fr",
+   "chrome": "113.0.5672.136",
+   "sundae": {
+    "hits": 4,
+    "misses": 1,
+    "aimed": 5,
+    "key": "BerryNutty"
+   },
+   "errors": 0,
+   "short_refills": 6,
+   "longest_ms": 9.3,
+   "dropped": 0
+  },
+  {
+   "files": "first candidate",
+   "language": "de",
+   "chrome": "113.0.5672.136",
+   "sundae": {
+    "hits": 4,
+    "misses": 2,
+    "aimed": 6,
+    "key": "CherryNutty"
+   },
+   "errors": 0,
+   "short_refills": 1,
+   "longest_ms": 0.7,
+   "dropped": 0
+  },
+  {
+   "files": "final",
+   "language": "fr",
+   "chrome": "113.0.5672.136",
+   "sundae": {
+    "hits": 4,
+    "misses": 2,
+    "aimed": 6,
+    "key": "SuperSweetBanana"
+   },
+   "errors": 0,
+   "short_refills": 14,
+   "longest_ms": 41.9,
+   "dropped": 0
+  }
+ ],
+ "transfers": [
+  {
+   "order": "de-en",
+   "first": true,
+   "lang": "de",
+   "cover": 15419599,
+   "kitchen": 33586053,
+   "requests": 81,
+   "revalidated": 1
+  },
+  {
+   "order": "de-en",
+   "first": false,
+   "lang": "en",
+   "cover": 10505372,
+   "kitchen": 15568731,
+   "requests": 70,
+   "revalidated": 47
+  },
+  {
+   "order": "en-fr",
+   "first": true,
+   "lang": "en",
+   "cover": 13364517,
+   "kitchen": 28963744,
+   "requests": 71,
+   "revalidated": 1
+  },
+  {
+   "order": "en-fr",
+   "first": false,
+   "lang": "fr",
+   "cover": 12592909,
+   "kitchen": 19660641,
+   "requests": 78,
+   "revalidated": 49
+  },
+  {
+   "order": "fr-de",
+   "first": true,
+   "lang": "fr",
+   "cover": 15452054,
+   "kitchen": 33579942,
+   "requests": 79,
+   "revalidated": 1
+  },
+  {
+   "order": "fr-de",
+   "first": false,
+   "lang": "de",
+   "cover": 12560454,
+   "kitchen": 19273536,
+   "requests": 82,
+   "revalidated": 51
+  }
+ ],
+ "upgrade_from_1_0_5": {
+  "plain": "passed",
+  "overlap": "passed",
+  "overlap_reverse": "passed",
+  "open_tab_stable_validators": "passed",
+  "open_tab_rotated_validators": "passed"
+ },
+ "request_limits": {
+  "en": [
+   "control",
+   "quota",
+   "seconds",
+   "date",
+   "permanent",
+   "bad-range",
+   "background"
+  ],
+  "fr": [
+   "control",
+   "quota",
+   "seconds",
+   "date",
+   "permanent",
+   "bad-range"
+  ],
+  "de": [
+   "seconds"
+  ]
+ },
+ "french_song": {
+  "movie": "VidPpDime",
+  "frames": 177,
+  "french_seconds": 10.866,
+  "english_seconds": 0.932,
+  "review": "waveform only"
+ },
+ "game_data_bytes": {
+  "three_complete_editions": 1799396265,
+  "stored": 895446460,
+  "english": 577197191,
+  "french_stored": 168169544,
+  "german_stored": 150079725
+ },
+ "desktop": {
+  "linux": {
+   "AppImage": {
+    "en": "passed",
+    "fr": "passed",
+    "de": "passed"
+   },
+   "tar.gz": {
+    "en": "passed",
+    "fr": "passed",
+    "de": "passed"
+   }
+  },
+  "browser_zip": {
+   "en": "passed",
+   "fr": "passed",
+   "de": "passed"
+  },
+  "windows_browser_launcher": "passed",
+  "macos": "package and signature checks only",
+  "windows_wine": {
+   "finalLaunches": 18,
+   "preInputFrames": 292,
+   "preExitCover": 170,
+   "preExitSamples": 170,
+   "firstCoverRange": [
+    2.294,
+    3.043
+   ],
+   "wine": "wine-11.23 (Staging)",
+   "other_languages": {
+    "fr": "signed in and reached the hall",
+    "de": "signed in and reached the hall"
+   }
+  }
+ }
+}

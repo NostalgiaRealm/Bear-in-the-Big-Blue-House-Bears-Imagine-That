@@ -14,6 +14,10 @@ The Python environment used here contains Capstone 5.0.7. Node validates the gen
 
 [inputs.json](inputs.json) pins both the original file and the recovered function list for each module. A release build verifies the [compact function tables](../source-inputs/) against their own [hashes](../source-inputs/inventory.json). The full research build also checks the original Ghidra export hashes. The compiler decodes the machine instructions in `original-game-decompiled/disc/SUPPORT/W32/Bear2/` and uses the recovered ranges, exports, references and entry points to enumerate functions and control flow. Pseudocode types, signatures and variable names are advisory.
 
+## Languages
+
+`build.py --edition en|fr|de` links the modules of one CD. [editions.json](editions.json) lists the localized images, their hashes, the addresses the host needs and the instruction bytes at each corrected location. The full build runs all three. French and German output goes to `public/editions/<code>/game/`. The addresses below describe English.
+
 ## Addresses
 
 All numbers in this table are hexadecimal. Recover an original address by subtracting the runtime base and adding the preferred base. For example, runtime 005121b0 identifies IMAGINE.DLL 100121b0, PM_PrintSketch.

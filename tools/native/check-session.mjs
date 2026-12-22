@@ -2,6 +2,7 @@
 // All data belongs to a fresh loopback Chrome context.
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {openCover} from './languages.mjs';
 const url=new URL(process.argv[2]||'http://127.0.0.1:47638/');
 assert.equal(url.hostname,'127.0.0.1');
 url.searchParams.set('debug','');
@@ -11,7 +12,7 @@ try {
   const errors=[];
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto(url.href);
-  await page.waitForFunction(()=>window.imagine?.stats.ready);
+  await openCover(page);
   const statuses=await page.evaluate(async()=>{
     Object.defineProperty(navigator,'locks',{value:undefined,configurable:true});
     const {GameStorage}=await import('./source/web/storage.js');

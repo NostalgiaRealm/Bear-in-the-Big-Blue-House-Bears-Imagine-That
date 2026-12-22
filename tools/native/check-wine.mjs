@@ -14,6 +14,7 @@ const stub = {
   'node:fs': ['mkdirSync'],
   './runtime.mjs': ['APP_NAME', 'GAME_SCHEME', 'GAME_ORIGIN', 'RENDERER_PREFERENCES',
     'gamePaths', 'isGameNavigation', 'launchURL', 'userDataPath'],
+  './text.mjs': ['menuTemplate', 'pageText'],
   './game-protocol.mjs': ['assertGameRuntime', 'createGameProtocolHandler'],
 };
 

@@ -22,6 +22,24 @@ The worker starts [runtime.js](../source/host/runtime.js). It initializes librar
 | KAZLIB32.DLL | 00650000 | original compressed data and movie mask expansion |
 | ATRES32.DLL | 00660000 | shared PE resources and initialization |
 
+## Three languages
+
+The French and German CDs from 2001 use seven of the nine English modules unchanged. IMAGINE.DLL was rebuilt. The French and German copies differ only in two build time stamps. German also has its own LASIGN32.DLL for the guest list. [The localized listings](../original-game-decompiled/editions/README.md) cover both. The compiler links a separate WebAssembly module per language. [The edition table](../tools/recomp/editions.json) gives the addresses and expected instruction bytes for the corrections below, so a mismatch stops the build. The English module is byte for byte the one from 1.0.5.
+
+Scene, sound and resource **names** match across the CDs. Resource **numbers** do not. Host code and tests identify cues by name. The game draws only guest names as text. Speech, movies and all other writing come from each CD.
+
+[The reader](../source/host/splice.js) presents a localized file at its original size and offsets while taking matching bytes from the English file. The game cannot tell the difference and no file is unpacked as a whole. [Guest names](../source/host/cp1252.js) use Windows-1252 as on the original systems.
+
+Each language has its own saves. English keeps the names used since 1.0.0.
+
+| Language | IndexedDB database | Settings key |
+| --- | --- | --- |
+| English | `imagine.bear2.files.v1` | `bear2.settings` |
+| French | `imagine.bear2.files.v1.fr` | `bear2.settings.fr` |
+| German | `imagine.bear2.files.v1.de` | `bear2.settings.de` |
+
+The key `bear2.language` only remembers which choice to highlight. The chooser appears each time the page opens, including after leaving through Luna.
+
 ## When the ending is saved
 
 The English CD checks the completed Sketchpad in IMAGINE.DLL at 10011810. When the player returns to the front hall with an earned ending, code at 1001F7F4–1001F805 originally wrote REWARDDONE before opening the full-book movie. Closing the game then permanently lost the showing.

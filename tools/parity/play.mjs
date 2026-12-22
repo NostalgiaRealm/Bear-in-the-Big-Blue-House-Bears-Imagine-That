@@ -3,16 +3,13 @@ import fs from 'node:fs';
 import {execFileSync as exec} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {createGame} from '../../source/host/runtime.js';
+import {gameFiles} from '../game-files.mjs';
 const key=process.argv[2];if(!/^[A-Za-z0-9_-]+$/.test(key))throw Error('session name');
 const out='evidence/parity/'+key+'/port/',tmp='work/parity/'+key+'/';
 for(const p of [out,tmp])fs.mkdirSync(p,{recursive:true});
 const load=p=>fs.readFileSync(p), json=p=>JSON.parse(load(p)), hash=d=>createHash('sha256').update(d).digest('hex');
 const write=(p,x)=>fs.appendFileSync(out+p,x+'\n');
-const path='public/game/imagine.', files=json('public/files.json').map(f=>{
- const path=f.url.slice(1);
- if(!f.readOnly)return {...f,data:load(path)};
- let buf;return {...f,reader:{read(pos,n){return (buf??=load(path)).subarray(pos,pos+n)}}};
-});
+const {files,game:path,labels}=gameFiles();
 const saves=tmp+'players.json', saved=process.env.RESUME&&fs.existsSync(saves)?json(saves):{};
 for(const [path,b] of Object.entries(saved))files.push({path,data:Buffer.from(b,'base64'),persist:true});
 let clock=100,until=200,frames=0,steps=0,token=null,dirty=false,game,photo=0,mic=!!process.env.TONE,record=0;
@@ -71,6 +68,10 @@ function poll(){
   else if(/^[mdu]?\d+,\d+$/.test(a)){
    const [x,y]=a.replace(/^[mdu]/,'').split(',').map(Number);
    for(const type of ({m:['move'],d:['move','down'],u:['move','up']}[a[0]]||['move','down','up']))events.push({type,x,y,button:0});
+  }else if(/^p\d+:-?\d+,-?\d+$/.test(a)){
+   // Pick up a Bear Crafts piece by its authored index. Its place on the shelf is random.
+   const [n,x,y]=a.slice(1).split(/[:,]/).map(Number),r=p=>game.m.i32[p>>2],piece=r(game.m.addresses.craftsBench)+0x20+n*0x34;
+   for(const type of ['move','down','up'])events.push({type,x:r(piece+0x18)+x,y:r(piece+0x1c)+y,button:0});
   }else if(a.startsWith('k:')){
    const vk=+a.slice(2);events.push({type:'keydown',vk},{type:'keyup',vk});
   }else for(const c of a){let vk=c.toUpperCase().charCodeAt(0);events.push({type:'keydown',vk,ch:c.charCodeAt(0)},{type:'keyup',vk})}
@@ -80,7 +81,7 @@ function poll(){
 }
 const platform={log:(...xs)=>{if(process.env.VERBOSE)console.log(...xs)},nowMs:()=>clock,wallClockMs:()=>1800000000000+clock,sleep:n=>tick(Math.max(n,1)),wake:noop,idle:()=>tick(4),waitForInput:n=>tick(Math.max(1,Math.min(n,10))),
  screen:{pixels,width:640,height:480,palette:new Uint32Array(256),markDirty:()=>dirty=true,present(){if(dirty){frames++;dirty=false}return frames},paletteChanged:noop},
- input:{controlsChanged:noop,poll},settings:new Map(),audio:s=>{if(process.env.PCM)fs.appendFileSync(tmp+'mix.pcm',new Uint8Array(s.buffer,s.byteOffset,s.byteLength))},media:p=>load('public/media/'+p),saveSettings:noop,persistFile:(path,s)=>{if(s)saved[path]=Buffer.from(s).toString('base64');else delete saved[path];fs.writeFileSync(saves,JSON.stringify(saved));note('save',{path,length:s?.length,sha:s?hash(s):null})},
+ input:{controlsChanged:noop,poll},settings:new Map(),audio:s=>{if(process.env.PCM)fs.appendFileSync(tmp+'mix.pcm',new Uint8Array(s.buffer,s.byteOffset,s.byteLength))},media:p=>load(p==='labels.json'?labels:'public/media/'+p),saveSettings:noop,persistFile:(path,s)=>{if(s)saved[path]=Buffer.from(s).toString('base64');else delete saved[path];fs.writeFileSync(saves,JSON.stringify(saved));note('save',{path,length:s?.length,sha:s?hash(s):null})},
  text:{metrics:()=>({height:18,ascent:14,descent:4,aveWidth:8,maxWidth:16}),width:(f,s)=>s.length*8,raster:(f,s)=>({w:s.length*8,h:18,alpha:new Uint8Array(s.length*144),data:new Uint8Array(s.length*144)})},
  messageBox:(msg,title,type)=>{note('dialog',{msg,title,style:type});console.log('dialog',msg);return +(process.env.MSGID||1)},beep:noop,canPrint:()=>true,cursorChanged:noop,showHelp:file=>note('help',{file}),showDialog:spec=>{console.log('dialog',spec);note('dialog',{spec})},hideDialog:noop,
  printPage:(s,name,n)=>{let id='print'+(++photo);note('print',{id,w:s.w,h:s.h,name,n,sha:hash(s.data)});exec('ffmpeg',['-v','error','-y','-f','rawvideo','-s',s.w+'x'+s.h,'-pix_fmt','bgra','-i','-','-frames:v','1','-threads','1','-pix_fmt','rgb24',out+id+'.png'],{input:s.data});console.log(id,s.w,s.h)},
@@ -88,11 +89,12 @@ const platform={log:(...xs)=>{if(process.env.VERBOSE)console.log(...xs)},nowMs:(
  recording:req=>{note('mic',{req,mic});if(req.op==='start'){record=clock;return mic}return Int16Array.from({length:Math.min(165375,Math.floor((clock-record)*11.025))},(_,j)=>Math.round(16000*Math.sin(2*Math.PI*440*j/11025)))}};
 game=await createGame({wasm:load(path+'wasm'),meta:json(path+'meta.json'),codeMap:load(path+'codemap.bin'),platform,files});
 game.m.traceApi=()=>{if(++steps%4000===0)tick(4)};
+const at=game.m.addresses;
 game.m.onTrace=(addr,esp,eax,ecx,edx)=>{
- if(addr===0x52c340){dish=ecx;aim=0;collisions=0;note('reset')}
- if(addr===0x52c170){dish=ecx;aim=clock+100;note('fire')}
- if(addr===0x52c4a0){dish=ecx;collisions++;note('impact',{collisions})}
- if(addr===0x508da0)note('fx',{id:game.m.i32[(esp+12)>>2]&65535});
+ if(addr===at.dishReset){dish=ecx;aim=0;collisions=0;note('reset')}
+ if(addr===at.dishFire){dish=ecx;aim=clock+100;note('fire')}
+ if(addr===at.dishImpact){dish=ecx;collisions++;note('impact',{collisions})}
+ if(addr===at.playSound)note('fx',{id:game.m.i32[(esp+12)>>2]&65535});
 };
 note('boot',{sha:game.m.meta.wasmSha256,loaded:Object.keys(saved)});
 try{const code=game.run();note('exit',{code});console.log('exit',code)}catch(e){if(e!==stop){note('error',{message:String(e)});throw e}}

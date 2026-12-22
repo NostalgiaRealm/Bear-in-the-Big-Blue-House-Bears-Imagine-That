@@ -1,0 +1,2 @@
+# German LASIGN32.DLL (2001). Trailing IAT thunks.
+LASIGN32.DLL code 100214e0 100214f7

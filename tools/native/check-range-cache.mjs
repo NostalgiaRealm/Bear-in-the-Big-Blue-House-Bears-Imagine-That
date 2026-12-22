@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import https from 'node:https';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import {openCover, returned} from './languages.mjs';
 
 const [mode, first, second = first] = process.argv.slice(2);
 assert(['stable', 'rotate', 'reproduce'].includes(mode) && first,
@@ -161,7 +162,7 @@ async function visit(i) {
   try {
     const response = await page.goto(site.href + '?debug');
     assert.equal((await response.serverAddr()).port, server.address().port);
-    await page.waitForFunction(() => window.imagine?.stats.ready);
+    await openCover(page);
     step.version = await page.locator('meta[name=application-version]').getAttribute('content');
     assert.equal(step.version, versions[revision]);
     step.before = await saved(page);
@@ -197,7 +198,7 @@ async function visit(i) {
     step.reads = await page.evaluate(() => imagine.stats.reads);
     assert.deepEqual(await page.evaluate(() => imagine.stats.errors), []);
     await click(219, 132, 1800);
-    await page.locator('#play').waitFor({ state: 'visible', timeout: 24000 });
+    await returned(page);
     step.after = await saved(page);
     assert.equal(step.after.files.length, 6);
     assert(step.after.files.some(f => f.guest && f.page === (i > 0)));

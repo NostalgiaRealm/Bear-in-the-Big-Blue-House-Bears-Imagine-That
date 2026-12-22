@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdir, mkdtemp, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { GAME_ORIGIN } from '../../electron/runtime.mjs';
+import {language, openCover} from './languages.mjs';
 await mkdir('work/tmp', {recursive:true});
 const profile = await mkdtemp(path.resolve('work/tmp/check-'));
 const executablePath = process.argv[2] ? path.resolve(process.argv[2]) : undefined;
@@ -23,6 +24,7 @@ try {
   assert.equal(new URL(page.url()).protocol + '//game', GAME_ORIGIN);
   assert.deepEqual(await page.evaluate(() => [window.crossOriginIsolated, typeof SharedArrayBuffer, typeof window.require]),
     [true, 'function', 'undefined']);
+  await openCover(page);
   await page.locator('#play').click();
   await page.waitForFunction(() => window.imagine?.stats.running, undefined, {timeout: 30000});
   for(let i=0; i<10; i++) {
@@ -46,7 +48,10 @@ try {
   // Substitute the permission dialog only in this test. All media input is fake.
   await app.evaluate(({dialog}) => {
     globalThis.prompts = 0;
-    dialog.showMessageBox = async () => ({response: globalThis.prompts++});
+    dialog.showMessageBox = async (_window, options) => {
+      globalThis.asked = options.message;
+      return {response: globalThis.prompts++};
+    };
   });
   for (const kind of ['video','audio','audio']) {
     const allowed = await page.evaluate(async type => {
@@ -62,6 +67,9 @@ try {
     else assert.equal(allowed, prompts === 2);
   }
   assert.equal(await app.evaluate(() => globalThis.prompts), 2);
+  assert.match(await app.evaluate(() => globalThis.asked), {en: /record your voice/, fr: /enregistrer ta voix/, de: /deine Stimme/}[language]);
+  const menu = await app.evaluate(({Menu}) => Menu.getApplicationMenu().items.map(item => item.label));
+  assert.ok(menu.includes({en: 'View', fr: 'Affichage', de: 'Ansicht'}[language]), menu.join());
   const stage = await page.locator('#stage').boundingBox();
   await page.mouse.click(stage.x + 581 * stage.width / 640, stage.y + 228 * stage.height / 480, {delay:80});
   await page.waitForFunction(() => imagine.stats.saves.some(s => s[1].endsWith('PLYR1')), undefined, {timeout: 10000});
@@ -71,7 +79,7 @@ try {
   assert.ok(first.some(([name,size]) => name.endsWith('PLYR1') && size > 0));
   assert.deepEqual(await page.evaluate(() => imagine.stats.errors), []);
   await page.reload();
-  await page.waitForFunction(() => window.imagine?.stats.ready);
+  await openCover(page);
   assert.deepEqual(await files(), first);
   console.log('Saved profile survived reload', first);
   assert.deepEqual(errors, []);

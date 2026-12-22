@@ -27,6 +27,7 @@ export class Machine {
   constructor(meta) {
     this.meta = meta;
     this.layout = meta.layout;
+    this.addresses = meta.addresses;
     this.thunks = new Array(meta.layout.N_THUNKS).fill(null);
     this.thunkNames = new Array(meta.layout.N_THUNKS).fill(null);
     this.nextThunk = meta.firstFreeThunk;

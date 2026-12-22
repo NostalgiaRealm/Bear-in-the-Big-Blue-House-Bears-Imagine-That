@@ -6,14 +6,20 @@ import {Output,Narration} from './audio.js';
 import {roomTap} from './room-targets.js';
 import {GameStorage} from './storage.js';
 
+import {chooseLanguage} from './languages.js';
+import {interfaceText} from './locale.js';
+import {toByte} from '../host/cp1252.js';
+
+let language='en',storage;
+const t=message=>interfaceText(language,message);
 const $=id=>document.getElementById(id);
 const debug=new URLSearchParams(location.search).has('debug');
 const cover=$('cover'),play=$('play'),status=$('status'),modal=$('modal'),paper=$('paper'),typing=$('typing');
 function fail(message) {
   console.error(message);
   cover.hidden=false;status.hidden=true;
-  play.hidden=false;play.textContent='Retry';play.onclick=()=>location.reload();
-  $('notice').textContent=message;$('notice').hidden=false;
+  play.hidden=false;play.textContent=t('Retry');play.setAttribute('aria-label',play.textContent);play.onclick=()=>location.reload();
+  $('notice').textContent=t(message);$('notice').hidden=false;
 }
 if(!crossOriginIsolated||!window.SharedArrayBuffer){
   fail('Open the game through the included local server. It enables the shared memory needed by Atlas.');
@@ -21,7 +27,7 @@ if(!crossOriginIsolated||!window.SharedArrayBuffer){
 }
 const shared=buffers(),ctrl=new Int32Array(shared.ctrl),events=new Int32Array(shared.events);
 const display=createDisplay(ctrl,shared.frames),stage=display.stage;
-const audio=new Output(shared.pcm),recorder=new Narration(),storage=new GameStorage();
+const audio=new Output(shared.pcm),recorder=new Narration();
 let closed=false,playing=false,running=false,entry=false,scene=null,holding=null,noticeTimer,clip,offset;
 const stats={started:performance.now(),frames:[],snapshots:[],reads:[],scenes:[],events:[],errors:[],saves:[],logs:[],skips:[],results:[],observations:[]};
 function keep(key,row){
@@ -31,7 +37,7 @@ function keep(key,row){
 }
 function notice(message){
   clearTimeout(noticeTimer);
-  $('notice').textContent=message;$('notice').hidden=false;
+  $('notice').textContent=t(message);$('notice').hidden=false;
   noticeTimer=setTimeout(()=>$('notice').hidden=true,3600);
 }
 function signal(key,val){
@@ -174,9 +180,9 @@ function key(e){
   if(e.type==='keyup'&&e.key?.toUpperCase()==='E'&&skip.update('key',false,0))return;
   if(!running||modal.open||!paper.hidden||e.ctrlKey||e.metaKey||e.altKey||e.target===typing)return;
   if(e.target instanceof HTMLButtonElement&&['Enter',' '].includes(e.key))return;
-  const down=e.type==='keydown',ch=e.key.length===1?e.key.charCodeAt(0):0;
-  const vk=special[e.key]||(ch&&e.key.toUpperCase().charCodeAt(0));
-  if(!vk||vk>255)return;
+  const down=e.type==='keydown',ch=e.key.length===1?toByte(e.key):0;
+  const vk=special[e.key]||(ch&&toByte(e.key.toUpperCase()));
+  if(!vk)return;
   e.preventDefault();
   if(vk===69&&down&&skip.update('key',true,guest()?0:token(),e.repeat))return;
   if(down&&!e.repeat)audio.unlock().catch(()=>{});
@@ -189,7 +195,8 @@ typing.addEventListener('beforeinput',e=>{
 });
 typing.addEventListener('input',e=>{
   if(e.isComposing)return;
-  for(const ch of typing.value.slice(0,64))if(ch.charCodeAt(0)<256)sendChar(ch.toUpperCase().charCodeAt(0),ch.charCodeAt(0));
+  // Phones may insert a letter and its accent separately.
+  for(const ch of typing.value.normalize('NFC').slice(0,64))if(toByte(ch))sendChar(toByte(ch.toUpperCase()),toByte(ch));
   typing.value='';
 });
 typing.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();typing.blur()}});
@@ -202,7 +209,7 @@ $('sound').onclick=()=>{
   audio.unlock().catch(()=>notice('Audio is unavailable. Try again when the device is ready.'));
   audio.mute(retry?false:!audio.muted);
   const s=$('sound');s.classList.toggle('muted',audio.muted);
-  s.setAttribute('aria-label',s.title=audio.muted?'Unmute':'Mute');s.blur();
+  s.setAttribute('aria-label',s.title=t(audio.muted?'Unmute':'Mute'));s.blur();
 };
 $('fullscreen').hidden=!document.fullscreenEnabled;
 $('fullscreen').onclick=async()=>{
@@ -212,7 +219,7 @@ $('fullscreen').onclick=async()=>{
 };
 document.addEventListener('fullscreenchange',()=>{
   const b=$('fullscreen');
-  b.setAttribute('aria-label',b.title=document.fullscreenElement?'Leave fullscreen':'Fullscreen');
+  b.setAttribute('aria-label',b.title=t(document.fullscreenElement?'Leave fullscreen':'Fullscreen'));
 });
 function draw(){
   if(running) {
@@ -230,12 +237,12 @@ function draw(){
 }
 requestAnimationFrame(draw);
 function dialog(title,content,buttons,respond,dismiss=buttons.at(-1)[1]){
-  modal.querySelector('h2').textContent=title;
-  modal.querySelector('p').textContent=content;
+  modal.querySelector('h2').textContent=t(title);
+  modal.querySelector('p').textContent=t(content);
   const footer=modal.querySelector('footer');
   footer.replaceChildren();
   for(const [text,code,disabled] of buttons){
-    const button=document.createElement('button');button.textContent=text;button.disabled=!!disabled;
+    const button=document.createElement('button');button.textContent=t(text);button.disabled=!!disabled;
     button.onclick=()=>modal.close(String(code));footer.append(button);
   }
   modal.returnValue='';
@@ -307,10 +314,10 @@ function showNetwork({file,reason,manual}){
   clearTimeout(waitTimer);
   network.hidden=false;retry.hidden=!manual;
   if(manual){
-    message.textContent='Could not load '+file+' ('+reason+'). Your game is still here.';
+    message.textContent=t('Could not load '+file+' ('+reason+'). Your game is still here.');
     retry.focus({preventScroll:true});
   }else{
-    message.textContent='Waiting for the server… '+file+' ('+reason+')';
+    message.textContent=t('Waiting for the server… '+file+' ('+reason+')');
     function refresh(){
       if(downloads.blocked)return;
       const ms=downloads.delay();
@@ -326,13 +333,37 @@ retry.onclick=()=>{
   if(downloads.delay())showNetwork({file:'Retrying',reason:'server wait',manual:false});
 };
 const image=cover.querySelector('img');
-downloads.get(image.dataset.src,async r=>{
+const base=new URL('worker.js',import.meta.url);
+let worker,workerURL;
+const choices=document.querySelector('meta[name=game-languages]')?.content.split(' ')||['en'];
+let preferred;
+try{preferred=localStorage.getItem('bear2.language')}catch{}
+const coverImage=src=>downloads.get(src,async r=>{
   const url=URL.createObjectURL(await r.blob());
   try{image.src=url;await image.decode()}
   finally{URL.revokeObjectURL(url)}
 });
-const base=new URL('worker.js',import.meta.url);
-let worker,workerURL;
+const sharedCover=coverImage(image.dataset.src);
+language=await chooseLanguage(choices,preferred);
+const edition=language==='en'?'':'./public/editions/'+language+'/';
+const suffix=language==='en'?'':'.'+language;
+const settingsKey='bear2.settings'+suffix;
+storage=new GameStorage('imagine.bear2.files.v1'+suffix);
+document.documentElement.lang=language;
+document.title=image.alt=t('Bear’s Imagine That!');
+try{localStorage.setItem('bear2.language',language)}catch{}
+const change=$('switch-language');
+change.hidden=choices.length<2;
+change.onclick=()=>{if(!playing&&!play.hidden)location.reload()};
+for(const el of [play,change,$('print'),$('done'),retry])el.textContent=t(el.textContent);
+for(const el of [$('controls'),$('sound'),$('fullscreen'),typing,paper]){
+  el.setAttribute('aria-label',t(el.getAttribute('aria-label')));
+  if(el.title)el.title=t(el.title);
+}
+$('screen').setAttribute('aria-label',document.title);
+play.setAttribute('aria-label',play.textContent+' · '+document.title);
+play.hidden=false;
+if(edition)sharedCover.then(()=>coverImage(edition+'BEARBG.BMP'));
 function releaseWorkerURL(){
   if(workerURL)URL.revokeObjectURL(workerURL);
   workerURL=null;
@@ -354,12 +385,12 @@ async function boot(){
   worker.onerror=workerError;
   worker.addEventListener('message',releaseWorkerURL,{once:true});
   worker.onmessage=workerMessage;
-  worker.postMessage({...shared,base:base.href,debug,benchmark:location.search.includes("check=")});
+  worker.postMessage({...shared,language,base:base.href,debug,benchmark:location.search.includes("check=")});
 }
 function shutdown(){
   closed=true;running=playing=false;
   clearTimeout(waitTimer);network.hidden=true;
-  worker?.terminate();releaseWorkerURL();storage.close();recorder.release();audio.reset();
+  worker?.terminate();releaseWorkerURL();storage?.close();recorder.release();audio.reset();
 }
 function workerError(e){shutdown();stats.errors.push(e.message);fail(e.message||'The game worker could not start.')};
 let ahead=Promise.resolve();
@@ -393,7 +424,7 @@ async function workerMessage({data:m}){
     case 'mic':record(m).catch(()=>signal(C.recording,-1));break;
     case 'persist':await persist(m,at);break;
     case 'settings':
-      try{localStorage.setItem('bear2.settings',JSON.stringify(m.entries))}
+      try{localStorage.setItem(settingsKey,JSON.stringify(m.entries))}
       catch{notice('Settings could not be saved. Guest saves use separate storage.')}
       break;
     case 'message':{
@@ -402,7 +433,7 @@ async function workerMessage({data:m}){
     }
     case 'help':{
       try{
-        const bytes=await downloads.get('./original-game-decompiled/disc/help/Text/Game.txt',r=>r.arrayBuffer());
+        const bytes=await downloads.get(edition?edition+'Game.txt':'./original-game-decompiled/disc/help/Text/Game.txt',r=>r.arrayBuffer());
         const text=new TextDecoder('windows-1252').decode(bytes);
         if(!closed&&!modal.open&&paper.hidden)dialog('Bear’s Imagine That!',text,[['Close',1]],()=>{});
       }catch{notice('Help could not be loaded. Please try again.')}
@@ -428,7 +459,7 @@ async function workerMessage({data:m}){
 };
 function readSettings(){
   try{
-    const pairs=JSON.parse(localStorage.getItem('bear2.settings')||'[]');
+    const pairs=JSON.parse(localStorage.getItem(settingsKey)||'[]');
     return pairs.filter(pair=>Array.isArray(pair)&&pair.length===2&&pair.every(s=>typeof s==='string'));
   }catch{
     notice('Using default settings. Your guest files are kept separately.');
@@ -437,25 +468,25 @@ function readSettings(){
 }
 play.onclick=async()=>{
   clearTimeout(noticeTimer);$('notice').hidden=true;
-  stats.play=performance.now();play.hidden=true;status.textContent='Loading…';status.hidden=false;
+  stats.play=performance.now();play.hidden=true;change.hidden=true;status.textContent=t('Loading…');status.hidden=false;
   // Start audio in the user gesture. An unavailable device must not keep
   // the cover up forever. A later button press can resume audio.
   const sound=audio.unlock().catch(()=>{if(!closed)notice('Click the sound button to enable audio.')});
   try{
     if(!await storage.claim()){
-      play.hidden=false;status.hidden=true;
+      play.hidden=false;change.hidden=choices.length<2;status.hidden=true;
       notice('The game is open in another window. Close it, then press Play here.');
       return;
     }
     const saved=await storage.loadPlayer();
     await Promise.all([sound,started]);
-    if(closed){storage.close();return}
+    if(closed){storage?.close();return}
     for(const [path,data] of saved)trackStudent(path,data);
     worker.postMessage({t:'play',saved,settings:readSettings()});
     playing=true;pause();
   }catch(e){shutdown();fail(e.message)}
 };
-if(debug)window.imagine={stats,display,audio,storage,recorder,ctrl,get scene(){return scene},get token(){return token()},get entry(){return guest()},
+if(debug)window.imagine={language,stats,display,audio,storage,recorder,ctrl,get scene(){return scene},get token(){return token()},get entry(){return guest()},
   snapshot:()=>({time:performance.now(),bounds:display.bounds,dpr:devicePixelRatio,w:innerWidth,h:innerHeight,
     screen:[display.screen.width,display.screen.height],fullscreen:!!document.fullscreenElement,
     scene,entry:guest(),audio:audio.stats(),cursors:display.cursors,native:stats.snapshots.at(-1)?.[1],errors:stats.errors})};

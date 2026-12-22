@@ -1,0 +1,8 @@
+# Localized IMAGINE.DLL (2001). Same static constructor, padding and jump table corrections as the English module, at this build's addresses.
+IMAGINE.DLL clear 1000ca70 1000cb58
+IMAGINE.DLL entry 1000ca80
+IMAGINE.DLL entry 1000ca70
+IMAGINE.DLL clear 10006ae0 10006aec
+IMAGINE.DLL entry 10006ae0
+IMAGINE.DLL clear 1001f131 1001f13f
+IMAGINE.DLL clear 1001f87d 1001f88f

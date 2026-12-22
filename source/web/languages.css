@@ -1,0 +1,88 @@
+/* The launcher's porch in landscape, and a taller bank of clouds under
+   the house when there isn't room for legible labels beside the cast. */
+#languages {
+  position:absolute;
+  inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  display:grid;
+  grid-template:100% / 100%;
+  place-items:center;
+  container-type:size;
+  background:radial-gradient(ellipse at 50% 35%,#214668,#081a30 80%);
+}
+.language-scene {
+  position:relative;
+  width:min(100cqw, 133.333cqh);
+  aspect-ratio:4/3;
+  container-type:inline-size;
+}
+.language-scene img {display:block;width:100%;pointer-events:none}
+.language-clouds {
+  position:absolute;
+  inset:28% 1.75% 9% auto;
+  width:29%;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-evenly;
+}
+.language-clouds button {
+  position:relative;
+  padding:0;
+  background:none;
+  height:30%;
+  color:#169fff;
+  font:900 4.65cqw/1 "Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif;
+  letter-spacing:-.03em;
+  transition:transform 130ms ease-out;
+  outline:none;
+}
+.language-clouds button:first-child {right:4.5cqw;rotate:-4deg}
+.language-clouds button:last-child {rotate:3deg}
+.language-clouds button span {display:inline-block;position:relative;isolation:isolate}
+/* A second copy behind the letters makes the outline. Chrome before 123
+   ignores paint-order here and would draw the stroke over the letters. */
+.language-clouds button span::before {
+  content:attr(data-name);
+  position:absolute;inset:0;z-index:-1;
+  color:#061024;
+  -webkit-text-stroke:.72cqw #061024;
+}
+.language-clouds svg {
+  position:absolute;inset:0;width:100%;height:100%;
+  fill:white;stroke:#138ae3;stroke-width:3;
+  filter:drop-shadow(0 .55cqw .15cqw #04172da8);
+}
+.language-clouds button:is(:hover,:focus-visible) {
+  color:#ef4943;
+  transform:scale(1.055);
+}
+.language-clouds button:focus-visible svg {stroke:#ffcf24;stroke-width:4}
+.language-clouds button:active {color:#169fff;transform:scale(.97)}
+.language-clouds button:active svg {fill:#ffe35b}
+@media (prefers-reduced-motion: reduce) {
+  .language-clouds button {transition:none}
+}
+@container (max-aspect-ratio:4/5) {
+  .language-scene {
+    width:min(100cqw, 60cqh);
+    height:100cqh;
+    background:linear-gradient(#124080 43%,#1863b2 61%,#58b1f5);
+  }
+  .language-clouds {inset:75cqw 0 1%; margin:auto; width:56%}
+  .language-clouds button {
+    max-height:27.5cqw;
+    font-size:8.4cqw;
+  }
+  .language-clouds button span::before {-webkit-text-stroke-width:1.28cqw}
+  .language-clouds button:first-child {right:12cqw}
+  .language-clouds button:nth-child(2) {left:12cqw}
+  .language-clouds button:last-child {right:8cqw}
+  .language-clouds svg {filter:drop-shadow(0 .95cqw .4cqw #04172da8)}
+}
+
+/* Return to the porch from the cover, before a game has started. */
+#switch-language{position:absolute;top:62%;right:2%;width:22%;height:10%;min-height:32px;
+ color:#15274a;font:bold 3.2cqw/1 system-ui,sans-serif;background:#fffbdc;border:.35cqw solid #fff;
+ border-radius:4cqw;box-shadow:0 .4cqw 0 #17346077}
+#switch-language:hover{background:#ffdf65}
+html:not([lang=en]) #play{font-size:3.4cqw}
+html[lang=fr] #play{font-size:3.25cqw}

@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {openCover, returned} from './languages.mjs';
 
 const layers=process.argv.includes('--overlap'),reverse=process.argv.includes('--reverse');
 const roots=process.argv.slice(2).filter(s=>!s.startsWith('--')).map(p=>fs.realpathSync(p));
@@ -119,7 +120,7 @@ async function launch(root,i,verifyOnly){
   };
   try{
     await page.goto(site+'?debug');
-    await page.waitForFunction(()=>window.imagine?.stats.ready);
+    await openCover(page);
     assert(await page.evaluate(()=>crossOriginIsolated));
     step.version=await page.evaluate(()=>document.querySelector('meta[name=application-version]')?.content||'1.0.0');
     console.log(i,step.version,'loaded',Object.keys(step.loaded).length);
@@ -193,9 +194,9 @@ async function launch(root,i,verifyOnly){
     await page.waitForFunction(()=>!imagine.token);await wait(450);await snap('confirm');
     await page.mouse.move(...await where(219,132));await wait(1450);
     await click(219,132,1800);
-    if(await page.locator('#play').isHidden()&&(await state()).active?.some(v=>/QuitConfirmLoop/i.test(v)))
+    if(await page.locator('#play:visible, #languages:visible').count()===0&&(await state()).active?.some(v=>/QuitConfirmLoop/i.test(v)))
       await click(219,132,950);
-    await page.locator('#play').waitFor({state:'visible',timeout:26000});
+    await returned(page,26000);
     step.after=await snapshot(page);await snap('quit');
     const pm=step.after.files.find(x=>x.magnet);
     console.log('saved',pm?.blue,pm?.red,step.after.files.length);

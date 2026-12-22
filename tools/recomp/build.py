@@ -294,13 +294,34 @@ MODULES = [(fn,fn,fn,fn.endswith('.DLL')) for fn in
            'IMAGINE.EXE IMAGINE.DLL LASIGN32.DLL ATMSG32.DLL ATFIO32.DLL ATMSS32.DLL KABLIT32.DLL KAZLIB32.DLL ATRES32.DLL'.split()]
 
 
-def inventory_path(module):
+# Each edition is one program with its own modules. The French and German
+# IMAGINE.DLL is a 2001 rebuild; German also has its own LASIGN32.DLL. All
+# other modules, including the player IMAGINE.EXE, are the English images.
+EDITIONS = json.loads(Path(HERE, 'editions.json').read_text())
+
+
+def edition(code):
+    entry = EDITIONS[code]
+    sites = {k: int(v, 16) for k, v in entry['addresses'].items()}
+    return dict(entry, code=code, sites=sites, bytes={k: bytes.fromhex(v) for k, v in entry['bytes'].items()})
+
+
+HOST_SITES = {'profileGet', 'profileSet', 'setDepth', 'sceneName', 'atlas', 'depthKey', 'profile', 'craftsPiece',
+              'craftsBench', 'adjustFdiv', 'dishReset', 'dishFire', 'dishImpact', 'playSound', 'impactSound'}
+
+
+def inventory_path(module, build=None):
+    if build and module in build['images']:
+        return Path(HERE).parent / 'source-inputs' / build['images'][module]['table']
     if Path(DEC, 'manifest.json').exists():
         return Path(DEC, 'native', module, 'functions.csv')
     return Path(HERE).parent / 'source-inputs' / (module + '.csv')
 
 
-def verify_inventory(pinned):
+def verify_inventory(pinned, build):
+    for module, image in build['images'].items():
+        if hashlib.sha256(inventory_path(module, build).read_bytes()).hexdigest() != image['table_sha256']:
+            raise SystemExit('Changed function table for ' + image['table'])
     # A release checkout uses only the three columns read by load_inventory.
     # Preserve the digest of the complete analysis from which they were exported.
     manifest = Path(DEC, 'manifest.json')
@@ -320,11 +341,11 @@ def verify_inventory(pinned):
     return completion
 
 
-def load_inventory(img):
+def load_inventory(img, build):
     """Ghidra's function lists of all modules, shifted to this build's addresses."""
     ghidra, noreturn = {}, set()
     for m in img.modules:
-        with inventory_path(m['id']).open() as f:
+        with inventory_path(m['id'], build).open() as f:
             for row in csv.DictReader(f):
                 a = int(row['address'], 16) + m['delta']
                 ranges = []
@@ -364,7 +385,7 @@ def infer_native_return_pop(rec, address):
     return next(iter(pops)),evidence
 
 
-def defer_reward(rec):
+def defer_reward(rec, build):
     """Move IMAGINE.DLL's own REWARDDONE assignment to the attic movie's END.
 
     The retail hall marks the finale as watched before starting the first
@@ -373,23 +394,30 @@ def defer_reward(rec):
     dispatch native. Both normal completion and an intentional skip send END.
     Only the decoded instruction lists change. Never edit the original images.
     """
-    hall = rec.funcs[0x51f740].blocks[0x51f7f4].insns
-    attic = rec.funcs[0x523370].blocks[0x5233dd].insns
+    at = build['sites']
+    hall = rec.funcs[at['hallFunction']].blocks[at['hallTail']].insns
+    attic = rec.funcs[at['atticFunction']].blocks[at['atticTail']].insns
     # The pinned PE has the following seven instructions on the true edge of
-    # CMP [0x547750],1. Reject a changed layout rather than moving other work.
+    # the finale test. Reject a changed layout rather than moving other work.
     write = hall[:7]
-    assert b''.join(i.bytes for i in write) == bytes.fromhex(
-        '6a00 6a01 682c1c5400 ffd6 50 b978655400 e8b6effeff')
-    assert hall[7].addr == 0x51f80a
-    assert image_bytes(rec, 0x5233d0, 13) == bytes.fromhex('68fc355400 ffd3 663bf8 5f 752f')
-    assert attic[0].addr == 0x5233dd and attic[1].bytes == b'\xff\xd3'
+    assert b''.join(i.bytes for i in write) == build['bytes']['hallTail']
+    assert hall[7].addr == at['hallTail'] + len(build['bytes']['hallTail'])
+    assert image_bytes(rec, rec.img.u32(at['hallTail'] + 5), 11) == b'REWARDDONE\0'
+    check_site(rec, build, 'atticEnd')
+    assert attic[0].addr == at['atticTail'] and attic[1].bytes == b'\xff\xd3'
     # Both registers hold the same DaNameGet import. At END, EBX holds
     # the lookup function and ESI holds the native event being handled.
-    assert image_bytes(rec, 0x51f768, 6) == bytes.fromhex('8b3514d05300')
-    assert image_bytes(rec, 0x5233c5, 6) == bytes.fromhex('8b1d14d05300')
+    check_site(rec, build, 'hallName')
+    check_site(rec, build, 'atticName')
     write[3] = R.Insn(next(rec.md.disasm(attic[1].bytes, write[3].addr, 1)))
     del hall[:len(write)]
     attic[:0] = write
+
+
+def check_site(rec, build, name):
+    expected = build['bytes'][name]
+    if image_bytes(rec, build['sites'][name], len(expected)) != expected:
+        raise SystemExit('Unexpected instructions at %s in the %s image' % (name, build['code']))
 
 
 def image_bytes(rec, address, length):
@@ -401,17 +429,20 @@ def compile_build(args):
     if not __debug__:
         raise SystemExit('Run the compiler with Python assertions enabled')
     pinned=json.loads(Path(HERE,'inputs.json').read_text())
-    completion=verify_inventory(pinned)
+    build=edition(args.edition)
+    at=build['sites']
+    completion=verify_inventory(pinned,build)
     t0 = time.time()
-    specs = [{'id': i, 'path': os.path.join(DEC, 'disc/SUPPORT/W32/Bear2', p), 'name': n, 'relocate': r} for i, p, n, r in MODULES]
+    specs = [{'id': i, 'path': os.path.join(ROOT, build['images'][i]['path']) if i in build['images'] else
+              os.path.join(DEC, 'disc/SUPPORT/W32/Bear2', p), 'name': n, 'relocate': r} for i, p, n, r in MODULES]
     img = Image(specs, first_dll_base=R.DLL_BASE)
     for m in img.modules:
-        if m['sha256'] != pinned[m['name']]['sha256']:
+        if m['sha256'] != build['images'].get(m['name'], pinned[m['name']])['sha256']:
             raise SystemExit('Incorrect image '+m['name'])
         print('%-9s base %08x (preferred %08x) size %06x entry %08x exports %d sha256 %s' % (m['name'], m['base'], m['preferred'], m['size'], m['entry'], len(m['exports']), m['sha256'][:16]))
     if img.end > CODE_MAP or CODE_MAP + (img.end - MAP_LO) * 2 > HEAP_BASE:
         raise SystemExit('layout: image end %08x does not fit' % img.end)
-    ghidra, noreturn = load_inventory(img)
+    ghidra, noreturn = load_inventory(img, build)
     root_dispositions=[]
     repl, eh_prolog, rep_report = RP.find_replacements(img, ghidra)
     for a, n in sorted(rep_report):
@@ -459,7 +490,7 @@ def compile_build(args):
     rec.scan_entries()
     print('entries', len(rec.real_entries), 'address-taken', len(rec.address_taken), '%.1fs' % (time.time() - t0))
     rec.discover()
-    defer_reward(rec)
+    defer_reward(rec, build)
     print('functions', len(rec.funcs), 'instructions', sum(f.insn_count for f in rec.funcs.values()), '%.1fs' % (time.time() - t0))
     # Functions that own a try block run under a host guard (source/host/eh.js): a C++ throw is a
     # JavaScript exception that unwinds the wasm frames up to the guard of the catching function.
@@ -512,16 +543,13 @@ def compile_build(args):
     # Keep the native fridge's equal-depth draw order across room and guest
     # changes. Constructor, both placement handlers, then end of the PM loop.
     ctx.magnet_order = mod.add_import('env', 'magnetOrder', [I32, I32, I32], [])
-    rec.magnet_hooks = {
-        0x5228b4: (0, L.L_EBP, '5f5e6a00c78534020000ffffffff'),
-        0x522b2d: (1, L.L_EDI, 'e88e69feff'),
-        0x522ced: (1, L.L_EDI, 'e8ce67feff'),
-        0x5229f7: (2, L.L_EBP, '5f5e8bcd'),
-    }
-    for pc, (_, _, code) in rec.magnet_hooks.items():
-        assert image_bytes(rec, pc, len(code) // 2).hex() == code
-    assert image_bytes(rec, 0x541928, 7) == b'ZDEPTH\0'
-    rec.trace_set = set(int(x, 16) for x in args.trace.split(',')) if args.trace else set()
+    rec.magnet_hooks = {}
+    for name, event, register in (('magnetReady', 0, L.L_EBP), ('magnetDrop', 1, L.L_EDI),
+                                  ('magnetPlace', 1, L.L_EDI), ('magnetSave', 2, L.L_EBP)):
+        check_site(rec, build, name)
+        rec.magnet_hooks[at[name]] = (event, register, build['bytes'][name].hex())
+    check_site(rec, build, 'depthName')
+    rec.trace_set = set(int(x, 16) for x in args.trace.split(',')) if args.trace else set(int(x, 16) for x in build['trace']) if args.trace is None else set()
     rec.trace_insn_set = set(int(x,16) for x in args.trace_insns.split(',')) if args.trace_insns else set()
     for name, p, r in MATH_IMPORTS:
         ctx.rt[name] = mod.add_import('env', name, p, r)
@@ -744,6 +772,9 @@ def compile_build(args):
         'modules': [{'name': m['name'], 'file': os.path.basename(m['path']), 'sha256': m['sha256'], 'base': m['base'],
                      'preferredBase': m['preferred'], 'size': m['size'], 'entry': m['entry'], 'isDll': m['is_dll'],
                      'exports': m['exports']} for m in img.modules],
+        'edition': build['code'],
+        # Module data and functions used by the host services.
+        'addresses': {k: v for k, v in at.items() if k in HOST_SITES},
         'entry': img.entry,
         'imageBase': img.base,
         'layout': {
@@ -788,7 +819,7 @@ def compile_build(args):
     }
     rep_dir = os.path.join(ROOT, 'tools', 'recomp', 'out')
     os.makedirs(rep_dir, exist_ok=True)
-    with open(os.path.join(rep_dir, 'report.json'), 'w') as f:
+    with open(os.path.join(rep_dir, output_name('report.json', build['code'])), 'w') as f:
         json.dump(report, f, indent=1)
     # Absolute byte offsets from the Wasm magic, with the original relocated
     # instruction address. Multiple dead instructions can map to the next opcode.
@@ -820,6 +851,11 @@ def compile_build(args):
         print('  %08x callers=%d %s %s' % (a, callers[a], rec.funcs[a].name, '; '.join(rec.funcs[a].notes)))
 
 
+def output_name(name, code):
+    stem, ext = os.path.splitext(name)
+    return name if code == 'en' else '%s-%s%s' % (stem, code, ext)
+
+
 def build(args):
     """Never publish trap placeholders or a binary that fails engine validation."""
     requested=os.path.abspath(args.out)
@@ -831,17 +867,20 @@ def build(args):
         os.makedirs(requested,exist_ok=True)
         for name in ('imagine.wasm','imagine.codemap.bin','imagine.meta.json'):
             os.replace(os.path.join(stage,name),os.path.join(requested,name))
-        with open(os.path.join(HERE,'out','address-map.csv'),'w') as f:
+        with open(os.path.join(HERE,'out',output_name('address-map.csv',args.edition)),'w') as f:
             subprocess.run([sys.executable,'-B',os.path.join(HERE,'lookup.py'),'--dir',requested,'--csv'],stdout=f,check=True)
     print('Validated complete output published locally:',requested)
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--out', default=os.path.join(ROOT, 'public', 'game'))
+    ap.add_argument('--edition', default='en', choices=EDITIONS)
+    ap.add_argument('--out')
     ap.add_argument('--no-names', action='store_true')
     ap.add_argument('--no-ret-store', action='store_true')
     ap.add_argument('--fpu-pc', type=int, default=53, choices=(24, 53))
     ap.add_argument('--trace-insns',default='',help='native instruction addresses for exact register tracing')
-    ap.add_argument('--trace', default='', help='comma-separated function addresses that call env.trace on entry')
-    build(ap.parse_args())
+    ap.add_argument('--trace', help='comma-separated function addresses that call env.trace on entry. Default: those in editions.json')
+    options = ap.parse_args()
+    options.out = options.out or os.path.join(ROOT, 'public', *(('game',) if options.edition == 'en' else ('editions', options.edition, 'game')))
+    build(options)

@@ -7,10 +7,11 @@ The public repositories include the game inputs and the decompiled programs. You
 Clone one of the two equivalent repositories. Use a fresh directory, even if you have the full research tree elsewhere.
 
 ```sh
-git clone --branch v1.0.5 --single-branch --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git imagine
+git clone --branch v1.0.6 --single-branch --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git imagine
 cd imagine
 git rev-parse HEAD
 (cd large-files && sha256sum --strict -c SHA256SUMS)
+(cd large-files/fr && sha256sum --strict -c SHA256SUMS)
 python3 -B original-game-decompiled/scripts/verify.py
 ```
 
@@ -30,7 +31,7 @@ npm run check
 python3 tools/serve.py --port 47638
 ```
 
-Open [the local player](http://127.0.0.1:47638/). Each port and hostname has its own browser storage. Stop the server with Ctrl+C. Repeat `bash tools/build.sh` after compiler or codec changes. The command `npm run build` invokes the same script. To select a separate interpreter for Capstone, set `ANALYSIS_PYTHON` to the path of its Python executable.
+Open [the local player](http://127.0.0.1:47638/). Each port and hostname has its own browser storage. Stop the server with Ctrl+C. The first screen offers English, French and German. Repeat `bash tools/build.sh` after compiler or codec changes. The command `npm run build` invokes the same script. To select a separate interpreter for Capstone, set `ANALYSIS_PYTHON` to the path of its Python executable.
 
 Run `npm run check` to play one automated Sundae Bar round and check the catch sequence, finish movie, audio output and return to the kitchen. The shorter `node tools/probe.mjs` check verifies startup.
 
@@ -41,6 +42,19 @@ The build runs [preparation](../tools/prepare-source.py) automatically. It copie
 The selected CD files cover `Smacker/`, `Resource/`, `SUPPORT/W32/Bear2/`, `SUPPORT/CMN/KA.ICO`, `SUPPORT/Bear2.ico`, `SUPPORT/AUTORUN/BEARBG.BMP` and `help/Text/Game.txt`. Unused installers, registration programs and third-party system packages are omitted.
 
 [Atlas](../tools/recovery/atlas.py) parses the resources and authored scripts to recover the audio index. [The compiler](../tools/recomp/README.md) reads the nine original machine-code images. Its [function tables](../tools/source-inputs/) contain only addresses, names and body ranges. [The exporter](../tools/source-inputs/export.py) is for maintainers with the complete research workspace. The ordinary source build requires no Ghidra installation.
+
+### French and German files
+
+The localized CDs hold the same game with other speech, movies, writing and two rebuilt native modules. The repository keeps [the differing files](../original-game/editions/) and [one split French resource file](../large-files/fr/). Most are stored as differences from the English file with the same name. [The splice tool](../tools/splice.py) describes the format. It is lossless: [the edition step](../tools/editions.py) rebuilds every file during the build and compares it with the size and SHA-256 in [the edition list](../tools/source-inputs/editions.json). Files that match the English CD appear in that list without a separate copy.
+
+| | French | German |
+| --- | ---: | ---: |
+| Files used by the game | 364 | 365 |
+| Identical to English | 94 | 94 |
+| Stored as differences | 262 | 262 |
+| Original size | 594,555,617 | 580,767,875 |
+
+The French CD image we received ended early, inside the song `VidPpDime.smk`. All its French pictures and sound up to that point are kept. The [release report](releases/1.0.6.md#the-french-song) describes how the end was completed from the English movie. The compiler builds a separate WebAssembly module for each language from [its own addresses](../tools/recomp/editions.json).
 
 ## Optional manual preparation
 
@@ -57,7 +71,7 @@ The ISO option needs 7-Zip. The English ISO is 594,819,072 bytes with SHA-256 `9
 
 ## Check the generated files
 
-These are the reference SHA-256 digests for 1.0.3 through 1.0.5. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
+These are the reference SHA-256 digests for 1.0.3 through 1.0.6. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
 
 | Path | SHA-256 |
 | --- | --- |
@@ -65,6 +79,8 @@ These are the reference SHA-256 digests for 1.0.3 through 1.0.5. The [ending and
 | `public/game/imagine.codemap.bin` | `a23faaf81489da62ec9ab5dda6634daef550db18caab4ba2a3e039f90e2acd71` |
 | `public/media/decoder.wasm` | `74a15f687309ce0b1db52709e220b60fc3636c13c7c1cce10028cb30b9d77fc5` |
 | `public/media/labels.json` | `2360c86cbb94fc77da3d5548bfc8824f0e04260f0f230973dd409358d5c197a3` |
+| `public/editions/fr/game/imagine.wasm` | `0c2aea7940cbcf1bd5a1ae2ced8b6f96451f2ad553401624d97230d9dcffcd53` |
+| `public/editions/de/game/imagine.wasm` | `b8b4d15648cf693f23629539f4bbd1fb7fca65f1af5aed67e19d43a803623c64` |
 | `public/files.json` (default repository build) | `b8e0ca1c834c32395c60b71a54613c8cd21055429c63dd01e1a6ad6cf3b091a5` |
 | `public/files.json` (original full CD only) | `0041618ab650808c590823433ffc720aa5e8c312c7d8cf1fbf07ae14d67cda37` |
 
@@ -91,11 +107,11 @@ The desktop packages use the same staged browser files and a sandboxed Electron 
 python -m pip install Pillow==12.3.0 pefile
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.5/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.5/win-unpacked/bearsimaginethat.exe native-builds/1.0.5/*-win-x64.exe
+npm run native:check -- native-builds/1.0.6/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.6/win-unpacked/bearsimaginethat.exe native-builds/1.0.6/*-win-x64.exe
 ```
 
-For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Desktop packages are in `native-builds/1.0.5/`. The Linux x64 build produces an AppImage and a tar.gz containing `bearsimaginethat`. Windows x64 produces an NSIS installer and a ZIP containing `bearsimaginethat.exe`. The two macOS ZIPs contain `Bear’s Imagine That!.app` for Intel x64 or Apple silicon arm64. Extract the complete archive before launching. The standalone browser ZIP is `work/release/Bears-Imagine-That-1.0.5-browser.zip`. Windows packages are unsigned. macOS packages use local ad hoc signatures without Apple notarization. Neither personal builds nor the release packaging commands upload anything.
+For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Desktop packages are in `native-builds/1.0.6/`. The Linux x64 build produces an AppImage and a tar.gz containing `bearsimaginethat`. Windows x64 produces an NSIS installer and a ZIP containing `bearsimaginethat.exe`. The two macOS ZIPs contain `Bear’s Imagine That!.app` for Intel x64 or Apple silicon arm64. Extract the complete archive before launching. The standalone browser ZIP is `work/release/Bears-Imagine-That-1.0.6-browser.zip`. Windows packages are unsigned. macOS packages use local ad hoc signatures without Apple notarization. Neither personal builds nor the release packaging commands upload anything.
 
 ## Verify the staged game
 
@@ -114,11 +130,13 @@ node tools/native/check-browsers.mjs firefox work/release/runtime --display
 node tools/native/check-browsers.mjs webkit work/release/runtime --display
 ```
 
-See the [1.0.5 results](releases/1.0.5.md) for the build and platform coverage, limits and upgrade checks.
+Add `GAME_LANGUAGE=fr` or `GAME_LANGUAGE=de` before a browser command to play the same route in that language. With the staged game on a local server, `node tools/native/check-languages.mjs http://127.0.0.1:PORT/ chrome` checks the chooser, accented guest names, separate saves and switching. `node tools/native/check-movie-repair.mjs` checks the completed French song.
+
+See the [1.0.6 results](releases/1.0.6.md) for the build and platform coverage, limits and upgrade checks.
 
 ### Simulate request limits
 
-Use loopback only. Keep the 1.0.4 export from a separate checkout at the path in `previous`. Run each case in a fresh output directory with Google Chrome installed. The baseline checks expect the earlier failure. The candidate must recover, reach Sundae Bar and save the guest with the expected magnet position.
+Use loopback only. Keep the 1.0.4 export from a separate checkout at the path in `previous`. Run each case in a fresh output directory with Google Chrome installed. The baseline checks expect the earlier failure. The `background` case applies to English only. The candidate must recover, reach Sundae Bar and save the guest with the expected magnet position.
 
 ```sh
 previous=../imagine-104/work/release/runtime

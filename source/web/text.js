@@ -1,4 +1,5 @@
 // GDI text adaptor from Barbie Paardrijclub 99a40a79.
+import {readable} from '../host/cp1252.js';
 const textCanvas = new OffscreenCanvas(8, 8);
 const textCtx = textCanvas.getContext('2d', { willReadFrequently: true });
 const FACE = { 'system': 'Arial, Helvetica, sans-serif', 'ms sans serif': 'Arial, Helvetica, sans-serif', 'courier new': '"Courier New", Courier, monospace', 'courier': '"Courier New", Courier, monospace', 'arial': 'Arial, Helvetica, sans-serif', 'times new roman': '"Times New Roman", Times, serif', 'fixedsys': '"Courier New", monospace', 'terminal': '"Courier New", monospace' };
@@ -21,8 +22,9 @@ const cssFont = (f) => {
 };
 export const text = {
   metrics: (f) => { const c = cssFont(f); return { height: c.ascent + c.descent, ascent: c.ascent, descent: c.descent, internalLeading: Math.max(0, c.ascent + c.descent - c.em), aveWidth: c.ave, maxWidth: c.max }; },
-  width: (f, s) => { const c = cssFont(f); textCtx.font = c.css; return Math.round(textCtx.measureText(s).width); },
+  width: (f, s) => { const c = cssFont(f); textCtx.font = c.css; return Math.round(textCtx.measureText(readable(s)).width); },
   raster: (f, s) => {
+    s = readable(s);
     const c = cssFont(f);
     textCtx.font = c.css;
     const w = Math.max(1, Math.ceil(textCtx.measureText(s).width) + 2);

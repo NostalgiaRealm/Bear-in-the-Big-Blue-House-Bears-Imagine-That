@@ -26,7 +26,14 @@ def copy(path, target=None):
 copy('index.html')
 copy('source/web/storage.js')
 subprocess.run(['node', 'tools/bundle.mjs'], cwd=root, check=True)
-copy('source/web/style.css')
+# One stylesheet request. The page links the chooser's rules separately in the source tree.
+link = '  <link rel="stylesheet" href="./source/web/languages.css">\n'
+page = (stage / 'index.html').read_text()
+if link not in page:
+    raise ValueError('Missing chooser stylesheet')
+(stage / 'index.html').write_text(page.replace(link, ''))
+(stage / 'source/web/style.css').write_text(
+    ''.join((root / 'source/web' / name).read_text() for name in ('style.css', 'languages.css')))
 for name in ['game/imagine.wasm', 'game/imagine.meta.json', 'game/imagine.codemap.bin',
              'media/decoder.wasm', 'media/labels.json']:
     copy('public/' + name)
@@ -46,7 +53,9 @@ for path in ['index.html','source/web/main.js']:
     src.write_text(content)
 # Keep the game's authored resources, intro and movie files and default INIs.
 # Nothing from the CD installer or redistributable Windows runtime is needed.
-files = []
+# English keeps its file names from earlier releases, so pages opened before an
+# upgrade still find every byte range they need.
+files, english = [], {}
 for item in json.loads((root / 'public/files.json').read_text()):
     src = item['url'].lstrip('/')
     ext = Path(src).suffix.lower()
@@ -58,9 +67,38 @@ for item in json.loads((root / 'public/files.json').read_text()):
     assert (root / src).stat().st_size == item['size']
     target = 'public/data/' + str(len(files)) + '.bin'
     copy(src, target)
+    english[item['url']] = target
     item['url'] = target
     files.append(item)
 (stage / 'public/files.json').write_text(json.dumps(files, separators=(',', ':')))
+
+# The other languages reuse the English files above. Their own files hold what
+# differs, stored once per content.
+stored = {}
+languages = page.split('name="game-languages" content="')[1].split('"')[0].split()
+for code in languages[1:]:
+    folder = f'public/editions/{code}/'
+    for name in ['game/imagine.wasm', 'game/imagine.meta.json', 'game/imagine.codemap.bin',
+                 'labels.json', 'Game.txt', 'BEARBG.BMP']:
+        copy(folder + name)
+    rows = json.loads((root / folder / 'files.json').read_text())
+    if [item['path'] for item in rows] != [item['path'] for item in files]:
+        raise ValueError('Different file list for ' + code)
+    for index, item in enumerate(rows):
+        src = item['url']
+        if src in english:
+            item['url'] = english[src]
+            continue
+        data = (root / src.lstrip('/')).read_bytes()
+        assert len(data) == item.get('stored', item['size'])
+        key = hashlib.sha256(data).digest()
+        if key not in stored:
+            stored[key] = f'{folder}data/{index}.bin'
+            copy(src.lstrip('/'), stored[key])
+        item['url'] = stored[key]
+        if 'base' in item:
+            item['base'] = english[item['base']]
+    (stage / folder / 'files.json').write_text(json.dumps(rows, separators=(',', ':')))
 
 sums = []
 for path in sorted(stage.rglob('*')):

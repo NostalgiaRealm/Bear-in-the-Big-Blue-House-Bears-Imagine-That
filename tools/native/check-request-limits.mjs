@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import {language, openCover} from './languages.mjs';
 
 const cases = ['control', 'quota', 'seconds', 'date', 'background', 'permanent', 'bad-range'];
 const [input, scenario, out, option] = process.argv.slice(2);
@@ -53,11 +54,13 @@ if (input === 'summary') {
 }
 assert(input && cases.includes(scenario) && out && (!option || baseline),
   'Usage: node tools/native/check-request-limits.mjs RUNTIME ' + cases.join('|') + ' OUT [--baseline]');
+assert(scenario !== 'background' || language === 'en', 'Only the English resource file has background cache hints');
 const root = fs.realpathSync(input);
 const file = rel => path.join(root, rel);
 const version = fs.readFileSync(file('index.html'), 'utf8').match(/name="application-version" content="([^"]+)"/)?.[1];
 assert(version && (!baseline || version === '1.0.4'), 'Expected a packaged release');
-const assets = new Map(read(file('public/files.json')).map(asset => [asset.url, asset]));
+const edition = language === 'en' ? 'public/' : 'public/editions/' + language + '/';
+const assets = new Map(['public/', edition].flatMap(dir => read(file(dir + 'files.json'))).map(asset => [asset.url, asset]));
 assert(assets.has('public/data/1.bin'), 'Run tools/package-web.py first');
 fs.mkdirSync(out, { recursive: true });
 const output = name => path.join(out, name);
@@ -85,7 +88,7 @@ function fault(row) {
     if (admitted.length === quota.maximum) return 429;
     admitted.push(row.at);
   }
-  if (scenario === 'seconds' && row.file === 'public/game/imagine.wasm') return 429;
+  if (scenario === 'seconds' && row.file === edition + 'game/imagine.wasm') return 429;
   // This page is queued at Play by the main thread. The worker will need
   // these bytes only when the player opens the house map later.
   if (chunks && row.file === 'public/data/1.bin' && row.slice === '109445120-65536' && stage === 'intro') return 503;
@@ -280,7 +283,7 @@ async function play(page) {
   const main = await page.goto(entry);
   assert.equal((await main.serverAddr()).port, server.address().port);
   assert.equal(await page.locator('meta[name=application-version]').getAttribute('content'), version);
-  await page.waitForFunction(() => window.imagine);
+  await openCover(page);
   await seek(null);
   assert(await page.evaluate(() => crossOriginIsolated));
   await mark('cover');

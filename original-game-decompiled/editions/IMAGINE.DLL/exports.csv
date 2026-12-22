@@ -1,0 +1,11 @@
+address,name
+10016c70,PM_PrintBa
+1001bd30,PM_PrintCraft
+10027420,PM_PrintPt
+10012310,PM_PrintSketch
+1000b3f0,PM_PrivateMsg
+10004b40,_PM_BRecordManager@4
+10006160,_PM_ContentManager@4
+1000de50,_PM_Main@4
+1000e050,_PM_Scene@4
+10033d6f,entry

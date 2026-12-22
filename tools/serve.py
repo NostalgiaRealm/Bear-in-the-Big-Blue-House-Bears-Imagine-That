@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote,urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOW = tuple(ROOT / path for path in ('source', 'public','original-game-decompiled/disc','original-game-decompiled/retail/installed'))
+ALLOW = tuple(ROOT / path for path in ('source', 'public','original-game-decompiled/disc','original-game-decompiled/retail/installed','original-game/editions','work/editions'))
 @lru_cache(maxsize=24)
 def compress(path,version,offset,length):
     with path.open('rb') as f:
@@ -71,7 +71,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_response(416); self.send_header('Content-Range',f'bytes */{size}');self.send_header('Content-Length','0');self.end_headers();return
         self.send_response(206 if rng else 200)
         self.send_header('Accept-Ranges','bytes')
-        if path==ROOT/'public/files.json':self.send_header('X-Atlas-Chunks','1')
+        if path.name=='files.json' and path.is_relative_to(ROOT/'public'):self.send_header('X-Atlas-Chunks','1')
         self.send_header('Vary','Accept-Encoding')
         if rng:self.send_header('Content-Range',f'bytes {lo}-{hi}/{size}')
         if encoded:self.send_header('Content-Encoding','gzip')
