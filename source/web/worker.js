@@ -1,4 +1,4 @@
-import {Downloads,checkedRange} from './downloads.js';
+import {Downloads,askAgain,checkedRange} from './downloads.js';
 import {PCM,RATE} from './pcm.js';
 // Device bridge for the recompiled Atlas player. Based on Barbie Paardrijclub 99a40a79.
 // This thread spends its lifetime inside the native message pump.
@@ -47,14 +47,13 @@ function fetchSync(url,off,len,size) {
     target=block.href;
   }
   const start=performance.now();
-  for(let attempt=0;;) {
+  for(let attempt=0,again=false;;again=true) {
     downloads.readySync();
     const x=new XMLHttpRequest();
     try {
-      x.open('GET',target,false);
+      x.open('GET',again?askAgain(target):target,false);
       x.responseType='arraybuffer';
       if(!page&&off!=null)x.setRequestHeader('Range','bytes='+off+'-'+(off+len-1));
-      if(attempt)x.setRequestHeader('Cache-Control','no-cache');
       x.send();
       if(x.status!==200 && x.status!==206)throw Error('Server unavailable');
       const data=new Uint8Array(x.response);
@@ -68,7 +67,7 @@ function fetchSync(url,off,len,size) {
       if(debug)post('read',{url,off,len:data.length,ms:elapsed});
       return result;
     } catch(e) {
-      attempt=downloads.refuse(url,x.status,x.getResponseHeader('Retry-After'),attempt,e.message)
+      attempt=downloads.refuse(url,x.status,x.getResponseHeader('Retry-After'),attempt,e)
         ? attempt+1 : 0;
     }
   }
