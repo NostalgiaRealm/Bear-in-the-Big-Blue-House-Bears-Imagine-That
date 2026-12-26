@@ -1,4 +1,4 @@
-import {Downloads,askAgain,checkedRange} from './downloads.js';
+import {Downloads,CutShort,askAgain,checkedRange} from './downloads.js';
 import {PCM,RATE} from './pcm.js';
 // Device bridge for the recompiled Atlas player. Based on Barbie Paardrijclub 99a40a79.
 // This thread spends its lifetime inside the native message pump.
@@ -24,13 +24,21 @@ let rootURL, downloads, edition;
 const asset=path=>new URL(path.replace(/^\/+/,''),rootURL).href;
 
 const mediaURL=path=>asset('public/media/')+path.replace(/^\/?(public\/)?media\//,'').replace(/^\//,'');
+// size: the bytes of the file, also as a promise. A JSON file or program that
+// ends early cannot be read, other files only show it by their size.
 async function preload(url,method='arrayBuffer',size) {
   return downloads.get(url,async r=>{
     if(url===asset(edition+'files.json'))slices=r.headers.get('X-Atlas-Chunks')==='1';
-    const result=await r[method]();
-    if(size!=null&&result.byteLength!==size)throw Error('Incorrect file size');
-    requested++; bytes+=result.byteLength??Number(r.headers.get('content-length'));
-    if(debug)post('read',{url,len:result.byteLength});
+    const data=await r.arrayBuffer();
+    const full=await size??(r.headers.get('content-encoding')?0:Number(r.headers.get('content-length')));
+    if(data.byteLength<full)throw new CutShort('Incomplete download');
+    if(await size!=null&&data.byteLength!==await size)throw Error('Incorrect file size');
+    let result=data;
+    if(/\.json$/.test(url))try{result=JSON.parse(new TextDecoder().decode(data))}catch{throw new CutShort('Incomplete download')}
+    if(/\.wasm$/.test(url)&&!WebAssembly.validate(data))throw new CutShort('Incomplete download');
+    if(method==='arrayBuffer')result=data;
+    requested++; bytes+=data.byteLength;
+    if(debug)post('read',{url,len:data.byteLength});
     return method==='arrayBuffer'?new Uint8Array(result):result;
   });
 }
@@ -145,9 +153,12 @@ async function start(init) {
   const frames=[0,1,2].map(n=>new Uint8Array(init.frames,n*BYTES,BYTES));
   const pixels=new Uint8Array(BYTES);
   const microphone=new Int16Array(init.mic);
+  const metadata=preload(gameURL+'meta.json','json');
   const [wasm,meta,codeMap,files,decoder,labels]=await Promise.all([
-    downloads.get(gameURL+'wasm',r=>WebAssembly.compileStreaming(r)),
-    preload(gameURL+'meta.json','json'),preload(gameURL+'codemap.bin'),mount(),
+    // Never compiled while it arrives. Firefox gives no answer at all when a
+    // program ends early in compileStreaming.
+    preload(gameURL+'wasm').then(data=>WebAssembly.compile(data)),
+    metadata,preload(gameURL+'codemap.bin','arrayBuffer',metadata.then(m=>m.codeMapBytes)),mount(),
     preload(mediaURL('decoder.wasm')),preload(init.language==='en'?mediaURL('labels.json'):asset(edition+'labels.json'))
   ]);
   let startTime=performance.now(),paused=0,serial=0,slot=0,game,reported=0;
