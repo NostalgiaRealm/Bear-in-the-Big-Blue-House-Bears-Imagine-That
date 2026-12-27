@@ -7,7 +7,7 @@ The public repositories include the game inputs and the decompiled programs. You
 Clone one of the two equivalent repositories. Use a fresh directory, even if you have the full research tree elsewhere.
 
 ```sh
-git clone --branch v1.0.6 --single-branch --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git imagine
+git clone --branch v1.0.7 --single-branch --depth 1 https://github.com/NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That.git imagine
 cd imagine
 git rev-parse HEAD
 (cd large-files && sha256sum --strict -c SHA256SUMS)
@@ -71,7 +71,7 @@ The ISO option needs 7-Zip. The English ISO is 594,819,072 bytes with SHA-256 `9
 
 ## Check the generated files
 
-These are the reference SHA-256 digests for 1.0.3 through 1.0.6. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
+These are the reference SHA-256 digests for 1.0.3 through 1.0.7. The [ending and refrigerator corrections](recompiler.md#when-the-ending-is-saved) changed the game Wasm. The game files and original listings are unchanged. The development catalog in `public/files.json` lists the files available to the virtual drives. It differs between a checkout build and a full CD build. [Web packaging](../tools/package-web.py) selects the same runtime files in both cases.
 
 | Path | SHA-256 |
 | --- | --- |
@@ -107,11 +107,11 @@ The desktop packages use the same staged browser files and a sandboxed Electron 
 python -m pip install Pillow==12.3.0 pefile
 npm run native:build
 python3 tools/native/verify-archives.py
-npm run native:check -- native-builds/1.0.6/linux-unpacked/bearsimaginethat
-python3 tools/native/check-windows.py native-builds/1.0.6/win-unpacked/bearsimaginethat.exe native-builds/1.0.6/*-win-x64.exe
+npm run native:check -- native-builds/1.0.7/linux-unpacked/bearsimaginethat
+python3 tools/native/check-windows.py native-builds/1.0.7/win-unpacked/bearsimaginethat.exe native-builds/1.0.7/*-win-x64.exe
 ```
 
-For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Desktop packages are in `native-builds/1.0.6/`. The Linux x64 build produces an AppImage and a tar.gz containing `bearsimaginethat`. Windows x64 produces an NSIS installer and a ZIP containing `bearsimaginethat.exe`. The two macOS ZIPs contain `Bear’s Imagine That!.app` for Intel x64 or Apple silicon arm64. Extract the complete archive before launching. The standalone browser ZIP is `work/release/Bears-Imagine-That-1.0.6-browser.zip`. Windows packages are unsigned. macOS packages use local ad hoc signatures without Apple notarization. Neither personal builds nor the release packaging commands upload anything.
+For a single target append `-- --linux`, `-- --win` or `-- --mac` to the build command. The package checks compare every runtime file with the staged checksums. The macOS checks also validate sealed resources and ad hoc signature hashes. The Linux smoke test uses a disposable profile, simulated dialog choices and synthetic microphone input. It exercises startup, sign-in, save persistence and media permissions. Desktop packages are in `native-builds/1.0.7/`. The Linux x64 build produces an AppImage and a tar.gz containing `bearsimaginethat`. Windows x64 produces an NSIS installer and a ZIP containing `bearsimaginethat.exe`. The two macOS ZIPs contain `Bear’s Imagine That!.app` for Intel x64 or Apple silicon arm64. Extract the complete archive before launching. The standalone browser ZIP is `work/release/Bears-Imagine-That-1.0.7-browser.zip`. Windows packages are unsigned. macOS packages use local ad hoc signatures without Apple notarization. Neither personal builds nor the release packaging commands upload anything.
 
 ## Verify the staged game
 
